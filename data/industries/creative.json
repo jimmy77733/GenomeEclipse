@@ -1,0 +1,698 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "creative",
+  "name": {
+    "en": "Creative & Media",
+    "zh-TW": "創意與媒體"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-15",
+  "nodes": {
+    "creative.writing.copywriting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Copywriting in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「文案」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.writing.news-writing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of News Writing in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「新聞寫作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.writing.investigative-journalism": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Investigative Journalism in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「調查報導」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.writing.fiction-writing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Fiction Writing in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「小說創作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.writing.screenwriting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Screenwriting in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「劇本」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.writing.editing-proofreading": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Editing & Proofreading in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「編輯校對」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.writing.translation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-14#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:08:19+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Translation in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「翻譯」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "MT/GenAI draft + human post-editing is now a mainstream translation workflow. ELIS 2026 (EUATC, ELIA, EMT, EC LIND et al.; 1,058 respondents, 45 countries): automated translation is used in 63% of independent translators' work; 53-54% of work outsourced by large LSCs is post-editing; post-editing is 24% of LSC revenue while traditional human translation fell from 37% to 29%. Fits level 2.",
+        "zh-TW": "機器翻譯／生成式 AI 初稿加人工譯後編輯（MTPE）已是翻譯業常見流程。ELIS 2026（EUATC、ELIA、EMT、歐盟執委會 LIND 等合辦，1,058 位受訪者、45 國）：自由譯者 63% 的工作使用自動翻譯（一半是客戶預先機翻、一半是譯者自用），大型語言公司外包案中譯後編輯占 53–54%；語言公司營收中譯後編輯占 24%，傳統人工翻譯從 37% 降到 29%。符合「AI 產出初稿、人類審核修正後交付」，評 2。"
+      },
+      "evidence": [
+        {
+          "url": "https://elis-survey.org/wp-content/uploads/2026/03/ELIS-2026-Report.pdf",
+          "title": "European Language Industry Survey 2026",
+          "publisher": "ELIS (EUATC, ELIA, EMT, FIT Europe, GALA, LIND, Women in Localization)",
+          "date": "2026-03-26",
+          "accessed": "2026-10-14",
+          "type": "industry-report",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "63% of independent translators' work involves automated translation (post-editing of client pre-translation or own MT/AI use); post-editing 24% of LSC revenue vs traditional human translation down 37%->29%; 59% of LSCs report direct negative AI impact; 47% of LSCs report lower staffing.",
+            "zh-TW": "自由譯者 63% 的工作涉及自動翻譯；譯後編輯占語言公司營收 24%，傳統人工翻譯由 37% 降至 29%；59% 語言公司表示 AI 直接負面衝擊；47% 語言公司人力減少。"
+          },
+          "fingerprint": "036470803e3363b94aef76681f8d02a457ff1afa"
+        }
+      ]
+    },
+    "creative.writing.interpretation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Interpretation in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「口譯」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.writing.subtitling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Subtitling in Writing (Creative & Media).",
+        "zh-TW": "創意與媒體・文字中「字幕」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.visual-arts.illustration": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Illustration in Visual Arts (Creative & Media).",
+        "zh-TW": "創意與媒體・視覺藝術中「插畫」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.visual-arts.graphic-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Graphic Design in Visual Arts (Creative & Media).",
+        "zh-TW": "創意與媒體・視覺藝術中「平面設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.visual-arts.photography": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Photography in Visual Arts (Creative & Media).",
+        "zh-TW": "創意與媒體・視覺藝術中「攝影」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.visual-arts.photo-retouching": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Photo Retouching in Visual Arts (Creative & Media).",
+        "zh-TW": "創意與媒體・視覺藝術中「修圖」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.visual-arts.concept-art": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Concept Art in Visual Arts (Creative & Media).",
+        "zh-TW": "創意與媒體・視覺藝術中「概念美術」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.visual-arts.game-art": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Game Art in Visual Arts (Creative & Media).",
+        "zh-TW": "創意與媒體・視覺藝術中「遊戲美術」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.visual-arts.logo-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Logo Design in Visual Arts (Creative & Media).",
+        "zh-TW": "創意與媒體・視覺藝術中「Logo 設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.video-animation.video-editing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Video Editing in Video & Animation (Creative & Media).",
+        "zh-TW": "創意與媒體・影音與動畫中「影片剪輯」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.video-animation.2d-animation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of 2D Animation in Video & Animation (Creative & Media).",
+        "zh-TW": "創意與媒體・影音與動畫中「2D 動畫」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.video-animation.3d-modeling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of 3D Modeling in Video & Animation (Creative & Media).",
+        "zh-TW": "創意與媒體・影音與動畫中「3D 建模」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.video-animation.vfx-compositing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of VFX Compositing in Video & Animation (Creative & Media).",
+        "zh-TW": "創意與媒體・影音與動畫中「特效合成」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.video-animation.stock-footage-production": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Stock Footage Production in Video & Animation (Creative & Media).",
+        "zh-TW": "創意與媒體・影音與動畫中「素材影片製作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.video-animation.directing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Directing in Video & Animation (Creative & Media).",
+        "zh-TW": "創意與媒體・影音與動畫中「導演」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.video-animation.acting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Acting in Video & Animation (Creative & Media).",
+        "zh-TW": "創意與媒體・影音與動畫中「演員」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.audio-music.voice-acting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Voice Acting in Audio & Music (Creative & Media).",
+        "zh-TW": "創意與媒體・聲音與音樂中「配音」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.audio-music.music-composition": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Music Composition in Audio & Music (Creative & Media).",
+        "zh-TW": "創意與媒體・聲音與音樂中「作曲」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.audio-music.music-arrangement": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Music Arrangement in Audio & Music (Creative & Media).",
+        "zh-TW": "創意與媒體・聲音與音樂中「編曲」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.audio-music.mixing-mastering": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Mixing & Mastering in Audio & Music (Creative & Media).",
+        "zh-TW": "創意與媒體・聲音與音樂中「混音與母帶」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.audio-music.podcast-production": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Podcast Production in Audio & Music (Creative & Media).",
+        "zh-TW": "創意與媒體・聲音與音樂中「Podcast 製作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.audio-music.sound-effects-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Sound Effects Design in Audio & Music (Creative & Media).",
+        "zh-TW": "創意與媒體・聲音與音樂中「音效設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.product-design.ui-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of UI Design in Product Design (Creative & Media).",
+        "zh-TW": "創意與媒體・產品設計中「UI 設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.product-design.ux-research": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of UX Research in Product Design (Creative & Media).",
+        "zh-TW": "創意與媒體・產品設計中「UX 研究」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.product-design.web-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Web Design in Product Design (Creative & Media).",
+        "zh-TW": "創意與媒體・產品設計中「網頁設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "creative.product-design.presentation-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Presentation Design in Product Design (Creative & Media).",
+        "zh-TW": "創意與媒體・產品設計中「簡報設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}
