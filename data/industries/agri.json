@@ -1,0 +1,394 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "agri",
+  "name": {
+    "en": "Agriculture, Forestry & Fishing",
+    "zh-TW": "農林漁牧"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-15",
+  "nodes": {
+    "agri.crops.seeding": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Seeding in Crops (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・作物中「播種」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.crops.harvesting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Harvesting in Crops (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・作物中「採收」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.crops.weeding": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Weeding in Crops (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・作物中「除草」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.crops.pest-disease-detection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Pest & Disease Detection in Crops (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・作物中「病蟲害偵測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.crops.irrigation-management": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Irrigation Management in Crops (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・作物中「灌溉管理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.crops.crop-yield-forecasting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Crop Yield Forecasting in Crops (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・作物中「產量預測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.crops.produce-grading": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Produce Grading in Crops (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・作物中「農產品分級」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.livestock.animal-husbandry": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Animal Husbandry in Livestock (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・畜牧中「畜牧照護」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.livestock.milking": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-14#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:08:19+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Milking in Livestock (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・畜牧中「擠乳」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "high",
+      "rationale": {
+        "en": "Automatic milking systems are mature commercial products: cows enter voluntarily and the robot cleans, attaches, milks and sprays without real-time human operation. USDA ERS (Jun 2026): robots produced 6% of U.S. milk in 2021 (4% in 2016), 13% of 150-499-head farms adopted; Lely reports 50,000+ installed robots in 40+ countries. Autonomous core task, still a minority share in major markets -> level 3.",
+        "zh-TW": "擠乳機器人（AMS）是成熟商用產品，乳牛自行進入擠乳站，由機器人完成清潔、套杯、擠乳與藥浴，不需人員即時操作。USDA ERS（2026/6）：機器人擠乳產出 2021 年美國 6% 牛乳（2016 年 4%），150–499 頭的中型牧場 13% 採用；Lely 官方稱全球已安裝超過 50,000 台、遍及 40 多國。可無人即時介入完成核心任務，但在美國等主要市場仍屬少數，評 3。"
+      },
+      "evidence": [
+        {
+          "url": "http://www.ers.usda.gov/data-products/charts-of-note/114194",
+          "title": "Robotic milking gains ground, especially among midsized dairies",
+          "publisher": "USDA Economic Research Service",
+          "date": "2026-06-02",
+          "accessed": "2026-10-14",
+          "type": "labor-data",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Robotic milking produced 6% of U.S. milk in 2021 (up from 4% in 2016); 13% of 150-499-head dairies used robots; adoption lags on smallest and largest farms.",
+            "zh-TW": "2021 年美國 6% 牛乳由機器人擠乳產出（2016 年 4%）；150–499 頭牧場 13% 採用；最小與最大型牧場採用較少。"
+          },
+          "fingerprint": "bf91df5feb5046f6030db380f8022f820d7b2b51"
+        },
+        {
+          "url": "https://www.lely.com/solutions/milking/astronaut-a5/",
+          "title": "Lely Astronaut A5 Next milking robot",
+          "publisher": "Lely",
+          "date": "2026-10-14",
+          "accessed": "2026-10-14",
+          "type": "product",
+          "tier": "C",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Commercial automatic milking robot; Lely cites 50,000+ installed robots across 40+ countries, ~60 cows per robot.",
+            "zh-TW": "商用自動擠乳機器人；Lely 稱已安裝 50,000 台以上、遍及 40 多國，每台約服務 60 頭牛。"
+          },
+          "fingerprint": "1c630fdde4f5429b5bf0f7437c66e3e7f5f57b23"
+        }
+      ]
+    },
+    "agri.livestock.livestock-health-monitoring": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Livestock Health Monitoring in Livestock (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・畜牧中「牲畜健康監測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.livestock.feed-formulation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Feed Formulation in Livestock (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・畜牧中「飼料配方」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.fisheries.fishing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Fishing in Fisheries (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・漁業中「漁撈」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.fisheries.aquaculture": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Aquaculture in Fisheries (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・漁業中「水產養殖」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.fisheries.fish-processing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Fish Processing in Fisheries (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・漁業中「漁獲處理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.forestry.logging": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Logging in Forestry (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・林業中「伐木」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.forestry.forest-inventory": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Forest Inventory in Forestry (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・林業中「森林資源調查」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "agri.forestry.wildfire-detection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Wildfire Detection in Forestry (Agriculture, Forestry & Fishing).",
+        "zh-TW": "農林漁牧・林業中「森林火災偵測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "version": "0.2.7",
+  "generatedAt": "2026-12-04T17:27:30+08:00",
+  "license": "CC BY 4.0",
+  "schema": "schema/node-status.schema.json",
+  "industries": [
+    {
+      "id": "tech",
+      "file": "industries/tech.json",
+      "nodeCount": 40,
+      "assessed": 2
+    },
+    {
+      "id": "mfg",
+      "file": "industries/mfg.json",
+      "nodeCount": 21,
+      "assessed": 1
+    },
+    {
+      "id": "build",
+      "file": "industries/build.json",
+      "nodeCount": 25,
+      "assessed": 0
+    },
+    {
+      "id": "logi",
+      "file": "industries/logi.json",
+      "nodeCount": 23,
+      "assessed": 4
+    },
+    {
+      "id": "health",
+      "file": "industries/health.json",
+      "nodeCount": 29,
+      "assessed": 12
+    },
+    {
+      "id": "fin",
+      "file": "industries/fin.json",
+      "nodeCount": 23,
+      "assessed": 0
+    },
+    {
+      "id": "law",
+      "file": "industries/law.json",
+      "nodeCount": 22,
+      "assessed": 0
+    },
+    {
+      "id": "edu",
+      "file": "industries/edu.json",
+      "nodeCount": 19,
+      "assessed": 1
+    },
+    {
+      "id": "creative",
+      "file": "industries/creative.json",
+      "nodeCount": 33,
+      "assessed": 1
+    },
+    {
+      "id": "biz",
+      "file": "industries/biz.json",
+      "nodeCount": 24,
+      "assessed": 2
+    },
+    {
+      "id": "retail",
+      "file": "industries/retail.json",
+      "nodeCount": 22,
+      "assessed": 2
+    },
+    {
+      "id": "agri",
+      "file": "industries/agri.json",
+      "nodeCount": 17,
+      "assessed": 1
+    },
+    {
+      "id": "energy",
+      "file": "industries/energy.json",
+      "nodeCount": 15,
+      "assessed": 1
+    },
+    {
+      "id": "sci",
+      "file": "industries/sci.json",
+      "nodeCount": 16,
+      "assessed": 4
+    },
+    {
+      "id": "care",
+      "file": "industries/care.json",
+      "nodeCount": 14,
+      "assessed": 1
+    },
+    {
+      "id": "security",
+      "file": "industries/security.json",
+      "nodeCount": 13,
+      "assessed": 2
+    },
+    {
+      "id": "sport",
+      "file": "industries/sport.json",
+      "nodeCount": 18,
+      "assessed": 2
+    },
+    {
+      "id": "telecom",
+      "file": "industries/telecom.json",
+      "nodeCount": 8,
+      "assessed": 1
+    }
+  ]
+}
