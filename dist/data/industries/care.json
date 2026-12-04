@@ -1,0 +1,334 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "care",
+  "name": {
+    "en": "Care & Social Services",
+    "zh-TW": "照護與社會服務"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-15",
+  "nodes": {
+    "care.elderly-care.residential-elderly-care": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Residential Elderly Care in Elderly Care (Care & Social Services).",
+        "zh-TW": "照護與社會服務・長照中「機構長照」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.elderly-care.home-care": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Home Care in Elderly Care (Care & Social Services).",
+        "zh-TW": "照護與社會服務・長照中「居家照顧」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.elderly-care.dementia-care": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Dementia Care in Elderly Care (Care & Social Services).",
+        "zh-TW": "照護與社會服務・長照中「失智照護」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.elderly-care.fall-detection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Fall Detection in Elderly Care (Care & Social Services).",
+        "zh-TW": "照護與社會服務・長照中「跌倒偵測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.social-work.case-management": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Case Management in Social Work (Care & Social Services).",
+        "zh-TW": "照護與社會服務・社會工作中「個案管理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.social-work.social-benefits-assessment": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Social Benefits Assessment in Social Work (Care & Social Services).",
+        "zh-TW": "照護與社會服務・社會工作中「社福資格審查」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.social-work.child-protection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Child Protection in Social Work (Care & Social Services).",
+        "zh-TW": "照護與社會服務・社會工作中「兒少保護」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.companionship.childcare-nanny": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Childcare / Nanny in Companionship (Care & Social Services).",
+        "zh-TW": "照護與社會服務・陪伴中「育兒保母」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.companionship.companionship-conversation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-10-15#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:34:17+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Companionship Conversation in Companionship (Care & Social Services).",
+        "zh-TW": "照護與社會服務・陪伴中「陪伴聊天」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 3,
+      "confidence": "low",
+      "rationale": {
+        "en": "Government-funded, multi-year AI companionship now carries out daily companionship conversation without real-time human involvement: NYSOFA (2026-10-08) extended its Intuition Robotics partnership (a 3-year, $2.1M deal per The Robot Report); ElliQ users interact 48 times/day, 88% have monthly two-way conversations and 94% report feeling less lonely; similar programmes run in Wisconsin, Florida and Washington. Only hundreds of users are served, so it is replaceable-not-replaced — level 3 (care-sensitive).",
+        "zh-TW": "已有政府付費、長期營運的 AI 陪伴服務，在無人即時介入下完成日常陪伴對話：紐約州老人局（NYSOFA）2026-10-08 宣布與 Intuition Robotics 續約（The Robot Report 報導為 3 年 210 萬美元），ElliQ 用戶平均每天互動 48 次、88% 每月有雙向對話，94% 自述較不孤單；同類方案已擴及威斯康辛、佛州、華盛頓州。但受惠者僅數百人、相對陪伴需求規模極小，屬「可取代但尚未大規模替換」，評 3（照護敏感）。"
+      },
+      "evidence": [
+        {
+          "url": "https://aging.ny.gov/news/nysofa-extends-partnership-provide-elliq-ai-companion-program-older-adults-announces-new",
+          "title": "NYSOFA Extends Partnership to Provide ElliQ AI Companion Program for Older Adults, Announces New Program Data",
+          "publisher": "New York State Office for the Aging",
+          "date": "2026-10-08",
+          "accessed": "2026-10-15",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "State agency extends ElliQ program (since 2022, hundreds of users, 3,500+ applicants in 2025); 2026 data: 48 interactions/day, 92% find it useful, 94% less lonely, 88% monthly two-way conversations.",
+            "zh-TW": "州政府機關續辦 ElliQ 計畫（2022 起、數百名用戶、2025 年逾 3,500 人申請）；2026 數據：每天互動 48 次、92% 認為有用、94% 較不孤單、88% 每月雙向對話。"
+          },
+          "fingerprint": "3cfa3f8cd2f21c76503c32f8622cd6e77a9ba478"
+        },
+        {
+          "url": "https://www.therobotreport.com/nysofa-expands-partnership-intuition-robotics-bring-elliq-more-seniors/",
+          "title": "NYSOFA expands partnership with Intuition Robotics to bring ElliQ to more seniors",
+          "publisher": "The Robot Report",
+          "date": "2026-10-13",
+          "accessed": "2026-10-15",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Reports a new 3-year, $2.1M agreement; Intuition Robotics has similar state partnerships in Wisconsin, Florida and Washington (Medicaid recipients); repeats NYSOFA outcome data.",
+            "zh-TW": "報導新簽 3 年 210 萬美元合約；Intuition Robotics 在威斯康辛、佛州、華盛頓州（Medicaid 受益人）也有類似州政府合作；轉述 NYSOFA 成效數據。"
+          },
+          "fingerprint": "6e7454282e20e9df709493b8b37ec291adc0a080"
+        }
+      ]
+    },
+    "care.companionship.disability-assistance": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Disability Assistance in Companionship (Care & Social Services).",
+        "zh-TW": "照護與社會服務・陪伴中「身心障礙協助」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.companionship.pet-sitting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Pet Sitting in Companionship (Care & Social Services).",
+        "zh-TW": "照護與社會服務・陪伴中「寵物照顧」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.religious-community.community-organizing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Community Organizing in Religious & Community (Care & Social Services).",
+        "zh-TW": "照護與社會服務・宗教與社區中「社區營造」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.religious-community.funeral-services": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Funeral Services in Religious & Community (Care & Social Services).",
+        "zh-TW": "照護與社會服務・宗教與社區中「殯葬服務」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "care.religious-community.volunteer-coordination": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Volunteer Coordination in Religious & Community (Care & Social Services).",
+        "zh-TW": "照護與社會服務・宗教與社區中「志工協調」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}

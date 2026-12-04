@@ -1,0 +1,578 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "biz",
+  "name": {
+    "en": "Business & Marketing",
+    "zh-TW": "商業與行銷"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-15",
+  "nodes": {
+    "biz.marketing.market-research": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Market Research in Marketing (Business & Marketing).",
+        "zh-TW": "商業與行銷・行銷中「市場調查」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.marketing.social-media-management": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Social Media Management in Marketing (Business & Marketing).",
+        "zh-TW": "商業與行銷・行銷中「社群經營」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.marketing.ad-buying": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Ad Buying in Marketing (Business & Marketing).",
+        "zh-TW": "商業與行銷・行銷中「廣告投放」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.marketing.seo": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of SEO in Marketing (Business & Marketing).",
+        "zh-TW": "商業與行銷・行銷中「SEO」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.marketing.email-marketing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Email Marketing in Marketing (Business & Marketing).",
+        "zh-TW": "商業與行銷・行銷中「電子郵件行銷」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.marketing.brand-strategy": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Brand Strategy in Marketing (Business & Marketing).",
+        "zh-TW": "商業與行銷・行銷中「品牌策略」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.marketing.influencer-marketing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Influencer Marketing in Marketing (Business & Marketing).",
+        "zh-TW": "商業與行銷・行銷中「網紅行銷」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.sales.business-development": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Business Development in Sales (Business & Marketing).",
+        "zh-TW": "商業與行銷・業務中「業務開發」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.sales.lead-generation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Lead Generation in Sales (Business & Marketing).",
+        "zh-TW": "商業與行銷・業務中「名單開發」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.sales.negotiation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Negotiation in Sales (Business & Marketing).",
+        "zh-TW": "商業與行銷・業務中「談判」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.sales.sales-proposal-writing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Sales Proposal Writing in Sales (Business & Marketing).",
+        "zh-TW": "商業與行銷・業務中「提案撰寫」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.sales.telemarketing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Telemarketing in Sales (Business & Marketing).",
+        "zh-TW": "商業與行銷・業務中「電話行銷」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.customer-service.phone-support": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Phone Support in Customer Service (Business & Marketing).",
+        "zh-TW": "商業與行銷・客戶服務中「電話客服」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.customer-service.live-chat-support": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-14#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:08:18+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Live Chat Support in Customer Service (Business & Marketing).",
+        "zh-TW": "商業與行銷・客戶服務中「線上文字客服」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "AI agents now handle most tier-1 chat conversations end-to-end with humans taking exceptions/escalations. Kogan put a Salesforce Agentforce agent into production for 10 service use cases (iTnews, Oct 2026), up from a ~6% deterministic bot; Gartner's 2026 survey reports AI reducing contact volume with 80% of service leaders under pressure to change workforce. Fits level 2 (AI produces most output, humans handle exceptions).",
+        "zh-TW": "文字客服的 AI agent 已是業界常見流程：AI 端到端處理大部分一線對話，人類處理例外與升級。Kogan（澳洲電商）以 Salesforce Agentforce 上線 10 種客服用例（查件、退貨、保固、身分驗證等），iTnews 報導其從確定性機器人約 6% 解決率重構而來；Gartner 2026 調查指出 AI 正在降低聯絡量、80% 客服主管面臨人力調整壓力。符合「AI 完成多數產出、人類處理例外並抽查」，評 2。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.itnews.com.au/news/kogan-taps-ai-agent-to-handle-customer-service-629602",
+          "title": "Kogan taps AI agent to handle customer service",
+          "publisher": "iTnews",
+          "date": "2026-10-14",
+          "accessed": "2026-10-14",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Kogan's Agentforce customer-service agent went to production in ~6 weeks, handles 10 use cases (order status ~60% of inbound, returns, warranty, ID verification, image-based damage claims); prior deterministic bot resolved ~6%.",
+            "zh-TW": "Kogan 的 Agentforce 客服 agent 約 6 週上線，處理 10 種用例（查件約占來信 60%、退貨、保固、身分驗證、照片損壞判定）；先前確定性機器人僅解決約 6%。"
+          },
+          "fingerprint": "32a216beca36d202381d63abdbc4a3c75292a2c4"
+        },
+        {
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-04-28-gartner-survey-finds-eighty-five-percent-of-service-and-support-leaders-are-expanding-human-agent-responsibilities-despite-expectations-of-mass-ai-layoffs",
+          "title": "Gartner Survey Finds 85% of Service and Support Leaders are Expanding Human Agent Responsibilities Despite Expectations of Mass AI Layoffs",
+          "publisher": "Gartner",
+          "date": "2026-04-28",
+          "accessed": "2026-10-14",
+          "type": "industry-report",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Survey of 321 service leaders: AI reduces contact volume; 80% under pressure to change workforce, 63% cutting frontline headcount via attrition, 31% planning AI layoffs, 85% expanding human agent responsibilities.",
+            "zh-TW": "321 位客服主管調查：AI 降低聯絡量；80% 面臨人力調整壓力、63% 以自然流失縮編一線、31% 有 AI 裁員計畫、85% 擴大真人客服職責。"
+          },
+          "fingerprint": "a9dd1a29eef30fe1b9954c948f3dea60b876bb4b"
+        }
+      ]
+    },
+    "biz.customer-service.complaint-handling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Complaint Handling in Customer Service (Business & Marketing).",
+        "zh-TW": "商業與行銷・客戶服務中「客訴處理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.management-ops.project-management": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Project Management in Management & Ops (Business & Marketing).",
+        "zh-TW": "商業與行銷・管理與營運中「專案管理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.management-ops.strategy-consulting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Strategy Consulting in Management & Ops (Business & Marketing).",
+        "zh-TW": "商業與行銷・管理與營運中「策略顧問」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.management-ops.executive-assistant": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-10-10#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-10T11:49:47+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Executive Assistant in Management & Ops (Business & Marketing).",
+        "zh-TW": "商業與行銷・管理與營運中「行政助理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Google launched the enterprise Gemini agent (Oct 8, 2026) that plans work, uses tools, connects to business systems and handles inbox/calendar tasks with an audit trail; a commercial aid for parts of assistant work, humans still lead.",
+        "zh-TW": "Google 於 2026/10/8 推出企業版 Gemini agent，可依目標規劃工作、使用工具、連接企業系統、排會議與處理信件，並留下稽核紀錄；屬商用工具協助行政助理的部分子任務，仍由人主導，評 1。"
+      },
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/",
+          "title": "Google Cloud launches Gemini agent",
+          "publisher": "Google",
+          "date": "2026-10-08",
+          "accessed": "2026-10-10",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Gemini agent plans work, uses skills and tools, connects to business systems and returns finished work inside documents, inbox and dev environments; enterprise governance.",
+            "zh-TW": "Gemini agent 會規劃工作、使用工具、連接企業系統，在文件、信箱與開發環境中交付成品，具企業治理功能。"
+          },
+          "eventId": "google-gemini-agent-2026-10-08",
+          "fingerprint": "cc15d3cfdb32cc619df9abe01f7572aac8249695"
+        },
+        {
+          "url": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/",
+          "title": "Google brings agentic AI to Gemini, starting with businesses",
+          "publisher": "TechCrunch",
+          "date": "2026-10-08",
+          "accessed": "2026-10-10",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Agent takes objectives, knows teams/time zones/calendars/approvers, has its own email, writes an audit trail; early testers On, Shopify, PayPal.",
+            "zh-TW": "agent 接受目標而非指令，掌握團隊、時區、行事曆與核准人，有自己的信箱並留稽核紀錄；早期測試者含 On、Shopify、PayPal。"
+          },
+          "eventId": "google-gemini-agent-2026-10-08",
+          "fingerprint": "c4b9450255a9e60fedb01feaa3a68cf78ced9fe5"
+        }
+      ]
+    },
+    "biz.management-ops.meeting-notes": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Meeting Notes in Management & Ops (Business & Marketing).",
+        "zh-TW": "商業與行銷・管理與營運中「會議記錄」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.management-ops.procurement": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Procurement in Management & Ops (Business & Marketing).",
+        "zh-TW": "商業與行銷・管理與營運中「採購」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.human-resources.recruiting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Recruiting in Human Resources (Business & Marketing).",
+        "zh-TW": "商業與行銷・人力資源中「人資招募」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.human-resources.resume-screening": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Resume Screening in Human Resources (Business & Marketing).",
+        "zh-TW": "商業與行銷・人力資源中「履歷篩選」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.human-resources.employee-training": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Employee Training in Human Resources (Business & Marketing).",
+        "zh-TW": "商業與行銷・人力資源中「員工訓練」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "biz.human-resources.hr-administration": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of HR Administration in Human Resources (Business & Marketing).",
+        "zh-TW": "商業與行銷・人力資源中「人事行政」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}
