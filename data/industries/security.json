@@ -1,0 +1,356 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "security",
+  "name": {
+    "en": "Security & Emergency Services",
+    "zh-TW": "安全與緊急應變"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-16",
+  "nodes": {
+    "security.private-security.security-patrol": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-16",
+      "history": [
+        {
+          "date": "2026-10-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-16#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-16T14:16:40+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Security Patrol in Private Security (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・保全中「保全巡邏」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Robotic security patrol is in routine commercial managed service: Knightscope’s 2026-08-12 SEC exhibit reports 434 clients across 42 U.S. states with ASR plus Security Force (machines + software + humans); Asylon announced on 2025-07-17 that DroneDog/Guardian surpassed 250,000 automated security missions and 150,000 miles walked, with human RSOC oversight. Robots handle most routine patrol and alerting while humans monitor and respond — level 2.",
+        "zh-TW": "保全巡邏機器人已進入常態商用託管：Knightscope（NASDAQ: KSCP）2026-08-12 SEC 展示文件稱服務 434 家客戶、橫跨 42 州，ASR 與 Security Force 合組「機器＋軟體＋人類」巡邏；Asylon 2025-07-17 宣布 DroneDog／Guardian 累計逾 25 萬次自動化保全任務、地面機器人巡邏逾 15 萬英里，並由 RSOC 人工監管。機器人完成多數例行巡邏與告警回報，人類仍負責監看與現場處置，符合 2 級協作。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926094868/kscp-20260812xex99d1.htm",
+          "title": "Knightscope Reports Record Second Quarter 2026 Financial Results",
+          "publisher": "Knightscope via SEC EDGAR",
+          "date": "2026-08-12",
+          "accessed": "2026-10-16",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "2026 Q2 營收創紀錄；服務 434 家客戶、橫跨 42 州；ASR 與 Security Force 整合推進。",
+            "en": "Record Q2 2026 revenue; serves 434 clients across 42 states; ASR and Security Force integration continuing."
+          },
+          "fingerprint": "88c0b5c5956238679ddcd904f6d72b2ab2dced21"
+        },
+        {
+          "url": "https://asylonrobotics.com/company/news/250k-missions-150k-miles-dronedog-asylon-robotics/",
+          "title": "Asylon Celebrates 250,000 Combined Security Missions and 150,000 Miles Walked by DroneDog",
+          "publisher": "Asylon Robotics",
+          "date": "2025-07-17",
+          "accessed": "2026-10-16",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "DroneDog／Guardian 累計逾 25 萬次自動化保全任務；DroneDog 巡邏逾 15 萬英里；RSOC 24/7 監管。",
+            "en": "DroneDog/Guardian surpassed 250,000 automated security missions; DroneDog walked 150,000+ miles; 24/7 RSOC oversight."
+          },
+          "fingerprint": "b5275adfd567fc6ff65d0ba65038638626a25fa9"
+        }
+      ]
+    },
+    "security.private-security.cctv-monitoring": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-16",
+      "history": [
+        {
+          "date": "2026-10-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-16#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-16T14:16:40+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of CCTV Monitoring in Private Security (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・保全中「監視器監控」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Commercial AI video monitoring is a common collaborative workflow: Verkada’s 2026-05-07 update expands AI activity/inactivity/line-crossing detections across 30,000+ organizations in 171 countries; Genetec’s 2026-02-11 Security Center SaaS investigation suite (NL search, trajectory, auto summaries) serves 42,500+ customers. AI does most detection and triage; humans review alerts and close cases — level 2.",
+        "zh-TW": "商用 AI 影像監控已成主流協作流程：Verkada 2026-05-07 宣布平台更新（AI 活動／不活動／越線偵測等），並稱逾 3 萬組織、171 國採用；Genetec 2026-02-11 推出 Security Center SaaS 企業級 AI 調查（自然語言搜尋、軌跡分析、自動摘要），服務 42,500+ 客戶。AI 完成多數偵測與初篩，人類審核告警與結案，評 2。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/verkada-expands-ai-powered-physical-security-platform-with-next-generation-cameras-access-control-and-enhanced-detection-capabilities-302765932.html",
+          "title": "Verkada expands AI-powered physical security platform with next-generation cameras, access control and enhanced detection capabilities",
+          "publisher": "Verkada via PR Newswire",
+          "date": "2026-05-07",
+          "accessed": "2026-10-16",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "新一代子彈相機與 AI 告警（不活動、車輛越線等）；逾 3 萬組織、171 國、106 家 Fortune 500。",
+            "en": "New bullet cameras and AI alerts (inactivity, vehicle line-crossing); 30,000+ orgs in 171 countries, 106 Fortune 500."
+          },
+          "fingerprint": "77e4f66dd55f408c68663b14e66248130a86b4fd"
+        },
+        {
+          "url": "https://www.genetec.com/press-center/press-releases/2026/02/genetec-advances-investigation-speed-and-efficiency-with-built-for-enterprise-capabilities-in-security-center-saas",
+          "title": "Genetec advances investigation speed and efficiency with built-for-enterprise capabilities in Security Center SaaS",
+          "publisher": "Genetec Inc.",
+          "date": "2026-02-11",
+          "accessed": "2026-10-16",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Security Center SaaS 新增 AI 自然語言搜尋、軌跡分析與自動摘要；服務 42,500+ 客戶、159+ 國。",
+            "en": "Security Center SaaS adds AI NL search, trajectory analysis, auto summaries; 42,500+ customers in 159+ countries."
+          },
+          "fingerprint": "d9e1628a628cb12f67783f462ef42a5d1de4bda2"
+        }
+      ]
+    },
+    "security.private-security.access-control": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Access Control in Private Security (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・保全中「門禁管理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.private-security.cash-in-transit": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Cash-in-Transit in Private Security (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・保全中「運鈔」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.emergency-response.firefighting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Firefighting in Emergency Response (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・緊急應變中「消防救災」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.emergency-response.search-rescue": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Search & Rescue in Emergency Response (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・緊急應變中「搜救」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.emergency-response.emergency-dispatch": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Emergency Dispatch in Emergency Response (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・緊急應變中「緊急派遣」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.emergency-response.bomb-disposal": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Bomb Disposal in Emergency Response (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・緊急應變中「排爆」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.emergency-response.paramedic-care": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Paramedic Care in Emergency Response (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・緊急應變中「緊急救護」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.defense-technology.intelligence-analysis": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Intelligence Analysis in Defense Technology (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・國防技術中「情報分析」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.defense-technology.imagery-analysis": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Imagery Analysis in Defense Technology (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・國防技術中「影像判讀（衛星）」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.defense-technology.reconnaissance-drones": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Reconnaissance Drones in Defense Technology (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・國防技術中「偵察無人機操作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "security.defense-technology.logistics-planning-defense": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Logistics Planning (Defense) in Defense Technology (Security & Emergency Services).",
+        "zh-TW": "安全與緊急應變・國防技術中「國防後勤規劃」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}

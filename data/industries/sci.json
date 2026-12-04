@@ -1,0 +1,553 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "sci",
+  "name": {
+    "en": "Scientific Research",
+    "zh-TW": "科學研究"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-15",
+  "nodes": {
+    "sci.life-sciences-research.protein-structure-prediction": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-10-15#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:34:17+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Protein Structure Prediction in Life Sciences Research (Scientific Research).",
+        "zh-TW": "科學研究・生命科學中「蛋白質結構預測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 3,
+      "confidence": "medium",
+      "rationale": {
+        "en": "The core task can now be done by AI without real-time human input and is delivered at scale: EMBL-EBI's AlphaFold DB lists ~261.5M predicted models and added millions of complexes in 2026 (1.7M homodimers in March, heterodimers in May, viral complexes in September), with 3.4M+ users in 190 countries; Nature News (2026-09-24) calls it widely used. Predictions still need experimental confirmation and there is no labour-displacement data — level 3.",
+        "zh-TW": "蛋白質結構預測的核心任務已可由 AI 在無人即時介入下完成並公開供應：EMBL-EBI 官方 AlphaFold 資料庫目前收錄 2.6 億筆預測模型，2026 年陸續加入數百萬個蛋白質複合體（3 月 170 萬同源二聚體、5 月異源二聚體、9 月病毒複合體），使用者逾 340 萬人、遍及 190 國；Nature 新聞（2026-09-24）稱其為「廣泛使用」的資源。但 AI 預測仍需實驗驗證、且未取代結構生物學實驗，尚無就業替代數據，評 3。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.embl.org/news/science-technology/first-complexes-alphafold-database/",
+          "title": "Millions of protein complexes added to AlphaFold Database shed light on how proteins interact",
+          "publisher": "EMBL",
+          "date": "2026-03-16",
+          "accessed": "2026-10-15",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "EMBL-EBI, Google DeepMind, NVIDIA and SNU calculated 30M complex predictions; 1.7M high-confidence homodimers added (≈80k heterodimers added 19 May 2026); AlphaFold DB has 3.4M+ users in 190 countries.",
+            "zh-TW": "EMBL-EBI、DeepMind、NVIDIA、首爾大學計算 3,000 萬個複合體預測；新增 170 萬高信度同源二聚體（2026-05-19 再加約 8 萬異源二聚體）；資料庫使用者逾 340 萬、190 國。"
+          },
+          "dateNote": "原稿 2026-03-16，2026-05-19 更新",
+          "fingerprint": "16c8f48d82e0c22b1fb2b69e7cfb829837c4798b"
+        },
+        {
+          "url": "https://alphafold.ebi.ac.uk/faq",
+          "title": "AlphaFold Protein Structure Database — FAQ",
+          "publisher": "EMBL-EBI",
+          "date": null,
+          "accessed": "2026-10-15",
+          "type": "product",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Official database FAQ: 261,552,403 predicted models available; release history through Sep 2026 (viral complexes, Portal View); lists unsupported use cases (mutations, multiple conformations, ligands).",
+            "zh-TW": "官方 FAQ：收錄 261,552,403 筆預測模型；版本紀錄至 2026-09（病毒複合體、Portal View）；列出不支援用途（突變、多構象、配體）。"
+          },
+          "dateNote": "頁面無發布日；內容更新至 2026-09 版本",
+          "fingerprint": "a54b46be88589e9c3326a212738907a1a6d506af"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03022-1",
+          "title": "AlphaFold 'goes viral': database adds protein complexes of common viruses",
+          "publisher": "Nature",
+          "date": "2026-09-24",
+          "accessed": "2026-10-15",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "8,000+ viral protein dimers added on 24 Sept; database has 3M+ users; only 2,749 homodimers and 5,279 heterodimers met accuracy thresholds; predictions need experimental confirmation.",
+            "zh-TW": "9/24 新增 8,000 多個病毒蛋白二聚體；資料庫逾 300 萬使用者；僅 2,749 個同源與 5,279 個異源二聚體達準確門檻；預測仍需實驗確認。"
+          },
+          "fingerprint": "16092e9d188a2faeb463224fa1ae0393bbf92d6a"
+        }
+      ]
+    },
+    "sci.life-sciences-research.genomic-analysis": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Genomic Analysis in Life Sciences Research (Scientific Research).",
+        "zh-TW": "科學研究・生命科學中「基因體分析」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.life-sciences-research.wet-lab-experiments": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Wet-lab Experiments in Life Sciences Research (Scientific Research).",
+        "zh-TW": "科學研究・生命科學中「濕實驗操作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.life-sciences-research.lab-automation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Lab Automation in Life Sciences Research (Scientific Research).",
+        "zh-TW": "科學研究・生命科學中「實驗室自動化」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.physical-sciences.materials-discovery": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Materials Discovery in Physical Sciences (Scientific Research).",
+        "zh-TW": "科學研究・物理科學中「材料發現」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.physical-sciences.chemical-synthesis-planning": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Chemical Synthesis Planning in Physical Sciences (Scientific Research).",
+        "zh-TW": "科學研究・物理科學中「化學合成規劃」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.physical-sciences.astronomical-data-analysis": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Astronomical Data Analysis in Physical Sciences (Scientific Research).",
+        "zh-TW": "科學研究・物理科學中「天文資料分析」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.physical-sciences.physics-simulation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Physics Simulation in Physical Sciences (Scientific Research).",
+        "zh-TW": "科學研究・物理科學中「物理模擬」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.mathematics.theorem-proving": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Theorem Proving in Mathematics (Scientific Research).",
+        "zh-TW": "科學研究・數學中「數學證明」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.mathematics.competition-math-problem-solving": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-10-15#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:34:17+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Competition Math Problem Solving in Mathematics (Scientific Research).",
+        "zh-TW": "科學研究・數學中「競賽數學解題」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 3,
+      "confidence": "medium",
+      "rationale": {
+        "en": "AI now solves olympiad problems end-to-end in natural language: at IMO 2025 Gemini Deep Think was officially graded 35/42 (gold, confirmed by the IMO President); at IMO 2026 (Shanghai) RedNote's dots-note-3.0 was officially marked 42/42 while only seven humans scored perfectly (SCMP). A peer-reviewed Nature paper (Nov 2025) documents AlphaProof's IMO 2024 silver-level result. Capability is at the top human level and reasoning models are commercially available, but the task itself is not a mass labour market — level 3.",
+        "zh-TW": "AI 已能在無人介入下以自然語言完整解出奧林匹亞級題目：IMO 2025 時 Gemini Deep Think 經 IMO 協調員官方評分得 35/42 金牌（IMO 主席背書）；IMO 2026（上海）小紅書 dots-note-3.0 經組委會官方評分 42/42 滿分，人類僅 7 人滿分（SCMP 報導）。同儕審查論文（Nature, 2025-11）記錄 AlphaProof 在 IMO 2024 達銀牌水準。能力已達頂尖人類水準，且推理模型已商用，但「競賽解題」本身並非可大規模替換的職業，評 3。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.nature.com/articles/s41586-025-09833-y",
+          "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+          "publisher": "Nature",
+          "date": "2025-11-12",
+          "accessed": "2026-10-15",
+          "type": "paper",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Peer-reviewed AlphaProof paper: solved 3 of 5 non-geometry IMO 2024 problems incl. P6; with AlphaGeometry 2 scored 28/42 (silver), judged by Gowers and Myers; needed multi-day compute and human formalization.",
+            "zh-TW": "同儕審查 AlphaProof 論文：解出 IMO 2024 五題非幾何中的三題（含 P6），結合 AlphaGeometry 2 得 28/42 銀牌；由 Gowers、Myers 評分；需多日運算與人工形式化。"
+          },
+          "fingerprint": "315f4d9b4dc0199b5744ea3e79e0da6abcbc702a"
+        },
+        {
+          "url": "https://www.scmp.com/tech/article/3361482/worlds-first-ai-model-earn-perfect-score-maths-olympiad-comes-chinas-rednote",
+          "title": "World's first AI model to earn perfect score at maths Olympiad comes from China's RedNote",
+          "publisher": "South China Morning Post",
+          "date": "2026-07-22",
+          "accessed": "2026-10-15",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "RedNote's dots-note-3.0 (beta) solved all six IMO 2026 problems for a perfect 42; DeepMind and OpenAI had scored 35/42 at IMO 2025.",
+            "zh-TW": "小紅書 dots-note-3.0（beta）解出 IMO 2026 全部六題、滿分 42；DeepMind 與 OpenAI 在 IMO 2025 為 35/42。"
+          },
+          "fingerprint": "a274eef5c079853a7b10d56f8e21805471c7c913"
+        },
+        {
+          "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+          "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad",
+          "publisher": "Google DeepMind",
+          "date": "2025-07-21",
+          "accessed": "2026-10-15",
+          "type": "benchmark",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Officially graded by IMO coordinators: 35/42 within the 4.5-hour limit, end-to-end in natural language; IMO President quoted confirming the gold score; IMO review does not validate the system itself.",
+            "zh-TW": "經 IMO 協調員官方評分 35/42，4.5 小時內以自然語言端到端完成；引述 IMO 主席確認金牌分數；IMO 審查不涵蓋系統本身。"
+          },
+          "fingerprint": "e771ae5ef961caf3a06a234603c8127b86ed7743"
+        },
+        {
+          "url": "https://studio.dots.ai/dots/imo-en.html",
+          "title": "The dots Model Earns an Officially Certified Perfect-Score Gold Medal at IMO 2026",
+          "publisher": "dots (RedNote)",
+          "date": null,
+          "accessed": "2026-10-15",
+          "type": "company-statement",
+          "tier": "C",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Company says dots-note-3.0 was invited by the IMO Organizing Committee and officially marked 42/42 at IMO 2026 (666 contestants, 117 countries), reading original LaTeX problems with no human formalization.",
+            "zh-TW": "公司稱 dots-note-3.0 受 IMO 組委會邀請、經官方評分 42/42（666 名選手、117 國），直接讀原始 LaTeX 題目、無人工形式化。"
+          },
+          "dateNote": "頁面未標發布日（IMO 2026 於 7/15–16 考試）",
+          "fingerprint": "9e727def26ff4b83a55a9fe754419726831da369"
+        }
+      ]
+    },
+    "sci.mathematics.statistical-modeling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Statistical Modeling in Mathematics (Scientific Research).",
+        "zh-TW": "科學研究・數學中「統計建模」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.research-process.literature-review": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-10-15#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:34:17+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Literature Review in Research Process (Scientific Research).",
+        "zh-TW": "科學研究・研究流程中「文獻回顧」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Researchers widely use AI to search and summarise literature, but synthesis and judgement stay human: Elsevier's survey of 3,200+ researchers in 113 countries (Nov 2025) finds 58% use AI tools, 61% to find/summarise research and 51% for literature reviews, yet only 22% consider AI tools trustworthy. Commercial tools assist sub-tasks with humans leading — level 1.",
+        "zh-TW": "研究人員普遍把 AI 用在文獻搜尋與摘要，但綜整與判斷仍由人負責：Elsevier 對 113 國、3,200 多位研究者的調查（2025-11）顯示 58% 已在工作中使用 AI，61% 用來找與摘要最新研究、51% 用於文獻回顧，但僅 22% 認為 AI 工具可信。屬「商用工具協助部分子任務、人類主導」，評 1。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.elsevier.com/about/press-releases/elseviers-global-survey-of-3-000-researchers-reveals-less-than-half-have",
+          "title": "Elsevier's global survey of 3,000 researchers reveals less than half have time to do research but see AI as transformative if given right tools",
+          "publisher": "Elsevier",
+          "date": "2025-11-04",
+          "accessed": "2026-10-15",
+          "type": "industry-report",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Survey of 3,200+ researchers in 113 countries: 58% use AI tools (37% in 2024); 61% use AI to find and summarise research, 51% for literature reviews; only 22% think AI tools are trustworthy.",
+            "zh-TW": "113 國 3,200 多位研究者調查：58% 使用 AI（2024 年 37%）；61% 用於找與摘要研究、51% 用於文獻回顧；僅 22% 認為 AI 可信。"
+          },
+          "fingerprint": "0ccf55b5a8eaabbc27725a66f9975cb7dc2fc9b3"
+        }
+      ]
+    },
+    "sci.research-process.paper-writing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Paper Writing in Research Process (Scientific Research).",
+        "zh-TW": "科學研究・研究流程中「論文撰寫」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.research-process.peer-review": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-10-15#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:34:17+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Peer Review in Research Process (Scientific Research).",
+        "zh-TW": "科學研究・研究流程中「同儕審查」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 1,
+      "confidence": "high",
+      "rationale": {
+        "en": "AI is used in peer review only as controlled assistance: AAAI-26 (30,948 submissions) attached one clearly labelled AI review per Phase-1 paper with no AI scores or recommendations, and 53.9% of survey respondents found it useful; NeurIPS 2026 runs a voluntary randomised experiment stating human judgement is augmented, not replaced, and bans other LLM use; ICLR 2026 requires disclosure and full reviewer responsibility. Humans lead and own all judgements — level 1.",
+        "zh-TW": "AI 在同儕審查中只作為受控的輔助：AAAI-26（30,948 篇投稿）在第一階段為論文附一份標示清楚的 AI 審查，但 AI 不給分數或建議，人類審查決定結果；調查顯示 53.9% 認為 AI 審查有用。NeurIPS 2026 僅以自願、隨機分組實驗測試 LLM 輔助，明言「增強而非取代人類判斷」，實驗外使用 LLM 屬違規；ICLR 2026 要求揭露並由審稿人負全責。人類主導並負責全部判斷，評 1。"
+      },
+      "evidence": [
+        {
+          "url": "https://aaai.org/wp-content/uploads/2026/01/The-AAAI-2026-AI-Assisted-Peer-Review-Pilot-Program.pdf",
+          "title": "The AAAI-2026 AI-Assisted Peer Review Pilot Program",
+          "publisher": "AAAI",
+          "date": null,
+          "accessed": "2026-10-15",
+          "type": "industry-report",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "AAAI-26 had 30,948 submissions; Phase 1 used 2 human reviews + 1 AI review per paper; AI review gave no scores or recommendations and was visible to reviewers after they submitted; 5,834 survey responses: 53.9% found AI reviews useful, 61.5% expect them to be useful in future.",
+            "zh-TW": "AAAI-26 共 30,948 篇投稿；第一階段每篇 2 份人類審查＋1 份 AI 審查；AI 不給分數或建議，審稿人交稿後才可見；5,834 份問卷：53.9% 認為有用、61.5% 認為未來有用。"
+          },
+          "dateNote": "檔案路徑為 2026/01，簡報未列確切日",
+          "fingerprint": "d5b19582a2b85e9ae82bbc52e1cd9911e94fc6b9"
+        },
+        {
+          "url": "https://neurips.cc/Conferences/2026/ai-reviewing-experiment",
+          "title": "2026 AI Reviewing Experiment",
+          "publisher": "NeurIPS",
+          "date": null,
+          "accessed": "2026-10-15",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Voluntary, IRB-reviewed randomised experiment (no LLM / open-ended / structured LLM assistance); principle: human judgement augmented, not replaced; any other LLM use in review violates integrity policy.",
+            "zh-TW": "自願參加、經 IRB 審查的隨機實驗（無 LLM／開放式／結構化輔助）；原則：增強而非取代人類判斷；實驗外使用 LLM 審查屬違規。"
+          },
+          "dateNote": "頁面未標發布日（NeurIPS 2026 審查季）",
+          "fingerprint": "79358a967cc211062fe8086aed46e6961bafafeb"
+        },
+        {
+          "url": "https://blog.iclr.cc/2025/11/19/iclr-2026-response-to-llm-generated-papers-and-reviews/",
+          "title": "ICLR 2026 Response to LLM-Generated Papers and Reviews",
+          "publisher": "ICLR",
+          "date": "2025-11-19",
+          "accessed": "2026-10-15",
+          "type": "regulatory",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Reviewers using LLMs must disclose and are responsible for outputs; very-low-quality or hallucinated LLM reviews are code-of-ethics violations with sanctions incl. desk rejection of the reviewer's own papers.",
+            "zh-TW": "審稿人使用 LLM 須揭露並負責；低品質或含幻覺的 LLM 審查屬違反倫理守則，處分包括退其本人投稿。"
+          },
+          "fingerprint": "f56ec875589832a7b3ad04d05baf41bff580444c"
+        }
+      ]
+    },
+    "sci.research-process.grant-writing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Grant Writing in Research Process (Scientific Research).",
+        "zh-TW": "科學研究・研究流程中「研究計畫撰寫」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sci.research-process.hypothesis-generation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Hypothesis Generation in Research Process (Scientific Research).",
+        "zh-TW": "科學研究・研究流程中「假說生成」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}

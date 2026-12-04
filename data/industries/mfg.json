@@ -1,0 +1,490 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "mfg",
+  "name": {
+    "en": "Manufacturing",
+    "zh-TW": "製造業"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-20",
+  "nodes": {
+    "mfg.production.assembly-line-work": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Assembly Line Work in Production (Manufacturing).",
+        "zh-TW": "製造業・生產作業中「組裝線作業」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.production.cnc-machining": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of CNC Machining in Production (Manufacturing).",
+        "zh-TW": "製造業・生產作業中「CNC 加工操作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.production.welding": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Welding in Production (Manufacturing).",
+        "zh-TW": "製造業・生產作業中「焊接」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.production.injection-molding-operation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Injection Molding Operation in Production (Manufacturing).",
+        "zh-TW": "製造業・生產作業中「射出成型操作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.production.painting-coating": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Painting & Coating in Production (Manufacturing).",
+        "zh-TW": "製造業・生產作業中「噴塗」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.production.packaging": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Packaging in Production (Manufacturing).",
+        "zh-TW": "製造業・生產作業中「包裝」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.production.textile-sewing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Textile Sewing in Production (Manufacturing).",
+        "zh-TW": "製造業・生產作業中「成衣車縫」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.quality.visual-inspection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-20",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-18#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-20T10:07:31+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Visual Inspection in Quality (Manufacturing).",
+        "zh-TW": "製造業・品質管理中「視覺檢測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "The core task of visual inspection (spotting surface defects on the line and making the pass/fail call) is now done by commercial AI systems without real-time human intervention, but human inspectors have not been replaced at scale — level 3. Three independent primary company announcements: Siemens (2026-09-15) says P&G is scaling AI visual inspection across its global plants, inspecting every product at full line speed with automatic rejection and 10-20% less scrap; Daihatsu (2026-06-22) replaced skilled operators' visual checks of machined transmission holes with AI, now in operation; Horse Powertrain (2026-04-15) replaced a manual engine inspection station with AI. Meets the SCHEMA level-3 threshold (>=2 independent sources incl. tier A).",
+        "zh-TW": "目視檢查的核心任務（在產線上找出外觀瑕疵並判定良否）已有商用 AI 系統在無人即時介入下完成，但尚未大規模取代人工檢查員，符合 3 級。三個獨立的一手公司公告：Siemens 2026-09-15 稱 P&G 將 AI 視覺檢測擴展到全球工廠，全速逐件檢查並可自動剔除不良品、報廢率降 10–20%；大發 2026-06-22 稱滋賀工廠以 AI 取代熟練作業員目視檢查變速箱加工孔刮傷，已在運作；Horse Powertrain 2026-04-15 稱 Skövde 引擎廠以 AI 檢測站取代原本人工檢查。符合 SCHEMA 升 3 級門檻（≥2 個獨立來源且有 A 級）。"
+      },
+      "evidence": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:ca204cae-56ae-4e12-bce0-8988e08dddf4/HQDIPR202609107451EN.pdf",
+          "title": "Siemens and Procter & Gamble scale AI-based quality inspection across global production",
+          "publisher": "Siemens AG (press release)",
+          "date": "2026-09-15",
+          "accessed": "2026-10-18",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "P&G 將 Siemens 合作開發的 AI 視覺檢測（Visual Inspection Cockpit）擴展到全球製造據點：產線全速即時檢查每件產品，可自動觸發告警或剔除不良品；依產品不同報廢率降 10–20%，新部署比傳統視覺系統快 5–10 倍。",
+            "en": "P&G is scaling the Siemens-co-developed AI Visual Inspection Cockpit across global manufacturing: inspects every product at full line speed, can automatically trigger alerts or remove defective products; scrap down 10-20% depending on product; deployments 5-10x faster than traditional vision systems."
+          },
+          "fingerprint": "9f02534bd7db9a8410dfb356aa7e19caebd123ef"
+        },
+        {
+          "url": "https://www.daihatsu.com/news/2026/20260622-2.html",
+          "title": "Daihatsu Introduces AI-Based Automotive Parts Inspection System at Shiga (Ryuo) Plant",
+          "publisher": "Daihatsu Motor Co., Ltd.",
+          "date": "2026-06-22",
+          "accessed": "2026-10-18",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "大發滋賀（龍王）工廠以 AI 檢測變速箱加工孔內 0.1 mm 等級刮傷，將原本依賴熟練作業員目視判斷的工序自動化，已在運作並計畫擴展到其他零件。",
+            "en": "Daihatsu's Shiga (Ryuo) plant uses AI to detect scratches (down to ~0.1 mm) inside machined transmission holes, automating a process that relied on skilled operators' visual judgment; in operation, with plans to expand to other parts."
+          },
+          "fingerprint": "ea033eeef9eed0dfafc3f4eaac3e5981af821f3f"
+        },
+        {
+          "url": "https://news.cision.com/horse-powertrain/r/horse-powertrain-installs-ai-inspection-system-to-automate-engine-quality-checks,c4334852",
+          "title": "Horse Powertrain installs AI inspection system to automate engine quality checks",
+          "publisher": "Horse Powertrain (press release via Cision)",
+          "date": "2026-04-15",
+          "accessed": "2026-10-18",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Horse Powertrain 瑞典 Skövde 引擎廠以 Siemens Inspekto（裝在協作機器人上）自動完成引擎檢查站的瑕疵檢測，取代原本的人工檢查，數秒完成並保存全部影像供追溯。",
+            "en": "Horse Powertrain's Skövde engine plant deployed Siemens Inspekto on a cobot to automate defect checks at the engine inspection station, replacing a process previously done by hand; seconds per check, all images stored for traceability."
+          },
+          "fingerprint": "048af8170459d85ecb0a00a9094a0c0813fc98ec"
+        }
+      ]
+    },
+    "mfg.quality.metrology": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Metrology in Quality (Manufacturing).",
+        "zh-TW": "製造業・品質管理中「量測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.quality.statistical-process-control": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Statistical Process Control in Quality (Manufacturing).",
+        "zh-TW": "製造業・品質管理中「統計製程管制」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.quality.supplier-quality-audit": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Supplier Quality Audit in Quality (Manufacturing).",
+        "zh-TW": "製造業・品質管理中「供應商品質稽核」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.engineering.mold-die-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Mold & Die Design in Engineering (Manufacturing).",
+        "zh-TW": "製造業・製造工程中「模具設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.engineering.industrial-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Industrial Design in Engineering (Manufacturing).",
+        "zh-TW": "製造業・製造工程中「工業設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.engineering.process-engineering": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Process Engineering in Engineering (Manufacturing).",
+        "zh-TW": "製造業・製造工程中「製程工程」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.engineering.robot-programming": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Robot Programming in Engineering (Manufacturing).",
+        "zh-TW": "製造業・製造工程中「機器人程式設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.engineering.product-cad-modeling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Product CAD Modeling in Engineering (Manufacturing).",
+        "zh-TW": "製造業・製造工程中「產品 CAD 建模」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.operations.production-scheduling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Production Scheduling in Operations (Manufacturing).",
+        "zh-TW": "製造業・生產營運中「生產排程」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.operations.equipment-maintenance": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Equipment Maintenance in Operations (Manufacturing).",
+        "zh-TW": "製造業・生產營運中「設備維修」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.operations.predictive-maintenance": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Predictive Maintenance in Operations (Manufacturing).",
+        "zh-TW": "製造業・生產營運中「預測性維護」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.operations.inventory-control": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Inventory Control in Operations (Manufacturing).",
+        "zh-TW": "製造業・生產營運中「物料管控」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "mfg.operations.factory-safety-supervision": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Factory Safety Supervision in Operations (Manufacturing).",
+        "zh-TW": "製造業・生產營運中「工安監督」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}
