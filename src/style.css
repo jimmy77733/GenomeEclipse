@@ -1209,10 +1209,14 @@ html, body, #app {
 
 /* Labels use the proportional UI font (not monospace) so long names such as
    "Transportation" fit their box and wrap at word boundaries instead of
-   overflowing the row; overflow-wrap is the safety net for a single long word. */
+   overflowing the row; overflow-wrap is the safety net for a single long word.
+   The label takes only the width it needs (flex 0 1 auto) so the fixed
+   96px box no longer squeezes the track and pushes the count past the
+   card's right edge (the row's fixed widths summed to ~188px against
+   ~177px of card content width at desktop). */
 .hud-bar-label {
-  width: 96px;
-  flex-shrink: 0;
+  flex: 0 1 auto;
+  min-width: 0;
   font-family: var(--font-ui);
   font-size: 12px;
   white-space: normal;
@@ -1239,7 +1243,7 @@ html, body, #app {
 }
 
 .hud-bar-val {
-  width: 48px;
+  min-width: 30px;
   text-align: right;
   flex-shrink: 0;
   color: var(--text-1);

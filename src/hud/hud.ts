@@ -49,11 +49,11 @@ function renderBars(container: HTMLElement, rows: { label: string; value: number
 function renderLevelDistribution(container: HTMLElement, counts: number[], unratedCount: number) {
   const rows = [
     { label: t('legend.unrated'), count: unratedCount, color: UNRATED_COLOR },
-    { label: '0 ' + t('legend.human'), count: counts[0] ?? 0, color: LEVEL_COLORS[0]! },
-    { label: '1 ' + t('legend.assisted'), count: counts[1] ?? 0, color: LEVEL_COLORS[1]! },
-    { label: '2 ' + t('legend.collaborative'), count: counts[2] ?? 0, color: LEVEL_COLORS[2]! },
-    { label: '3 ' + t('legend.replaceable'), count: counts[3] ?? 0, color: LEVEL_COLORS[3]! },
-    { label: '4 ' + t('legend.replaced'), count: counts[4] ?? 0, color: LEVEL_COLORS[4]! },
+    { label: t('legend.human'), count: counts[0] ?? 0, color: LEVEL_COLORS[0]! },
+    { label: t('legend.assisted'), count: counts[1] ?? 0, color: LEVEL_COLORS[1]! },
+    { label: t('legend.collaborative'), count: counts[2] ?? 0, color: LEVEL_COLORS[2]! },
+    { label: t('legend.replaceable'), count: counts[3] ?? 0, color: LEVEL_COLORS[3]! },
+    { label: t('legend.replaced'), count: counts[4] ?? 0, color: LEVEL_COLORS[4]! },
   ];
   const max = Math.max(1, ...rows.map((r) => r.count));
   container.innerHTML = rows
