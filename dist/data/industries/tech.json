@@ -1,0 +1,928 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "tech",
+  "name": {
+    "en": "Technology & IT",
+    "zh-TW": "科技與資訊"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-20",
+  "nodes": {
+    "tech.software-development.frontend-development": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-20",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-18#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-20T10:07:31+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Frontend Development in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「前端開發」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "For frontend development, the core output (writing code) is now mostly produced by AI and merged after engineer review at frontier companies — level 2. Google CEO blog (2026-04-22): 75% of all new code at Google is AI-generated and approved by engineers (50% last fall); Business Insider the same day also cites Snap (>=65%) and Meta agent-assist targets; Ziff Davis Q2 2026 call (2026-08-07): majority of new/updated code AI-written, 24% more code shipped on lower headcount. Humans still review, architect and merge, so not level 3. Evidence covers software engineering overall, not frontend development specifically.",
+        "zh-TW": "前端開發的核心產出（撰寫程式碼）在前沿企業已由 AI 完成大部分、工程師審核後合併，屬 2 級協作。Google 執行長 2026-04-22 官方部落格：Google 75% 新程式碼由 AI 生成並經工程師核准（2025 秋為 50%）；Business Insider 同日報導並整理 Snap 至少 65%、Meta 設定代理輔助目標；Ziff Davis 2026-08-07 法說會稱多數新增／修改程式碼已由 AI 撰寫、工程人數減少下出貨量增 24%。人類仍負責審核、架構與最終合併，尚無證據顯示無人審核即可交付，故不到 3 級。證據為整體軟體工程比例，未單獨區分前端開發。"
+      },
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/",
+          "title": "Cloud Next '26: Momentum and innovation at Google scale",
+          "publisher": "Google (Sundar Pichai, CEO of Google and Alphabet)",
+          "date": "2026-04-22",
+          "accessed": "2026-10-18",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Google 執行長官方部落格：Google 內部 75% 的新程式碼由 AI 生成、經工程師審核通過（去年秋天為 50%）；工程師正轉向代理式流程，一項複雜程式碼遷移由代理與工程師合作，比一年前純人工快 6 倍。",
+            "en": "Official Google blog by the CEO: 75% of all new code at Google is AI-generated and approved by engineers (up from 50% last fall); engineers are shifting to agentic workflows; a complex code migration by agents plus engineers was 6x faster than engineers alone a year earlier."
+          },
+          "fingerprint": "6dd2e182987e88728382d5ca9fd653f73a5f8bff"
+        },
+        {
+          "url": "https://www.businessinsider.com/google-ai-generated-code-75-gemini-agents-software-2026-4",
+          "title": "Google says 75% of the company's new code is AI-generated",
+          "publisher": "Business Insider",
+          "date": "2026-04-22",
+          "accessed": "2026-10-18",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Google 75% 新程式碼為 AI 生成並由人類工程師審核；同篇整理 Microsoft（2025 年 20–30%）、Meta（目標 55% 程式變更為代理輔助、2026 上半年 65% 工程師 75% 以上提交碼用 AI）、Snap（至少 65% 新程式碼由 AI 生成）。",
+            "en": "Google: 75% of new code AI-generated and reviewed by human engineers; also cites Microsoft (20-30% in 2025), Meta (goal 55% agent-assisted diffs; H1 2026 65% of engineers in one org writing >75% of committed code with AI), Snap (at least 65% of new code AI-generated)."
+          },
+          "fingerprint": "3c8fe69f3867bc215fbc4e19e8387f72f02424fc"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/08/14/ziff-davis-zd-q2-2026-earnings-call-transcript/",
+          "title": "Ziff Davis (ZD) Q2 2026 Earnings Call Transcript",
+          "publisher": "The Motley Fool (transcript of Ziff Davis earnings call, 2026-08-07)",
+          "date": "2026-08-07",
+          "accessed": "2026-10-18",
+          "type": "company-statement",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Ziff Davis（NASDAQ: ZD）執行長於 Q2 2026 法說會表示：一季內 AI 撰寫程式碼比例約翻倍，多數新增／修改程式碼由 AI 撰寫；工程人數減少下第二季出貨程式碼多 24%，品質初步持平；預計 2026 年底前幾乎全部程式碼由 AI 撰寫，工程人員轉向架構與創新。",
+            "en": "Ziff Davis CEO on the Q2 2026 call: AI-authored share of released code roughly doubled in one quarter and the majority of new or updated code is now AI-written; shipped 24% more code QoQ on lower engineering headcount with quality holding; on track for nearly all code AI-authored by end-2026."
+          },
+          "fingerprint": "a2ffa1bd1355f0573aca1f40ebfb5a1cd9a6b1d7"
+        }
+      ]
+    },
+    "tech.software-development.backend-development": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-20",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-18#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-20T10:07:31+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Backend Development in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「後端開發」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "For backend development, the core output (writing code) is now mostly produced by AI and merged after engineer review at frontier companies — level 2. Google CEO blog (2026-04-22): 75% of all new code at Google is AI-generated and approved by engineers (50% last fall); Business Insider the same day also cites Snap (>=65%) and Meta agent-assist targets; Ziff Davis Q2 2026 call (2026-08-07): majority of new/updated code AI-written, 24% more code shipped on lower headcount. Humans still review, architect and merge, so not level 3. Evidence covers software engineering overall, not backend development specifically.",
+        "zh-TW": "後端開發的核心產出（撰寫程式碼）在前沿企業已由 AI 完成大部分、工程師審核後合併，屬 2 級協作。Google 執行長 2026-04-22 官方部落格：Google 75% 新程式碼由 AI 生成並經工程師核准（2025 秋為 50%）；Business Insider 同日報導並整理 Snap 至少 65%、Meta 設定代理輔助目標；Ziff Davis 2026-08-07 法說會稱多數新增／修改程式碼已由 AI 撰寫、工程人數減少下出貨量增 24%。人類仍負責審核、架構與最終合併，尚無證據顯示無人審核即可交付，故不到 3 級。證據為整體軟體工程比例，未單獨區分後端開發。"
+      },
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/",
+          "title": "Cloud Next '26: Momentum and innovation at Google scale",
+          "publisher": "Google (Sundar Pichai, CEO of Google and Alphabet)",
+          "date": "2026-04-22",
+          "accessed": "2026-10-18",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Google 執行長官方部落格：Google 內部 75% 的新程式碼由 AI 生成、經工程師審核通過（去年秋天為 50%）；工程師正轉向代理式流程，一項複雜程式碼遷移由代理與工程師合作，比一年前純人工快 6 倍。",
+            "en": "Official Google blog by the CEO: 75% of all new code at Google is AI-generated and approved by engineers (up from 50% last fall); engineers are shifting to agentic workflows; a complex code migration by agents plus engineers was 6x faster than engineers alone a year earlier."
+          },
+          "fingerprint": "6dd2e182987e88728382d5ca9fd653f73a5f8bff"
+        },
+        {
+          "url": "https://www.businessinsider.com/google-ai-generated-code-75-gemini-agents-software-2026-4",
+          "title": "Google says 75% of the company's new code is AI-generated",
+          "publisher": "Business Insider",
+          "date": "2026-04-22",
+          "accessed": "2026-10-18",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Google 75% 新程式碼為 AI 生成並由人類工程師審核；同篇整理 Microsoft（2025 年 20–30%）、Meta（目標 55% 程式變更為代理輔助、2026 上半年 65% 工程師 75% 以上提交碼用 AI）、Snap（至少 65% 新程式碼由 AI 生成）。",
+            "en": "Google: 75% of new code AI-generated and reviewed by human engineers; also cites Microsoft (20-30% in 2025), Meta (goal 55% agent-assisted diffs; H1 2026 65% of engineers in one org writing >75% of committed code with AI), Snap (at least 65% of new code AI-generated)."
+          },
+          "fingerprint": "3c8fe69f3867bc215fbc4e19e8387f72f02424fc"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/08/14/ziff-davis-zd-q2-2026-earnings-call-transcript/",
+          "title": "Ziff Davis (ZD) Q2 2026 Earnings Call Transcript",
+          "publisher": "The Motley Fool (transcript of Ziff Davis earnings call, 2026-08-07)",
+          "date": "2026-08-07",
+          "accessed": "2026-10-18",
+          "type": "company-statement",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Ziff Davis（NASDAQ: ZD）執行長於 Q2 2026 法說會表示：一季內 AI 撰寫程式碼比例約翻倍，多數新增／修改程式碼由 AI 撰寫；工程人數減少下第二季出貨程式碼多 24%，品質初步持平；預計 2026 年底前幾乎全部程式碼由 AI 撰寫，工程人員轉向架構與創新。",
+            "en": "Ziff Davis CEO on the Q2 2026 call: AI-authored share of released code roughly doubled in one quarter and the majority of new or updated code is now AI-written; shipped 24% more code QoQ on lower engineering headcount with quality holding; on track for nearly all code AI-authored by end-2026."
+          },
+          "fingerprint": "a2ffa1bd1355f0573aca1f40ebfb5a1cd9a6b1d7"
+        }
+      ]
+    },
+    "tech.software-development.mobile-app-development": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Mobile App Development in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「行動 App 開發」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.software-development.game-programming": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Game Programming in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「遊戲程式」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.software-development.embedded-firmware": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Embedded Firmware in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「嵌入式韌體」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.software-development.software-testing-qa": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Software Testing (QA) in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「軟體測試 QA」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.software-development.code-review": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Code Review in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「程式碼審查」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.software-development.technical-documentation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Technical Documentation in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「技術文件撰寫」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.software-development.legacy-code-migration": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Legacy Code Migration in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「舊系統程式遷移」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.software-development.software-architecture": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Software Architecture in Software Development (Technology & IT).",
+        "zh-TW": "科技與資訊・軟體開發中「軟體架構設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.hardware-semiconductors.ic-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of IC Design in Hardware & Semiconductors (Technology & IT).",
+        "zh-TW": "科技與資訊・硬體與半導體中「晶片設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.hardware-semiconductors.pcb-layout": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of PCB Layout in Hardware & Semiconductors (Technology & IT).",
+        "zh-TW": "科技與資訊・硬體與半導體中「PCB 佈線」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.hardware-semiconductors.hardware-verification": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Hardware Verification in Hardware & Semiconductors (Technology & IT).",
+        "zh-TW": "科技與資訊・硬體與半導體中「硬體驗證」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.hardware-semiconductors.thermal-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Thermal Design in Hardware & Semiconductors (Technology & IT).",
+        "zh-TW": "科技與資訊・硬體與半導體中「散熱設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.hardware-semiconductors.semiconductor-process-engineering": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Semiconductor Process Engineering in Hardware & Semiconductors (Technology & IT).",
+        "zh-TW": "科技與資訊・硬體與半導體中「半導體製程工程」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.hardware-semiconductors.wafer-fab-operation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Wafer Fab Operation in Hardware & Semiconductors (Technology & IT).",
+        "zh-TW": "科技與資訊・硬體與半導體中「晶圓廠操作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.hardware-semiconductors.failure-analysis": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Failure Analysis in Hardware & Semiconductors (Technology & IT).",
+        "zh-TW": "科技與資訊・硬體與半導體中「失效分析」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cybersecurity.penetration-testing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Penetration Testing in Cybersecurity (Technology & IT).",
+        "zh-TW": "科技與資訊・資訊安全中「滲透測試」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cybersecurity.soc-threat-detection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of SOC Threat Detection in Cybersecurity (Technology & IT).",
+        "zh-TW": "科技與資訊・資訊安全中「SOC 威脅偵測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cybersecurity.vulnerability-research": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Vulnerability Research in Cybersecurity (Technology & IT).",
+        "zh-TW": "科技與資訊・資訊安全中「漏洞研究」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cybersecurity.security-audit": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Security Audit in Cybersecurity (Technology & IT).",
+        "zh-TW": "科技與資訊・資訊安全中「資安稽核」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cybersecurity.incident-response": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Incident Response in Cybersecurity (Technology & IT).",
+        "zh-TW": "科技與資訊・資訊安全中「事件應變」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cybersecurity.cryptography": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Cryptography in Cybersecurity (Technology & IT).",
+        "zh-TW": "科技與資訊・資訊安全中「密碼學」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cybersecurity.phishing-analysis": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Phishing Analysis in Cybersecurity (Technology & IT).",
+        "zh-TW": "科技與資訊・資訊安全中「釣魚郵件分析」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cloud-infrastructure.cloud-architecture": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Cloud Architecture in Cloud & Infrastructure (Technology & IT).",
+        "zh-TW": "科技與資訊・雲端與基礎設施中「雲端架構」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cloud-infrastructure.network-administration": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Network Administration in Cloud & Infrastructure (Technology & IT).",
+        "zh-TW": "科技與資訊・雲端與基礎設施中「網路管理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cloud-infrastructure.devops-ci-cd": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of DevOps / CI-CD in Cloud & Infrastructure (Technology & IT).",
+        "zh-TW": "科技與資訊・雲端與基礎設施中「DevOps／CI-CD」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cloud-infrastructure.site-reliability-engineering": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Site Reliability Engineering in Cloud & Infrastructure (Technology & IT).",
+        "zh-TW": "科技與資訊・雲端與基礎設施中「網站可靠性工程 SRE」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cloud-infrastructure.data-center-physical-ops": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Data Center Physical Ops in Cloud & Infrastructure (Technology & IT).",
+        "zh-TW": "科技與資訊・雲端與基礎設施中「資料中心實體維運」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.cloud-infrastructure.database-administration": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Database Administration in Cloud & Infrastructure (Technology & IT).",
+        "zh-TW": "科技與資訊・雲端與基礎設施中「資料庫管理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.data-ai.data-analysis": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Data Analysis in Data & AI (Technology & IT).",
+        "zh-TW": "科技與資訊・資料與 AI中「資料分析」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.data-ai.data-engineering": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Data Engineering in Data & AI (Technology & IT).",
+        "zh-TW": "科技與資訊・資料與 AI中「資料工程」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.data-ai.machine-learning-engineering": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Machine Learning Engineering in Data & AI (Technology & IT).",
+        "zh-TW": "科技與資訊・資料與 AI中「機器學習工程」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.data-ai.data-labeling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Data Labeling in Data & AI (Technology & IT).",
+        "zh-TW": "科技與資訊・資料與 AI中「資料標註」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.data-ai.bi-reporting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of BI Reporting in Data & AI (Technology & IT).",
+        "zh-TW": "科技與資訊・資料與 AI中「BI 報表」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.data-ai.prompt-engineering": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Prompt Engineering in Data & AI (Technology & IT).",
+        "zh-TW": "科技與資訊・資料與 AI中「提示工程」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.it-support.help-desk-support": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Help Desk Support in IT Support (Technology & IT).",
+        "zh-TW": "科技與資訊・IT 支援中「技術客服」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.it-support.system-administration": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of System Administration in IT Support (Technology & IT).",
+        "zh-TW": "科技與資訊・IT 支援中「系統管理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.it-support.it-procurement": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of IT Procurement in IT Support (Technology & IT).",
+        "zh-TW": "科技與資訊・IT 支援中「IT 採購」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "tech.it-support.device-provisioning": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Device Provisioning in IT Support (Technology & IT).",
+        "zh-TW": "科技與資訊・IT 支援中「設備部署」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}

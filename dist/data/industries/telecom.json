@@ -1,0 +1,214 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "telecom",
+  "name": {
+    "en": "Telecom & Utilities",
+    "zh-TW": "電信與公用事業"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-16",
+  "nodes": {
+    "telecom.telecom.network-planning": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Network Planning in Telecom (Telecom & Utilities).",
+        "zh-TW": "電信與公用事業・電信中「網路規劃」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "telecom.telecom.tower-climbing-installation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Tower Climbing & Installation in Telecom (Telecom & Utilities).",
+        "zh-TW": "電信與公用事業・電信中「基地台架設」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "telecom.telecom.fiber-splicing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Fiber Splicing in Telecom (Telecom & Utilities).",
+        "zh-TW": "電信與公用事業・電信中「光纖熔接」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "telecom.telecom.network-operations-center": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Network Operations Center in Telecom (Telecom & Utilities).",
+        "zh-TW": "電信與公用事業・電信中「網管中心監控」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "telecom.water-utilities.water-network-leak-detection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Water Network Leak Detection in Water & Utilities (Telecom & Utilities).",
+        "zh-TW": "電信與公用事業・水務與公用中「漏水偵測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "telecom.water-utilities.meter-reading": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-16",
+      "history": [
+        {
+          "date": "2026-10-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-16#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-16T14:16:40+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Meter Reading in Water & Utilities (Telecom & Utilities).",
+        "zh-TW": "電信與公用事業・水務與公用中「抄表」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "high",
+      "rationale": {
+        "en": "AMI completes core meter reading without on-site humans: DEWA via WAM (2026-08-07) says Hydro Insight analyses 1.1M+ smart water meters every 15 minutes; City of Lake Oswego (spring 2025) reports ~99% of 12,630 meters replaced and states AMI eliminates physical reads. Fits level 3 (commercial unmanned core task; not yet universal labour displacement for level 4).",
+        "zh-TW": "智慧水表（AMI）已能在無人現場抄表下完成核心讀數任務：杜拜電力水務局（DEWA）經 WAM 2026-08-07 宣布 Hydro Insight 每 15 分鐘分析逾 110 萬具智慧水表；美國 Lake Oswego 市府頁面（2025 春）稱全市 12,630 具水表已換裝約 99%，並明確寫出 AMI「消除實體抄表需求」。符合「有商用系統可無人即時介入完成核心任務、但尚未全球大規模完全替換人力」的 3 級；多市場仍並行人力抄表，故不評 4。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.wam.ae/en/article/c1m4mhu-dewa%E2%80%99s-hydro-insight-analyses-11-million-smart",
+          "title": "DEWA’s Hydro Insight analyses 1.1 million smart water metres in Dubai every 15 minutes",
+          "publisher": "Emirates News Agency (WAM) / DEWA",
+          "date": "2026-08-07",
+          "accessed": "2026-10-16",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "DEWA Hydro Insight 每 15 分鐘分析逾 110 萬具智慧水表；異常偵測由 30 天縮至 1 小時。",
+            "en": "DEWA Hydro Insight analyses 1.1M+ smart meters every 15 minutes; anomaly detection cut from 30 days to 1 hour."
+          },
+          "fingerprint": "cf946f985cc8bd83412cb43209586576d5ff18d9"
+        },
+        {
+          "url": "https://www.ci.oswego.or.us/publicworks/smart-water-meter-project",
+          "title": "Smart Water Meter Project | City of Lake Oswego",
+          "publisher": "City of Lake Oswego",
+          "date": "2025-05-01",
+          "accessed": "2026-10-16",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "全市 12,630 具水表截至 2025 春已換裝約 99%；AMI 經無線網路遠端讀表，消除實體抄表。",
+            "en": "As of spring 2025, ~99% of 12,630 citywide meters replaced; AMI reads remotely and eliminates physical reads."
+          },
+          "fingerprint": "2ee1c7b00eeca1ee01ec8a87cd05b3c76437ab96"
+        }
+      ]
+    },
+    "telecom.water-utilities.utility-billing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Utility Billing in Water & Utilities (Telecom & Utilities).",
+        "zh-TW": "電信與公用事業・水務與公用中「帳務計費」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "telecom.water-utilities.field-service-repair": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Field Service Repair in Water & Utilities (Telecom & Utilities).",
+        "zh-TW": "電信與公用事業・水務與公用中「外勤搶修」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}
