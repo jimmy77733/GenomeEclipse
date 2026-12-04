@@ -1,0 +1,773 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "logi",
+  "name": {
+    "en": "Transportation & Logistics",
+    "zh-TW": "交通與物流"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-20",
+  "nodes": {
+    "logi.road-transport.taxi-ride-hailing-driving": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-10-10#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-10T11:49:47+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Taxi / Ride-hailing Driving in Road Transport (Transportation & Logistics).",
+        "zh-TW": "交通與物流・道路運輸中「計程車／叫車駕駛」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 3,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Paid driverless ride-hailing operates in many cities (Waymo lists 13 US metros, open to anyone in 9, 24/7; Pony.ai/Uber operate in Zagreb and 4 Chinese cities, London testing). Still a small share of the taxi market, so 3 not 4.",
+        "zh-TW": "無人駕駛載客已在多個城市付費商營：Waymo 官方列出 13 個美國都會區服務、多城市任何人可直接叫車且 24/7；Pony.ai＋Uber 已在薩格勒布營運並將在倫敦測試、Pony.ai 在中國 4 城營運。但占整體計程車／叫車市場仍小，尚非大規模替換，故為 3 而非 4。"
+      },
+      "evidence": [
+        {
+          "url": "https://waymo.com/faq/",
+          "title": "Frequently Asked Questions – Waymo",
+          "publisher": "Waymo",
+          "date": "2026-10-10",
+          "accessed": "2026-10-10",
+          "type": "product",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Waymo's official FAQ: fully autonomous ride-hailing with no driver, 24/7; operates in 13 US metros, open to anyone in 9 (Dallas, Denver, Houston, LA, Phoenix, Miami, Nashville, Orlando, SF).",
+            "zh-TW": "Waymo 官方 FAQ：無駕駛員全自動叫車、24 小時營運；服務 13 個美國都會區，其中 9 個任何人都可直接叫車。"
+          },
+          "fingerprint": "95b22e9764715ec58b17b5cd1fefa2a5a7d212d8"
+        },
+        {
+          "url": "https://techcrunch.com/2026/10/08/uber-and-chinas-pony-ai-plan-to-launch-robotaxis-in-london/",
+          "title": "Uber and China's Pony.ai plan to launch robotaxis in London",
+          "publisher": "TechCrunch",
+          "date": "2026-10-08",
+          "accessed": "2026-10-10",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Uber/Pony.ai will test Gen-7 robotaxis in London; launched service in Zagreb (Aug 2026); Pony.ai runs robotaxi services in four Chinese cities; Uber expects AV trips in up to 15 cities by end-2026.",
+            "zh-TW": "Uber 與 Pony.ai 將在倫敦測試第七代 robotaxi；2026 年 8 月已在薩格勒布營運；Pony.ai 在中國 4 城營運；Uber 預計 2026 年底前在最多 15 城提供自駕行程。"
+          },
+          "fingerprint": "089cd15d0bcdcff8ea01f39f4cdc20fe51660159"
+        },
+        {
+          "url": "https://www.xpeng.com/pressroom/news/01a11addc34ca0e70a9e8a0282360128",
+          "title": "XPENG Robotaxi Is Officially Named \"XPENG YOYO\"",
+          "publisher": "XPENG",
+          "date": "2026-10-08",
+          "accessed": "2026-10-10",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "XPENG opened invitation-code public registration for its robotaxi in Guangzhou; holds permit for road tests without a safety operator in the driver's seat (Aug 2026).",
+            "zh-TW": "小鵬以邀請碼向大眾開放 robotaxi 註冊；2026 年 8 月取得廣州駕駛座無安全員道路測試資格。"
+          },
+          "fingerprint": "318e20e4df1e556813cb45e86dcab00e5d6f61f9"
+        }
+      ]
+    },
+    "logi.road-transport.long-haul-trucking": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-20",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-17#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-20T10:07:31+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Long-haul Trucking in Road Transport (Transportation & Logistics).",
+        "zh-TW": "交通與物流・道路運輸中「長途貨運」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "The core task of long-haul trucking (highway line-haul driving) is now performed commercially with no human in the cab, but at very small scale — level 3 (replaceable, not yet replaced at scale). Aurora's 2026-07-29 SEC 8-K shareholder letter: its new International LT fleet launched with no person behind the wheel, ~440,000 driverless miles through June with zero Aurora-attributed collisions, lanes incl. Dallas–Houston and the ~1,000-mile Fort Worth–Phoenix route beyond hours-of-service limits, fully allocated to exit 2026 with 200 driverless trucks. Independently, Bot Auto ran a paid 230-mile Houston–Dallas load on 2026-04-29 with no safety driver, observer, or remote operator (Axios). FMCSA's 2026-10-09 Federal Register notice granted Aurora and other Level 4 ADS truck carriers a 5-year warning-beacon exemption; Reuters (2026-10-07) reports Aurora has ~20 self-driving trucks in on-road operations. U.S. Sun Belt only (regional note per SCHEMA).",
+        "zh-TW": "長途貨運的核心任務（高速公路幹線駕駛）已有商用產品在無人即時介入下完成，但規模仍極小，符合 3 級「可取代、尚未大規模替換」。Aurora（NASDAQ: AUR）2026-07-29 SEC 8-K 股東信：新一代 International LT 車隊已『駕駛座無人』上路，截至 6 月底累計近 44 萬英里無人駕駛里程、零 Aurora 肇責碰撞，路線含 Dallas–Houston、Fort Worth–Phoenix（約 1,000 英里，超過人類工時上限），已滿檔預計年底 200 台；另有 Bot Auto 2026-04-29 完成休士頓—達拉斯 230 英里付費貨運，車內無安全員、無觀察員、無遠端操作（Axios 報導，獨立事件）。FMCSA 2026-10-09 聯邦公報給予 Aurora 與其他 L4 自動駕駛卡車業者 5 年警示燈豁免，Reuters 2026-10-07 報導 Aurora 約 20 台自駕卡車上路營運。僅限美國德州／亞利桑那等陽光帶路線，依 SCHEMA 地區規則註明。"
+      },
+      "evidence": [
+        {
+          "url": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000075/aurora26q2shareholderlet.htm",
+          "title": "Second Quarter 2026 Shareholder Letter (EX-99.1, 8-K)",
+          "publisher": "Aurora Innovation, Inc. (SEC filing)",
+          "date": "2026-07-29",
+          "accessed": "2026-10-17",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "新一代 International LT 無人卡車車隊上路（駕駛座無人）；截至 2026-06 底近 44 萬英里無人駕駛、零肇責碰撞；已滿檔預計年底 200 台無人卡車；客戶含 Charger Logistics、Value Truck、Volvo V.A.S.（DSV、AVI-SPL）。",
+            "en": "Launched new International LT driverless fleet with no person behind the wheel; ~440k driverless miles through June 2026, zero Aurora-attributed collisions; fully allocated to exit 2026 with 200 driverless trucks; customers incl. Charger Logistics, Value Truck, Volvo V.A.S. (DSV, AVI-SPL)."
+          },
+          "fingerprint": "d410bf6083475dc0f7be5475ef63f7cec72ff4e0"
+        },
+        {
+          "url": "https://www.axios.com/2026/04/30/bot-auto-delivers-first-freight-load-with-no-one-in-the-cab",
+          "title": "Bot Auto delivers first freight load with no one in the cab",
+          "publisher": "Axios",
+          "date": "2026-04-30",
+          "accessed": "2026-10-17",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Bot Auto 完成休士頓—達拉斯 230 英里付費貨運，車內無安全員、無觀察員、無遠端操作；並提到 Aurora 2025 年應 Paccar 要求放回車內人員、Kodiak 在二疊紀盆地工業道路無人運砂。",
+            "en": "Bot Auto completed a paid 230-mile Houston–Dallas load with no safety driver, observer, or remote operator; notes Aurora put a person back in the cab in 2025 at Paccar's request and Kodiak hauls frac sand driverless on Permian industrial roads."
+          },
+          "fingerprint": "c72ed6d4704208c6a35f521554fddc655b695d72"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-09/html/2026-20734.htm",
+          "title": "Parts and Accessories Necessary for Safe Operation; Application for Exemption From Aurora Operations, Inc. (grant)",
+          "publisher": "Federal Motor Carrier Safety Administration (Federal Register)",
+          "date": "2026-10-09",
+          "accessed": "2026-10-17",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "eventId": "fmcsa-l4-beacon-exemption-2026-10",
+          "summary": {
+            "zh-TW": "FMCSA 給予 Aurora 及其他 L4 自動駕駛商用車業者 5 年豁免，可用車頂警示燈取代人工擺放三角警示牌（法規障礙排除，非部署數據）。",
+            "en": "FMCSA grants Aurora and other Level 4 ADS CMV carriers a 5-year exemption to use cab-mounted beacons instead of manually placed warning devices (regulatory enabler, not deployment data)."
+          },
+          "fingerprint": "c295b676a68b5a0c0aaf1e3afefa950626aaf88c"
+        },
+        {
+          "url": "https://www.streetinsider.com/Reuters/US+grants+Aurora+exemption+for+self-driving+trucks+safety+feature/27162350.html",
+          "title": "US grants Aurora exemption for self-driving trucks safety feature (Reuters)",
+          "publisher": "Reuters (via StreetInsider)",
+          "date": "2026-10-07",
+          "accessed": "2026-10-17",
+          "type": "news",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "eventId": "fmcsa-l4-beacon-exemption-2026-10",
+          "summary": {
+            "zh-TW": "Reuters：USDOT 核准 5 年警示燈豁免；Aurora 約有 20 台自駕卡車在路上營運。",
+            "en": "Reuters: USDOT approves 5-year beacon exemption; Aurora has around 20 self-driving trucks in on-road operations."
+          },
+          "fingerprint": "feda89f5a056fd7b6e436e9ec7923f1a1c2aba4f"
+        }
+      ]
+    },
+    "logi.road-transport.bus-driving": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Bus Driving in Road Transport (Transportation & Logistics).",
+        "zh-TW": "交通與物流・道路運輸中「公車駕駛」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.road-transport.last-mile-delivery": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Last-mile Delivery in Road Transport (Transportation & Logistics).",
+        "zh-TW": "交通與物流・道路運輸中「最後一哩配送」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.road-transport.food-delivery-riding": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Food Delivery Riding in Road Transport (Transportation & Logistics).",
+        "zh-TW": "交通與物流・道路運輸中「外送騎手」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.air-sea.airline-piloting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Airline Piloting in Air & Sea (Transportation & Logistics).",
+        "zh-TW": "交通與物流・航空與航運中「航空機師」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.air-sea.air-traffic-control": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Air Traffic Control in Air & Sea (Transportation & Logistics).",
+        "zh-TW": "交通與物流・航空與航運中「飛航管制」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.air-sea.ship-navigation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Ship Navigation in Air & Sea (Transportation & Logistics).",
+        "zh-TW": "交通與物流・航空與航運中「船舶駕駛」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.air-sea.port-crane-operation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Port Crane Operation in Air & Sea (Transportation & Logistics).",
+        "zh-TW": "交通與物流・航空與航運中「港口吊車操作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.air-sea.drone-delivery": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-20",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-19#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-20T10:07:31+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Drone Delivery in Air & Sea (Transportation & Logistics).",
+        "zh-TW": "交通與物流・航空與航運中「無人機配送」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "The core task of drone delivery (flying an order to the customer's address and dropping it) is performed by paid commercial services without real-time human piloting, but it is still a small share of home delivery — level 3. Zipline (2026-10): 3M+ autonomous deliveries, 30+ municipalities in four US states; Walmart (2026-05-29): 1M+ drone deliveries, 66 stores, 40% in a single quarter; Wing (2026-10-05): thousands of residential deliveries per day, 3M+ customers with access; WSJ (2026-01-11) and Community Impact (2026-10-08) independently report the expansion. Scale is mainly in the US (plus Zipline's medical delivery in Rwanda etc.), not mass replacement, so 3 not 4.",
+        "zh-TW": "無人機配送的核心任務（取貨後飛到顧客地址並投遞）已有付費商用服務在無人即時操控下完成，但占整體宅配量仍很小，符合 3 級。Zipline 官方（2026-10）：自主無人機累計 300 萬次以上配送、美國 4 州 30 多個城鎮營運；Walmart 官方（2026-05-29）：無人機配送破 100 萬次、66 家門店、其中 40% 在單一季完成；Wing 官方（2026-10-05）：每天數千次住宅配送、300 多萬名顧客可用；WSJ 2026-01-11 與 Community Impact 2026-10-08 獨立報導擴張與上線。規模主要在美國（另有 Zipline 盧安達等醫療配送），尚非大規模替換，故 3 而非 4。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.zipline.com/newsroom/now-loading-zipline-brings-fast-autonomous-delivery-to-austin",
+          "title": "Now loading: Zipline Brings Fast, Autonomous Delivery to Austin",
+          "publisher": "Zipline (official newsroom)",
+          "date": "2026-10-08",
+          "dateNote": "頁面未標日期；依 Community Impact 報導為 2026-10-08 Round Rock 上線時發布",
+          "accessed": "2026-10-19",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "Zipline 官方：電動自主無人機已飛行超過 1.4 億英里、完成超過 300 萬次配送；在美國 4 州 30 多個城鎮營運，App 上有數百家商家；無人機自主取貨、飛到地址、在 300 呎高空以繫繩降下貨艙後返航充電。",
+            "en": "Zipline official: its electric autonomous drones have flown 140M+ miles and made 3M+ deliveries; operations in 30+ municipalities in four US states with hundreds of businesses on the app; the drone autonomously retrieves the order, flies to the address and lowers a pod on a tether from 300+ ft."
+          },
+          "fingerprint": "12e4de2d384b8baf0bdfe00048dcf20c7da142a1"
+        },
+        {
+          "url": "https://corporate.walmart.com/news/2026/05/29/walmart-celebrates-1-million-drone-deliveries-marking-a-major-milestone-in-customer-convenience",
+          "title": "Walmart Celebrates 1 Million Drone Deliveries, Marking a Major Milestone in Customer Convenience",
+          "publisher": "Walmart Inc. (corporate newsroom)",
+          "date": "2026-05-29",
+          "accessed": "2026-10-19",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "Walmart 官方：無人機配送已超過 100 萬次、服務數十萬名顧客，其中 40% 在 FY27 Q1 一季內完成；目前 4 州 5 個都會區 66 家門店提供，合作業者為 Wing 與 Zipline。",
+            "en": "Walmart official: 1M+ drone deliveries to hundreds of thousands of customers, 40% of them in FY27 Q1 alone; service at 66 stores in four states across five metros, with providers Wing and Zipline."
+          },
+          "fingerprint": "45b1b3a632cd9b100265b8ebde5534ec3de8c839"
+        },
+        {
+          "url": "https://wing.com/news/wing-walmart-new-metros-nations-largest-drone-delivery-network",
+          "title": "Wing and Walmart name new metros to expand the nation's largest drone delivery network",
+          "publisher": "Wing (Alphabet)",
+          "date": "2026-10-05",
+          "accessed": "2026-10-19",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "Wing 官方：與 Walmart 合作已讓 300 多萬名顧客可使用無人機配送（達拉斯、亞特蘭大、休士頓、奧蘭多等），機隊每天完成數千次住宅配送；2027 年擴至丹佛、西雅圖，目標 270 多家門店。",
+            "en": "Wing official: the Walmart partnership gives 3M+ customers drone delivery access (DFW, Atlanta, Houston, Orlando, etc.); the fleet completes thousands of residential deliveries per day; Denver and Seattle in 2027, targeting 270+ stores."
+          },
+          "fingerprint": "9482486652e0ceb550eb6a99085eb7c658c0060e"
+        },
+        {
+          "url": "https://www.wsj.com/articles/walmart-expanding-drone-delivery-to-hundreds-more-stores-696165f7",
+          "title": "Walmart Expanding Drone Delivery to Hundreds More Stores",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-01-11",
+          "accessed": "2026-10-19",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "WSJ：Walmart 計畫一年內與 Alphabet 旗下 Wing 再擴 150 家門店的無人機配送，2027 年底前達 270 多家。",
+            "en": "WSJ: Walmart plans to add drone delivery at 150 more stores with Alphabet's Wing over the next year, reaching 270+ locations by end-2027."
+          },
+          "fingerprint": "992f67c02e7e891710f443b24e2c921dd0a7c490"
+        },
+        {
+          "url": "https://communityimpact.com/round-rock/business/zipline-launches-drone-delivery-zone-in-round-rock/",
+          "title": "Zipline launches drone delivery zone in Round Rock",
+          "publisher": "Community Impact",
+          "date": "2026-10-08",
+          "accessed": "2026-10-19",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "地方媒體實地報導：Zipline 2026-10-08 在德州 Round Rock 上線、10-09 開放下單，3 英里服務圈、載重約 5 磅；商家人員把商品放進貨艙，無人機自主配送；已在休士頓、達拉斯營運。",
+            "en": "Local on-site report: Zipline launched in Round Rock, TX on 2026-10-08 with orders from 10-09; 3-mile zone, ~5 lb limit; staff load the pod and the drone delivers autonomously; already operating in Houston and Dallas."
+          },
+          "fingerprint": "d783c7cb4c8806d61633a742cfa5397c972e65fe"
+        }
+      ]
+    },
+    "logi.air-sea.aircraft-maintenance": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Aircraft Maintenance in Air & Sea (Transportation & Logistics).",
+        "zh-TW": "交通與物流・航空與航運中「航空器維修」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.warehousing.order-picking": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-20",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-19#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-20T10:07:31+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Order Picking in Warehousing (Transportation & Logistics).",
+        "zh-TW": "交通與物流・倉儲中「倉儲揀貨」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "low",
+      "rationale": {
+        "en": "In warehouse order picking, the most time-consuming part (walking and locating items) is now done by robots in goods-to-person systems that bring bins to stations, with humans doing the final pick and check; frontier operators also have robot arms picking most item types — level 2. DHL (2026-10-08): 60 robots managing 10,800 bins, goods-to-person picking; Amazon: 1M+ robots helping with picking etc., involved in 75% of orders, Vulcan picks ~75% of item types at near-human speed (hands off the rest); Robotics & Automation News (2026-10-08): First Supply picks 10x faster than manual with Exotec. Humans still do most physical grasping and exceptions; robot-only picking is not yet common, so not level 3.",
+        "zh-TW": "倉儲揀貨中最耗時的走動與找貨已由機器人完成（貨到人系統把料箱送到工作站），人類只在工作站做最後揀取與確認，前沿業者並已有機器手臂直接揀取多數品項，屬 2 級協作。DHL 2026-10-08 新聞稿：Baycrew's 物流中心 60 台機器人管理 10,800 料箱、貨到人揀貨；Amazon 官方：超過 100 萬台機器人協助揀貨等作業、參與完成 75% 訂單，Vulcan 可以接近人速揀取約 75% 品項（搬不動交給人）；Robotics & Automation News 2026-10-08：First Supply 用 Exotec 後揀貨比人工快 10 倍。人類仍做多數實際抓取與例外處理，無人揀貨尚未普及，故不到 3 級。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.dhl.com/jp-en/home/press/press-archive/2026/dhl-supply-chain-japan-strengthens-baycrews-growth-strategy-with-advanced-automated-storage-and-retrieval-system.html",
+          "title": "DHL Supply Chain Japan Strengthens Baycrew's Growth Strategy With Advanced Automated Storage and Retrieval System",
+          "publisher": "DHL Supply Chain (press release)",
+          "date": "2026-10-08",
+          "accessed": "2026-10-19",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "DHL 官方新聞稿：在 Baycrew's 柏湘南物流中心導入 ASRS，60 台機器人管理約 10,800 個料箱，出庫時機器人把貨品送到作業員工作站揀貨分類（貨到人），減少人員在倉內走動。",
+            "en": "DHL press release: ASRS at Baycrew's Kashiwa-shonan center — 60 robots manage ~10,800 bins and bring inventory to operator workstations for picking and sorting (goods-to-person)."
+          },
+          "fingerprint": "77e94c32f314d47bb6f150e8da199f3869276645"
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/operations/amazon-vulcan-robot-pick-stow-touch",
+          "title": "Introducing Vulcan: Amazon's first robot with a sense of touch",
+          "publisher": "Amazon (official newsroom)",
+          "date": null,
+          "dateNote": "頁面無日期；Vulcan 於 2025 年發表，本頁內容已更新（提到 2025 發表後的部署）",
+          "accessed": "2026-10-19",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "Amazon 官方：觸覺機器人 Vulcan 能以接近前線員工的速度揀取／上架約 75% 的庫存品項，已在 Spokane 與 Hamburg 物流中心運作，搬不動時會請人接手；Amazon 機器人參與完成 75% 的顧客訂單。",
+            "en": "Amazon official: Vulcan can pick and stow ~75% of stored item types at speeds comparable to front-line employees, working in Spokane and Hamburg; it hands off items it cannot handle to humans; Amazon robots play a role in completing 75% of customer orders."
+          },
+          "fingerprint": "7ffa1ba6777a93c6f483c0e4b07a63d0506c8bf4"
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/innovation-at-amazon/amazon-ceo-andy-jassy-robotics-rural-delivery-broadband",
+          "title": "CEO Andy Jassy shares 3 ways Amazon is innovating to make customers' lives easier and better",
+          "publisher": "Amazon (CEO annual shareholder letter excerpt)",
+          "date": null,
+          "dateNote": "頁面無日期；為 2026 年股東信節錄（內文引用 2025 全年數據）",
+          "accessed": "2026-10-19",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "Amazon 執行長股東信：物流中心已有超過 100 萬台機器人協助上架、揀貨、分揀與廠內搬運，並稱仍在早期階段。",
+            "en": "Amazon CEO shareholder letter: over one million robots operate in fulfillment centers helping with stowing, picking, sorting and intra-facility transport; still early stages."
+          },
+          "fingerprint": "2ab771d6d81a991e17fe0a6274fdffe67dcd4bcc"
+        },
+        {
+          "url": "https://roboticsandautomationnews.com/2026/10/08/first-supply-deploys-exotec-robots-to-increase-warehouse-picking-speeds-tenfold/105737/",
+          "title": "First Supply deploys Exotec robots to increase warehouse picking speeds tenfold",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-10-08",
+          "accessed": "2026-10-19",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "zh-TW": "First Supply（美國威斯康辛）Exotec Skypod 系統運作一年多：揀貨速度比人工快 10 倍、系統內處理 14,000 多個 SKU，可在下午 5 點前下單隔天早上送達。",
+            "en": "First Supply (Wisconsin) after a year on Exotec Skypod: picking 10x faster than manual, 14,000+ SKUs in the system, next-morning delivery for orders by 5pm."
+          },
+          "fingerprint": "5d0e00b7c1c3f17774268f71299b643e6b8aa7ba"
+        }
+      ]
+    },
+    "logi.warehousing.palletizing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Palletizing in Warehousing (Transportation & Logistics).",
+        "zh-TW": "交通與物流・倉儲中「堆棧」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.warehousing.inventory-counting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Inventory Counting in Warehousing (Transportation & Logistics).",
+        "zh-TW": "交通與物流・倉儲中「盤點」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.warehousing.warehouse-management": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Warehouse Management in Warehousing (Transportation & Logistics).",
+        "zh-TW": "交通與物流・倉儲中「倉儲管理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.warehousing.forklift-operation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Forklift Operation in Warehousing (Transportation & Logistics).",
+        "zh-TW": "交通與物流・倉儲中「堆高機操作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.planning.route-optimization": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Route Optimization in Planning (Transportation & Logistics).",
+        "zh-TW": "交通與物流・物流規劃中「路線規劃」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.planning.freight-brokerage": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Freight Brokerage in Planning (Transportation & Logistics).",
+        "zh-TW": "交通與物流・物流規劃中「貨運代理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.planning.customs-documentation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Customs Documentation in Planning (Transportation & Logistics).",
+        "zh-TW": "交通與物流・物流規劃中「報關文件」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.planning.demand-forecasting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Demand Forecasting in Planning (Transportation & Logistics).",
+        "zh-TW": "交通與物流・物流規劃中「需求預測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.vehicle-service.auto-repair": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Auto Repair in Vehicle Service (Transportation & Logistics).",
+        "zh-TW": "交通與物流・車輛維修中「汽車維修」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.vehicle-service.ev-repair": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of EV Repair in Vehicle Service (Transportation & Logistics).",
+        "zh-TW": "交通與物流・車輛維修中「電動車維修」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "logi.vehicle-service.vehicle-inspection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Vehicle Inspection in Vehicle Service (Transportation & Logistics).",
+        "zh-TW": "交通與物流・車輛維修中「車輛檢驗」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}
