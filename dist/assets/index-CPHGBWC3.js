@@ -202,7 +202,7 @@ void main() {
           </div>
           <span class="hud-bar-val">${i}</span>
         </div>
-      `}).join("")}function tn(n,e,t){const i=[{label:oe("legend.unrated"),count:t,color:Ji},{label:"0 "+oe("legend.human"),count:e[0]??0,color:ut[0]},{label:"1 "+oe("legend.assisted"),count:e[1]??0,color:ut[1]},{label:"2 "+oe("legend.collaborative"),count:e[2]??0,color:ut[2]},{label:"3 "+oe("legend.replaceable"),count:e[3]??0,color:ut[3]},{label:"4 "+oe("legend.replaced"),count:e[4]??0,color:ut[4]}],s=Math.max(1,...i.map(o=>o.count));n.innerHTML=i.map(o=>{const r=o.count/s*100;return`
+      `}).join("")}function tn(n,e,t){const i=[{label:oe("legend.unrated"),count:t,color:Ji},{label:oe("legend.human"),count:e[0]??0,color:ut[0]},{label:oe("legend.assisted"),count:e[1]??0,color:ut[1]},{label:oe("legend.collaborative"),count:e[2]??0,color:ut[2]},{label:oe("legend.replaceable"),count:e[3]??0,color:ut[3]},{label:oe("legend.replaced"),count:e[4]??0,color:ut[4]}],s=Math.max(1,...i.map(o=>o.count));n.innerHTML=i.map(o=>{const r=o.count/s*100;return`
         <div class="hud-bar-row">
           <span class="hud-dist-dot" style="background: ${o.color}"></span>
           <span class="hud-bar-label" title="${o.label}">${o.label}</span>
