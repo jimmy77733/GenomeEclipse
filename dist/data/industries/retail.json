@@ -1,0 +1,684 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "retail",
+  "name": {
+    "en": "Retail & Hospitality",
+    "zh-TW": "零售與餐旅"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-15",
+  "nodes": {
+    "retail.retail.cashier": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-15#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:34:17+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Cashier in Retail (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・零售中「收銀」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "SenseTime's SenseMartGo robot convenience stores operate in 20+ locations (SenseTime says dozens) across Shanghai, Hefei, Shenzhen, Qingdao and Yancheng with no on-site staff or checkout counter; customers scan to order and a robot picks and hands over goods (fastest 15 s), averaging 0.2–0.3 staff per store. Independently reported by Xinmin Evening News and Shanghai Securities News; verifiable via SenseTime's newsroom and product page. A commercial product performs the cashier core task unattended, but at tiny scale — level 3.",
+        "zh-TW": "商湯善惠「燒賣購」機器人便利店已在上海、合肥、深圳、青島、鹽城等城市營運 20 餘家（官方稱「幾十家」），店內無店員、無收銀台，顧客掃碼下單後由機器人取貨交付（最快 15 秒），單店平均人力 0.2–0.3 人。新民晚報與上海證券報兩家主流媒體獨立報道，商湯官方新聞與商用產品頁可驗證。收銀核心任務已有商用產品可無人完成，但規模相對整體零售極小，評 3。"
+      },
+      "evidence": [
+        {
+          "url": "https://therobotdaily.com/sensetime-shaomaigou-robot-stores-golden-week",
+          "title": "SenseTime's robot-run 'Shaomaigou' stores ride the Golden Week wave",
+          "publisher": "The Robot Daily",
+          "date": null,
+          "accessed": "2026-10-14",
+          "type": "news",
+          "tier": "C",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "20+ robot-run convenience stores with no cashier on site; 0.2-0.3 staff per store; citing Xinmin Evening News.",
+            "zh-TW": "20 多家機器人便利店、無收銀員；每店 0.2–0.3 名員工；引述新民晚報。"
+          },
+          "dateNote": "發布日未確認（2026-10 上旬，國慶黃金週後）",
+          "fingerprint": "a056083a4050ebc83d80e43dacbab2474035074f"
+        },
+        {
+          "url": "https://yangtzeer.com/opinion/editors-view/sensetime-robot-stores-test-scale/",
+          "title": "For SenseTime's robot-run stores, the real test is whether they can scale",
+          "publisher": "The Yangtzeer",
+          "date": null,
+          "accessed": "2026-10-14",
+          "type": "news",
+          "tier": "C",
+          "direction": "context",
+          "agent": "robot",
+          "summary": {
+            "en": "Confirms 20+ stores and staffing claims; flags robot maintenance/after-sales as the main weakness.",
+            "zh-TW": "確認 20 多家店與人力數字；指出機器人維修是主要弱點。"
+          },
+          "dateNote": "發布日未確認（2026-10 上旬，國慶黃金週後）",
+          "fingerprint": "7c045a4edde569a9cf9aebf4f966dec6e7381eaa"
+        },
+        {
+          "url": "https://www.sensetime.com/cn/news/sense-mart-os",
+          "title": "让机器人从会干活走向会经营，商汤善惠以 SenseMart OS 定义零售物理操作系统",
+          "publisher": "SenseTime（商汤科技）",
+          "date": "2026-07-24",
+          "accessed": "2026-10-15",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "SenseTime official newsroom: SenseMart deployed its robot-store solution to dozens of stores across cities; fastest order in 15 s; remote operations and takeover; single-store profitability validated with ~12-month payback.",
+            "zh-TW": "商湯官方新聞：善惠已將方案部署到幾十家門店、跨多城市；最快 15 秒完成一單；遠端運維與接管；單店盈利模型已驗證、約 12 個月回本。"
+          },
+          "fingerprint": "66eea8a4d0f5f02f1c2a020dcbef93581bdf355f"
+        },
+        {
+          "url": "https://www.sensetime.com/cn/product-detail?categoryId=51134673&gioNav=1",
+          "title": "烧卖购机器人店-便利店智能化",
+          "publisher": "SenseTime（商汤科技）",
+          "date": null,
+          "accessed": "2026-10-15",
+          "type": "product",
+          "tier": "C",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Commercial product page for the SenseMartGo robot store: robot handles greeting, ordering, picking, restocking and counting; 24-hour operation; target sites listed with business-cooperation contact.",
+            "zh-TW": "燒賣購機器人店商用產品頁：機器人完成招攬、點單、抓取、補貨、清點；24 小時值守；列出目標點位與商務合作窗口。"
+          },
+          "dateNote": "產品頁無發布日",
+          "fingerprint": "958ce6bcc36def24a505e98abef0d2ad713f5423"
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-10-05/doc-iniueeuf9646665.shtml",
+          "title": "机器人“店长”国庆业绩喜人（新民晚报）",
+          "publisher": "新民晚报（新浪财经转载）",
+          "date": "2026-10-05",
+          "accessed": "2026-10-15",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Xinmin Evening News: no staff on site and no checkout counter; robot takes orders, picks and hands over goods (fastest 15 s); 20+ stores in Shanghai, Hefei, Shenzhen, Qingdao, Yancheng; 0.2–0.3 staff per store vs 2 for a conventional store; repair network flagged as the main bottleneck.",
+            "zh-TW": "新民晚報：店內無店員、無收銀台，機器人接單抓貨遞出（最快 15 秒）；上海、合肥、深圳、青島、鹽城 20 餘家門店；單店人力 0.2–0.3 人，傳統便利店需 2 人輪班；維修體系是主要瓶頸。"
+          },
+          "fingerprint": "0c7b22f867c333f45d121aae1e032cb3756b6df5"
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-09-23/doc-inisvivz5295930.shtml",
+          "title": "商汤善惠发布零售物理操作系统SenseMart OS（上海证券报）",
+          "publisher": "上海证券报·中国证券网（新浪财经转载）",
+          "date": "2026-09-23",
+          "accessed": "2026-10-15",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Shanghai Securities News: SenseMart OS launched on 23 Sept with 20+ SenseMartGo robot stores in operation across multiple cities; 'thousand cities, ten-thousand stores' plan with operators such as COFCO, Ubox.",
+            "zh-TW": "上海證券報：SenseMart OS 9/23 發布，20 餘家燒賣購機器人店已在多城營運；與中糧智尚、友寶等啟動「千城萬店計劃」。"
+          },
+          "fingerprint": "34cdeaf29bcbfc2b7fe0be89146267b4a4247f71"
+        }
+      ]
+    },
+    "retail.retail.shelf-stocking": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Shelf Stocking in Retail (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・零售中「理貨」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.retail.in-store-sales": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of In-store Sales in Retail (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・零售中「門市銷售」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.retail.store-inventory": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Store Inventory in Retail (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・零售中「門市盤點」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.retail.visual-merchandising": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Visual Merchandising in Retail (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・零售中「商品陳列」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.food-beverage.order-taking": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Order Taking in Food & Beverage (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・餐飲中「點餐」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.food-beverage.line-cooking": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-15#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:34:17+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Line Cooking in Food & Beverage (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・餐飲中「內場烹飪」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "goodBytz autonomous kitchens are in commercial use across several real sites: the US Army (army.mil) documents its first autonomous dining facility at Camp Walker where robots portion, cook and plate meals 24/7, and Stars and Stripes names goodBytz as the builder; a Munich Allguth gas station has had a robot cooking eight dishes 24/7 since Sept 2026 (Münchner Merkur, 2026-10-13), plus Leipzig Hbf's ROBYN'S and Frankfurt Airport's Poppy's. The line-cooking core task runs without real-time human input, while humans still prep, refill, QC and clean, and sites number only in the single/low double digits — level 3.",
+        "zh-TW": "goodBytz 自主廚房已在多個真實場域商用：美軍官方（army.mil）記錄 Camp Walker 首座自主餐廳以機器人自動分量、烹調、裝盤 24 小時供餐，Stars and Stripes 指名系統為 goodBytz；慕尼黑 Allguth 加油站自 2026 年 9 月起 24 小時由機器人烹調 8 道菜（Münchner Merkur 2026-10-13），另有萊比錫車站 ROBYN'S、法蘭克福機場 Poppy's。爐台烹調的核心任務已可無人即時介入完成，但人類仍負責備料、補料、品管與清潔，且據點僅個位數到十數個，評 3。"
+      },
+      "evidence": [
+        {
+          "url": "https://startupcity.hamburg/news-events/news/goodbytz-is-opening-new-locations-for-its-robot-kitchens",
+          "title": "goodBytz is opening new locations for its robot kitchens",
+          "publisher": "Startup City Hamburg",
+          "date": "2026-10-08",
+          "accessed": "2026-10-14",
+          "type": "news",
+          "tier": "C",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "CEO interview: autonomous kitchen at Frankfurt Airport T1 (Poppy's with Casualfood/Fraport) and Leipzig Central Station; prior deployments at US military bases.",
+            "zh-TW": "執行長訪談：法蘭克福機場 T1 與萊比錫車站設自主廚房；先前已部署美軍基地。"
+          },
+          "fingerprint": "2f8b8ece1e37284c1c9b2b32f48a06dffc4c52e3"
+        },
+        {
+          "url": "https://particle.news/story/munich-gas-station-puts-autonomous-cooking-robot-emma-into-round-the-clock-service",
+          "title": "Munich Gas Station Puts Autonomous Cooking Robot \"emma\" Into Round-the-Clock Service",
+          "publisher": "Particle",
+          "date": null,
+          "accessed": "2026-10-14",
+          "type": "news",
+          "tier": "C",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "emma cooks ~120 plates/hour 24/7 at a Munich gas station; humans still prep ingredients, refill and clean.",
+            "zh-TW": "emma 在慕尼黑加油站 24 小時供餐、每小時約 120 份；人類仍備料、補貨、清潔。"
+          },
+          "dateNote": "發布日未確認（描述 2026-09 安裝後的近況）",
+          "fingerprint": "02812674a0537beaaba55dc1e9f5f747803640d6"
+        },
+        {
+          "url": "https://www.army.mil/article/289125/us_army_pilots_first_autonomous_dining_facility_in_south_korea",
+          "title": "US Army pilots first autonomous dining facility in South Korea",
+          "publisher": "U.S. Army (army.mil)",
+          "date": "2025-11-21",
+          "accessed": "2026-10-15",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Army's first autonomous dining facility (Market 19, Camp Walker) opened 12 Nov 2025 as a six-month pilot: robotic cooking modules automatically portion, cook and plate meals from standard Army recipes 24/7; culinary specialists still handle food safety, ingredient prep and QC; explicitly evaluative, 'supplements, not replaces'.",
+            "zh-TW": "美軍首座自主餐廳（Camp Walker Market 19）2025-11-12 啟用、為期六個月試點：機器人烹飪模組依陸軍標準食譜自動分量、烹調、裝盤，24 小時供餐；炊事兵仍負責食安、備料與品管；明言為評估性質、補充而非取代。"
+          },
+          "fingerprint": "971a3d8355fbade4386a278bd19b63ec9ec85b6c"
+        },
+        {
+          "url": "https://www.stripes.com/theaters/asia_pacific/2025-12-01/army-robotic-dining-south-korea-19949644.html",
+          "title": "Army debuts robotic dining facility in South Korea, serving meals in minutes",
+          "publisher": "Stars and Stripes",
+          "date": "2025-12-01",
+          "accessed": "2026-10-15",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Names goodBytz as the builder; robot cooks from raw ingredients in 3–5 minutes with eight induction stoves and two arms; humans wash/peel/dice inputs; weekends can run with one cook.",
+            "zh-TW": "指名系統由 goodBytz 打造；機器人以 8 個電磁爐與雙臂從生食材烹調，3–5 分鐘出餐；人類負責清洗切配；週末一名炊事兵即可運作。"
+          },
+          "fingerprint": "c1958bdf15c358dec61f6ba551314138cb870e9c"
+        },
+        {
+          "url": "https://www.merkur.de/lokales/muenchen/roboterkoch-an-muenchner-tankstelle-warmes-essen-auch-mitten-in-der-nacht-94539254.html",
+          "title": "Roboterkoch an Münchner Tankstelle – warmes Essen auch mitten in der Nacht",
+          "publisher": "Münchner Merkur",
+          "date": "2026-10-13",
+          "accessed": "2026-10-15",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Since mid-September 2026 a goodBytz robot at an Allguth station in Munich cooks eight dishes 24/7: two arms fill pots, cook on rotating induction plates and garnish; order by touchscreen, pick up by QR code; some inputs are pre-prepared frozen components.",
+            "zh-TW": "2026 年 9 月中起，慕尼黑 Allguth 加油站的 goodBytz 機器人 24 小時烹調 8 道菜：雙臂裝鍋、旋轉電磁爐烹調與裝飾；觸控點餐、QR 取餐；部分食材為預製冷凍品。"
+          },
+          "fingerprint": "fbf19ab8ed951605e88a5dfb35cf214fb3788a4e"
+        },
+        {
+          "url": "https://www.goodbytz.com/de/press/goodbytz-brings-autonomous-robotic-kitchen-to-a-gas-station-for-the-first-time",
+          "title": "goodBytz bringt autonome Roboterküche erstmals an eine Tankstelle",
+          "publisher": "goodBytz",
+          "date": "2026-10-14",
+          "accessed": "2026-10-15",
+          "type": "company-statement",
+          "tier": "C",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Press release: fully automated cooking, up to 8 dishes in parallel / 120 meals per hour; station staff handle ingredient prep and refilling, quality control and cleaning; station serves ~2,500 customers/day.",
+            "zh-TW": "新聞稿：全自動烹調，最多 8 道並行、每小時 120 份；站內員工負責備料補料、品管與清潔；該站每日約 2,500 名顧客。"
+          },
+          "fingerprint": "3be7b5baba6d2ade5cde4926532593ffc7f137d3"
+        },
+        {
+          "url": "https://www.goodbytz.com/de/press/goodbytz-is-part-of-germany%E2%80%99s-first-fully-robotic-restaurant-at-leipzig-central-station",
+          "title": "goodBytz is part of Germany's first fully robotic restaurant at Leipzig Central Station",
+          "publisher": "goodBytz",
+          "date": "2026-09-28",
+          "accessed": "2026-10-15",
+          "type": "company-statement",
+          "tier": "C",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "ROBYN'S at Leipzig Hbf open since 16 Sept 2026; several thousand meals in week one; 80–120 meals/hour cooked fresh to order.",
+            "zh-TW": "萊比錫車站 ROBYN'S 自 2026-09-16 營業；首週數千份餐；每小時 80–120 份現點現煮。"
+          },
+          "fingerprint": "3cb89593a2529df70f5af4e38a91f0b12306db74"
+        }
+      ]
+    },
+    "retail.food-beverage.fine-dining-chef": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Fine Dining Chef in Food & Beverage (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・餐飲中「主廚料理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.food-beverage.bartending": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Bartending in Food & Beverage (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・餐飲中「調酒」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.food-beverage.barista": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Barista in Food & Beverage (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・餐飲中「咖啡師」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.food-beverage.dishwashing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Dishwashing in Food & Beverage (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・餐飲中「洗碗」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.food-beverage.food-running": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Food Running in Food & Beverage (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・餐飲中「送餐」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.hospitality.hotel-front-desk": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Hotel Front Desk in Hospitality (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・旅宿中「旅館櫃檯」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.hospitality.housekeeping": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Housekeeping in Hospitality (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・旅宿中「房務清潔」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.hospitality.concierge": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Concierge in Hospitality (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・旅宿中「禮賓服務」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.hospitality.tour-guiding": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Tour Guiding in Hospitality (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・旅宿中「導遊」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.hospitality.travel-planning": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Travel Planning in Hospitality (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・旅宿中「行程規劃」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.personal-services.hairdressing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Hairdressing in Personal Services (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・個人服務中「美髮」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.personal-services.nail-care": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Nail Care in Personal Services (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・個人服務中「美甲」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.personal-services.massage": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Massage in Personal Services (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・個人服務中「按摩」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.personal-services.fitness-coaching": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Fitness Coaching in Personal Services (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・個人服務中「健身教練」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "retail.personal-services.laundry-dry-cleaning": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Laundry & Dry Cleaning in Personal Services (Retail & Hospitality).",
+        "zh-TW": "零售與餐旅・個人服務中「洗衣」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}

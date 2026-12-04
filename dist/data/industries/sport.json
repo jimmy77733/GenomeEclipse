@@ -1,0 +1,472 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "sport",
+  "name": {
+    "en": "Sports, Arts & Entertainment",
+    "zh-TW": "運動、藝術與娛樂"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-16",
+  "nodes": {
+    "sport.sports.professional-athletics": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Professional Athletics in Sports (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・運動中「職業運動員」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.sports.refereeing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-16",
+      "history": [
+        {
+          "date": "2026-10-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-16#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-16T14:16:40+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Refereeing in Sports (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・運動中「裁判」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "high",
+      "rationale": {
+        "en": "Core line/offside judgments at elite events are highly automated: BBC (2025-06-09) confirmed Wimbledon 2025 removed line judges for full electronic line calling, with ATP tour-wide ELC; Hawk-Eye (2025-08-20) delivers VAR and SAOT for Greek Super League/HFF. Machines make most in/out and offside calls; chair umpires and VAR operators retain final authority — level 2.",
+        "zh-TW": "頂尖賽事的線審／越位等核心判讀已高度自動化：BBC 2025-06-09 確認溫布頓 2025 全面取消線審、改用電子線審（ELC），ATP 整季賽事亦採 ELC；Hawk-Eye 2025-08-20 宣布為希臘超聯與足總提供 VAR 與半自動越位（SAOT）。機器完成多數界內外／越位初判，主審與 VAR 人員仍掌控最終裁決與其他判罰，符合 2 級。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cvg7zqyewyqo",
+          "title": "Wimbledon 2025: Why are there no line judges?",
+          "publisher": "BBC Sport",
+          "date": "2025-06-09",
+          "accessed": "2026-10-16",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "溫布頓 2025 取消線審，全面改用電子線審；ATP 整季賽事已採 ELC。",
+            "en": "Wimbledon 2025 ends line judges for electronic line calling; ATP adopted ELC across events."
+          },
+          "fingerprint": "bdc9ada2fb5d2063d972cf60ce14628dea14833d"
+        },
+        {
+          "url": "https://www.hawkeyeinnovations.com/news/4344042/a-new-era-for-greek-football-hawkeye-to-deliver-var-and-saot-across-hff-and-super-league-competitions",
+          "title": "A New Era for Greek Football: Hawk-Eye to Deliver VAR and SAOT Across HFF and Super League Competitions",
+          "publisher": "Hawk-Eye Innovations",
+          "date": "2025-08-20",
+          "accessed": "2026-10-16",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Hawk-Eye 自 2025/26 季為希臘超聯與足總提供 VAR 與 SAOT（10 攝影機、29 骨骼點追蹤）。",
+            "en": "Hawk-Eye exclusive VAR/SAOT partner for Greek Super League/HFF from 2025/26 (10 cameras, 29 skeletal points)."
+          },
+          "fingerprint": "fe3214d4342c30ba050abd7e922d8546972eb6ff"
+        },
+        {
+          "url": "https://www.atptour.com/en/news/wimbledon-2025-electronic-live-calling",
+          "title": "Wimbledon embraces live electronic line calling",
+          "publisher": "ATP Tour",
+          "date": "2024-10-09",
+          "accessed": "2026-10-16",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "溫布頓宣布 2025 起所有正賽與資格賽球場使用即時電子線審。",
+            "en": "Wimbledon announced live ELC for all main-draw and qualifying courts from 2025."
+          },
+          "fingerprint": "2433c196d19ff3f4594472b460e72c465fc95f99"
+        }
+      ]
+    },
+    "sport.sports.sports-coaching": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Sports Coaching in Sports (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・運動中「運動教練」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.sports.sports-analytics": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Sports Analytics in Sports (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・運動中「運動數據分析」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.sports.sports-commentary": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-16",
+      "history": [
+        {
+          "date": "2026-10-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-10-16#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-16T14:16:40+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Sports Commentary in Sports (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・運動中「賽事評論」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "AI commentary assists digital broadcasts: PGA TOUR/AWS (2025-03-20) describe production AI commentary in TOURCAST at THE PLAYERS with LLM-as-a-Judge QA; WSC Sports (2025-02-12) with Tennis Australia generated multilingual GenAI voice-overs for AO short-form. Live TV still human-led — level 1.",
+        "zh-TW": "AI 解說已進入數位轉播輔助：PGA TOUR 與 AWS 於 2025-03-20 說明 THE PLAYERS 在 TOURCAST 上線自動化 AI 解說，並以 LLM-as-a-Judge 品管；WSC Sports 2025-02-12 與 Tennis Australia 於澳網用 GenAI 多語旁白生成短影音。仍以人類主播為主流電視轉播，AI 多用於數位／短影音輔助，評 1。"
+      },
+      "evidence": [
+        {
+          "url": "https://aws.amazon.com/blogs/media/pga-tour-enhances-ai-commentary-by-operationalizing-generative-ai/",
+          "title": "PGA TOUR enhances AI commentary by operationalizing generative AI",
+          "publisher": "Amazon Web Services",
+          "date": "2025-03-20",
+          "accessed": "2026-10-16",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "PGA TOUR 於 THE PLAYERS 2025 在 TOURCAST 上線 AI 解說，並用 CloudWatch／LLM-as-a-Judge 做品管。",
+            "en": "PGA TOUR launched AI commentary in TOURCAST at THE PLAYERS 2025 with CloudWatch/LLM-as-a-Judge QA."
+          },
+          "fingerprint": "2276d1a1c7638ec323b82f55383c10a66fb7c556"
+        },
+        {
+          "url": "https://wsc-sports.com/blog/news/tennis-australia-and-wsc-sports-use-genai-to-create-multi-lingual-voice-over-commentary-for-short-form-content/",
+          "title": "Tennis Australia and WSC Sports Use GenAI to Create Multi-Lingual Voice-Over Commentary for Short-Form Content",
+          "publisher": "WSC Sports",
+          "date": "2025-02-12",
+          "accessed": "2026-10-16",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "澳網 2025 以 WSC LSM 生成普通話／西語等短影音旁白。",
+            "en": "Australian Open 2025 used WSC LSM for Mandarin/Spanish short-form voice-over commentary."
+          },
+          "fingerprint": "73d36e110e2766f8a2974923fb348c0aecfbbded"
+        }
+      ]
+    },
+    "sport.performing-arts.live-music-performance": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Live Music Performance in Performing Arts (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・表演藝術中「現場演奏」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.performing-arts.dance": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Dance in Performing Arts (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・表演藝術中「舞蹈」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.performing-arts.stage-acting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Stage Acting in Performing Arts (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・表演藝術中「劇場演出」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.performing-arts.stand-up-comedy": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Stand-up Comedy in Performing Arts (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・表演藝術中「單口喜劇」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.gaming-streaming.game-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Game Design in Gaming & Streaming (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・遊戲與直播中「遊戲企劃」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.gaming-streaming.level-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Level Design in Gaming & Streaming (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・遊戲與直播中「關卡設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.gaming-streaming.game-qa-testing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Game QA Testing in Gaming & Streaming (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・遊戲與直播中「遊戲測試」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.gaming-streaming.live-streaming": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Live Streaming in Gaming & Streaming (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・遊戲與直播中「直播主」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.gaming-streaming.esports-competing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Esports Competing in Gaming & Streaming (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・遊戲與直播中「電競選手」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.fine-arts-crafts.painting-fine-art": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Painting (Fine Art) in Fine Arts & Crafts (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・藝術與工藝中「繪畫創作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.fine-arts-crafts.sculpture": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Sculpture in Fine Arts & Crafts (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・藝術與工藝中「雕塑」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.fine-arts-crafts.handicrafts": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Handicrafts in Fine Arts & Crafts (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・藝術與工藝中「手工藝」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "sport.fine-arts-crafts.art-curation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Art Curation in Fine Arts & Crafts (Sports, Arts & Entertainment).",
+        "zh-TW": "運動、藝術與娛樂・藝術與工藝中「策展」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}
