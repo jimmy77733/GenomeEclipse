@@ -1,0 +1,54 @@
+:root {
+  /* Colors */
+  --bg: #05070B;
+  --glass: rgba(10, 16, 24, 0.62);
+  --glass-strong: rgba(10, 16, 24, 0.86);
+  --glass-pop: rgba(14, 22, 32, 0.94);
+  --stroke: rgba(160, 220, 255, 0.14);
+  --stroke-strong: rgba(160, 220, 255, 0.28);
+  --text-1: #E8F4F8;
+  --text-2: #9DB2BC;
+  --text-3: #93A9B5;
+  --accent: #4FE3FF;
+  --accent-dual: linear-gradient(135deg, #4FE3FF 0%, #8A7CFF 100%);
+  --accent-glow: rgba(79, 227, 255, 0.35);
+  --glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.09);
+
+  /* AI Eclipse Levels */
+  --eclipse-0: #3EE0FF;
+  --eclipse-1: #6FF2C4;
+  --eclipse-2: #FFD84A;
+  --eclipse-3: #FF7A3D;
+  --eclipse-4: #FF2E9A;
+  --unrated: #5A6470;
+
+  /* Typography */
+  --font-ui: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "Share Tech Mono", ui-monospace, monospace;
+
+  /* Spacing Grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii */
+  --radius-panel: 14px;
+  --radius-btn: 10px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-panel: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --shadow-pop: 0 12px 40px rgba(0, 0, 0, 0.65);
+
+  /* Motion */
+  --transition-ui: 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-ui: 0ms !important;
+  }
+}
