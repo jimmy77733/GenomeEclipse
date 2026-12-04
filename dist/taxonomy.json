@@ -1,0 +1,4534 @@
+{
+ "version": "0.2.7",
+ "generated": "2026-12-04",
+ "note": "37/382 leaves rated as of 2026-12-04; unrated leaves are null. Levels live in data/industries/*.json.",
+ "levels": {
+  "0": {
+   "en": "Human",
+   "zh-TW": "人類"
+  },
+  "1": {
+   "en": "Assisted",
+   "zh-TW": "輔助"
+  },
+  "2": {
+   "en": "Collaborative",
+   "zh-TW": "協作"
+  },
+  "3": {
+   "en": "Replaceable",
+   "zh-TW": "可取代"
+  },
+  "4": {
+   "en": "Replaced",
+   "zh-TW": "已取代"
+  }
+ },
+ "industries": [
+  {
+   "id": "tech",
+   "name": {
+    "en": "Technology & IT",
+    "zh-TW": "科技與資訊"
+   },
+   "children": [
+    {
+     "id": "tech.software-development",
+     "name": {
+      "en": "Software Development",
+      "zh-TW": "軟體開發"
+     },
+     "children": [
+      {
+       "id": "tech.software-development.frontend-development",
+       "name": {
+        "en": "Frontend Development",
+        "zh-TW": "前端開發"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.backend-development",
+       "name": {
+        "en": "Backend Development",
+        "zh-TW": "後端開發"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.mobile-app-development",
+       "name": {
+        "en": "Mobile App Development",
+        "zh-TW": "行動 App 開發"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.game-programming",
+       "name": {
+        "en": "Game Programming",
+        "zh-TW": "遊戲程式"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.embedded-firmware",
+       "name": {
+        "en": "Embedded Firmware",
+        "zh-TW": "嵌入式韌體"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.software-testing-qa",
+       "name": {
+        "en": "Software Testing (QA)",
+        "zh-TW": "軟體測試 QA"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.code-review",
+       "name": {
+        "en": "Code Review",
+        "zh-TW": "程式碼審查"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.technical-documentation",
+       "name": {
+        "en": "Technical Documentation",
+        "zh-TW": "技術文件撰寫"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.legacy-code-migration",
+       "name": {
+        "en": "Legacy Code Migration",
+        "zh-TW": "舊系統程式遷移"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.software-development.software-architecture",
+       "name": {
+        "en": "Software Architecture",
+        "zh-TW": "軟體架構設計"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Software",
+     "shortZh": "軟體"
+    },
+    {
+     "id": "tech.hardware-semiconductors",
+     "name": {
+      "en": "Hardware & Semiconductors",
+      "zh-TW": "硬體與半導體"
+     },
+     "children": [
+      {
+       "id": "tech.hardware-semiconductors.ic-design",
+       "name": {
+        "en": "IC Design",
+        "zh-TW": "晶片設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.hardware-semiconductors.pcb-layout",
+       "name": {
+        "en": "PCB Layout",
+        "zh-TW": "PCB 佈線"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.hardware-semiconductors.hardware-verification",
+       "name": {
+        "en": "Hardware Verification",
+        "zh-TW": "硬體驗證"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.hardware-semiconductors.thermal-design",
+       "name": {
+        "en": "Thermal Design",
+        "zh-TW": "散熱設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.hardware-semiconductors.semiconductor-process-engineering",
+       "name": {
+        "en": "Semiconductor Process Engineering",
+        "zh-TW": "半導體製程工程"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.hardware-semiconductors.wafer-fab-operation",
+       "name": {
+        "en": "Wafer Fab Operation",
+        "zh-TW": "晶圓廠操作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.hardware-semiconductors.failure-analysis",
+       "name": {
+        "en": "Failure Analysis",
+        "zh-TW": "失效分析"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Hardware",
+     "shortZh": "硬體"
+    },
+    {
+     "id": "tech.cybersecurity",
+     "name": {
+      "en": "Cybersecurity",
+      "zh-TW": "資訊安全"
+     },
+     "children": [
+      {
+       "id": "tech.cybersecurity.penetration-testing",
+       "name": {
+        "en": "Penetration Testing",
+        "zh-TW": "滲透測試"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cybersecurity.soc-threat-detection",
+       "name": {
+        "en": "SOC Threat Detection",
+        "zh-TW": "SOC 威脅偵測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cybersecurity.vulnerability-research",
+       "name": {
+        "en": "Vulnerability Research",
+        "zh-TW": "漏洞研究"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cybersecurity.security-audit",
+       "name": {
+        "en": "Security Audit",
+        "zh-TW": "資安稽核"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cybersecurity.incident-response",
+       "name": {
+        "en": "Incident Response",
+        "zh-TW": "事件應變"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cybersecurity.cryptography",
+       "name": {
+        "en": "Cryptography",
+        "zh-TW": "密碼學"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cybersecurity.phishing-analysis",
+       "name": {
+        "en": "Phishing Analysis",
+        "zh-TW": "釣魚郵件分析"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Cybersecurity",
+     "shortZh": "資安"
+    },
+    {
+     "id": "tech.cloud-infrastructure",
+     "name": {
+      "en": "Cloud & Infrastructure",
+      "zh-TW": "雲端與基礎設施"
+     },
+     "children": [
+      {
+       "id": "tech.cloud-infrastructure.cloud-architecture",
+       "name": {
+        "en": "Cloud Architecture",
+        "zh-TW": "雲端架構"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cloud-infrastructure.network-administration",
+       "name": {
+        "en": "Network Administration",
+        "zh-TW": "網路管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cloud-infrastructure.devops-ci-cd",
+       "name": {
+        "en": "DevOps / CI-CD",
+        "zh-TW": "DevOps／CI-CD"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cloud-infrastructure.site-reliability-engineering",
+       "name": {
+        "en": "Site Reliability Engineering",
+        "zh-TW": "網站可靠性工程 SRE"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cloud-infrastructure.data-center-physical-ops",
+       "name": {
+        "en": "Data Center Physical Ops",
+        "zh-TW": "資料中心實體維運"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.cloud-infrastructure.database-administration",
+       "name": {
+        "en": "Database Administration",
+        "zh-TW": "資料庫管理"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Cloud & Infra",
+     "shortZh": "雲端"
+    },
+    {
+     "id": "tech.data-ai",
+     "name": {
+      "en": "Data & AI",
+      "zh-TW": "資料與 AI"
+     },
+     "children": [
+      {
+       "id": "tech.data-ai.data-analysis",
+       "name": {
+        "en": "Data Analysis",
+        "zh-TW": "資料分析"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.data-ai.data-engineering",
+       "name": {
+        "en": "Data Engineering",
+        "zh-TW": "資料工程"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.data-ai.machine-learning-engineering",
+       "name": {
+        "en": "Machine Learning Engineering",
+        "zh-TW": "機器學習工程"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.data-ai.data-labeling",
+       "name": {
+        "en": "Data Labeling",
+        "zh-TW": "資料標註"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.data-ai.bi-reporting",
+       "name": {
+        "en": "BI Reporting",
+        "zh-TW": "BI 報表"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.data-ai.prompt-engineering",
+       "name": {
+        "en": "Prompt Engineering",
+        "zh-TW": "提示工程"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Data & AI",
+     "shortZh": "資料AI"
+    },
+    {
+     "id": "tech.it-support",
+     "name": {
+      "en": "IT Support",
+      "zh-TW": "IT 支援"
+     },
+     "children": [
+      {
+       "id": "tech.it-support.help-desk-support",
+       "name": {
+        "en": "Help Desk Support",
+        "zh-TW": "技術客服"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.it-support.system-administration",
+       "name": {
+        "en": "System Administration",
+        "zh-TW": "系統管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.it-support.it-procurement",
+       "name": {
+        "en": "IT Procurement",
+        "zh-TW": "IT 採購"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "tech.it-support.device-provisioning",
+       "name": {
+        "en": "Device Provisioning",
+        "zh-TW": "設備部署"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "IT Support",
+     "shortZh": "IT支援"
+    }
+   ],
+   "shortEn": "Tech",
+   "shortZh": "科技"
+  },
+  {
+   "id": "mfg",
+   "name": {
+    "en": "Manufacturing",
+    "zh-TW": "製造業"
+   },
+   "children": [
+    {
+     "id": "mfg.production",
+     "name": {
+      "en": "Production",
+      "zh-TW": "生產作業"
+     },
+     "children": [
+      {
+       "id": "mfg.production.assembly-line-work",
+       "name": {
+        "en": "Assembly Line Work",
+        "zh-TW": "組裝線作業"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.production.cnc-machining",
+       "name": {
+        "en": "CNC Machining",
+        "zh-TW": "CNC 加工操作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.production.welding",
+       "name": {
+        "en": "Welding",
+        "zh-TW": "焊接"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.production.injection-molding-operation",
+       "name": {
+        "en": "Injection Molding Operation",
+        "zh-TW": "射出成型操作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.production.painting-coating",
+       "name": {
+        "en": "Painting & Coating",
+        "zh-TW": "噴塗"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.production.packaging",
+       "name": {
+        "en": "Packaging",
+        "zh-TW": "包裝"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.production.textile-sewing",
+       "name": {
+        "en": "Textile Sewing",
+        "zh-TW": "成衣車縫"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Production",
+     "shortZh": "生產"
+    },
+    {
+     "id": "mfg.quality",
+     "name": {
+      "en": "Quality",
+      "zh-TW": "品質管理"
+     },
+     "children": [
+      {
+       "id": "mfg.quality.visual-inspection",
+       "name": {
+        "en": "Visual Inspection",
+        "zh-TW": "視覺檢測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.quality.metrology",
+       "name": {
+        "en": "Metrology",
+        "zh-TW": "量測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.quality.statistical-process-control",
+       "name": {
+        "en": "Statistical Process Control",
+        "zh-TW": "統計製程管制"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.quality.supplier-quality-audit",
+       "name": {
+        "en": "Supplier Quality Audit",
+        "zh-TW": "供應商品質稽核"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Quality",
+     "shortZh": "品管"
+    },
+    {
+     "id": "mfg.engineering",
+     "name": {
+      "en": "Engineering",
+      "zh-TW": "製造工程"
+     },
+     "children": [
+      {
+       "id": "mfg.engineering.mold-die-design",
+       "name": {
+        "en": "Mold & Die Design",
+        "zh-TW": "模具設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.engineering.industrial-design",
+       "name": {
+        "en": "Industrial Design",
+        "zh-TW": "工業設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.engineering.process-engineering",
+       "name": {
+        "en": "Process Engineering",
+        "zh-TW": "製程工程"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.engineering.robot-programming",
+       "name": {
+        "en": "Robot Programming",
+        "zh-TW": "機器人程式設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.engineering.product-cad-modeling",
+       "name": {
+        "en": "Product CAD Modeling",
+        "zh-TW": "產品 CAD 建模"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Engineering",
+     "shortZh": "製造工程"
+    },
+    {
+     "id": "mfg.operations",
+     "name": {
+      "en": "Operations",
+      "zh-TW": "生產營運"
+     },
+     "children": [
+      {
+       "id": "mfg.operations.production-scheduling",
+       "name": {
+        "en": "Production Scheduling",
+        "zh-TW": "生產排程"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.operations.equipment-maintenance",
+       "name": {
+        "en": "Equipment Maintenance",
+        "zh-TW": "設備維修"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.operations.predictive-maintenance",
+       "name": {
+        "en": "Predictive Maintenance",
+        "zh-TW": "預測性維護"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.operations.inventory-control",
+       "name": {
+        "en": "Inventory Control",
+        "zh-TW": "物料管控"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "mfg.operations.factory-safety-supervision",
+       "name": {
+        "en": "Factory Safety Supervision",
+        "zh-TW": "工安監督"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Operations",
+     "shortZh": "營運"
+    }
+   ],
+   "shortEn": "Manufacturing",
+   "shortZh": "製造"
+  },
+  {
+   "id": "build",
+   "name": {
+    "en": "Construction & Real Estate",
+    "zh-TW": "營建與不動產"
+   },
+   "children": [
+    {
+     "id": "build.design-engineering",
+     "name": {
+      "en": "Design & Engineering",
+      "zh-TW": "設計與工程"
+     },
+     "children": [
+      {
+       "id": "build.design-engineering.architectural-design",
+       "name": {
+        "en": "Architectural Design",
+        "zh-TW": "建築設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.design-engineering.structural-calculation",
+       "name": {
+        "en": "Structural Calculation",
+        "zh-TW": "結構計算"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.design-engineering.bim-modeling",
+       "name": {
+        "en": "BIM Modeling",
+        "zh-TW": "BIM 繪圖"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.design-engineering.mep-design",
+       "name": {
+        "en": "MEP Design",
+        "zh-TW": "機電設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.design-engineering.cost-estimation",
+       "name": {
+        "en": "Cost Estimation",
+        "zh-TW": "工程估價"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.design-engineering.land-surveying",
+       "name": {
+        "en": "Land Surveying",
+        "zh-TW": "測量"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Design & Eng",
+     "shortZh": "設計工程"
+    },
+    {
+     "id": "build.site-work",
+     "name": {
+      "en": "Site Work",
+      "zh-TW": "工地施工"
+     },
+     "children": [
+      {
+       "id": "build.site-work.bricklaying",
+       "name": {
+        "en": "Bricklaying",
+        "zh-TW": "砌磚"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.drywall-installation",
+       "name": {
+        "en": "Drywall Installation",
+        "zh-TW": "輕隔間"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.painting",
+       "name": {
+        "en": "Painting",
+        "zh-TW": "油漆"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.plumbing",
+       "name": {
+        "en": "Plumbing",
+        "zh-TW": "水電配管"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.electrical-wiring",
+       "name": {
+        "en": "Electrical Wiring",
+        "zh-TW": "配線"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.work-at-height",
+       "name": {
+        "en": "Work at Height",
+        "zh-TW": "高空作業"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.demolition",
+       "name": {
+        "en": "Demolition",
+        "zh-TW": "拆除"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.concrete-pouring",
+       "name": {
+        "en": "Concrete Pouring",
+        "zh-TW": "灌漿"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.3d-printed-construction",
+       "name": {
+        "en": "3D-Printed Construction",
+        "zh-TW": "3D 列印建築"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-work.rebar-tying",
+       "name": {
+        "en": "Rebar Tying",
+        "zh-TW": "綁鋼筋"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Site Work",
+     "shortZh": "施工"
+    },
+    {
+     "id": "build.site-management",
+     "name": {
+      "en": "Site Management",
+      "zh-TW": "工地管理"
+     },
+     "children": [
+      {
+       "id": "build.site-management.site-supervision",
+       "name": {
+        "en": "Site Supervision",
+        "zh-TW": "工地監造"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-management.construction-scheduling",
+       "name": {
+        "en": "Construction Scheduling",
+        "zh-TW": "施工排程"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-management.safety-inspection",
+       "name": {
+        "en": "Safety Inspection",
+        "zh-TW": "安全巡檢"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.site-management.progress-monitoring-drone",
+       "name": {
+        "en": "Progress Monitoring (Drone)",
+        "zh-TW": "空拍進度監測"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Site Mgmt",
+     "shortZh": "工地管理"
+    },
+    {
+     "id": "build.real-estate",
+     "name": {
+      "en": "Real Estate",
+      "zh-TW": "不動產"
+     },
+     "children": [
+      {
+       "id": "build.real-estate.property-showing",
+       "name": {
+        "en": "Property Showing",
+        "zh-TW": "房仲帶看"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.real-estate.property-valuation",
+       "name": {
+        "en": "Property Valuation",
+        "zh-TW": "不動產估價"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.real-estate.property-management",
+       "name": {
+        "en": "Property Management",
+        "zh-TW": "物業管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.real-estate.listing-copywriting",
+       "name": {
+        "en": "Listing Copywriting",
+        "zh-TW": "物件文案"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "build.real-estate.lease-administration",
+       "name": {
+        "en": "Lease Administration",
+        "zh-TW": "租約管理"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Real Estate",
+     "shortZh": "不動產"
+    }
+   ],
+   "shortEn": "Construction",
+   "shortZh": "營建"
+  },
+  {
+   "id": "logi",
+   "name": {
+    "en": "Transportation & Logistics",
+    "zh-TW": "交通與物流"
+   },
+   "children": [
+    {
+     "id": "logi.road-transport",
+     "name": {
+      "en": "Road Transport",
+      "zh-TW": "道路運輸"
+     },
+     "children": [
+      {
+       "id": "logi.road-transport.taxi-ride-hailing-driving",
+       "name": {
+        "en": "Taxi / Ride-hailing Driving",
+        "zh-TW": "計程車／叫車駕駛"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.road-transport.long-haul-trucking",
+       "name": {
+        "en": "Long-haul Trucking",
+        "zh-TW": "長途貨運"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.road-transport.bus-driving",
+       "name": {
+        "en": "Bus Driving",
+        "zh-TW": "公車駕駛"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.road-transport.last-mile-delivery",
+       "name": {
+        "en": "Last-mile Delivery",
+        "zh-TW": "最後一哩配送"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.road-transport.food-delivery-riding",
+       "name": {
+        "en": "Food Delivery Riding",
+        "zh-TW": "外送騎手"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Road Transit",
+     "shortZh": "道路運輸"
+    },
+    {
+     "id": "logi.air-sea",
+     "name": {
+      "en": "Air & Sea",
+      "zh-TW": "航空與航運"
+     },
+     "children": [
+      {
+       "id": "logi.air-sea.airline-piloting",
+       "name": {
+        "en": "Airline Piloting",
+        "zh-TW": "航空機師"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.air-sea.air-traffic-control",
+       "name": {
+        "en": "Air Traffic Control",
+        "zh-TW": "飛航管制"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.air-sea.ship-navigation",
+       "name": {
+        "en": "Ship Navigation",
+        "zh-TW": "船舶駕駛"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.air-sea.port-crane-operation",
+       "name": {
+        "en": "Port Crane Operation",
+        "zh-TW": "港口吊車操作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.air-sea.drone-delivery",
+       "name": {
+        "en": "Drone Delivery",
+        "zh-TW": "無人機配送"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.air-sea.aircraft-maintenance",
+       "name": {
+        "en": "Aircraft Maintenance",
+        "zh-TW": "航空器維修"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Air & Sea",
+     "shortZh": "航空航運"
+    },
+    {
+     "id": "logi.warehousing",
+     "name": {
+      "en": "Warehousing",
+      "zh-TW": "倉儲"
+     },
+     "children": [
+      {
+       "id": "logi.warehousing.order-picking",
+       "name": {
+        "en": "Order Picking",
+        "zh-TW": "倉儲揀貨"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.warehousing.palletizing",
+       "name": {
+        "en": "Palletizing",
+        "zh-TW": "堆棧"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.warehousing.inventory-counting",
+       "name": {
+        "en": "Inventory Counting",
+        "zh-TW": "盤點"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.warehousing.warehouse-management",
+       "name": {
+        "en": "Warehouse Management",
+        "zh-TW": "倉儲管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.warehousing.forklift-operation",
+       "name": {
+        "en": "Forklift Operation",
+        "zh-TW": "堆高機操作"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Warehousing",
+     "shortZh": "倉儲"
+    },
+    {
+     "id": "logi.planning",
+     "name": {
+      "en": "Planning",
+      "zh-TW": "物流規劃"
+     },
+     "children": [
+      {
+       "id": "logi.planning.route-optimization",
+       "name": {
+        "en": "Route Optimization",
+        "zh-TW": "路線規劃"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.planning.freight-brokerage",
+       "name": {
+        "en": "Freight Brokerage",
+        "zh-TW": "貨運代理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.planning.customs-documentation",
+       "name": {
+        "en": "Customs Documentation",
+        "zh-TW": "報關文件"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.planning.demand-forecasting",
+       "name": {
+        "en": "Demand Forecasting",
+        "zh-TW": "需求預測"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Planning",
+     "shortZh": "物流規劃"
+    },
+    {
+     "id": "logi.vehicle-service",
+     "name": {
+      "en": "Vehicle Service",
+      "zh-TW": "車輛維修"
+     },
+     "children": [
+      {
+       "id": "logi.vehicle-service.auto-repair",
+       "name": {
+        "en": "Auto Repair",
+        "zh-TW": "汽車維修"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.vehicle-service.ev-repair",
+       "name": {
+        "en": "EV Repair",
+        "zh-TW": "電動車維修"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "logi.vehicle-service.vehicle-inspection",
+       "name": {
+        "en": "Vehicle Inspection",
+        "zh-TW": "車輛檢驗"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Vehicle Svcs",
+     "shortZh": "車輛維修"
+    }
+   ],
+   "shortEn": "Logistics",
+   "shortZh": "物流"
+  },
+  {
+   "id": "health",
+   "name": {
+    "en": "Healthcare",
+    "zh-TW": "醫療與健康"
+   },
+   "children": [
+    {
+     "id": "health.diagnostics",
+     "name": {
+      "en": "Diagnostics",
+      "zh-TW": "診斷"
+     },
+     "children": [
+      {
+       "id": "health.diagnostics.radiology-reading",
+       "name": {
+        "en": "Radiology Reading",
+        "zh-TW": "影像判讀（放射科）"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.diagnostics.pathology-reading",
+       "name": {
+        "en": "Pathology Reading",
+        "zh-TW": "病理判讀"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.diagnostics.dermatology-screening",
+       "name": {
+        "en": "Dermatology Screening",
+        "zh-TW": "皮膚病篩檢"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.diagnostics.ophthalmology-screening",
+       "name": {
+        "en": "Ophthalmology Screening",
+        "zh-TW": "眼底篩檢"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.diagnostics.ecg-interpretation",
+       "name": {
+        "en": "ECG Interpretation",
+        "zh-TW": "心電圖判讀"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.diagnostics.differential-diagnosis",
+       "name": {
+        "en": "Differential Diagnosis",
+        "zh-TW": "鑑別診斷"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.diagnostics.triage",
+       "name": {
+        "en": "Triage",
+        "zh-TW": "檢傷分類"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Diagnostics",
+     "shortZh": "診斷"
+    },
+    {
+     "id": "health.treatment",
+     "name": {
+      "en": "Treatment",
+      "zh-TW": "治療"
+     },
+     "children": [
+      {
+       "id": "health.treatment.general-surgery",
+       "name": {
+        "en": "General Surgery",
+        "zh-TW": "外科手術"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.treatment.robot-assisted-surgery",
+       "name": {
+        "en": "Robot-assisted Surgery",
+        "zh-TW": "機器人輔助手術"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.treatment.anesthesiology",
+       "name": {
+        "en": "Anesthesiology",
+        "zh-TW": "麻醉"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.treatment.dentistry",
+       "name": {
+        "en": "Dentistry",
+        "zh-TW": "牙科"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.treatment.physical-rehabilitation",
+       "name": {
+        "en": "Physical Rehabilitation",
+        "zh-TW": "復健治療"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.treatment.radiotherapy-planning",
+       "name": {
+        "en": "Radiotherapy Planning",
+        "zh-TW": "放療計畫"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Treatment",
+     "shortZh": "治療"
+    },
+    {
+     "id": "health.nursing-pharmacy",
+     "name": {
+      "en": "Nursing & Pharmacy",
+      "zh-TW": "護理與藥事"
+     },
+     "children": [
+      {
+       "id": "health.nursing-pharmacy.bedside-nursing",
+       "name": {
+        "en": "Bedside Nursing",
+        "zh-TW": "臨床護理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.nursing-pharmacy.medication-dispensing",
+       "name": {
+        "en": "Medication Dispensing",
+        "zh-TW": "藥師調劑"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.nursing-pharmacy.patient-monitoring",
+       "name": {
+        "en": "Patient Monitoring",
+        "zh-TW": "病患監測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.nursing-pharmacy.phlebotomy",
+       "name": {
+        "en": "Phlebotomy",
+        "zh-TW": "抽血"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Nursing/Pharm",
+     "shortZh": "護理藥事"
+    },
+    {
+     "id": "health.medical-admin",
+     "name": {
+      "en": "Medical Admin",
+      "zh-TW": "醫療行政"
+     },
+     "children": [
+      {
+       "id": "health.medical-admin.clinical-documentation",
+       "name": {
+        "en": "Clinical Documentation",
+        "zh-TW": "病歷書寫"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.medical-admin.medical-coding",
+       "name": {
+        "en": "Medical Coding",
+        "zh-TW": "醫療編碼"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.medical-admin.appointment-scheduling",
+       "name": {
+        "en": "Appointment Scheduling",
+        "zh-TW": "掛號排程"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.medical-admin.insurance-claims-medical",
+       "name": {
+        "en": "Insurance Claims (Medical)",
+        "zh-TW": "健保申報"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Medical Admin",
+     "shortZh": "醫療行政"
+    },
+    {
+     "id": "health.mental-health",
+     "name": {
+      "en": "Mental Health",
+      "zh-TW": "心理健康"
+     },
+     "children": [
+      {
+       "id": "health.mental-health.psychotherapy",
+       "name": {
+        "en": "Psychotherapy",
+        "zh-TW": "心理諮商"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.mental-health.mental-health-screening",
+       "name": {
+        "en": "Mental Health Screening",
+        "zh-TW": "心理篩檢"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.mental-health.crisis-hotline",
+       "name": {
+        "en": "Crisis Hotline",
+        "zh-TW": "危機專線"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Mental Health",
+     "shortZh": "心理健康"
+    },
+    {
+     "id": "health.life-sciences",
+     "name": {
+      "en": "Life Sciences",
+      "zh-TW": "生醫研發"
+     },
+     "children": [
+      {
+       "id": "health.life-sciences.drug-discovery",
+       "name": {
+        "en": "Drug Discovery",
+        "zh-TW": "新藥研發"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.life-sciences.clinical-trial-management",
+       "name": {
+        "en": "Clinical Trial Management",
+        "zh-TW": "臨床試驗管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.life-sciences.medical-literature-review",
+       "name": {
+        "en": "Medical Literature Review",
+        "zh-TW": "醫學文獻回顧"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Life Sciences",
+     "shortZh": "生醫研發"
+    },
+    {
+     "id": "health.animal-health",
+     "name": {
+      "en": "Animal Health",
+      "zh-TW": "動物醫療"
+     },
+     "children": [
+      {
+       "id": "health.animal-health.veterinary-medicine",
+       "name": {
+        "en": "Veterinary Medicine",
+        "zh-TW": "獸醫診療"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "health.animal-health.veterinary-imaging",
+       "name": {
+        "en": "Veterinary Imaging",
+        "zh-TW": "動物影像判讀"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Animal Care",
+     "shortZh": "動物醫療"
+    }
+   ],
+   "shortEn": "Healthcare",
+   "shortZh": "醫療"
+  },
+  {
+   "id": "fin",
+   "name": {
+    "en": "Finance & Insurance",
+    "zh-TW": "金融與保險"
+   },
+   "children": [
+    {
+     "id": "fin.accounting",
+     "name": {
+      "en": "Accounting",
+      "zh-TW": "會計"
+     },
+     "children": [
+      {
+       "id": "fin.accounting.bookkeeping",
+       "name": {
+        "en": "Bookkeeping",
+        "zh-TW": "會計記帳"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.accounting.accounts-payable-receivable",
+       "name": {
+        "en": "Accounts Payable/Receivable",
+        "zh-TW": "應付應收"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.accounting.financial-statement-preparation",
+       "name": {
+        "en": "Financial Statement Preparation",
+        "zh-TW": "財報編製"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.accounting.auditing",
+       "name": {
+        "en": "Auditing",
+        "zh-TW": "審計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.accounting.tax-filing",
+       "name": {
+        "en": "Tax Filing",
+        "zh-TW": "稅務申報"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.accounting.payroll",
+       "name": {
+        "en": "Payroll",
+        "zh-TW": "薪資作業"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Accounting",
+     "shortZh": "會計"
+    },
+    {
+     "id": "fin.investment",
+     "name": {
+      "en": "Investment",
+      "zh-TW": "投資"
+     },
+     "children": [
+      {
+       "id": "fin.investment.equity-research",
+       "name": {
+        "en": "Equity Research",
+        "zh-TW": "投資研究"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.investment.quantitative-trading",
+       "name": {
+        "en": "Quantitative Trading",
+        "zh-TW": "量化交易"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.investment.portfolio-management",
+       "name": {
+        "en": "Portfolio Management",
+        "zh-TW": "投資組合管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.investment.financial-advising",
+       "name": {
+        "en": "Financial Advising",
+        "zh-TW": "理財顧問"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.investment.trade-execution",
+       "name": {
+        "en": "Trade Execution",
+        "zh-TW": "交易下單"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Investment",
+     "shortZh": "投資"
+    },
+    {
+     "id": "fin.banking",
+     "name": {
+      "en": "Banking",
+      "zh-TW": "銀行"
+     },
+     "children": [
+      {
+       "id": "fin.banking.bank-teller",
+       "name": {
+        "en": "Bank Teller",
+        "zh-TW": "銀行櫃員"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.banking.credit-underwriting",
+       "name": {
+        "en": "Credit Underwriting",
+        "zh-TW": "信貸審核"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.banking.loan-processing",
+       "name": {
+        "en": "Loan Processing",
+        "zh-TW": "放款作業"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.banking.kyc-aml-checks",
+       "name": {
+        "en": "KYC / AML Checks",
+        "zh-TW": "KYC／洗錢防制"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.banking.fraud-detection",
+       "name": {
+        "en": "Fraud Detection",
+        "zh-TW": "詐欺偵測"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Banking",
+     "shortZh": "銀行"
+    },
+    {
+     "id": "fin.insurance",
+     "name": {
+      "en": "Insurance",
+      "zh-TW": "保險"
+     },
+     "children": [
+      {
+       "id": "fin.insurance.claims-adjusting",
+       "name": {
+        "en": "Claims Adjusting",
+        "zh-TW": "保險理賠"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.insurance.insurance-underwriting",
+       "name": {
+        "en": "Insurance Underwriting",
+        "zh-TW": "核保"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.insurance.actuarial-analysis",
+       "name": {
+        "en": "Actuarial Analysis",
+        "zh-TW": "精算"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.insurance.insurance-sales",
+       "name": {
+        "en": "Insurance Sales",
+        "zh-TW": "保險業務"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Insurance",
+     "shortZh": "保險"
+    },
+    {
+     "id": "fin.compliance-risk",
+     "name": {
+      "en": "Compliance & Risk",
+      "zh-TW": "法遵與風控"
+     },
+     "children": [
+      {
+       "id": "fin.compliance-risk.regulatory-compliance",
+       "name": {
+        "en": "Regulatory Compliance",
+        "zh-TW": "法遵"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.compliance-risk.risk-modeling",
+       "name": {
+        "en": "Risk Modeling",
+        "zh-TW": "風險模型"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "fin.compliance-risk.internal-control-review",
+       "name": {
+        "en": "Internal Control Review",
+        "zh-TW": "內控檢查"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Risk & Audit",
+     "shortZh": "風控法遵"
+    }
+   ],
+   "shortEn": "Finance",
+   "shortZh": "金融"
+  },
+  {
+   "id": "law",
+   "name": {
+    "en": "Law & Public Administration",
+    "zh-TW": "法律與公共行政"
+   },
+   "children": [
+    {
+     "id": "law.legal-practice",
+     "name": {
+      "en": "Legal Practice",
+      "zh-TW": "法律實務"
+     },
+     "children": [
+      {
+       "id": "law.legal-practice.contract-review",
+       "name": {
+        "en": "Contract Review",
+        "zh-TW": "合約審閱"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.legal-practice.legal-research",
+       "name": {
+        "en": "Legal Research",
+        "zh-TW": "法律研究"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.legal-practice.litigation-drafting",
+       "name": {
+        "en": "Litigation Drafting",
+        "zh-TW": "訴訟書狀"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.legal-practice.court-advocacy",
+       "name": {
+        "en": "Court Advocacy",
+        "zh-TW": "律師出庭"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.legal-practice.e-discovery",
+       "name": {
+        "en": "E-discovery",
+        "zh-TW": "電子證據開示"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.legal-practice.notarization",
+       "name": {
+        "en": "Notarization",
+        "zh-TW": "公證"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.legal-practice.legal-consultation",
+       "name": {
+        "en": "Legal Consultation",
+        "zh-TW": "法律諮詢"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Legal Prac",
+     "shortZh": "法律實務"
+    },
+    {
+     "id": "law.intellectual-property",
+     "name": {
+      "en": "Intellectual Property",
+      "zh-TW": "智慧財產"
+     },
+     "children": [
+      {
+       "id": "law.intellectual-property.patent-search",
+       "name": {
+        "en": "Patent Search",
+        "zh-TW": "專利檢索"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.intellectual-property.patent-drafting",
+       "name": {
+        "en": "Patent Drafting",
+        "zh-TW": "專利撰寫"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.intellectual-property.trademark-monitoring",
+       "name": {
+        "en": "Trademark Monitoring",
+        "zh-TW": "商標監控"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "IP & Patent",
+     "shortZh": "智慧財產"
+    },
+    {
+     "id": "law.judiciary",
+     "name": {
+      "en": "Judiciary",
+      "zh-TW": "司法"
+     },
+     "children": [
+      {
+       "id": "law.judiciary.judicial-decision",
+       "name": {
+        "en": "Judicial Decision",
+        "zh-TW": "法官判決"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.judiciary.court-transcription",
+       "name": {
+        "en": "Court Transcription",
+        "zh-TW": "法庭記錄"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.judiciary.case-triage",
+       "name": {
+        "en": "Case Triage",
+        "zh-TW": "案件分流"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Judiciary",
+     "shortZh": "司法"
+    },
+    {
+     "id": "law.public-administration",
+     "name": {
+      "en": "Public Administration",
+      "zh-TW": "公共行政"
+     },
+     "children": [
+      {
+       "id": "law.public-administration.administrative-paperwork",
+       "name": {
+        "en": "Administrative Paperwork",
+        "zh-TW": "行政文書"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.public-administration.policy-research",
+       "name": {
+        "en": "Policy Research",
+        "zh-TW": "政策研究"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.public-administration.permit-processing",
+       "name": {
+        "en": "Permit Processing",
+        "zh-TW": "許可審查"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.public-administration.public-service-counter",
+       "name": {
+        "en": "Public Service Counter",
+        "zh-TW": "公務櫃台"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.public-administration.statistical-surveys",
+       "name": {
+        "en": "Statistical Surveys",
+        "zh-TW": "統計調查"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Public Admin",
+     "shortZh": "公共行政"
+    },
+    {
+     "id": "law.public-safety-border",
+     "name": {
+      "en": "Public Safety & Border",
+      "zh-TW": "治安與邊境"
+     },
+     "children": [
+      {
+       "id": "law.public-safety-border.police-patrol",
+       "name": {
+        "en": "Police Patrol",
+        "zh-TW": "警察巡邏"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.public-safety-border.customs-inspection",
+       "name": {
+        "en": "Customs Inspection",
+        "zh-TW": "海關檢查"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.public-safety-border.traffic-enforcement",
+       "name": {
+        "en": "Traffic Enforcement",
+        "zh-TW": "交通執法"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "law.public-safety-border.forensic-analysis",
+       "name": {
+        "en": "Forensic Analysis",
+        "zh-TW": "鑑識分析"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Public Safety",
+     "shortZh": "治安邊境"
+    }
+   ],
+   "shortEn": "Law & Admin",
+   "shortZh": "法律"
+  },
+  {
+   "id": "edu",
+   "name": {
+    "en": "Education",
+    "zh-TW": "教育"
+   },
+   "children": [
+    {
+     "id": "edu.teaching",
+     "name": {
+      "en": "Teaching",
+      "zh-TW": "教學"
+     },
+     "children": [
+      {
+       "id": "edu.teaching.subject-tutoring",
+       "name": {
+        "en": "Subject Tutoring",
+        "zh-TW": "學科家教"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.teaching.language-teaching",
+       "name": {
+        "en": "Language Teaching",
+        "zh-TW": "語言教學"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.teaching.classroom-teaching-k-12",
+       "name": {
+        "en": "Classroom Teaching (K-12)",
+        "zh-TW": "中小學課堂教學"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.teaching.university-lecturing",
+       "name": {
+        "en": "University Lecturing",
+        "zh-TW": "大學授課"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.teaching.vocational-training",
+       "name": {
+        "en": "Vocational Training",
+        "zh-TW": "職訓講師"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.teaching.coding-instruction",
+       "name": {
+        "en": "Coding Instruction",
+        "zh-TW": "程式教學"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Teaching",
+     "shortZh": "教學"
+    },
+    {
+     "id": "edu.assessment",
+     "name": {
+      "en": "Assessment",
+      "zh-TW": "評量"
+     },
+     "children": [
+      {
+       "id": "edu.assessment.homework-grading",
+       "name": {
+        "en": "Homework Grading",
+        "zh-TW": "作業批改"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.assessment.exam-item-writing",
+       "name": {
+        "en": "Exam Item Writing",
+        "zh-TW": "命題"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.assessment.essay-scoring",
+       "name": {
+        "en": "Essay Scoring",
+        "zh-TW": "作文評分"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.assessment.proctoring",
+       "name": {
+        "en": "Proctoring",
+        "zh-TW": "監考"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Assessment",
+     "shortZh": "評量"
+    },
+    {
+     "id": "edu.curriculum",
+     "name": {
+      "en": "Curriculum",
+      "zh-TW": "課程"
+     },
+     "children": [
+      {
+       "id": "edu.curriculum.curriculum-design",
+       "name": {
+        "en": "Curriculum Design",
+        "zh-TW": "課程設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.curriculum.instructional-video-production",
+       "name": {
+        "en": "Instructional Video Production",
+        "zh-TW": "教學影片製作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.curriculum.textbook-writing",
+       "name": {
+        "en": "Textbook Writing",
+        "zh-TW": "教科書編寫"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Curriculum",
+     "shortZh": "課程"
+    },
+    {
+     "id": "edu.care-special-ed",
+     "name": {
+      "en": "Care & Special Ed",
+      "zh-TW": "照顧與特教"
+     },
+     "children": [
+      {
+       "id": "edu.care-special-ed.special-education",
+       "name": {
+        "en": "Special Education",
+        "zh-TW": "特殊教育"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.care-special-ed.early-childhood-education",
+       "name": {
+        "en": "Early Childhood Education",
+        "zh-TW": "幼教保育"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.care-special-ed.school-counseling",
+       "name": {
+        "en": "School Counseling",
+        "zh-TW": "學校輔導"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Special Ed",
+     "shortZh": "照顧特教"
+    },
+    {
+     "id": "edu.admin",
+     "name": {
+      "en": "Admin",
+      "zh-TW": "教務行政"
+     },
+     "children": [
+      {
+       "id": "edu.admin.admissions-counseling",
+       "name": {
+        "en": "Admissions Counseling",
+        "zh-TW": "招生諮詢"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.admin.academic-advising",
+       "name": {
+        "en": "Academic Advising",
+        "zh-TW": "選課輔導"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "edu.admin.school-administration",
+       "name": {
+        "en": "School Administration",
+        "zh-TW": "教務行政"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Admin",
+     "shortZh": "教務行政"
+    }
+   ],
+   "shortEn": "Education",
+   "shortZh": "教育"
+  },
+  {
+   "id": "creative",
+   "name": {
+    "en": "Creative & Media",
+    "zh-TW": "創意與媒體"
+   },
+   "children": [
+    {
+     "id": "creative.writing",
+     "name": {
+      "en": "Writing",
+      "zh-TW": "文字"
+     },
+     "children": [
+      {
+       "id": "creative.writing.copywriting",
+       "name": {
+        "en": "Copywriting",
+        "zh-TW": "文案"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.writing.news-writing",
+       "name": {
+        "en": "News Writing",
+        "zh-TW": "新聞寫作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.writing.investigative-journalism",
+       "name": {
+        "en": "Investigative Journalism",
+        "zh-TW": "調查報導"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.writing.fiction-writing",
+       "name": {
+        "en": "Fiction Writing",
+        "zh-TW": "小說創作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.writing.screenwriting",
+       "name": {
+        "en": "Screenwriting",
+        "zh-TW": "劇本"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.writing.editing-proofreading",
+       "name": {
+        "en": "Editing & Proofreading",
+        "zh-TW": "編輯校對"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.writing.translation",
+       "name": {
+        "en": "Translation",
+        "zh-TW": "翻譯"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.writing.interpretation",
+       "name": {
+        "en": "Interpretation",
+        "zh-TW": "口譯"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.writing.subtitling",
+       "name": {
+        "en": "Subtitling",
+        "zh-TW": "字幕"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Writing",
+     "shortZh": "文字"
+    },
+    {
+     "id": "creative.visual-arts",
+     "name": {
+      "en": "Visual Arts",
+      "zh-TW": "視覺藝術"
+     },
+     "children": [
+      {
+       "id": "creative.visual-arts.illustration",
+       "name": {
+        "en": "Illustration",
+        "zh-TW": "插畫"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.visual-arts.graphic-design",
+       "name": {
+        "en": "Graphic Design",
+        "zh-TW": "平面設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.visual-arts.photography",
+       "name": {
+        "en": "Photography",
+        "zh-TW": "攝影"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.visual-arts.photo-retouching",
+       "name": {
+        "en": "Photo Retouching",
+        "zh-TW": "修圖"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.visual-arts.concept-art",
+       "name": {
+        "en": "Concept Art",
+        "zh-TW": "概念美術"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.visual-arts.game-art",
+       "name": {
+        "en": "Game Art",
+        "zh-TW": "遊戲美術"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.visual-arts.logo-design",
+       "name": {
+        "en": "Logo Design",
+        "zh-TW": "Logo 設計"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Visual Arts",
+     "shortZh": "視覺藝術"
+    },
+    {
+     "id": "creative.video-animation",
+     "name": {
+      "en": "Video & Animation",
+      "zh-TW": "影音與動畫"
+     },
+     "children": [
+      {
+       "id": "creative.video-animation.video-editing",
+       "name": {
+        "en": "Video Editing",
+        "zh-TW": "影片剪輯"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.video-animation.2d-animation",
+       "name": {
+        "en": "2D Animation",
+        "zh-TW": "2D 動畫"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.video-animation.3d-modeling",
+       "name": {
+        "en": "3D Modeling",
+        "zh-TW": "3D 建模"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.video-animation.vfx-compositing",
+       "name": {
+        "en": "VFX Compositing",
+        "zh-TW": "特效合成"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.video-animation.stock-footage-production",
+       "name": {
+        "en": "Stock Footage Production",
+        "zh-TW": "素材影片製作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.video-animation.directing",
+       "name": {
+        "en": "Directing",
+        "zh-TW": "導演"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.video-animation.acting",
+       "name": {
+        "en": "Acting",
+        "zh-TW": "演員"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Video & Film",
+     "shortZh": "影音動畫"
+    },
+    {
+     "id": "creative.audio-music",
+     "name": {
+      "en": "Audio & Music",
+      "zh-TW": "聲音與音樂"
+     },
+     "children": [
+      {
+       "id": "creative.audio-music.voice-acting",
+       "name": {
+        "en": "Voice Acting",
+        "zh-TW": "配音"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.audio-music.music-composition",
+       "name": {
+        "en": "Music Composition",
+        "zh-TW": "作曲"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.audio-music.music-arrangement",
+       "name": {
+        "en": "Music Arrangement",
+        "zh-TW": "編曲"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.audio-music.mixing-mastering",
+       "name": {
+        "en": "Mixing & Mastering",
+        "zh-TW": "混音與母帶"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.audio-music.podcast-production",
+       "name": {
+        "en": "Podcast Production",
+        "zh-TW": "Podcast 製作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.audio-music.sound-effects-design",
+       "name": {
+        "en": "Sound Effects Design",
+        "zh-TW": "音效設計"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Audio/Music",
+     "shortZh": "聲音音樂"
+    },
+    {
+     "id": "creative.product-design",
+     "name": {
+      "en": "Product Design",
+      "zh-TW": "產品設計"
+     },
+     "children": [
+      {
+       "id": "creative.product-design.ui-design",
+       "name": {
+        "en": "UI Design",
+        "zh-TW": "UI 設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.product-design.ux-research",
+       "name": {
+        "en": "UX Research",
+        "zh-TW": "UX 研究"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.product-design.web-design",
+       "name": {
+        "en": "Web Design",
+        "zh-TW": "網頁設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "creative.product-design.presentation-design",
+       "name": {
+        "en": "Presentation Design",
+        "zh-TW": "簡報設計"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Product Des",
+     "shortZh": "產品設計"
+    }
+   ],
+   "shortEn": "Creative",
+   "shortZh": "創意"
+  },
+  {
+   "id": "biz",
+   "name": {
+    "en": "Business & Marketing",
+    "zh-TW": "商業與行銷"
+   },
+   "children": [
+    {
+     "id": "biz.marketing",
+     "name": {
+      "en": "Marketing",
+      "zh-TW": "行銷"
+     },
+     "children": [
+      {
+       "id": "biz.marketing.market-research",
+       "name": {
+        "en": "Market Research",
+        "zh-TW": "市場調查"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.marketing.social-media-management",
+       "name": {
+        "en": "Social Media Management",
+        "zh-TW": "社群經營"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.marketing.ad-buying",
+       "name": {
+        "en": "Ad Buying",
+        "zh-TW": "廣告投放"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.marketing.seo",
+       "name": {
+        "en": "SEO",
+        "zh-TW": "SEO"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.marketing.email-marketing",
+       "name": {
+        "en": "Email Marketing",
+        "zh-TW": "電子郵件行銷"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.marketing.brand-strategy",
+       "name": {
+        "en": "Brand Strategy",
+        "zh-TW": "品牌策略"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.marketing.influencer-marketing",
+       "name": {
+        "en": "Influencer Marketing",
+        "zh-TW": "網紅行銷"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Marketing",
+     "shortZh": "行銷"
+    },
+    {
+     "id": "biz.sales",
+     "name": {
+      "en": "Sales",
+      "zh-TW": "業務"
+     },
+     "children": [
+      {
+       "id": "biz.sales.business-development",
+       "name": {
+        "en": "Business Development",
+        "zh-TW": "業務開發"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.sales.lead-generation",
+       "name": {
+        "en": "Lead Generation",
+        "zh-TW": "名單開發"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.sales.negotiation",
+       "name": {
+        "en": "Negotiation",
+        "zh-TW": "談判"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.sales.sales-proposal-writing",
+       "name": {
+        "en": "Sales Proposal Writing",
+        "zh-TW": "提案撰寫"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.sales.telemarketing",
+       "name": {
+        "en": "Telemarketing",
+        "zh-TW": "電話行銷"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Sales",
+     "shortZh": "業務"
+    },
+    {
+     "id": "biz.customer-service",
+     "name": {
+      "en": "Customer Service",
+      "zh-TW": "客戶服務"
+     },
+     "children": [
+      {
+       "id": "biz.customer-service.phone-support",
+       "name": {
+        "en": "Phone Support",
+        "zh-TW": "電話客服"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.customer-service.live-chat-support",
+       "name": {
+        "en": "Live Chat Support",
+        "zh-TW": "線上文字客服"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.customer-service.complaint-handling",
+       "name": {
+        "en": "Complaint Handling",
+        "zh-TW": "客訴處理"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Customer Svc",
+     "shortZh": "客服"
+    },
+    {
+     "id": "biz.management-ops",
+     "name": {
+      "en": "Management & Ops",
+      "zh-TW": "管理與營運"
+     },
+     "children": [
+      {
+       "id": "biz.management-ops.project-management",
+       "name": {
+        "en": "Project Management",
+        "zh-TW": "專案管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.management-ops.strategy-consulting",
+       "name": {
+        "en": "Strategy Consulting",
+        "zh-TW": "策略顧問"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.management-ops.executive-assistant",
+       "name": {
+        "en": "Executive Assistant",
+        "zh-TW": "行政助理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.management-ops.meeting-notes",
+       "name": {
+        "en": "Meeting Notes",
+        "zh-TW": "會議記錄"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.management-ops.procurement",
+       "name": {
+        "en": "Procurement",
+        "zh-TW": "採購"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Ops & Mgmt",
+     "shortZh": "管理營運"
+    },
+    {
+     "id": "biz.human-resources",
+     "name": {
+      "en": "Human Resources",
+      "zh-TW": "人力資源"
+     },
+     "children": [
+      {
+       "id": "biz.human-resources.recruiting",
+       "name": {
+        "en": "Recruiting",
+        "zh-TW": "人資招募"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.human-resources.resume-screening",
+       "name": {
+        "en": "Resume Screening",
+        "zh-TW": "履歷篩選"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.human-resources.employee-training",
+       "name": {
+        "en": "Employee Training",
+        "zh-TW": "員工訓練"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "biz.human-resources.hr-administration",
+       "name": {
+        "en": "HR Administration",
+        "zh-TW": "人事行政"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "HR",
+     "shortZh": "人力資源"
+    }
+   ],
+   "shortEn": "Business",
+   "shortZh": "商業"
+  },
+  {
+   "id": "retail",
+   "name": {
+    "en": "Retail & Hospitality",
+    "zh-TW": "零售與餐旅"
+   },
+   "children": [
+    {
+     "id": "retail.retail",
+     "name": {
+      "en": "Retail",
+      "zh-TW": "零售"
+     },
+     "children": [
+      {
+       "id": "retail.retail.cashier",
+       "name": {
+        "en": "Cashier",
+        "zh-TW": "收銀"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.retail.shelf-stocking",
+       "name": {
+        "en": "Shelf Stocking",
+        "zh-TW": "理貨"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.retail.in-store-sales",
+       "name": {
+        "en": "In-store Sales",
+        "zh-TW": "門市銷售"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.retail.store-inventory",
+       "name": {
+        "en": "Store Inventory",
+        "zh-TW": "門市盤點"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.retail.visual-merchandising",
+       "name": {
+        "en": "Visual Merchandising",
+        "zh-TW": "商品陳列"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Retail Store",
+     "shortZh": "零售"
+    },
+    {
+     "id": "retail.food-beverage",
+     "name": {
+      "en": "Food & Beverage",
+      "zh-TW": "餐飲"
+     },
+     "children": [
+      {
+       "id": "retail.food-beverage.order-taking",
+       "name": {
+        "en": "Order Taking",
+        "zh-TW": "點餐"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.food-beverage.line-cooking",
+       "name": {
+        "en": "Line Cooking",
+        "zh-TW": "內場烹飪"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.food-beverage.fine-dining-chef",
+       "name": {
+        "en": "Fine Dining Chef",
+        "zh-TW": "主廚料理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.food-beverage.bartending",
+       "name": {
+        "en": "Bartending",
+        "zh-TW": "調酒"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.food-beverage.barista",
+       "name": {
+        "en": "Barista",
+        "zh-TW": "咖啡師"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.food-beverage.dishwashing",
+       "name": {
+        "en": "Dishwashing",
+        "zh-TW": "洗碗"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.food-beverage.food-running",
+       "name": {
+        "en": "Food Running",
+        "zh-TW": "送餐"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Food & Dining",
+     "shortZh": "餐飲"
+    },
+    {
+     "id": "retail.hospitality",
+     "name": {
+      "en": "Hospitality",
+      "zh-TW": "旅宿"
+     },
+     "children": [
+      {
+       "id": "retail.hospitality.hotel-front-desk",
+       "name": {
+        "en": "Hotel Front Desk",
+        "zh-TW": "旅館櫃檯"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.hospitality.housekeeping",
+       "name": {
+        "en": "Housekeeping",
+        "zh-TW": "房務清潔"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.hospitality.concierge",
+       "name": {
+        "en": "Concierge",
+        "zh-TW": "禮賓服務"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.hospitality.tour-guiding",
+       "name": {
+        "en": "Tour Guiding",
+        "zh-TW": "導遊"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.hospitality.travel-planning",
+       "name": {
+        "en": "Travel Planning",
+        "zh-TW": "行程規劃"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Hospitality",
+     "shortZh": "旅宿"
+    },
+    {
+     "id": "retail.personal-services",
+     "name": {
+      "en": "Personal Services",
+      "zh-TW": "個人服務"
+     },
+     "children": [
+      {
+       "id": "retail.personal-services.hairdressing",
+       "name": {
+        "en": "Hairdressing",
+        "zh-TW": "美髮"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.personal-services.nail-care",
+       "name": {
+        "en": "Nail Care",
+        "zh-TW": "美甲"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.personal-services.massage",
+       "name": {
+        "en": "Massage",
+        "zh-TW": "按摩"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.personal-services.fitness-coaching",
+       "name": {
+        "en": "Fitness Coaching",
+        "zh-TW": "健身教練"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "retail.personal-services.laundry-dry-cleaning",
+       "name": {
+        "en": "Laundry & Dry Cleaning",
+        "zh-TW": "洗衣"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Personal Svcs",
+     "shortZh": "個人服務"
+    }
+   ],
+   "shortEn": "Retail",
+   "shortZh": "零售"
+  },
+  {
+   "id": "agri",
+   "name": {
+    "en": "Agriculture, Forestry & Fishing",
+    "zh-TW": "農林漁牧"
+   },
+   "children": [
+    {
+     "id": "agri.crops",
+     "name": {
+      "en": "Crops",
+      "zh-TW": "作物"
+     },
+     "children": [
+      {
+       "id": "agri.crops.seeding",
+       "name": {
+        "en": "Seeding",
+        "zh-TW": "播種"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.crops.harvesting",
+       "name": {
+        "en": "Harvesting",
+        "zh-TW": "採收"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.crops.weeding",
+       "name": {
+        "en": "Weeding",
+        "zh-TW": "除草"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.crops.pest-disease-detection",
+       "name": {
+        "en": "Pest & Disease Detection",
+        "zh-TW": "病蟲害偵測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.crops.irrigation-management",
+       "name": {
+        "en": "Irrigation Management",
+        "zh-TW": "灌溉管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.crops.crop-yield-forecasting",
+       "name": {
+        "en": "Crop Yield Forecasting",
+        "zh-TW": "產量預測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.crops.produce-grading",
+       "name": {
+        "en": "Produce Grading",
+        "zh-TW": "農產品分級"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Crops",
+     "shortZh": "作物"
+    },
+    {
+     "id": "agri.livestock",
+     "name": {
+      "en": "Livestock",
+      "zh-TW": "畜牧"
+     },
+     "children": [
+      {
+       "id": "agri.livestock.animal-husbandry",
+       "name": {
+        "en": "Animal Husbandry",
+        "zh-TW": "畜牧照護"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.livestock.milking",
+       "name": {
+        "en": "Milking",
+        "zh-TW": "擠乳"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.livestock.livestock-health-monitoring",
+       "name": {
+        "en": "Livestock Health Monitoring",
+        "zh-TW": "牲畜健康監測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.livestock.feed-formulation",
+       "name": {
+        "en": "Feed Formulation",
+        "zh-TW": "飼料配方"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Livestock",
+     "shortZh": "畜牧"
+    },
+    {
+     "id": "agri.fisheries",
+     "name": {
+      "en": "Fisheries",
+      "zh-TW": "漁業"
+     },
+     "children": [
+      {
+       "id": "agri.fisheries.fishing",
+       "name": {
+        "en": "Fishing",
+        "zh-TW": "漁撈"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.fisheries.aquaculture",
+       "name": {
+        "en": "Aquaculture",
+        "zh-TW": "水產養殖"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.fisheries.fish-processing",
+       "name": {
+        "en": "Fish Processing",
+        "zh-TW": "漁獲處理"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Fisheries",
+     "shortZh": "漁業"
+    },
+    {
+     "id": "agri.forestry",
+     "name": {
+      "en": "Forestry",
+      "zh-TW": "林業"
+     },
+     "children": [
+      {
+       "id": "agri.forestry.logging",
+       "name": {
+        "en": "Logging",
+        "zh-TW": "伐木"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.forestry.forest-inventory",
+       "name": {
+        "en": "Forest Inventory",
+        "zh-TW": "森林資源調查"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "agri.forestry.wildfire-detection",
+       "name": {
+        "en": "Wildfire Detection",
+        "zh-TW": "森林火災偵測"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Forestry",
+     "shortZh": "林業"
+    }
+   ],
+   "shortEn": "Agriculture",
+   "shortZh": "農業"
+  },
+  {
+   "id": "energy",
+   "name": {
+    "en": "Energy & Environment",
+    "zh-TW": "能源與環境"
+   },
+   "children": [
+    {
+     "id": "energy.power",
+     "name": {
+      "en": "Power",
+      "zh-TW": "電力"
+     },
+     "children": [
+      {
+       "id": "energy.power.grid-dispatch",
+       "name": {
+        "en": "Grid Dispatch",
+        "zh-TW": "電網調度"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.power.power-plant-operation",
+       "name": {
+        "en": "Power Plant Operation",
+        "zh-TW": "電廠維運"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.power.solar-installation",
+       "name": {
+        "en": "Solar Installation",
+        "zh-TW": "太陽能安裝"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.power.wind-turbine-maintenance",
+       "name": {
+        "en": "Wind Turbine Maintenance",
+        "zh-TW": "風機維修"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.power.power-line-inspection",
+       "name": {
+        "en": "Power Line Inspection",
+        "zh-TW": "輸電線巡檢"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.power.energy-trading",
+       "name": {
+        "en": "Energy Trading",
+        "zh-TW": "能源交易"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Power/Grid",
+     "shortZh": "電力"
+    },
+    {
+     "id": "energy.oil-gas-mining",
+     "name": {
+      "en": "Oil, Gas & Mining",
+      "zh-TW": "石油、天然氣與礦業"
+     },
+     "children": [
+      {
+       "id": "energy.oil-gas-mining.seismic-interpretation",
+       "name": {
+        "en": "Seismic Interpretation",
+        "zh-TW": "震測解釋"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.oil-gas-mining.drilling-operation",
+       "name": {
+        "en": "Drilling Operation",
+        "zh-TW": "鑽井作業"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.oil-gas-mining.mining-equipment-operation",
+       "name": {
+        "en": "Mining Equipment Operation",
+        "zh-TW": "礦場機具操作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.oil-gas-mining.pipeline-inspection",
+       "name": {
+        "en": "Pipeline Inspection",
+        "zh-TW": "管線檢測"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Oil/Gas/Mine",
+     "shortZh": "礦產能源"
+    },
+    {
+     "id": "energy.environment",
+     "name": {
+      "en": "Environment",
+      "zh-TW": "環境"
+     },
+     "children": [
+      {
+       "id": "energy.environment.environmental-monitoring",
+       "name": {
+        "en": "Environmental Monitoring",
+        "zh-TW": "環境監測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.environment.recycling-sorting",
+       "name": {
+        "en": "Recycling Sorting",
+        "zh-TW": "回收分類"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.environment.wastewater-treatment",
+       "name": {
+        "en": "Wastewater Treatment",
+        "zh-TW": "污水處理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.environment.weather-forecasting",
+       "name": {
+        "en": "Weather Forecasting",
+        "zh-TW": "天氣預報"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "energy.environment.esg-reporting",
+       "name": {
+        "en": "ESG Reporting",
+        "zh-TW": "ESG 報告"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Environment",
+     "shortZh": "環境"
+    }
+   ],
+   "shortEn": "Energy",
+   "shortZh": "能源"
+  },
+  {
+   "id": "sci",
+   "name": {
+    "en": "Scientific Research",
+    "zh-TW": "科學研究"
+   },
+   "children": [
+    {
+     "id": "sci.life-sciences-research",
+     "name": {
+      "en": "Life Sciences Research",
+      "zh-TW": "生命科學"
+     },
+     "children": [
+      {
+       "id": "sci.life-sciences-research.protein-structure-prediction",
+       "name": {
+        "en": "Protein Structure Prediction",
+        "zh-TW": "蛋白質結構預測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.life-sciences-research.genomic-analysis",
+       "name": {
+        "en": "Genomic Analysis",
+        "zh-TW": "基因體分析"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.life-sciences-research.wet-lab-experiments",
+       "name": {
+        "en": "Wet-lab Experiments",
+        "zh-TW": "濕實驗操作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.life-sciences-research.lab-automation",
+       "name": {
+        "en": "Lab Automation",
+        "zh-TW": "實驗室自動化"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Bio Research",
+     "shortZh": "生命科學"
+    },
+    {
+     "id": "sci.physical-sciences",
+     "name": {
+      "en": "Physical Sciences",
+      "zh-TW": "物理科學"
+     },
+     "children": [
+      {
+       "id": "sci.physical-sciences.materials-discovery",
+       "name": {
+        "en": "Materials Discovery",
+        "zh-TW": "材料發現"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.physical-sciences.chemical-synthesis-planning",
+       "name": {
+        "en": "Chemical Synthesis Planning",
+        "zh-TW": "化學合成規劃"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.physical-sciences.astronomical-data-analysis",
+       "name": {
+        "en": "Astronomical Data Analysis",
+        "zh-TW": "天文資料分析"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.physical-sciences.physics-simulation",
+       "name": {
+        "en": "Physics Simulation",
+        "zh-TW": "物理模擬"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Physics/Chem",
+     "shortZh": "物理科學"
+    },
+    {
+     "id": "sci.mathematics",
+     "name": {
+      "en": "Mathematics",
+      "zh-TW": "數學"
+     },
+     "children": [
+      {
+       "id": "sci.mathematics.theorem-proving",
+       "name": {
+        "en": "Theorem Proving",
+        "zh-TW": "數學證明"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.mathematics.competition-math-problem-solving",
+       "name": {
+        "en": "Competition Math Problem Solving",
+        "zh-TW": "競賽數學解題"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.mathematics.statistical-modeling",
+       "name": {
+        "en": "Statistical Modeling",
+        "zh-TW": "統計建模"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Mathematics",
+     "shortZh": "數學"
+    },
+    {
+     "id": "sci.research-process",
+     "name": {
+      "en": "Research Process",
+      "zh-TW": "研究流程"
+     },
+     "children": [
+      {
+       "id": "sci.research-process.literature-review",
+       "name": {
+        "en": "Literature Review",
+        "zh-TW": "文獻回顧"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.research-process.paper-writing",
+       "name": {
+        "en": "Paper Writing",
+        "zh-TW": "論文撰寫"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.research-process.peer-review",
+       "name": {
+        "en": "Peer Review",
+        "zh-TW": "同儕審查"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.research-process.grant-writing",
+       "name": {
+        "en": "Grant Writing",
+        "zh-TW": "研究計畫撰寫"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sci.research-process.hypothesis-generation",
+       "name": {
+        "en": "Hypothesis Generation",
+        "zh-TW": "假說生成"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Research Ops",
+     "shortZh": "研究流程"
+    }
+   ],
+   "shortEn": "Science",
+   "shortZh": "科學"
+  },
+  {
+   "id": "care",
+   "name": {
+    "en": "Care & Social Services",
+    "zh-TW": "照護與社會服務"
+   },
+   "children": [
+    {
+     "id": "care.elderly-care",
+     "name": {
+      "en": "Elderly Care",
+      "zh-TW": "長照"
+     },
+     "children": [
+      {
+       "id": "care.elderly-care.residential-elderly-care",
+       "name": {
+        "en": "Residential Elderly Care",
+        "zh-TW": "機構長照"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.elderly-care.home-care",
+       "name": {
+        "en": "Home Care",
+        "zh-TW": "居家照顧"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.elderly-care.dementia-care",
+       "name": {
+        "en": "Dementia Care",
+        "zh-TW": "失智照護"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.elderly-care.fall-detection",
+       "name": {
+        "en": "Fall Detection",
+        "zh-TW": "跌倒偵測"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Elder Care",
+     "shortZh": "長照"
+    },
+    {
+     "id": "care.social-work",
+     "name": {
+      "en": "Social Work",
+      "zh-TW": "社會工作"
+     },
+     "children": [
+      {
+       "id": "care.social-work.case-management",
+       "name": {
+        "en": "Case Management",
+        "zh-TW": "個案管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.social-work.social-benefits-assessment",
+       "name": {
+        "en": "Social Benefits Assessment",
+        "zh-TW": "社福資格審查"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.social-work.child-protection",
+       "name": {
+        "en": "Child Protection",
+        "zh-TW": "兒少保護"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Social Work",
+     "shortZh": "社工"
+    },
+    {
+     "id": "care.companionship",
+     "name": {
+      "en": "Companionship",
+      "zh-TW": "陪伴"
+     },
+     "children": [
+      {
+       "id": "care.companionship.childcare-nanny",
+       "name": {
+        "en": "Childcare / Nanny",
+        "zh-TW": "育兒保母"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.companionship.companionship-conversation",
+       "name": {
+        "en": "Companionship Conversation",
+        "zh-TW": "陪伴聊天"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.companionship.disability-assistance",
+       "name": {
+        "en": "Disability Assistance",
+        "zh-TW": "身心障礙協助"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.companionship.pet-sitting",
+       "name": {
+        "en": "Pet Sitting",
+        "zh-TW": "寵物照顧"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Companion",
+     "shortZh": "陪伴"
+    },
+    {
+     "id": "care.religious-community",
+     "name": {
+      "en": "Religious & Community",
+      "zh-TW": "宗教與社區"
+     },
+     "children": [
+      {
+       "id": "care.religious-community.community-organizing",
+       "name": {
+        "en": "Community Organizing",
+        "zh-TW": "社區營造"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.religious-community.funeral-services",
+       "name": {
+        "en": "Funeral Services",
+        "zh-TW": "殯葬服務"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "care.religious-community.volunteer-coordination",
+       "name": {
+        "en": "Volunteer Coordination",
+        "zh-TW": "志工協調"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Community",
+     "shortZh": "宗教社區"
+    }
+   ],
+   "shortEn": "Care",
+   "shortZh": "照護"
+  },
+  {
+   "id": "security",
+   "name": {
+    "en": "Security & Emergency Services",
+    "zh-TW": "安全與緊急應變"
+   },
+   "children": [
+    {
+     "id": "security.private-security",
+     "name": {
+      "en": "Private Security",
+      "zh-TW": "保全"
+     },
+     "children": [
+      {
+       "id": "security.private-security.security-patrol",
+       "name": {
+        "en": "Security Patrol",
+        "zh-TW": "保全巡邏"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.private-security.cctv-monitoring",
+       "name": {
+        "en": "CCTV Monitoring",
+        "zh-TW": "監視器監控"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.private-security.access-control",
+       "name": {
+        "en": "Access Control",
+        "zh-TW": "門禁管理"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.private-security.cash-in-transit",
+       "name": {
+        "en": "Cash-in-Transit",
+        "zh-TW": "運鈔"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Private Sec",
+     "shortZh": "保全"
+    },
+    {
+     "id": "security.emergency-response",
+     "name": {
+      "en": "Emergency Response",
+      "zh-TW": "緊急應變"
+     },
+     "children": [
+      {
+       "id": "security.emergency-response.firefighting",
+       "name": {
+        "en": "Firefighting",
+        "zh-TW": "消防救災"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.emergency-response.search-rescue",
+       "name": {
+        "en": "Search & Rescue",
+        "zh-TW": "搜救"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.emergency-response.emergency-dispatch",
+       "name": {
+        "en": "Emergency Dispatch",
+        "zh-TW": "緊急派遣"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.emergency-response.bomb-disposal",
+       "name": {
+        "en": "Bomb Disposal",
+        "zh-TW": "排爆"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.emergency-response.paramedic-care",
+       "name": {
+        "en": "Paramedic Care",
+        "zh-TW": "緊急救護"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Emergency",
+     "shortZh": "緊急應變"
+    },
+    {
+     "id": "security.defense-technology",
+     "name": {
+      "en": "Defense Technology",
+      "zh-TW": "國防技術"
+     },
+     "children": [
+      {
+       "id": "security.defense-technology.intelligence-analysis",
+       "name": {
+        "en": "Intelligence Analysis",
+        "zh-TW": "情報分析"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.defense-technology.imagery-analysis",
+       "name": {
+        "en": "Imagery Analysis",
+        "zh-TW": "影像判讀（衛星）"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.defense-technology.reconnaissance-drones",
+       "name": {
+        "en": "Reconnaissance Drones",
+        "zh-TW": "偵察無人機操作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "security.defense-technology.logistics-planning-defense",
+       "name": {
+        "en": "Logistics Planning (Defense)",
+        "zh-TW": "國防後勤規劃"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Defense Tech",
+     "shortZh": "國防技術"
+    }
+   ],
+   "shortEn": "Security",
+   "shortZh": "安全"
+  },
+  {
+   "id": "sport",
+   "name": {
+    "en": "Sports, Arts & Entertainment",
+    "zh-TW": "運動、藝術與娛樂"
+   },
+   "children": [
+    {
+     "id": "sport.sports",
+     "name": {
+      "en": "Sports",
+      "zh-TW": "運動"
+     },
+     "children": [
+      {
+       "id": "sport.sports.professional-athletics",
+       "name": {
+        "en": "Professional Athletics",
+        "zh-TW": "職業運動員"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.sports.refereeing",
+       "name": {
+        "en": "Refereeing",
+        "zh-TW": "裁判"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.sports.sports-coaching",
+       "name": {
+        "en": "Sports Coaching",
+        "zh-TW": "運動教練"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.sports.sports-analytics",
+       "name": {
+        "en": "Sports Analytics",
+        "zh-TW": "運動數據分析"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.sports.sports-commentary",
+       "name": {
+        "en": "Sports Commentary",
+        "zh-TW": "賽事評論"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Sports",
+     "shortZh": "運動"
+    },
+    {
+     "id": "sport.performing-arts",
+     "name": {
+      "en": "Performing Arts",
+      "zh-TW": "表演藝術"
+     },
+     "children": [
+      {
+       "id": "sport.performing-arts.live-music-performance",
+       "name": {
+        "en": "Live Music Performance",
+        "zh-TW": "現場演奏"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.performing-arts.dance",
+       "name": {
+        "en": "Dance",
+        "zh-TW": "舞蹈"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.performing-arts.stage-acting",
+       "name": {
+        "en": "Stage Acting",
+        "zh-TW": "劇場演出"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.performing-arts.stand-up-comedy",
+       "name": {
+        "en": "Stand-up Comedy",
+        "zh-TW": "單口喜劇"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Performance",
+     "shortZh": "表演藝術"
+    },
+    {
+     "id": "sport.gaming-streaming",
+     "name": {
+      "en": "Gaming & Streaming",
+      "zh-TW": "遊戲與直播"
+     },
+     "children": [
+      {
+       "id": "sport.gaming-streaming.game-design",
+       "name": {
+        "en": "Game Design",
+        "zh-TW": "遊戲企劃"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.gaming-streaming.level-design",
+       "name": {
+        "en": "Level Design",
+        "zh-TW": "關卡設計"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.gaming-streaming.game-qa-testing",
+       "name": {
+        "en": "Game QA Testing",
+        "zh-TW": "遊戲測試"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.gaming-streaming.live-streaming",
+       "name": {
+        "en": "Live Streaming",
+        "zh-TW": "直播主"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.gaming-streaming.esports-competing",
+       "name": {
+        "en": "Esports Competing",
+        "zh-TW": "電競選手"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Gaming",
+     "shortZh": "遊戲直播"
+    },
+    {
+     "id": "sport.fine-arts-crafts",
+     "name": {
+      "en": "Fine Arts & Crafts",
+      "zh-TW": "藝術與工藝"
+     },
+     "children": [
+      {
+       "id": "sport.fine-arts-crafts.painting-fine-art",
+       "name": {
+        "en": "Painting (Fine Art)",
+        "zh-TW": "繪畫創作"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.fine-arts-crafts.sculpture",
+       "name": {
+        "en": "Sculpture",
+        "zh-TW": "雕塑"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.fine-arts-crafts.handicrafts",
+       "name": {
+        "en": "Handicrafts",
+        "zh-TW": "手工藝"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "sport.fine-arts-crafts.art-curation",
+       "name": {
+        "en": "Art Curation",
+        "zh-TW": "策展"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Arts & Crafts",
+     "shortZh": "工藝藝術"
+    }
+   ],
+   "shortEn": "Sports & Arts",
+   "shortZh": "娛樂"
+  },
+  {
+   "id": "telecom",
+   "name": {
+    "en": "Telecom & Utilities",
+    "zh-TW": "電信與公用事業"
+   },
+   "children": [
+    {
+     "id": "telecom.telecom",
+     "name": {
+      "en": "Telecom",
+      "zh-TW": "電信"
+     },
+     "children": [
+      {
+       "id": "telecom.telecom.network-planning",
+       "name": {
+        "en": "Network Planning",
+        "zh-TW": "網路規劃"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "telecom.telecom.tower-climbing-installation",
+       "name": {
+        "en": "Tower Climbing & Installation",
+        "zh-TW": "基地台架設"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "telecom.telecom.fiber-splicing",
+       "name": {
+        "en": "Fiber Splicing",
+        "zh-TW": "光纖熔接"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "telecom.telecom.network-operations-center",
+       "name": {
+        "en": "Network Operations Center",
+        "zh-TW": "網管中心監控"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Telecom",
+     "shortZh": "電信"
+    },
+    {
+     "id": "telecom.water-utilities",
+     "name": {
+      "en": "Water & Utilities",
+      "zh-TW": "水務與公用"
+     },
+     "children": [
+      {
+       "id": "telecom.water-utilities.water-network-leak-detection",
+       "name": {
+        "en": "Water Network Leak Detection",
+        "zh-TW": "漏水偵測"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "telecom.water-utilities.meter-reading",
+       "name": {
+        "en": "Meter Reading",
+        "zh-TW": "抄表"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "telecom.water-utilities.utility-billing",
+       "name": {
+        "en": "Utility Billing",
+        "zh-TW": "帳務計費"
+       },
+       "level": null,
+       "evidence": []
+      },
+      {
+       "id": "telecom.water-utilities.field-service-repair",
+       "name": {
+        "en": "Field Service Repair",
+        "zh-TW": "外勤搶修"
+       },
+       "level": null,
+       "evidence": []
+      }
+     ],
+     "shortEn": "Utilities",
+     "shortZh": "水務公用"
+    }
+   ],
+   "shortEn": "Telecom",
+   "shortZh": "電信"
+  }
+ ]
+}
