@@ -1,0 +1,998 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "health",
+  "name": {
+    "en": "Healthcare",
+    "zh-TW": "醫療與健康"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-12-04",
+  "nodes": {
+    "health.diagnostics.radiology-reading": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Interpreting X-ray, CT and MRI images and writing the diagnostic report, e.g. spotting a lung nodule on a chest CT.",
+        "zh-TW": "判讀 X 光、CT、MRI 影像並撰寫診斷報告，例如在胸部 CT 上找出肺結節。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Hundreds of FDA-cleared AI tools flag findings (e.g. Aidoc BriefCase triage, Lunit INSIGHT mammography), but a licensed radiologist still reads and signs the report. Licensed sign-off caps this node at 2.",
+        "zh-TW": "FDA 已核可數百種放射影像 AI（如 Aidoc 急症分流、Lunit 乳房攝影），但仍由執業放射科醫師判讀並簽署報告；依規定需執照簽署，上限為 2 級。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Radiology is the largest panel on the FDA AI-enabled device list, e.g. Aidoc BriefCase-Triage, Lunit INSIGHT DBT, Annalise Enterprise.",
+            "zh-TW": "放射科是 FDA AI 醫材清單中最大類別，如 Aidoc BriefCase-Triage、Lunit INSIGHT DBT、Annalise Enterprise。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.diagnostics.pathology-reading": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Examining tissue slides under a microscope or on digital scans to diagnose disease, e.g. grading a prostate biopsy.",
+        "zh-TW": "在顯微鏡或數位切片上檢視組織以診斷疾病，例如為攝護腺切片分級。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "FDA-authorized AI such as Ibex Galen Second Read and ArteraAI Prostate assist pathologists, who still make and sign the diagnosis.",
+        "zh-TW": "FDA 已授權 Ibex Galen Second Read、ArteraAI Prostate 等 AI 輔助病理醫師，但診斷仍由病理醫師做出並簽署。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Pathology-panel AI devices listed, e.g. Galen Second Read (K241232), ArteraAI Prostate (DEN240068).",
+            "zh-TW": "清單中的病理 AI 醫材，如 Galen Second Read（K241232）、ArteraAI Prostate（DEN240068）。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.diagnostics.dermatology-screening": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Checking skin lesions for signs of cancer or other disease, e.g. deciding whether a mole needs a biopsy.",
+        "zh-TW": "檢查皮膚病灶是否有癌變等跡象，例如判斷一顆痣是否需要切片。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "DermaSensor received FDA De Novo authorization (2024) as an aid for primary-care physicians evaluating suspicious lesions; the physician decides.",
+        "zh-TW": "DermaSensor 於 2024 年獲 FDA De Novo 授權，作為基層醫師評估可疑病灶的輔助工具；最終由醫師判斷。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "DermaSensor (DEN230008, 2024-01-12) is listed as an AI-enabled device.",
+            "zh-TW": "DermaSensor（DEN230008，2024-01-12）列於 AI 醫材清單。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.diagnostics.ophthalmology-screening": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 3,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": null,
+          "approvedAt": null
+        },
+        {
+          "date": "2026-10-15",
+          "from": 3,
+          "to": 2,
+          "proposal": "2026-10-15-health-review",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Screening retinal photos for eye disease, e.g. detecting diabetic retinopathy in a diabetes clinic.",
+        "zh-TW": "以眼底照片篩檢眼疾，例如在糖尿病門診偵測糖尿病視網膜病變。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Autonomous AI (IDx-DR/LumineticsCore, plus EyeArt and AEYE-DS) is FDA-authorized to give a screening result without a clinician reading the image, but it covers only diabetic retinopathy screening and is not yet the dominant way screening is done.",
+        "zh-TW": "自主 AI（IDx-DR／LumineticsCore，以及 EyeArt、AEYE-DS）已獲 FDA 授權，不需醫師看影像即可給出篩檢結果；但僅限糖尿病視網膜病變篩檢，尚未成為主流篩檢方式。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.nature.com/articles/s41746-018-0040-6",
+          "title": "Pivotal trial of an autonomous AI-based diagnostic system for detection of diabetic retinopathy in primary care offices",
+          "publisher": "npj Digital Medicine (Nature Portfolio)",
+          "date": "2018-08-28",
+          "accessed": "2026-10-10",
+          "type": "paper",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "900-patient pivotal trial at 10 US primary-care sites: sensitivity 87.2%, specificity 90.7%; FDA authorized IDx-DR as the first autonomous AI diagnostic, without a clinician interpreting the image.",
+            "zh-TW": "美國 10 間基層診所、900 名受試者的樞紐試驗：敏感度 87.2%、特異度 90.7%；FDA 據此授權 IDx-DR 為首個不需醫師判讀影像的自主 AI 診斷系統。"
+          },
+          "fingerprint": "b1f9d1f00b752591a9704c4c6abb3d52c06f98db"
+        },
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Multiple independent autonomous DR screening devices listed, e.g. EyeArt v2.2.0 (Eyenuk, K223357) and AEYE-DS (K240058).",
+            "zh-TW": "清單列有多家獨立廠商的自主糖網篩檢醫材，如 EyeArt v2.2.0（K223357）、AEYE-DS（K240058）。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.diagnostics.ecg-interpretation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Reading electrocardiograms to identify rhythm problems or heart damage, e.g. spotting atrial fibrillation.",
+        "zh-TW": "判讀心電圖以找出心律不整或心肌損傷，例如發現心房顫動。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "FDA-cleared AI ECG tools (Anumana ECG-AI, Apple irregular-rhythm notification, DeepRhythmAI) flag conditions; clinicians confirm diagnoses.",
+        "zh-TW": "FDA 已核可多種 AI 心電圖工具（Anumana ECG-AI、Apple 不規則心律通知、DeepRhythmAI）提示異常；診斷仍由醫師確認。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Cardiovascular AI ECG devices listed, e.g. Anumana ECG-AI LEF (K250652), Apple IRNF (K231173), DeepRhythmAI (K253141).",
+            "zh-TW": "清單中的 AI 心電圖醫材，如 Anumana ECG-AI LEF（K250652）、Apple IRNF（K231173）、DeepRhythmAI（K253141）。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.diagnostics.differential-diagnosis": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Weighing possible causes of a patient's symptoms to reach a diagnosis, e.g. chest pain: heart, lung or stomach?",
+        "zh-TW": "綜合症狀推敲可能病因並做出診斷，例如胸痛是心、肺還是胃的問題。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.diagnostics.triage": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Sorting patients by urgency on arrival, e.g. deciding who in the ER is seen first.",
+        "zh-TW": "依緊急程度為到院病人排序，例如決定急診誰先看。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.treatment.general-surgery": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Performing operations by hand, e.g. removing an appendix.",
+        "zh-TW": "親手執行手術，例如切除闌尾。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.treatment.robot-assisted-surgery": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Operating with a surgical robot that the surgeon controls, e.g. robotic prostate removal.",
+        "zh-TW": "由外科醫師操控手術機器人執行手術，例如機器人攝護腺切除。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Surgical robots are commercial (e.g. PROCEPT HYDROS, Moon Surgical Maestro), but a surgeon plans and controls the procedure; no autonomous surgical system is cleared.",
+        "zh-TW": "手術機器人已商用（如 PROCEPT HYDROS、Moon Surgical Maestro），但由外科醫師規劃並操控；目前沒有獲准的自主手術系統。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "robot",
+          "summary": {
+            "en": "Robotic systems with AI features listed, e.g. HYDROS Robotic System (K251082), Maestro System (K250984).",
+            "zh-TW": "清單列有含 AI 功能的手術機器人，如 HYDROS（K251082）、Maestro（K250984）。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.treatment.anesthesiology": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Putting patients under and keeping them safe during surgery, e.g. dosing anesthetic and managing breathing.",
+        "zh-TW": "麻醉病人並在手術中維持安全，例如調整麻醉藥量、管理呼吸。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.treatment.dentistry": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Diagnosing and treating teeth and gums, e.g. finding and filling a cavity.",
+        "zh-TW": "診斷與治療牙齒和牙周，例如找出蛀牙並填補。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "FDA-cleared AI (Overjet, Pearl Second Opinion) marks caries and bone loss on dental X-rays; the dentist diagnoses and treats.",
+        "zh-TW": "FDA 已核可 Overjet、Pearl Second Opinion 等 AI 在牙科 X 光上標出蛀牙與骨流失；診斷與治療仍由牙醫執行。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Dental AI listed, e.g. Overjet Caries Assist (K222746), Pearl Second Opinion (K250525).",
+            "zh-TW": "清單中的牙科 AI，如 Overjet Caries Assist（K222746）、Pearl Second Opinion（K250525）。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.treatment.physical-rehabilitation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Helping patients recover movement through exercise and therapy, e.g. knee rehab after surgery.",
+        "zh-TW": "透過運動與治療協助病人恢復功能，例如術後膝蓋復健。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.treatment.radiotherapy-planning": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Designing radiation treatment, including outlining tumors and organs and setting doses, e.g. planning prostate radiotherapy.",
+        "zh-TW": "設計放射治療，包括圈畫腫瘤與器官、設定劑量，例如規劃攝護腺放療。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "FDA-cleared AI auto-contouring and planning tools (Radformation AutoContour, MVision, Varian Ethos) draft contours; physicists and oncologists review and approve. Needs more evidence before considering level 2.",
+        "zh-TW": "FDA 已核可 Radformation AutoContour、MVision、Varian Ethos 等 AI 自動圈畫與規劃工具產出草稿，由物理師與放腫醫師審核；需更多證據才能評 2 級。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Radiotherapy AI listed, e.g. AutoContour RADAC V5 (K260509), Contour+ MVision (K241490), Ethos (K232923).",
+            "zh-TW": "清單中的放療 AI，如 AutoContour（K260509）、MVision Contour+（K241490）、Ethos（K232923）。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.nursing-pharmacy.bedside-nursing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Hands-on patient care on the ward, e.g. giving medication, changing dressings, turning patients.",
+        "zh-TW": "病房中的直接照護，例如給藥、換藥、協助翻身。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.nursing-pharmacy.medication-dispensing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Checking prescriptions and preparing medicines, e.g. a pharmacist filling and verifying an order.",
+        "zh-TW": "審核處方並調配藥品，例如藥師調劑並覆核。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.nursing-pharmacy.patient-monitoring": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Watching vital signs to catch deterioration early, e.g. ICU alarms for sepsis.",
+        "zh-TW": "監測生命徵象以及早發現惡化，例如加護病房的敗血症警示。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "FDA-cleared AI early-warning tools (Bayesian Health sepsis flagging, eCART, Prenosis Sepsis ImmunoScore) alert staff; clinicians decide and act.",
+        "zh-TW": "FDA 已核可 Bayesian Health 敗血症警示、eCART、Prenosis Sepsis ImmunoScore 等 AI 預警工具；由醫護判斷與處置。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+          "title": "Artificial Intelligence-Enabled Medical Devices (list)",
+          "publisher": "U.S. Food and Drug Administration",
+          "date": "2026-06-29",
+          "accessed": "2026-10-10",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Deterioration/sepsis AI listed, e.g. Bayesian Health Sepsis Flagging (K250680), eCART (K233253), Sepsis ImmunoScore (DEN230036).",
+            "zh-TW": "清單中的惡化／敗血症 AI，如 Bayesian Health（K250680）、eCART（K233253）、Sepsis ImmunoScore（DEN230036）。"
+          },
+          "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.nursing-pharmacy.phlebotomy": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Drawing blood samples, e.g. finding a vein and collecting tubes for lab tests.",
+        "zh-TW": "抽取血液檢體，例如找血管並採集檢驗試管。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.medical-admin.clinical-documentation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 2,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Writing visit notes and medical records, e.g. summarizing a consultation into the chart.",
+        "zh-TW": "撰寫看診紀錄與病歷，例如把問診內容整理進病歷。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Ambient AI scribes now draft most of the visit note, which the physician reviews and edits; at Kaiser Permanente's TPMG this was used in 2.5M+ encounters in about a year. The physician remains responsible for the record.",
+        "zh-TW": "環境式 AI 病歷助手已能起草大部分看診紀錄，醫師審閱後定稿；Kaiser Permanente 的 TPMG 一年多內用於 250 萬次以上看診。病歷責任仍在醫師。"
+      },
+      "evidence": [
+        {
+          "url": "https://divisionofresearch.kaiserpermanente.org/ai-assisted-notetaking-gains-steady-support-from-kaiser-permanente-physicians/",
+          "title": "AI-assisted notetaking gains steady support from Kaiser Permanente physicians",
+          "publisher": "Kaiser Permanente Division of Research",
+          "date": "2025-04-01",
+          "accessed": "2026-10-10",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Oct 2023–Dec 2024: 7,260 TPMG physicians used a generative-AI scribe in 2,576,627 encounters; the AI drafts the visit summary and doctors review/edit it. Reported in NEJM Catalyst.",
+            "zh-TW": "2023/10–2024/12：TPMG 7,260 名醫師在 2,576,627 次看診使用生成式 AI 病歷助手；AI 起草摘要、醫師審閱修改。研究刊於 NEJM Catalyst。"
+          },
+          "fingerprint": "357c0451c70a43e9eb6bb466c7639b7f8164d558"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.medical-admin.medical-coding": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-20",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-20#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-20T10:07:31+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Translating diagnoses and procedures into billing codes, e.g. assigning ICD-10 codes to a hospital stay.",
+        "zh-TW": "把診斷與處置轉成申報代碼，例如為住院紀錄編 ICD-10 碼。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Commercial autonomous coding products already code most outpatient and radiology charts without human review at human-level accuracy, but overall adoption is still low — level 2. Fathom (2026-03-19): Your Health codes 95.5% of encounters touchlessly across all service lines at 98.3% accuracy; Savista (2026-09-30): 93% touchless in radiology and 80% in E&M, audits cut to a 10% sample; Fierce Healthcare (2026-10-02) independently reports autonomous coding moving from outpatient to inpatient (AKASA, Cleveland Clinic plans to deploy). A vendor survey suggests only ~22% of hospitals are live with any AI coding, so 2 not 3.",
+        "zh-TW": "醫療編碼（把病歷轉成診斷與處置代碼）已有商用自主編碼產品在無人審核下完成大部分門診與放射科病歷，準確率達人類水準，但整體採用率仍低，符合 2 級。Fathom 官方（2026-03-19）：Your Health 全服務線 95.5% 就診免人工編碼、準確率 98.3%；Savista 官方（2026-09-30）：放射科 93%、門診 E&M 80% 完全免人工，稽核降到 10% 抽樣；Fierce Healthcare（2026-10-02）獨立報導自主編碼由門診延伸到住院（AKASA，Cleveland Clinic 計畫導入）。業者問卷顯示只有約兩成醫院已上線 AI 編碼，尚非大規模替換，故 2 而非 3。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fathomhealth.com/insights/your-health-deploys-fathom-autonomous-medical-coding-to-achieve-95-5-automation-rate-at-98-3-accuracy-rate-across-all-service-lines",
+          "title": "Your Health deploys Fathom autonomous medical coding to achieve 95.5% automation rate at 98.3% accuracy rate across all service lines",
+          "publisher": "Fathom (official newsroom)",
+          "date": "2026-03-19",
+          "accessed": "2026-10-20",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "Fathom 官方：美國東南部醫療機構 Your Health（年約 100 萬次就診）自 2025 年 10 月全服務線上線自主編碼，95.5% 就診無需人工編碼、準確率由 96.3% 升至 98.3%。",
+            "en": "Fathom official: Your Health (~1M visits/yr, SC and GA) went live with autonomous coding across all service lines in Oct 2025; 95.5% of encounters coded touchlessly, accuracy up from 96.3% to 98.3%."
+          },
+          "fingerprint": "dea6e5fc9e8846455f528681e224b7e190fecabd"
+        },
+        {
+          "url": "https://www.savistarcm.com/insights/savista-and-minset-autonomous-medical-coding",
+          "title": "Savista and Minset Achieve Up to 93% Autonomous Medical Coding While Sustaining 100% Audited Accuracy",
+          "publisher": "Savista (official newsroom)",
+          "date": "2026-09-30",
+          "accessed": "2026-10-20",
+          "type": "company-statement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "醫療營運外包商 Savista 官方：與 Minset 合作的自主編碼放射科達 93% 完全免人工、門診評估與管理（E&M）分級達 80%；其餘病歷只需人類驗證；先 100% 稽核、準確率穩定後改為 10% 抽樣稽核。",
+            "en": "Savista official: with Minset, up to 93% fully touchless coding in radiology and up to 80% in E&M leveling; remaining charts need only human validation; audits moved from 100% to a 10% sample after accuracy held."
+          },
+          "fingerprint": "c01ced6b7487e15b5744c7d772c6b49a4b29fd18"
+        },
+        {
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/akasa-debuts-autonomous-ai-platform-inpatient-medical-coding-cdi",
+          "title": "AKASA debuts autonomous AI platform for inpatient medical coding and clinical documentation",
+          "publisher": "Fierce Healthcare",
+          "date": "2026-10-02",
+          "accessed": "2026-10-20",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "獨立報導：AKASA 推出住院自主編碼平台，宣稱出院後約 90 秒完成、無需人工，第三方盲測在占住院量 65–85% 的病例上達到或超越人類編碼員；預計數月內上市，Cleveland Clinic 計畫導入；文中指出多數業者先做門診自主編碼，且藍十字藍盾協會指 AI 編碼兩年推高 9.42 億美元醫療費用。",
+            "en": "Independent report: AKASA launches autonomous inpatient coding (about 90 s after discharge, no human intervention); blinded third-party tests on 65–85% of inpatient volume matched or beat human coders; availability in coming months, Cleveland Clinic plans to deploy; most startups began with outpatient autonomous coding; BCBSA says AI coding added $942M in costs over two years."
+          },
+          "fingerprint": "cdaa8dc1bdf51ebc6f87c60d73b2f96b9bc3e203"
+        },
+        {
+          "url": "https://blog.nym.health/ai-medical-coding-adoption-survey-2026",
+          "title": "AI in Medical Coding: Where Health Systems and Hospitals Stand in 2026",
+          "publisher": "Nym (vendor blog)",
+          "date": "2026-10-15",
+          "accessed": "2026-10-20",
+          "type": "industry-report",
+          "tier": "C",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "補充（業者攤位問卷，非代表性）：AHIMA 2026 年會 77 位醫院受訪者中 22% 已上線某種 AI 編碼（含輔助與自主）、29% 在評估廠商；60% 預期三年後編碼員主要工作是審核 AI 給的代碼。",
+            "en": "Supplementary (self-selected booth survey): of 77 hospital respondents at AHIMA26, 22% live with some AI coding (assisted or autonomous), 29% evaluating vendors; 60% expect coders to mainly review and audit AI-assigned codes in three years."
+          },
+          "fingerprint": "04ab8c844fb841d04fabe4c0cef2e59e5aff8217"
+        }
+      ]
+    },
+    "health.medical-admin.appointment-scheduling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Booking and managing patient appointments, e.g. arranging a follow-up visit.",
+        "zh-TW": "安排與管理病人預約，例如排定回診。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.medical-admin.insurance-claims-medical": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Preparing and submitting insurance claims for care delivered, e.g. filing a national health insurance claim.",
+        "zh-TW": "準備並送出醫療保險申報，例如健保申報。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.mental-health.psychotherapy": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Talk therapy to treat mental health conditions, e.g. CBT sessions for depression.",
+        "zh-TW": "以談話治療處理心理疾患，例如針對憂鬱症的認知行為治療。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.mental-health.mental-health-screening": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Assessing people for mental health risks, e.g. depression questionnaires in primary care.",
+        "zh-TW": "評估心理健康風險，例如基層醫療的憂鬱量表篩檢。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.mental-health.crisis-hotline": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Answering urgent calls or chats from people in distress, e.g. suicide-prevention lines.",
+        "zh-TW": "接聽或回覆處於危機中的人，例如自殺防治專線。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.life-sciences.drug-discovery": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "from": null,
+          "to": 1,
+          "proposal": "initial-seed-2026-10-10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Finding new drug targets and molecules, e.g. designing a compound that blocks a disease protein.",
+        "zh-TW": "尋找新藥標靶與分子，例如設計能抑制致病蛋白的化合物。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": 1,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Generative AI now proposes targets and molecules that reach human trials (e.g. rentosertib, phase 2a), but scientists still direct the work and no AI-discovered drug has passed phase 3.",
+        "zh-TW": "生成式 AI 已能提出進入人體試驗的標靶與分子（如 rentosertib 二期 a），但研發仍由科學家主導，且尚無 AI 發現的藥物通過三期。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.nature.com/articles/s41591-025-03743-2",
+          "title": "A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial",
+          "publisher": "Nature Medicine",
+          "date": "2025-06-03",
+          "accessed": "2026-10-10",
+          "type": "paper",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Rentosertib, with target and molecule found via generative AI (Insilico Medicine), completed a 71-patient phase 2a trial; the paper notes no AI-discovered drug has yet passed phase 3.",
+            "zh-TW": "Insilico 以生成式 AI 找到標靶與分子的 rentosertib 完成 71 人二期 a 試驗；論文也指出目前尚無 AI 發現的藥物通過三期。"
+          },
+          "fingerprint": "ff3f7689cf6acceeae14e93e0d2799d5b9b08b8a"
+        }
+      ],
+      "approvedBy": "JIMMY",
+      "approvedAt": "2026-10-15"
+    },
+    "health.life-sciences.clinical-trial-management": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Running clinical studies, e.g. recruiting patients and tracking safety data.",
+        "zh-TW": "執行臨床試驗，例如招募受試者、追蹤安全性資料。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.life-sciences.medical-literature-review": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Searching and summarizing medical research, e.g. a systematic review of a treatment.",
+        "zh-TW": "檢索並整理醫學研究，例如針對某療法的系統性回顧。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.animal-health.veterinary-medicine": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Diagnosing and treating animals, e.g. vaccinating a dog or treating a sick cow.",
+        "zh-TW": "診斷與治療動物，例如替狗打疫苗、醫治生病的牛。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    },
+    "health.animal-health.veterinary-imaging": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Reading X-rays and scans of animals, e.g. checking a dog's hip X-ray.",
+        "zh-TW": "判讀動物的 X 光與影像，例如檢查狗的髖關節 X 光。"
+      },
+      "descriptionStatus": "reviewed",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Insufficient evidence: no verified source reviewed yet.",
+        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+      },
+      "evidence": []
+    }
+  }
+}
