@@ -1,0 +1,371 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "energy",
+  "name": {
+    "en": "Energy & Environment",
+    "zh-TW": "能源與環境"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-15",
+  "nodes": {
+    "energy.power.grid-dispatch": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Grid Dispatch in Power (Energy & Environment).",
+        "zh-TW": "能源與環境・電力中「電網調度」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.power.power-plant-operation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Power Plant Operation in Power (Energy & Environment).",
+        "zh-TW": "能源與環境・電力中「電廠維運」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.power.solar-installation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Solar Installation in Power (Energy & Environment).",
+        "zh-TW": "能源與環境・電力中「太陽能安裝」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.power.wind-turbine-maintenance": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Wind Turbine Maintenance in Power (Energy & Environment).",
+        "zh-TW": "能源與環境・電力中「風機維修」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.power.power-line-inspection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Power Line Inspection in Power (Energy & Environment).",
+        "zh-TW": "能源與環境・電力中「輸電線巡檢」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.power.energy-trading": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Energy Trading in Power (Energy & Environment).",
+        "zh-TW": "能源與環境・電力中「能源交易」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.oil-gas-mining.seismic-interpretation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Seismic Interpretation in Oil, Gas & Mining (Energy & Environment).",
+        "zh-TW": "能源與環境・石油、天然氣與礦業中「震測解釋」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.oil-gas-mining.drilling-operation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Drilling Operation in Oil, Gas & Mining (Energy & Environment).",
+        "zh-TW": "能源與環境・石油、天然氣與礦業中「鑽井作業」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.oil-gas-mining.mining-equipment-operation": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Mining Equipment Operation in Oil, Gas & Mining (Energy & Environment).",
+        "zh-TW": "能源與環境・石油、天然氣與礦業中「礦場機具操作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.oil-gas-mining.pipeline-inspection": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Pipeline Inspection in Oil, Gas & Mining (Energy & Environment).",
+        "zh-TW": "能源與環境・石油、天然氣與礦業中「管線檢測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.environment.environmental-monitoring": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Environmental Monitoring in Environment (Energy & Environment).",
+        "zh-TW": "能源與環境・環境中「環境監測」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.environment.recycling-sorting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Recycling Sorting in Environment (Energy & Environment).",
+        "zh-TW": "能源與環境・環境中「回收分類」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.environment.wastewater-treatment": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Wastewater Treatment in Environment (Energy & Environment).",
+        "zh-TW": "能源與環境・環境中「污水處理」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "energy.environment.weather-forecasting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-15",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-10-15#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-15T10:34:17+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Weather Forecasting in Environment (Energy & Environment).",
+        "zh-TW": "能源與環境・環境中「天氣預報」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 2,
+      "confidence": "medium",
+      "rationale": {
+        "en": "Both leading global NWP centres now run AI forecast models operationally: ECMWF's AIFS (operational since 2025) was upgraded to AIFS v2 on 2026-05-12 (four runs/day, 15-day global forecasts, first data-driven wave and snow-cover forecasts); NOAA launched operational AIGFS/AIGEFS/HGEFS on 2025-12-17 (up to 99.7% less compute) and NWS upgraded AIGFS to v1.1 on 2026-07-27. AI now produces much of the forecast guidance, while official forecasts and warnings are still issued by human forecasters — fits level 2.",
+        "zh-TW": "全球兩大數值預報中心都已把 AI 預報模式放進正式作業：ECMWF 的 AIFS 自 2025 年起作業化，2026-05-12 升級為 AIFS v2（每日 4 次、15 天全球預報，含首個資料驅動海浪與積雪預報）；NOAA 於 2025-12-17 上線 AIGFS／AIGEFS／HGEFS 作業模式（運算資源最多省 99.7%），NWS 並於 2026-07-27 升級 AIGFS v1.1。AI 已產出大部分預報指引，但官方預報與警報仍由預報員判讀後發布，符合「AI 完成大部分產出、人類審核後交付」，評 2。"
+      },
+      "evidence": [
+        {
+          "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/ifs-cycle-50r1-aifsv2-live",
+          "title": "Significant update to ECMWF's key forecasting systems IFS and AIFS goes live",
+          "publisher": "ECMWF",
+          "date": "2026-05-12",
+          "accessed": "2026-10-15",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "IFS Cycle 50r1 and AIFS v2 went live on 12 May 2026; AIFS v2 adds ECMWF's first data-driven wave and snow-cover forecasts and is described as bringing a new generation of AI forecasting into operation.",
+            "zh-TW": "IFS 50r1 與 AIFS v2 於 2026-05-12 上線；AIFS v2 加入 ECMWF 首個資料驅動海浪與積雪預報，官方稱新一代 AI 預報正式投入作業。"
+          },
+          "fingerprint": "3fe2fbfac8c62c55c2181142a014d6325f17b89b"
+        },
+        {
+          "url": "https://www.noaa.gov/news-release/noaa-deploys-new-generation-of-ai-driven-global-weather-models",
+          "title": "NOAA deploys new generation of AI-driven global weather models",
+          "publisher": "NOAA",
+          "date": "2025-12-17",
+          "accessed": "2026-10-15",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "NOAA launched operational AIGFS, AIGEFS and hybrid HGEFS; a 16-day AIGFS forecast uses ~0.3% of GFS compute and finishes in ~40 minutes; v1.0 degraded tropical-cyclone intensity forecasts. Built from GraphCast fine-tuned on NOAA GDAS.",
+            "zh-TW": "NOAA 上線作業級 AIGFS、AIGEFS 與混合 HGEFS；16 天 AIGFS 預報僅用 GFS 約 0.3% 運算、約 40 分鐘完成；v1.0 颱風強度預報退化。以 GraphCast 為基礎用 NOAA GDAS 微調。"
+          },
+          "dateNote": "原稿 2025-12-17，2026-02-17 增補颶風 Q&A",
+          "fingerprint": "64a99a4ba542159f2dc75ac430ad6a711b773d95"
+        },
+        {
+          "url": "https://www.weather.gov/media/notification/pdf_2026/scn26-68_AIGFS_v1.1.pdf",
+          "title": "Service Change Notice 26-68: Implementation of the AIGFS upgrade (v1.1)",
+          "publisher": "NOAA National Weather Service",
+          "date": "2026-07-27",
+          "accessed": "2026-10-15",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "NWS implemented AIGFS v1.1 operationally from the 12 UTC cycle on 27 July 2026, improving tropical-cyclone intensity and precipitation forecasts.",
+            "zh-TW": "NWS 自 2026-07-27 12 UTC 起作業實施 AIGFS v1.1，改善颱風強度與降水預報。"
+          },
+          "fingerprint": "41d098e7913688c34c8f7903c8858a23f0804b0c"
+        }
+      ]
+    },
+    "energy.environment.esg-reporting": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of ESG Reporting in Environment (Energy & Environment).",
+        "zh-TW": "能源與環境・環境中「ESG 報告」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "$schema": "../schema/node-status.schema.json",
+  "industry": "edu",
+  "name": {
+    "en": "Education",
+    "zh-TW": "教育"
+  },
+  "license": "CC BY 4.0",
+  "updated": "2026-10-20",
+  "nodes": {
+    "edu.teaching.subject-tutoring": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Subject Tutoring in Teaching (Education).",
+        "zh-TW": "教育・教學中「學科家教」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.teaching.language-teaching": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Language Teaching in Teaching (Education).",
+        "zh-TW": "教育・教學中「語言教學」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.teaching.classroom-teaching-k-12": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Classroom Teaching (K-12) in Teaching (Education).",
+        "zh-TW": "教育・教學中「中小學課堂教學」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.teaching.university-lecturing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of University Lecturing in Teaching (Education).",
+        "zh-TW": "教育・教學中「大學授課」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.teaching.vocational-training": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Vocational Training in Teaching (Education).",
+        "zh-TW": "教育・教學中「職訓講師」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.teaching.coding-instruction": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Coding Instruction in Teaching (Education).",
+        "zh-TW": "教育・教學中「程式教學」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.assessment.homework-grading": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Homework Grading in Assessment (Education).",
+        "zh-TW": "教育・評量中「作業批改」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.assessment.exam-item-writing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Exam Item Writing in Assessment (Education).",
+        "zh-TW": "教育・評量中「命題」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.assessment.essay-scoring": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-20",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-10-20#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-10-20T10:07:31+08:00"
+        }
+      ],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Essay Scoring in Assessment (Education).",
+        "zh-TW": "教育・評量中「作文評分」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": 3,
+      "confidence": "medium",
+      "rationale": {
+        "en": "For large-scale standardized tests, automated scoring engines already assign most essay scores of record without real-time human intervention, with quality validated by agencies and independent reviewers — level 3. TEA: since Dec 2023 ~75% of STAAR constructed responses are scored by the engine alone, with human-level agreement, and 21+ states use automated scoring; NZQA: AI became the production marking model for the national Literacy Writing assessment in May 2026, judged fit for continued use by an independent review; The Austin Chronicle (2026-05-28) reports Texas hired almost 10,000 fewer human graders. Classroom essay grading is still mostly done by teachers and agencies keep ~25% human scoring, so 3 not 4.",
+        "zh-TW": "大型標準化考試的作文評分已由自動評分引擎在無人即時介入下給出大多數正式成績，品質經官方與獨立機構驗證可接受，符合 3 級。德州教育廳官方：自 2023 年 12 月起 STAAR 約 75% 的申論／簡答由引擎直接定分，人機一致率與人人相當，全美 21 個以上州的州考使用自動評分；紐西蘭 NZQA 官方：2026 年 5 月起以 AI 作為全國識字寫作評量的正式評分模型，獨立審查認為適合持續使用；Austin Chronicle（2026-05-28）獨立報導德州少聘近 1 萬名人類評分員。但課堂作文批改仍以教師為主，且各國多保留 25% 左右人工複核，故 3 而非 4。"
+      },
+      "evidence": [
+        {
+          "url": "https://tea2.tea.texas.gov/data-reports/staar/hybrid-scoring-key-questions-2.pdf",
+          "title": "Hybrid Scoring Key Questions (March 2024)",
+          "publisher": "Texas Education Agency (official)",
+          "date": "2024-03-01",
+          "dateNote": "簡報標示 March 2024，無確切日",
+          "accessed": "2026-10-20",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "德州教育廳官方：自 2023 年 12 月起 STAAR 所有英文申論／簡答題先由自動評分引擎評分，約 75% 由引擎直接給出正式成績，至少 25%（低信心、異常回答與隨機抽樣）改由兩名人類評分員評分；人機一致率與人人一致率相當；全面人工評分每年要多花 1,500–2,000 萬美元；全美 21 個以上州的州考使用自動評分。",
+            "en": "TEA official: since December 2023 every English STAAR constructed response is first scored by an automated scoring engine; ~75% get the engine score as score of record and at least 25% (low confidence, condition codes, random sample) go to two human scorers; human-engine agreement matches human-human; full human scoring would cost $15–20M more per year; 21+ states use automated scoring on state assessments."
+          },
+          "fingerprint": "2855568d863324de21ec044b527ceedb1c6cd376"
+        },
+        {
+          "url": "https://www2.nzqa.govt.nz/about-us/strategies-projects/ats/",
+          "title": "AI marking for Literacy Writing assessments",
+          "publisher": "NZQA (New Zealand Qualifications Authority, official)",
+          "date": "2026-08-01",
+          "dateNote": "頁面未標發布日；引用 2026 年 8 月 NZCER／ClearPoint 獨立審查報告",
+          "accessed": "2026-10-20",
+          "type": "regulatory",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "紐西蘭學歷資格局官方：自 2025 年起以 AI 自動文本評分（ATS）批改全國識字寫作評量，2026 年 5 月（AE1 2026）首次作為正式評分模型上線；獨立機構 NZCER 審查認為適合持續運作（總分 QWK 0.872、84.5% 與人類相差 1 分內），但分數接近及格線時仍大量由人類複核。",
+            "en": "NZQA official: Automated Text Scoring has marked the national Literacy Writing assessment since 2025 and was the production marking model in AE1 2026 (May 2026); independent NZCER review found it fit for continued operational use (total-score QWK 0.872, 84.5% within one point of humans), with substantial human marking near the pass boundary."
+          },
+          "fingerprint": "6071f032c5fcacd390fc3cce08a7a33dc1a0ae0a"
+        },
+        {
+          "url": "https://www.austinchronicle.com/news/making-the-grade/",
+          "title": "Making the Grade",
+          "publisher": "The Austin Chronicle",
+          "date": "2026-05-28",
+          "accessed": "2026-10-20",
+          "type": "news",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "獨立報導：德州自 2023 年 12 月起由自動評分引擎批改大多數 STAAR 作文；TEA 發言人表示 2023 到 2024 年少聘近 1 萬名人類評分員（原約 1.5 萬名），省下約 980 萬美元；但達拉斯學區送回重評的 5,000 多份中約三分之一被人類評高。",
+            "en": "Independent report: Texas has machine-scored most STAAR essays since Dec 2023; a TEA representative said it hired almost 10,000 fewer human graders from 2023 to 2024 (from about 15,000), saving ~$9.8M; about a third of 5,000+ Dallas ISD tests sent for human rescoring came back higher."
+          },
+          "fingerprint": "9dcf03c218ae5617c1b880c3f14fe5cc18c3e865"
+        },
+        {
+          "url": "https://newsletter.classcloud.ai/p/ai-is-now-grading-state-tests-teacher-prep-programs-still-aren-t-teaching-about-ai",
+          "title": "AI Is Now Grading State Tests. Teacher Prep Programs Still Aren't Teaching About AI.",
+          "publisher": "ClassCloud AI Brief (newsletter)",
+          "date": "2026-06-08",
+          "dateNote": "依頁面截圖時間推估",
+          "accessed": "2026-10-20",
+          "type": "news",
+          "tier": "C",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "zh-TW": "補充：新澤西 2026-04-27 至 05-29 首次以 Cambium 自動評分引擎批改新版州考作文，約 75% 由機器評分；州教育廳發言人稱前一年約 90% 作文已純機器評分；麻州 MCAS 2025 年約 1,400 份作文被 AI 評錯，由老師發現。",
+            "en": "Supplementary: New Jersey's first adaptive state tests (Apr 27–May 29, 2026) had ~75% of essays machine-scored by Cambium's engine; the NJ DOE spokesperson said ~90% of essays were already machine-only scored the prior year; ~1,400 Massachusetts MCAS essays were mis-scored by AI in 2025, caught by a teacher."
+          },
+          "fingerprint": "6c7ee59673907ccbae5ae8e637a5762937d65478"
+        }
+      ]
+    },
+    "edu.assessment.proctoring": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Proctoring in Assessment (Education).",
+        "zh-TW": "教育・評量中「監考」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.curriculum.curriculum-design": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Curriculum Design in Curriculum (Education).",
+        "zh-TW": "教育・課程中「課程設計」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.curriculum.instructional-video-production": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Instructional Video Production in Curriculum (Education).",
+        "zh-TW": "教育・課程中「教學影片製作」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.curriculum.textbook-writing": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Textbook Writing in Curriculum (Education).",
+        "zh-TW": "教育・課程中「教科書編寫」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.care-special-ed.special-education": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Special Education in Care & Special Ed (Education).",
+        "zh-TW": "教育・照顧與特教中「特殊教育」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.care-special-ed.early-childhood-education": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Early Childhood Education in Care & Special Ed (Education).",
+        "zh-TW": "教育・照顧與特教中「幼教保育」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.care-special-ed.school-counseling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of School Counseling in Care & Special Ed (Education).",
+        "zh-TW": "教育・照顧與特教中「學校輔導」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.admin.admissions-counseling": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Admissions Counseling in Admin (Education).",
+        "zh-TW": "教育・教務行政中「招生諮詢」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.admin.academic-advising": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of Academic Advising in Admin (Education).",
+        "zh-TW": "教育・教務行政中「選課輔導」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    },
+    "edu.admin.school-administration": {
+      "weight": 1,
+      "weightEstimated": true,
+      "weightSource": null,
+      "lastReviewed": "2026-10-10",
+      "history": [],
+      "disputes": [],
+      "description": {
+        "en": "Core work of School Administration in Admin (Education).",
+        "zh-TW": "教育・教務行政中「教務行政」的核心工作。"
+      },
+      "descriptionStatus": "placeholder",
+      "level": null,
+      "confidence": null,
+      "rationale": {
+        "en": "Not yet assessed.",
+        "zh-TW": "尚未評估。"
+      },
+      "evidence": []
+    }
+  }
+}
