@@ -312,21 +312,80 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-05#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-05"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Rebar Tying in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「綁鋼筋」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "TyBOT autonomous rebar-tying robots are now in routine use on multiple bridge projects: Skanska deployed it on North Carolina's $523M Alligator River Bridge, delivering 5,000–9,000 ties per shift at about 1,200 ties/hour (humans: 150–250); MKE Iron completed 17,823 ties in two shifts on Wisconsin's IH-39 bridge in 2026; at Oakvale Bridge (Sept 2026) TyBOT tied 29,316 intersections (75%), with IronBOT cutting crew man-hours by 53%. Robots complete most tying output while humans still place rebar, handle edges and supervise — level 2.",
+        "zh-TW": "TyBOT 自主綁紮機器人已在多座橋樑工程常態運作：Skanska 在北卡 Alligator River Bridge（5.23 億美元工程）部署，每班 5,000–9,000 個綁紮、每小時約 1,200 個（人工約 150–250）；MKE Iron 2026 年在威斯康辛 IH-39 橋兩班完成 17,823 個綁紮；Oakvale 橋 2026-09 完成 29,316 個交點（75%），搭配 IronBOT 工時 -53%。機器人完成大部分綁紮產出，人類仍負責鋪筋、邊角與監督，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-05",
+          "agent": "robot",
+          "date": "2026-11-30",
+          "direction": "up",
+          "publisher": "Equipment World",
+          "summary": {
+            "en": "Skanska, prime contractor on North Carolina's $523M Alligator River Bridge, deployed TyBOT; per NCDOT video, project director Phillip Lefave said it delivers 5,000–9,000 ties per shift at about 1,200 ties/hour versus 150–250 by hand, with 2-hour setup and no pre-programming.",
+            "zh-TW": "Skanska 為北卡 5.23 億美元 Alligator River Bridge 的主承包商，部署 TyBOT；依 NCDOT 影片，專案總監稱每班 5,000–9,000 個綁紮、每小時約 1,200 個（人工 150–250），不需預先編程、2 小時內可上線。"
+          },
+          "tier": "B",
+          "title": "Skanska deploys robotic rebar tier TyBot on N.C. bridge project",
+          "type": "news",
+          "url": "https://www.equipmentworld.com/roadbuilding/article/16542981/skanska-deploys-robotic-rebar-tier-tybot-on-nc-bridge-project",
+          "fingerprint": "41bb6eb76792aafb9ec29e6e403533990d98dffa"
+        },
+        {
+          "accessed": "2026-12-05",
+          "agent": "robot",
+          "date": "2026-09-28",
+          "direction": "up",
+          "publisher": "Building Advantage",
+          "summary": {
+            "en": "MKE Iron became the first Wisconsin contractor to deploy TyBOT in 2026; on an IH-39 bridge project in Columbia County it completed 17,823 ties in two shifts across a 7,775-square-foot area.",
+            "zh-TW": "MKE Iron 2026 年成為威斯康辛首家部署 TyBOT 的承包商；在 Columbia County 的 IH-39 橋樑工程，兩班內於 7,775 平方呎範圍完成 17,823 個綁紮。"
+          },
+          "tier": "B",
+          "title": "Building More Than Structures: How MKE Iron Erectors Is Building a Stronger Future for Wisconsin",
+          "type": "news",
+          "url": "https://buildingadvantage.org/building-more-than-structures-how-mke-iron-erectors-is-building-a-stronger-future-for-wisconsin/",
+          "fingerprint": "19387891153b3227ce4cce333220ba9ce18702eb"
+        },
+        {
+          "accessed": "2026-10-18",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "publisher": "Advanced Construction Robotics",
+          "summary": {
+            "en": "Sept 2026 Oakvale Bridge: TyBOT tied 29,316 intersections (75%) at 1,036/hr; with IronBOT crew man-hours 900→423 (-53%), shifts 12.5→7.",
+            "zh-TW": "2026-09 Oakvale 橋：TyBOT 完成 29,316 個交點（75%），每小時 1,036 個；搭配 IronBOT 後工時 900→423（-53%）、班數 12.5→7。"
+          },
+          "tier": "C",
+          "title": "East Bound Oakvale Bridge, WV",
+          "type": "company-statement",
+          "url": "https://constructionrobots.com/news/oakvale-bridge",
+          "dateNote": "2026 年 9 月",
+          "fingerprint": "bc92aec3b464b8b6694b79102fd9a85708384582"
+        }
+      ]
     },
     "build.site-management.site-supervision": {
       "weight": 1,

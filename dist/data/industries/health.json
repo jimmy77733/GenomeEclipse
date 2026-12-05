@@ -156,7 +156,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-15",
+      "lastReviewed": "2026-12-05",
       "history": [
         {
           "date": "2026-10-10",
@@ -173,6 +173,14 @@
           "proposal": "2026-10-15-health-review",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-10-15"
+        },
+        {
+          "date": "2026-12-05",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-05#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-05"
         }
       ],
       "disputes": [],
@@ -184,8 +192,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Autonomous AI (IDx-DR/LumineticsCore, plus EyeArt and AEYE-DS) is FDA-authorized to give a screening result without a clinician reading the image, but it covers only diabetic retinopathy screening and is not yet the dominant way screening is done.",
-        "zh-TW": "自主 AI（IDx-DR／LumineticsCore，以及 EyeArt、AEYE-DS）已獲 FDA 授權，不需醫師看影像即可給出篩檢結果；但僅限糖尿病視網膜病變篩檢，尚未成為主流篩檢方式。"
+        "en": "Maintain level 2, adding 2026 evidence: a fourth autonomous diabetic-retinopathy screening system, iPredict-DR, received FDA 510(k) clearance (K253704) on 2026-07-02, bringing the US total to four cleared products; the ADA 2026 Standards of Care list FDA-authorized AI screening as an appropriate screening strategy. But a 2026 Ophthalmology Science review finds adoption still limited (LumineticsCore and EyeArt each have only 5+ academic adopters), and screening covers diabetic retinopathy only — not a substitute for dilated exams. Not level 3. This proposal only adds fresh evidence; the level is unchanged.",
+        "zh-TW": "維持 2 級，補 2026 年新證據：第四款自主糖網篩檢系統 iPredict-DR 於 2026-07-02 獲 FDA 510(k) 許可（K253704），全美已有四款自主篩檢產品；ADA《2026 糖尿病照護標準》將 FDA 授權的 AI 篩檢列為適當篩檢策略。但《Ophthalmology Science》2026 年回顧指出採用仍有限（LumineticsCore、EyeArt 各僅 5 家以上學術機構採用），且篩檢只限糖尿病視網膜病變、非取代散瞳檢查，未達 3 級。本提案只補新證據、等級不變。"
       },
       "evidence": [
         {
@@ -219,6 +227,39 @@
             "zh-TW": "清單列有多家獨立廠商的自主糖網篩檢醫材，如 EyeArt v2.2.0（K223357）、AEYE-DS（K240058）。"
           },
           "fingerprint": "40712b4775ed610a08fa177b77d94f542dfcd32f"
+        },
+        {
+          "accessed": "2026-12-05",
+          "agent": "ai",
+          "date": "2026-07-09",
+          "direction": "up",
+          "publisher": "Healio",
+          "summary": {
+            "en": "FDA granted 510(k) clearance (K253704, July 2, 2026) for iHealthScreen's iPredict-DR, AI software that automatically detects more-than-mild diabetic retinopathy from color fundus images (iCare DRSplus camera); now commercially available in the US — the fourth FDA-cleared autonomous DR screening system.",
+            "zh-TW": "FDA 授予 iHealthScreen 的 iPredict-DR 510(k) 許可（K253704，2026-07-02），可自動偵測超過輕度的糖尿病視網膜病變（iCare DRSplus 眼底相機），已在全美上市；為第四款獲 FDA 許可的自主糖網篩檢系統。"
+          },
+          "tier": "B",
+          "title": "FDA clears AI-powered screening software for diabetic retinopathy",
+          "type": "news",
+          "url": "https://www.healio.com/news/ophthalmology/20260709/fda-clears-aipowered-screening-software-for-diabetic-retinopathy",
+          "fingerprint": "cf50793c692ed07c3d0d6a385c1658a1a284f806"
+        },
+        {
+          "accessed": "2026-12-05",
+          "agent": "ai",
+          "date": null,
+          "dateNote": "2026 年 1 月號（Volume 6, Number 1）",
+          "direction": "context",
+          "publisher": "Ophthalmology Science",
+          "summary": {
+            "en": "Peer-reviewed review (Ophthalmology Science 2026;6:100935): autonomous AI DR testing adoption is still relatively limited; LumineticsCore and EyeArt each have >5 academic adopters in the US; reported gradability 49–75%, sensitivity 87–100%. Supports maintaining level 2, not 3.",
+            "zh-TW": "同儕審查回顧（Ophthalmology Science 2026;6:100935）：自主 AI 糖網篩檢採用仍相對有限；LumineticsCore 與 EyeArt 在美國各僅 5 家以上學術機構採用；可判讀率 49–75%、敏感度 87–100%。支持維持 2 級、未達 3 級。"
+          },
+          "tier": "A",
+          "title": "Autonomous Artificial Intelligence in Diabetic Retinopathy Testing — Lessons Learned on Successful Health System Adoption",
+          "type": "paper",
+          "url": "https://www.ophthalmologyscience.org/article/S2666-9145(25)00233-7/pdf",
+          "fingerprint": "9ad74b01a784ea37aafd9b635e488ca9a8437bdd"
         }
       ],
       "approvedBy": "JIMMY",
@@ -628,7 +669,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-15",
+      "lastReviewed": "2026-12-05",
       "history": [
         {
           "date": "2026-10-10",
@@ -637,6 +678,14 @@
           "proposal": "initial-seed-2026-10-10",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-10-15"
+        },
+        {
+          "date": "2026-12-05",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-05#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-05"
         }
       ],
       "disputes": [],
@@ -648,8 +697,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Ambient AI scribes now draft most of the visit note, which the physician reviews and edits; at Kaiser Permanente's TPMG this was used in 2.5M+ encounters in about a year. The physician remains responsible for the record.",
-        "zh-TW": "環境式 AI 病歷助手已能起草大部分看診紀錄，醫師審閱後定稿；Kaiser Permanente 的 TPMG 一年多內用於 250 萬次以上看診。病歷責任仍在醫師。"
+        "en": "Maintain level 2, adding 2026 evidence: a JAMA multisite cohort study (5 US academic health systems, 8,581 clinicians) found AI scribe adoption associated with 16.0 fewer minutes of documentation time and 13.4 fewer minutes of total EHR time per 8 scheduled patient hours. AI now drafts most of the visit note, but physicians must still review and sign every note, and after-hours EHR time did not change significantly — level 2. The node's only prior evidence dated 2025-04-01 (over 18 months old); this replaces it with a 2026 tier-A paper.",
+        "zh-TW": "維持 2 級，補 2026 年新證據：JAMA 2026 年多中心世代研究（5 間學術醫學中心、8,581 名臨床人員）顯示，導入 AI 病歷助手後，每 8 小時門診的文件時間減少 16.0 分鐘、總 EHR 時間減少 13.4 分鐘。AI 已能起草大部分看診紀錄，但醫師仍須逐份審閱簽署、且下班後 EHR 時間無顯著變化，符合 2 級。原有唯一證據為 2025-04-01（已逾 18 個月），本次以 2026 年 A 級論文更新證據。"
       },
       "evidence": [
         {
@@ -667,6 +716,22 @@
             "zh-TW": "2023/10–2024/12：TPMG 7,260 名醫師在 2,576,627 次看診使用生成式 AI 病歷助手；AI 起草摘要、醫師審閱修改。研究刊於 NEJM Catalyst。"
           },
           "fingerprint": "357c0451c70a43e9eb6bb466c7639b7f8164d558"
+        },
+        {
+          "accessed": "2026-12-05",
+          "agent": "ai",
+          "date": "2026-04-01",
+          "direction": "up",
+          "publisher": "JAMA",
+          "summary": {
+            "en": "Rotenstein et al., JAMA 2026;335(16):1408-1417 (published online 2026-04-01): multisite longitudinal cohort of 8,581 clinicians (1,809 adopters) at 5 US academic health systems; AI scribe adoption associated with 16.0 fewer minutes of documentation time and 13.4 fewer minutes of EHR time per 8 scheduled patient hours, and 0.49 additional weekly visits; no significant change in after-hours EHR time.",
+            "zh-TW": "Rotenstein 等，JAMA 2026;335(16):1408-1417（2026-04-01 線上發表）：5 間美國學術醫學中心、8,581 名臨床人員（1,809 名採用者）的多中心世代研究；導入 AI 病歷助手後，每 8 小時門診文件時間減少 16.0 分鐘、總 EHR 時間減少 13.4 分鐘、每週多看 0.49 次診；下班後 EHR 時間無顯著變化。"
+          },
+          "tier": "A",
+          "title": "Changes in Clinician Time Expenditure and Visit Quantity With Adoption of Artificial Intelligence-Powered Scribes: A Multisite Study",
+          "type": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41920565/",
+          "fingerprint": "de6e8a8863b54b5e456357fd58fc3efdbfc42ac1"
         }
       ],
       "approvedBy": "JIMMY",

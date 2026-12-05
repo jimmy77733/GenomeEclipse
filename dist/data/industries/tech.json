@@ -468,21 +468,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-05#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-05"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Penetration Testing in Cybersecurity (Technology & IT).",
         "zh-TW": "科技與資訊・資訊安全中「滲透測試」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Autonomous penetration-testing agents now operate at scale on real targets: HackerOne's 9th annual Hacker-Powered Security Report (2025-10-01) records 6 autonomous hackbots submitting 560+ valid vulnerability reports in a year; XBOW submitted about 1,060 reports in 90 days, topping HackerOne's US leaderboard, with 100+ customers including Moderna; a CSA study (2026-07) reports it matched a 20-year veteran tester's 85% solve rate on a 104-challenge benchmark in 28 minutes versus about 40 hours. AI completes most of the discovery and validation output, with humans reviewing before submission — level 2.",
+        "zh-TW": "XBOW 等自主滲透測試代理已在真實目標上大規模運作：HackerOne 第 9 屆年度報告（2025-10-01）指出 6 個自主 hackbot 一年內提交 560+ 份有效漏洞報告；XBOW 在 90 天內提交約 1,060 份報告、登上 HackerOne 美國排行榜第一，客戶逾 100 家（含 Moderna）；CSA 2026-07 研究指出其在 104 題基準上與 20 年資歷滲透測試員同為 85% 解題率、28 分鐘對約 40 小時。AI 已能完成漏洞發現與驗證的大部分產出，人類仍在提交前審查，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-05",
+          "agent": "ai",
+          "date": "2025-10-01",
+          "direction": "up",
+          "publisher": "Disaster Recovery Journal",
+          "summary": {
+            "en": "HackerOne's 9th annual Hacker-Powered Security Report (released 2025-10-01): autonomous 'hackbots' submitted 560+ valid reports; 70% of surveyed researchers use AI tools; 1,121 customer programs included AI in scope (+270% YoY); $81M in bounties paid.",
+            "zh-TW": "HackerOne 第 9 屆年度報告（2025-10-01 發布）：自主 hackbot 提交 560+ 份有效報告；70% 受訪研究員在工作流程中使用 AI；1,121 個客戶計畫將 AI 納入範圍（年增 270%）；全年懸賞金 8,100 萬美元。"
+          },
+          "tier": "B",
+          "title": "HackerOne Report Finds 210% Spike in AI Vulnerability Reports Amid Rise of AI Autonomy",
+          "type": "news",
+          "url": "https://drj.com/industry_news/hackerone-report-finds-210-spike-in-ai-vulnerability-reports-amid-rise-of-ai-autonomy/",
+          "fingerprint": "b5045296deec1cc32932e7457681369d75787d35"
+        },
+        {
+          "accessed": "2026-12-05",
+          "agent": "ai",
+          "date": "2026-07-10",
+          "direction": "up",
+          "publisher": "Cloud Security Alliance",
+          "summary": {
+            "en": "CSA research note: XBOW submitted nearly 1,060 reports on HackerOne (130 resolved, 303 triaged valid) and reached #1 on the US leaderboard; in a separately published benchmark it matched a 20-year veteran penetration tester's 85% solve rate on a 104-challenge suite, completing it in 28 minutes against the tester's roughly 40 hours.",
+            "zh-TW": "CSA 研究筆記：XBOW 在 HackerOne 提交近 1,060 份報告（130 件已修復、303 件判定有效），登上美國排行榜第一；另在 104 題基準上與 20 年資歷滲透測試員同為 85% 解題率，28 分鐘完成、對方約 40 小時。"
+          },
+          "tier": "B",
+          "title": "Autonomous AI Red Teams: Security Implications and Guidance",
+          "type": "industry-report",
+          "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/07/CSA_research_note_ai_autonomous_red_team_agent_findings_20260710-csa-styled.pdf",
+          "fingerprint": "a39b8df51fe6764ddcc5dfb526ab08df076ce92e"
+        },
+        {
+          "accessed": "2026-10-18",
+          "agent": "ai",
+          "date": "2026-05-06",
+          "direction": "up",
+          "publisher": "GeekWire",
+          "summary": {
+            "en": "XBOW Series C totals $155M at >$1B valuation, 100+ customers; thousands of autonomous agents probe continuously versus the industry-standard periodic manual pentest.",
+            "zh-TW": "XBOW Series C 共 1.55 億美元、估值逾 10 億美元，服務 100+ 客戶；以數千個自主 AI 代理持續探測漏洞，相對於業界標準的定期人工滲透測試。"
+          },
+          "tier": "B",
+          "title": "XBOW, the unicorn with a Seattle mailbox, raises another $35M for its autonomous hacking platform",
+          "type": "news",
+          "url": "https://www.geekwire.com/2026/xbow-the-unicorn-with-a-seattle-mailbox-raises-another-35m-for-its-autonomous-hacking-platform/",
+          "fingerprint": "715480a680a980b37169aff927c4274f484b217b"
+        }
+      ]
     },
     "tech.cybersecurity.soc-threat-detection": {
       "weight": 1,
