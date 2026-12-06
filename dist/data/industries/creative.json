@@ -358,21 +358,80 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-06#7",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Video Editing in Video & Animation (Creative & Media).",
         "zh-TW": "創意與媒體・影音與動畫中「影片剪輯」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Generative AI is now embedded in the standard editing timeline: Adobe and Runway's multi-year partnership (announced 2025-12-18) puts Runway Gen-4.5 inside Adobe Firefly and Premiere workflows for creators, studios and brands; Premiere 26.5 (Sept 2026) adds a Generative Media panel with Firefly, Google Veo, Runway, Kling and Luma in-timeline for video, sound effects and music generation; Firefly Video Editor's Quick Cut turns raw footage into a structured first cut in seconds, with transcription-based editing, Enhance Speech and auto-reframing. AI completes most routine cutting, cleanup and B-roll output; editors review and finish — level 2.",
+        "zh-TW": "生成式 AI 已嵌入標準剪輯時間軸：Adobe 與 Runway 多年策略合作（2025-12-18 宣布）將 Runway Gen-4.5 放進 Firefly 與 Premiere 工作流，服務創作者、片廠與品牌；Premiere 26.5（2026 年 9 月）在時間軸內建生成式媒體面板，整合 Firefly、Google Veo、Runway、Kling、Luma，可生成影片、音效與音樂；Firefly Video Editor 的 Quick Cut 數秒內把原始素材變成結構化初剪，另有逐字稿剪輯、語音增強與自動重構圖。AI 完成大部分常規剪接、清理與 B-roll 產出、剪輯師審核完稿，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2025-12-18",
+          "direction": "up",
+          "fingerprint": "6a2f0335681e3b61c325f3b9dfb142b93f4b38b0",
+          "publisher": "Adobe",
+          "summary": {
+            "en": "Adobe formal press release (2025-12-18): multi-year strategic partnership with Runway; Adobe becomes Runway's preferred API creativity partner, offering early access to Runway's new models starting with Gen-4.5 in the Adobe Firefly app, with joint AI capabilities for professional video workflows exclusively in Adobe applications.",
+            "zh-TW": "Adobe 正式新聞稿（2025-12-18）：與 Runway 多年策略合作；Adobe 成為 Runway 首選 API 創意合作夥伴，Firefly 用戶優先取得 Runway 新模型（首發 Gen-4.5），雙方共同開發專業影片工作流 AI 功能、優先於 Adobe 應用推出。"
+          },
+          "tier": "A",
+          "title": "Adobe and Runway Partner to Deliver the Next Generation of AI Video for Creators, Studios and Brands",
+          "type": "company-statement",
+          "url": "https://news.adobe.com/news/downloads/pdfs/2025/12/adobe-newsroom-runway-press-release-12-18.pdf"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-04-15",
+          "direction": "up",
+          "fingerprint": "73ad7adc3f1220ec91fa9d68dcfd2e129e074a6b",
+          "publisher": "Adobe",
+          "summary": {
+            "en": "Adobe blog (2026-04-15): Firefly Video Editor combines generated clips, music and own footage in a multi-track timeline with text-based editing; Quick Cut takes raw footage to a structured first cut in seconds; Enhance Speech cleans dialogue automatically; Firefly integrates with Premiere for storyboards and generated b-roll.",
+            "zh-TW": "Adobe 部落格（2026-04-15）：Firefly Video Editor 在多軌時間軸結合生成片段、音樂與自有素材，可用文字編輯；Quick Cut 數秒內把原始素材變成結構化初剪；Enhance Speech 自動清理對白；Firefly 與 Premiere 整合，可生成分鏡與 B-roll。"
+          },
+          "tier": "B",
+          "title": "Adobe extends leadership in video: unleashing new AI-powered creation in Firefly, reinventing color for editors in Premiere",
+          "type": "company-statement",
+          "url": "https://blog.adobe.com/en/publish/2026/04/15/adobe-extends-leadership-video-unleashing-new-ai-powered-creation-firefly-reinventing-color-editors-in-premiere"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-09-09",
+          "direction": "up",
+          "fingerprint": "3e8b5cdf08018bc9bef733262cc9293d32d04597",
+          "publisher": "AI Weekly",
+          "summary": {
+            "en": "Independent trade newsletter (2026-09-09): Adobe's Generative Media panel places Firefly, Google Veo, Runway, Kling and Luma inside Premiere Pro's timeline for video and audio generation, announced ahead of IBC 2026; editors can generate missing B-roll, sound effects and music without leaving the project.",
+            "zh-TW": "獨立產業通訊（2026-09-09）：Adobe 生成式媒體面板把 Firefly、Google Veo、Runway、Kling、Luma 放進 Premiere Pro 時間軸，可生成影片與音訊；剪輯師不離開專案即可生成缺失 B-roll、音效與音樂。"
+          },
+          "tier": "C",
+          "title": "Adobe Embeds Firefly, Veo, Runway, Kling, Luma in Premiere",
+          "type": "news",
+          "url": "https://aiweekly.co/alerts/adobe-embeds-firefly-veo-runway-kling-luma-in-premiere"
+        }
+      ]
     },
     "creative.video-animation.2d-animation": {
       "weight": 1,

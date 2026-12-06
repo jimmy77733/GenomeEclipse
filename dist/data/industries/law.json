@@ -12,21 +12,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-06#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-06"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Contract Review in Legal Practice (Law & Public Administration).",
         "zh-TW": "法律與公共行政・法律實務中「合約審閱」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI contract review is in production at the largest firms: the 2026 SKILLS Legal AI Use Cases Survey (responses from leaders at 130 of the world's largest law firms) finds 40+ firms running AI in production for contract review, with Kira live at 44 firms and Harvey at 41; Harvey reports 100,000+ lawyers across 1,300 organizations, a majority of the Am Law 100 as customers, and DLA Piper expanding to 5,000 licenses; Kira processes 450,000+ documents a month and is used by 64% of the Am Law 100. AI completes most first-pass review output; lawyers verify and sign off — level 2.",
+        "zh-TW": "AI 合約審閱已在最大律所投入生產：2026 年 SKILLS 法律 AI 用例調查（全球 130 家最大律所主管回覆）顯示 40+ 家律所已在合約審閱上線 AI，Kira 在 44 家律所上線、Harvey 41 家；Harvey 稱 100,000+ 律師、1,300 個組織使用，多數 Am Law 100 為客戶，DLA Piper 擴至 5,000 個授權；Kira 每月處理 450,000+ 份文件、64% Am Law 100 使用。AI 完成大部分初審產出、律師核實簽署，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-03-13",
+          "direction": "up",
+          "fingerprint": "da0e1077380d73e9f5cf1b8d79b963b2b56a886e",
+          "publisher": "SKILLS / Harvey AI",
+          "summary": {
+            "en": "2026 SKILLS Legal AI Use Cases Survey, based on responses from leaders at 130 of the world's largest law firms: 40+ firms run AI in production in client-facing work across categories including Contract Review; Kira live in Contract Review at 44 firms, Harvey at 41; in Legal Research, Westlaw Precision leads with 43 live firms.",
+            "zh-TW": "2026 年 SKILLS 法律 AI 用例調查（全球 130 家最大律所主管回覆）：40+ 家律所在合約審閱等類別已將 AI 用於面向客戶的生產工作；Kira 在合約審閱上線 44 家律所、Harvey 41 家；法律研究類 Westlaw Precision 以 43 家領先。"
+          },
+          "tier": "B",
+          "title": "2026 SKILLS Legal AI Survey: Q&A With Oz Benamram",
+          "type": "industry-report",
+          "url": "https://www.harvey.ai/blog/2026-skills-legal-ai-survey-oz-benamram-interview"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-04-23",
+          "direction": "up",
+          "fingerprint": "de760f93d44171ea998cd183ac86a939bf91368b",
+          "publisher": "BuildMVP Fast",
+          "summary": {
+            "en": "Spring 2026 market overview: Harvey reports 100,000+ lawyers across 1,300 organizations, a majority of the Am Law 100 as customers, $200M raised at an $11B valuation (March 2026), and DLA Piper expanding to 5,000 Harvey licenses; Kira (Litera) used by 64% of the Am Law 100 and 80%+ of the top 25 M&A firms, processing 450,000+ documents per month; Spellbook used by 4,000+ legal teams.",
+            "zh-TW": "2026 年春季市場概覽：Harvey 稱 100,000+ 律師、1,300 個組織使用，多數 Am Law 100 為客戶，2026 年 3 月以 110 億美元估值募資 2 億美元，DLA Piper 擴至 5,000 授權；Kira（Litera）64% Am Law 100、80%+ 前 25 併購律所使用，每月處理 450,000+ 份文件；Spellbook 4,000+ 法律團隊使用。"
+          },
+          "tier": "C",
+          "title": "AI Contract Review: Harvey AI, Spellbook, ROI for Law Firms",
+          "type": "news",
+          "url": "https://www.buildmvpfast.com/blog/ai-contract-review-harvey-spellbook-law-firm-roi-2026"
+        }
+      ]
     },
     "law.legal-practice.legal-research": {
       "weight": 1,
@@ -92,21 +134,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-06#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-06"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of E-discovery in Legal Practice (Law & Public Administration).",
         "zh-TW": "法律與公共行政・法律實務中「電子證據開示」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI e-discovery review is generally available and in use on live matters: Relativity's aiR Assist and custom analyses reached general availability in June 2026 and are standard RelativityOne capabilities — conversational, citation-backed access to case data across up to 1.5M documents per workspace; litigation-support provider Parcels expanded its Relativity aiR offering (Oct 2026) for high-volume document, privilege and conversational review; Arnold & Porter used aiR for Privilege on a large antitrust review (April 2026), estimating ~75% cost saving versus linear contract-attorney review with human review still needed. AI completes most first-pass review; humans verify — level 2.",
+        "zh-TW": "AI 電子蒐證審閱已全面上線並用於真實案件：Relativity aiR Assist 與自訂分析於 2026 年 6 月全面上線、成為 RelativityOne 標準功能，可對單一工作區最多 150 萬份文件做對話式、附引註的查詢；訴訟支援商 Parcels 於 2026 年 10 月擴大 Relativity aiR 服務，用於大批量文件、特權審查與對話式審閱；Arnold & Porter 2026 年 4 月在大型反壟斷案使用 aiR for Privilege，相較線性外包審閱估計節省約 75% 成本、仍需人類覆核。AI 完成大部分初審、人類核實，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-06-17",
+          "direction": "up",
+          "fingerprint": "790853a508f6b1595af2a0d2f4fc5197dfb0768e",
+          "publisher": "EDRM / JD Supra",
+          "summary": {
+            "en": "EDRM/JD Supra report from RelFest London (first published 2026-06-17): Relativity made aiR Assist and no-code custom analyses generally available, folded into RelativityOne as standard capability by end of June; aiR Assist supports up to 300,000 documents per index and 1.5M per workspace with citation-backed answers; notes outputs' defensibility in court remains to be tested.",
+            "zh-TW": "EDRM／JD Supra 報導（2026-06-17 首刊）：Relativity 在 RelFest London 宣布 aiR Assist 與無程式碼自訂分析全面上線、6 月底前成為 RelativityOne 標準功能；aiR Assist 單一索引支援 30 萬份文件、單一工作區 150 萬份，附引註回答；提醒 AI 產出在法庭上的可辯護性仍待檢驗。"
+          },
+          "tier": "B",
+          "title": "Relativity Bets Legal Teams Will Talk to Their Data, Not Just Search It",
+          "type": "news",
+          "url": "https://www.jdsupra.com/legalnews/relativity-bets-legal-teams-will-talk-7889640/"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-10-01",
+          "direction": "up",
+          "fingerprint": "be90868a7b590e548639f9e70642c38730b2db6e",
+          "publisher": "Delaware Business Tribune",
+          "summary": {
+            "en": "Parcels, Inc. announced 2026-10-01 it expanded its legal-intelligence offering through Relativity aiR (aiR Review, Privilege, Assist) to support high-volume document review, privilege review and logging, and conversational assistance for law firms and corporate clients.",
+            "zh-TW": "Parcels 2026-10-01 宣布擴大 Relativity aiR 服務（aiR Review、Privilege、Assist），為律所與企業客戶提供大批量文件審閱、特權審查與紀錄、對話式協助。"
+          },
+          "tier": "C",
+          "title": "Parcels Expands Legal Intelligence Offering With Relativity aiR",
+          "type": "news",
+          "url": "https://delawarebusinesstribune.com/article/946697143-parcels-expands-legal-intelligence-offering-with-relativity-air"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-04-08",
+          "direction": "up",
+          "fingerprint": "2d57632098ac25c45d74afe84436162bc8248be2",
+          "publisher": "DreamLegal",
+          "summary": {
+            "en": "Firm profile tracker: Arnold & Porter senior attorney described (2026-04-08, firm eData Edge blog) using Relativity's generative-AI privilege review on a large antitrust litigation review, estimating about 75% cost saving versus linear contract-attorney review, while noting human review was still needed.",
+            "zh-TW": "律所檔案追蹤：Arnold & Porter 資深律師（2026-04-08，律所 eData Edge 部落格）描述在大型反壟斷訴訟審閱中使用 Relativity 生成式 AI 特權審查，相較線性外包審閱估計節省約 75% 成本，同時指出仍需人類覆核。"
+          },
+          "tier": "C",
+          "title": "Arnold & Porter Kaye Scholer: Profile and AI",
+          "type": "news",
+          "url": "https://dreamlegal.in/law-firms/arnold-porter"
+        }
+      ]
     },
     "law.legal-practice.notarization": {
       "weight": 1,

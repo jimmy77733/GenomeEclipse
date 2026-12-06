@@ -12,21 +12,64 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-06#1",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Bookkeeping in Accounting (Finance & Insurance).",
         "zh-TW": "金融與保險・會計中「會計記帳」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI bookkeeping tools now complete most routine bookkeeping output in common workflows: Intuit's October 2026 QuickBooks release ships AI-powered bank feeds that auto-categorize and match transactions, and independent 2026 reviews report modern tools categorize 80-95% of transactions correctly without human input, with AI-native services doing 70-80% of the work and humans reviewing edge cases. Thomson Reuters' 2026 survey of 1,500+ professionals in 27 countries finds organization-wide AI use in tax and accounting nearly doubled to 40%. AI completes most of the output; humans review anomalies and close the books — level 2.",
+        "zh-TW": "AI 記帳工具已能完成常規記帳的大部分產出：Intuit 2026 年 10 月 QuickBooks 更新推出 AI 銀行對帳，自動分類與配對交易；2026 年獨立評測指出當代工具在無人介入下可正確分類 80–95% 交易，AI 原生服務由 AI 完成 70–80% 工作、人類處理例外。Thomson Reuters 2026 年調查（27 國 1,500+ 受訪者）顯示稅務會計業組織級 AI 使用率近一年倍增至 40%。AI 完成大部分產出、人類審核異常與結帳，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-10-18",
+          "direction": "up",
+          "fingerprint": "2b27938b00631fae6f188366239fa34ba5965f0b",
+          "publisher": "Rework",
+          "summary": {
+            "en": "Independent 2026 review of 12 bookkeeping AI agents: QuickBooks, Xero, Wave and AI-native tools (Puzzle, Zeni, Bench) categorize 80-95% of transactions correctly without human input; Bench/Pilot/Zeni use AI for 70-80% of the work with human review; cites Thomson Reuters 2026 AI in Professional Services report (1,500+ respondents, 27 countries) showing organization-wide AI use in tax and accounting nearly doubled to 40% in 2026.",
+            "zh-TW": "2026 年獨立評測 12 款記帳 AI：QuickBooks、Xero、Wave 與 AI 原生工具（Puzzle、Zeni、Bench）無人介入下正確分類 80–95% 交易；Bench／Pilot／Zeni 由 AI 做 70–80% 工作、人類覆核；引述 Thomson Reuters 2026 專業服務 AI 報告（27 國 1,500+ 受訪者），稅務會計業組織級 AI 使用率近一年倍增至 40%。"
+          },
+          "tier": "B",
+          "title": "Best AI Agents for Bookkeeping in 2026: 12 Agents for Small Businesses and Bookkeeping Firms",
+          "type": "industry-report",
+          "url": "https://resources.rework.com/tools/ai-agents/best-ai-agents-for-bookkeeping-2026"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-10-01",
+          "direction": "up",
+          "fingerprint": "8e5d6789c3d2999857f666440ef95b1de8487cf5",
+          "publisher": "Intuit",
+          "summary": {
+            "en": "Intuit's October 2026 QuickBooks release guide: AI-powered bank feed improvements (auto-categorization and matching with color-coded confidence signals and duplicate warnings), Intuit Intelligence chat, and books-close automation; QuickBooks recognizes categorization patterns and applies the same logic to similar transactions.",
+            "zh-TW": "Intuit 2026 年 10 月 QuickBooks 更新指南：AI 銀行對帳改進（自動分類與配對、信心標示、防重複警告）、Intuit Intelligence 對話、結帳自動化；系統會學習分類模式並套用到類似交易。"
+          },
+          "tier": "B",
+          "title": "October 2026 release: A firm's guide to our latest updates",
+          "type": "company-statement",
+          "url": "https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_ca/ias/pdfs/IAS-RELEASE-GUIDE-EN-CA-OCT2026.pdf"
+        }
+      ]
     },
     "fin.accounting.accounts-payable-receivable": {
       "weight": 1,
@@ -72,21 +115,64 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-06#2",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Auditing in Accounting (Finance & Insurance).",
         "zh-TW": "金融與保險・會計中「審計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Big Four AI audit platforms are in production at scale: KPMG's Clara Intelligence (U.S. launch, November 2026) runs agentic workflows across the audit lifecycle — preliminary risk assessments, first-pass documentation, and full-population transaction analysis in selected areas, shortening some engagements by up to 3.5 weeks — with auditors retaining review and final judgment. Deloitte's Omnia agentic network (June 2026) covers nearly 85,000 audit professionals, and EY's Canvas multi-agent framework (April 2026) covers 130,000 professionals across 160,000 engagements. AI completes most of the testing and drafting output; humans review and sign off — level 2.",
+        "zh-TW": "四大會計師事務所的 AI 審計平台已大規模上線：KPMG Clara Intelligence（2026 年 11 月美國推出）在審計全流程跑代理式工作流——初步風險評估、初稿文件、選定領域 100% 全量交易分析，部分案件縮短工時達 3.5 週，審計師保留審查與最終判斷。Deloitte Omnia 代理網路（2026 年 6 月）覆蓋近 85,000 名審計人員，EY Canvas 多代理框架（2026 年 4 月）覆蓋 130,000 人、160,000 件案件。AI 完成大部分測試與草稿產出、人類審核簽署，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-11-17",
+          "direction": "up",
+          "fingerprint": "e4b4823ef30d23fcd6b511672b2c01a9195bd4be",
+          "publisher": "KPMG",
+          "summary": {
+            "en": "KPMG formal announcement (November 2026): KPMG Clara intelligence runs specialized agents for risk assessment, first-pass documentation, engagement orchestration and full-population transaction analysis (100% of transactions in selected areas, up to 3.5 weeks saved on some engagements); auditors retain responsibility for review and final judgment.",
+            "zh-TW": "KPMG 正式公告（2026 年 11 月）：Clara Intelligence 以專門代理執行風險評估、初稿文件、案件協調與全量交易分析（選定領域 100% 交易，部分案件省 3.5 週）；審計師保留審查與最終判斷。"
+          },
+          "tier": "A",
+          "title": "KPMG Unveils Next Era of AI-Enabled, Human-Assured Audit with U.S. Launch of KPMG Clara intelligence (KCi)",
+          "type": "company-statement",
+          "url": "https://kpmg.com/us/en/media/news/kpmg-unveils-next-era-of-ai-enabled-human-assured-audit-with-us-launch-of-kpmg-clara-intelligence.html"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-11-12",
+          "direction": "up",
+          "fingerprint": "1c76afa2dd52a211f2d62d6672a106632f29707f",
+          "publisher": "Blits.ai",
+          "summary": {
+            "en": "Independent deployment tracker (last verified 2026-11-12): Deloitte announced 2026-06-24 a unified agentic network inside Deloitte Omnia for nearly 85,000 Audit and Assurance professionals; EY announced 2026-04-07 a multi-agent framework in EY Canvas covering 130,000 professionals across 160,000 engagements; KPMG deployed AI agents into Clara in April 2025 for 95,000+ auditors.",
+            "zh-TW": "獨立部署追蹤（2026-11-12 核實）：Deloitte 2026-06-24 在 Omnia 推出統一代理網路、覆蓋近 85,000 名審計人員；EY 2026-04-07 在 Canvas 推出多代理框架、覆蓋 130,000 人、160,000 件案件；KPMG 2025 年 4 月已在 Clara 部署 AI 代理、服務 95,000+ 審計人員。"
+          },
+          "tier": "B",
+          "title": "AI in external audit: agents and document review",
+          "type": "industry-report",
+          "url": "https://www.blits.ai/ai-use-cases/ai-assisted-financial-statement-audit"
+        }
+      ]
     },
     "fin.accounting.tax-filing": {
       "weight": 1,
@@ -192,21 +278,64 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-06#4",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Financial Advising in Investment (Finance & Insurance).",
         "zh-TW": "金融與保險・投資中「理財顧問」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Robo-advisors run automated financial advice at scale on regulatory filings: Betterment reported $69.5B regulatory AUM across 1,344,483 accounts in its Form ADV filed 2026-10-27, and Wealthfront Advisers reported $47.7B across 687,493 accounts (March 2026); The Motley Fool's Form ADV ranking (updated 2026-07-23) puts Vanguard at $300B total including hybrid Personal Advisor, Betterment at $56.4B fully discretionary, and Wealthfront at $42.9B. AI builds portfolios, rebalances and harvests tax losses for most clients; humans handle complex planning and exceptions — level 2.",
+        "zh-TW": "機器人投顧已依監管申報數據大規模提供自動化理財建議：Betterment 2026-10-27 提交的 Form ADV 申報監管資產 695 億美元、1,344,483 個帳戶；Wealthfront 申報 477 億美元、687,493 個帳戶（2026 年 3 月）；The Motley Fool 的 Form ADV 排名（2026-07-23 更新）列 Vanguard 總額 3,000 億美元（含人機混合 Personal Advisor）、Betterment 564 億美元全為自主管理、Wealthfront 429 億美元。AI 為大多數客戶建構投資組合、再平衡與稅損收割，人類處理複雜規劃與例外，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-11-30",
+          "direction": "up",
+          "fingerprint": "3a3ab112d37c21cf8d8c4b4f2a7236ac40b9b0a7",
+          "publisher": "Best Robo Advisors",
+          "summary": {
+            "en": "Analysis of actual 2026 Form ADV filings: Betterment LLC (CRD 149117) reported $69,524,492,986 regulatory AUM across 1,344,483 accounts (filed 2026-10-27); Wealthfront Advisers LLC (CRD 148456) reported $47,727,850,795 across 687,493 accounts (filed 2026-05-01).",
+            "zh-TW": "分析 2026 年實際 Form ADV 申報：Betterment LLC 申報監管資產 69,524,492,986 美元、1,344,483 個帳戶（2026-10-27 提交）；Wealthfront Advisers LLC 申報 47,727,850,795 美元、687,493 個帳戶（2026-05-01 提交）。"
+          },
+          "tier": "B",
+          "title": "Robo-Advisor AUM by Provider: What 2026 SEC Filings Show",
+          "type": "industry-report",
+          "url": "https://www.bestroboadvisors.org/robo-advisor-aum-by-provider/"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-07-23",
+          "direction": "up",
+          "fingerprint": "7838e88b0ec42350e0b41587e0532ded2651ed65",
+          "publisher": "The Motley Fool",
+          "summary": {
+            "en": "Ranked from most recent Form ADV Part 1A filings: Vanguard Digital Advisor + Personal Advisor $300B AUM (largest); Betterment $56.4B discretionary AUM, 923,777 clients; Wealthfront $42.9B AUM ($41.7B discretionary), 491,179 clients; figures extracted from SEC filings dated Feb-Dec 2025.",
+            "zh-TW": "依最新 Form ADV Part 1A 申報排名：Vanguard 數位顧問＋個人顧問 3,000 億美元（最大）；Betterment 自主管理資產 564 億美元、923,777 客戶；Wealthfront 429 億美元（417 億自主管理）、491,179 客戶；數據取自 2025 年 2–12 月 SEC 申報。"
+          },
+          "tier": "B",
+          "title": "The Largest Robo-Advisors by AUM, Users, and Returns",
+          "type": "news",
+          "url": "https://www.fool.com/money/research/largest-robo-advisors/"
+        }
+      ]
     },
     "fin.investment.trade-execution": {
       "weight": 1,
@@ -312,21 +441,64 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-06#3",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Fraud Detection in Banking (Finance & Insurance).",
         "zh-TW": "金融與保險・銀行中「詐欺偵測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI fraud detection is core infrastructure, not a pilot: Visa is acquiring BioCatch for $2.4B (announced 2026) — behavioral biometrics protecting 760M+ consumers across 350+ financial institutions — and Mastercard runs generative-AI Decision Intelligence plus real-time money-mule detection via Recorded Future/Cybera. Regulators report 75% of UK firms already use AI (Bank of England/FCA, Nov 2024) and 92% of EU banks are deploying AI (EBA, Sept 2025); banking surveys name fraud detection the top AI use case (53%). AI scores and blocks most transactions autonomously; humans investigate confirmed cases — level 2.",
+        "zh-TW": "AI 詐欺偵測已是核心基礎設施而非試點：Visa 以 24 億美元收購 BioCatch（2026 年宣布），行為生物特徵技術保護 7.6 億+消費者、350+ 金融機構；Mastercard 以生成式 AI 升級 Decision Intelligence，並透過 Recorded Future／Cybera 即時偵測洗錢人頭戶。監管調查顯示 75% 英國金融業者已使用 AI（英格蘭銀行／FCA，2024 年 11 月）、92% 歐盟銀行正在部署 AI（EBA，2025 年 9 月）；銀行調查中詐欺偵測為最優先 AI 用例（53%）。AI 自主評分並攔阻絕大多數交易、人類調查已確認案件，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-08-03",
+          "direction": "up",
+          "fingerprint": "1497acf696b79d8d7169a9a49db4cd3951827095",
+          "publisher": "EMARKETER",
+          "summary": {
+            "en": "Visa will acquire BioCatch, a behavioral-biometrics fraud-intelligence company, for $2.4B in cash; BioCatch analyzes typing, swiping and device handling to flag account takeovers and protects 760M+ consumers across 350+ financial institutions; Visa value-added services revenue grew 34% YoY to $3.8B in fiscal Q3 2026.",
+            "zh-TW": "Visa 將以 24 億美元現金收購行為生物特徵詐欺情報公司 BioCatch；其技術分析打字、滑動與持機方式以偵測帳戶盜用，保護 7.6 億+消費者、350+ 金融機構；Visa 加值服務營收 2026 財年 Q3 年增 34% 至 38 億美元。"
+          },
+          "tier": "B",
+          "title": "Visa's $2.4 billion BioCatch deal deepens its bet on AI-powered fraud defense",
+          "type": "news",
+          "url": "https://www.emarketer.com/content/visa-s--2-4-billion-biocatch-deal-deepens-its-bet-on-ai-powered-fraud-defense"
+        },
+        {
+          "accessed": "2026-12-06",
+          "agent": "ai",
+          "date": "2026-10-13",
+          "direction": "up",
+          "fingerprint": "ec0c4106ceb79403ca1daf9f6fc0d292192e8446",
+          "publisher": "AI Magazine",
+          "summary": {
+            "en": "2026 industry guide citing regulator data: Bank of England/FCA survey (Nov 2024, 118 firms) found 75% of firms already using AI; European Banking Authority (Sept 2025) reported 92% of EU banks deploying AI, 55% using general-purpose or agentic AI in consumer-facing processes; fraud detection is the top AI priority (53% of banking professionals); Mastercard's Decision Intelligence and generative-AI upgrades in production.",
+            "zh-TW": "2026 年產業指南，引述監管數據：英格蘭銀行／FCA 調查（2024 年 11 月，118 家業者）75% 已使用 AI；歐洲銀行管理局（2025 年 9 月）92% 歐盟銀行正在部署 AI、55% 在客戶端流程使用通用或代理式 AI；詐欺偵測為最優先 AI 用例（53% 銀行專業人士）；Mastercard Decision Intelligence 與生成式 AI 升級已上線。"
+          },
+          "tier": "B",
+          "title": "AI in Finance and Banking (2026): Uses, Evidence, Fraud and Risks",
+          "type": "industry-report",
+          "url": "https://ai-magazine.com/ai-in-financial-services/"
+        }
+      ]
     },
     "fin.insurance.claims-adjusting": {
       "weight": 1,
