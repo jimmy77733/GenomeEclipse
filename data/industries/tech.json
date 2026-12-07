@@ -228,41 +228,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Software Testing (QA) in Software Development (Technology & IT).",
         "zh-TW": "科技與資訊・軟體開發中「軟體測試 QA」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI-assisted test generation is now the default starting point for QA: BrowserStack's State of AI in Software Testing 2026 (250+ testing leaders, Feb 2026) finds 94% of teams use AI in testing and 61% use it across most testing workflows, with test case generation among the top use cases. AI drafts most first-pass tests; humans decide what to test and whether assertions are meaningful — level 2.",
+        "zh-TW": "AI 輔助測試生成已是 QA 的預設起手式：BrowserStack《State of AI in Software Testing 2026》（250 多位測試主管，2026 年 2 月）顯示 94% 團隊在測試中使用 AI、61% 已用於大多數測試流程，測試案例生成是最主要用途之一。AI 起草大部分測試初稿、人類決定測什麼與斷言是否有意義，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-02-10",
+          "direction": "up",
+          "fingerprint": "53ae32b6787b6c3aef7e122c139408f59ec33345",
+          "publisher": "PRNewswire / BrowserStack",
+          "summary": {
+            "en": "BrowserStack's State of AI in Software Testing 2026 (250+ testing leaders surveyed): 94% of teams use AI in testing and 61% use it across most testing workflows; test case generation is a top use case; 88% plan to raise AI testing budgets by 10%+ next year.",
+            "zh-TW": "BrowserStack《State of AI in Software Testing 2026》（250 多位測試主管調查）：94% 團隊已在測試中使用 AI，61% 已用於大多數測試流程；測試案例生成是最主要用途之一；88% 團隊計畫明年把 AI 測試預算提高 10% 以上。"
+          },
+          "tier": "B",
+          "title": "New BrowserStack Report Finds 94% of Teams Use AI in Testing, but Only 12% Have Reached Full Autonomy",
+          "type": "industry-report",
+          "url": "https://www.prnewswire.com/news-releases/new-browserstack-report-finds-94-of-teams-use-ai-in-testing-but-only-12-have-reached-full-autonomy-302683686.html"
+        }
+      ]
     },
     "tech.software-development.code-review": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Code Review in Software Development (Technology & IT).",
         "zh-TW": "科技與資訊・軟體開發中「程式碼審查」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI code review is now part of the formal merge process: GitHub's Copilot code review reached general availability on an agentic architecture in March 2026, and since October 2026 Copilot approvals can count toward a repository's required approvals once enabled. CodeRabbit reviews 3M+ pull requests a week across 20,000+ customers with $100M ARR (Nov 2026). AI produces most first-pass review output; humans review exceptions and high-risk changes — level 2.",
+        "zh-TW": "AI 程式碼審查已成為正式合併流程的一環：GitHub Copilot code review 於 2026 年 3 月以 agentic 架構正式上線，同年 10 月起 Copilot 的核准在管理員啟用後可計入必要核准數；CodeRabbit 每週審查 300 萬+ 個 PR、客戶 20,000+ 家、ARR 1 億美元（2026 年 11 月）。AI 完成大部分初審產出、人類處理例外與高風險變更，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-03-05",
+          "direction": "up",
+          "fingerprint": "a80e12a66e250e1ab45a62bdb175ff434d5dd3a1",
+          "publisher": "GitHub Changelog",
+          "summary": {
+            "en": "GitHub's Copilot code review moved to an agentic tool-calling architecture and reached general availability for Copilot Pro, Pro+, Business and Enterprise; the AI gathers repository-wide context before commenting, which GitHub says improves accuracy and reduces noise.",
+            "zh-TW": "GitHub Copilot 程式碼審查改用 agentic tool-calling 架構，並對 Copilot Pro、Pro+、Business、Enterprise 全部正式上線（GA）；AI 會先蒐集整個 repo 脈絡再給審查意見，官方稱可提高正確性、降低雜訊。"
+          },
+          "tier": "A",
+          "title": "Copilot code review now runs on an agentic architecture",
+          "type": "company-statement",
+          "url": "https://blog.github.com/changelog/2026-03-05-copilot-code-review-now-runs-on-an-agentic-architecture/"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-10-28",
+          "direction": "up",
+          "fingerprint": "41b73b891f9d478719827cd6fb084214fb69acc9",
+          "publisher": "Undercode News",
+          "summary": {
+            "en": "GitHub announced Copilot approvals on 2026-10-28: once enabled by an admin, Copilot's approval counts toward a repository's required number of approvals, turning AI review from advice into a formal merge gate; a Max review mode runs several independent model agents that cross-check each other.",
+            "zh-TW": "2026 年 10 月 28 日 GitHub 宣布 Copilot approvals 正式上線：管理員啟用後，Copilot 的核准可計入 repo 規定的必要核准數，AI 從「給意見」變成合併流程的正式關卡；同時推出 Max 審查強度，由多個獨立模型 agent 交叉審查再彙整。"
+          },
+          "tier": "B",
+          "title": "GitHub Copilot Introduces Max Code Review and AI-Powered Pull Request Approvals",
+          "type": "news",
+          "url": "https://undercodenews.com/github-copilot-introduces-max-code-review-and-ai-powered-pull-request-approvals-video/"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-11-12",
+          "direction": "up",
+          "fingerprint": "1ead919123e8cb31ef2c4fadfa6b9445805ba954",
+          "publisher": "Morningstar (BusinessWire)",
+          "summary": {
+            "en": "AI code-review company CodeRabbit announced ARR grew from $10M to $100M in just over a year, with 20,000+ customers and over 3 million pull requests reviewed per week, finding 100M+ issues; customers include BMW, Nvidia and Adyen.",
+            "zh-TW": "AI 程式碼審查公司 CodeRabbit 宣布 ARR 一年多內從 1,000 萬美元成長到 1 億美元，客戶 20,000 家以上，每週超過 300 萬個 PR 經其審查，累計找出逾 1 億個問題；客戶包括 BMW、Nvidia、Adyen 等。"
+          },
+          "tier": "B",
+          "title": "CodeRabbit Tops $100M in Annual Recurring Revenue as Demand Surges for Governance of Agentic Software Development",
+          "type": "news",
+          "url": "https://www.morningstar.com/news/business-wire/20261112969401/coderabbit-tops-100m-in-annual-recurring-revenue-as-demand-surges-for-governance-of-agentic-software-development"
+        }
+      ]
     },
     "tech.software-development.technical-documentation": {
       "weight": 1,
@@ -906,21 +990,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Help Desk Support in IT Support (Technology & IT).",
         "zh-TW": "科技與資訊・IT 支援中「技術客服」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI support agents resolve most routine tickets at enterprise scale: Salesforce completed its ~$3.6B acquisition of Fin in September 2026 — Fin's AI agent is deployed at 30,000+ companies with a 76% average automated resolution rate per Salesforce — and Zendesk's AI agent volume is large enough that it formalized Contained vs Verified resolution reporting in May 2026. AI handles most first-contact output; humans take complex and B2B cases — level 2.",
+        "zh-TW": "AI 客服 agent 已大規模處理常規工單：Salesforce 2026 年 9 月完成以約 36 億美元收購 Fin，Fin 的 AI 客服 agent 已部署於 30,000 多家公司、Salesforce 稱平均自動解決率 76%；Zendesk 的 AI agent 處理量已大到在 2026 年 5 月正式區分 Contained 與 Verified 兩種解決指標。AI 處理大多數首次接觸產出、人類接手複雜與 B2B 案件，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-09-10",
+          "direction": "up",
+          "fingerprint": "d8329da4577096b69def1f6f456c047584fa103f",
+          "publisher": "Salesforce",
+          "summary": {
+            "en": "Salesforce completed its ~$3.6B acquisition of Fin (formerly Intercom); Fin's AI support agent is deployed at 30,000+ companies with an average automated resolution rate of 76% per Salesforce; Fin joins Salesforce AI Labs.",
+            "zh-TW": "Salesforce 完成以約 36 億美元收購 Fin（前身 Intercom）；Fin 的 AI 客服 agent 已部署於 30,000 多家公司，Salesforce 稱其平均自動解決率為 76%；Fin 併入 Salesforce AI Labs。"
+          },
+          "tier": "A",
+          "title": "Salesforce Completes Acquisition of Fin",
+          "type": "company-statement",
+          "url": "https://www.salesforce.com/in/news/press-releases/2026/09/12/salesforce-completes-acquisition-of-fin/"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-05-14",
+          "direction": "up",
+          "fingerprint": "d1171f2da0660b3ede27001c835766debb16c956",
+          "publisher": "Zendesk",
+          "summary": {
+            "en": "Zendesk rolled out (2026-05-18 to 2026-06-01) a revamped AI agent reporting suite formally distinguishing Contained resolution from Verified resolution, showing AI agent volume is large enough to need formal effectiveness accounting.",
+            "zh-TW": "Zendesk 於 2026 年 5 月 18 日至 6 月 1 日上線 AI agent 成效報表改版，正式區分 Contained resolution 與 Verified resolution 兩種自動解決指標，顯示 AI agent 處理量已大到需要正式的成效會計制度。"
+          },
+          "tier": "A",
+          "title": "Announcing changes to AI agent reporting",
+          "type": "company-statement",
+          "url": "https://support.zendesk.com/hc/en-us/articles/10677925692698-Announcing-changes-to-AI-agent-reporting"
+        }
+      ]
     },
     "tech.it-support.system-administration": {
       "weight": 1,

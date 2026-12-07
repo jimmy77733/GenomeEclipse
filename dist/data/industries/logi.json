@@ -206,21 +206,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Last-mile Delivery in Road Transport (Transportation & Logistics).",
         "zh-TW": "交通與物流・道路運輸中「最後一哩配送」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Sidewalk delivery robots run commercial multi-city operations: Serve Robotics' SEC filing (Aug 2026) reports 2,000+ robots deployed across 8 US markets with Grubhub/Wonder, covering ~3M people and 4,000+ restaurants; Starship expanded from Sunderland (Feb 2026) to Barnsley and Cambourne, and Coco/Deliveroo entered London's Canary Wharf in October 2026 (Modern Robotics tracker, Nov 2026). Robots complete most deliveries inside their geofenced zones; humans supervise remotely and handle exceptions — level 2.",
+        "zh-TW": "人行道配送機器人已在多城商用上線：Serve Robotics SEC 申報（2026 年 8 月）稱已部署逾 2,000 台機器人、覆蓋 8 大市場與 Grubhub／Wonder 合作，服務約 300 萬人口、4,000 多家餐廳；Starship 自 2026 年 2 月 Sunderland 試點擴至 Barnsley 與 Cambourne，Coco／Deliveroo 於 2026 年 10 月進駐倫敦 Canary Wharf（Modern Robotics 追蹤，2026 年 11 月）。機器人在地理圍欄區內完成大部分配送、人力遠端監督並處理例外，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-08-17",
+          "direction": "up",
+          "fingerprint": "8d1efadf95c0cd9d57769550670c17d104be5f88",
+          "publisher": "Serve Robotics (SEC Exhibit 99.1)",
+          "summary": {
+            "en": "Serve Robotics launched robot delivery with Wonder/Grubhub in Chicago, Los Angeles and Alexandria, covering 100+ restaurants in Chicago and nearly 200 in Los Angeles, and opened Washington DC and San Jose markets, reaching 8 US markets; Serve reports 2,000+ robots deployed, covering ~3M people and supporting 4,000+ restaurants.",
+            "zh-TW": "Serve 與 Grubhub（Wonder）合作，機器人配送進入芝加哥、洛杉磯、Alexandria 三地 Grubhub 市場，覆蓋芝加哥 100 多家、洛杉磯近 200 家餐廳；同時新開華盛頓 DC 與聖荷西兩大市場，全美達 8 大市場。Serve 自述已部署逾 2,000 台機器人，覆蓋約 300 萬人口、支援 4,000 多家餐廳。"
+          },
+          "tier": "A",
+          "title": "Serve Launches Robot Delivery with Wonder, Adding Grubhub to Its Growing Delivery Network",
+          "type": "company-statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1832483/000121390026090504/ea030212201ex99-1.htm"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-11-09",
+          "direction": "up",
+          "fingerprint": "91971a2f5183779a7cae9b8892cab1510fd877d6",
+          "publisher": "Modern Robotics & A.I.",
+          "summary": {
+            "en": "2026 delivery-robot tracker: Starship and Just Eat launched in Sunderland on 2026-02-25 (12 restaurants, 11,000+ households), expanding to Barnsley in April and Cambourne in October; Serve runs in 8 US cities; Coco and Deliveroo entered London's Canary Wharf in October 2026; 2026 is the year pavement robots moved from pilots to multi-city commercial operation.",
+            "zh-TW": "Starship 與 Just Eat 於 2026-02-25 在 Sunderland 啟動試點（12 家餐廳、逾 11,000 戶），4 月擴至 Barnsley、10 月擴至 Cambourne；Serve 在美國 8 城上線；Coco 與 Deliveroo 於 2026 年 10 月進駐倫敦 Canary Wharf。追蹤器指出 2026 年是配送機器人擴散之年，多家業者同步從試點走向多城商用。"
+          },
+          "tier": "B",
+          "title": "Delivery robot tracker 2026: where pavement robots run",
+          "type": "industry-report",
+          "url": "https://www.modernrobotics.co.uk/articles/delivery-robot-tracker-where-pavement-robots-drones-run-2026"
+        }
+      ]
     },
     "logi.road-transport.food-delivery-riding": {
       "weight": 1,
@@ -573,21 +615,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Inventory Counting in Warehousing (Transportation & Logistics).",
         "zh-TW": "交通與物流・倉儲中「盤點」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Autonomous inventory drones run routine counts in large warehouses: GEODIS' Gather AI drones count 15x faster than manual work, one operator scanning 1,200 pallet positions a day; Scholl's Verity drones ended shutdown-based annual counts and cut direct counting costs 50%; Dermalogica's Corvus One scanned 52 times in a year, freeing 75% of dedicated counters' time (TechTarget, June 2026). Verity's system, winner of the 2026 IERA Award, is deployed in about 200 warehouses worldwide, capturing ~500,000 images a day (IFR, June 2026). Drones complete most counting output; humans verify anomalies — level 2.",
+        "zh-TW": "自主盤點無人機已在大型倉庫常態運作：GEODIS 的 Gather AI 無人機盤點速度為人工 15 倍，1 名操作員日掃 1,200 個棧板位；Scholl 的 Verity 無人機讓年度盤點不再停倉、直接盤點成本降 50%；Dermalogica 的 Corvus One 一年掃描 52 次，專職盤點員 75% 工時被釋放（TechTarget，2026 年 6 月）。Verity 系統獲 2026 IERA 獎、已部署於全球約 200 間倉庫，每日共拍攝約 50 萬張影像（IFR，2026 年 6 月）。無人機完成大部分盤點產出、人類核對異常，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-06-17",
+          "direction": "up",
+          "fingerprint": "674076a277c3fa50087334b1f0be7fc3af2a5225",
+          "publisher": "TechTarget",
+          "summary": {
+            "en": "GEODIS deployed Gather AI drones: inventory counting 15x faster than manual, one operator scans 1,200 pallet positions a day (vs 800 by four people manually); Scholl's Verity drones ended shutdown-based annual counts and cut direct counting costs 50%; Dermalogica's Corvus One scanned 52 times in a year (600% frequency increase), freeing 75% of dedicated counters' time for other work.",
+            "zh-TW": "GEODIS 部署 Gather AI 無人機，盤點速度為人工 15 倍，1 名操作員日掃 1,200 個棧板位（人工 4 人僅 800 個）；Scholl 部署 Verity 無人機後年度盤點不再停倉、直接盤點成本降 50%；Dermalogica 部署 Corvus One 後一年掃描 52 次（頻率增 600%），專職盤點員 75% 工時被釋放改做其他工作。"
+          },
+          "tier": "B",
+          "title": "Autonomous warehouse drones streamline inventory control",
+          "type": "news",
+          "url": "https://www.techtarget.com/news/Autonomous-warehouse-drones-streamline-inventory-control/834090/"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-06-16",
+          "direction": "up",
+          "fingerprint": "40ab2dfbe92c0a55ee15b98ba006b2220496d12e",
+          "publisher": "International Federation of Robotics (IFR)",
+          "summary": {
+            "en": "Verity's fully autonomous indoor inventory drones won the 2026 IERA Award; IFR says the system is deployed in about 200 warehouses worldwide; drones fly without GPS or human intervention, scanning barcodes and capturing about 500,000 images a day across the fleet; judges praised it as a mature product successfully on the market.",
+            "zh-TW": "Verity 全自主室內盤點無人機系統獲 2026 IERA 獎，IFR 稱其已部署於全球約 200 間倉庫；無人機無 GPS、無人力干預自主巡航掃描條碼，每日共拍攝約 50 萬張影像，評審肯定其為已成功上市的成熟產品。"
+          },
+          "tier": "B",
+          "title": "IERA Award 2026 Goes to Flying Warehouse Robots by Verity from Switzerland",
+          "type": "industry-report",
+          "url": "https://ifr.org/ifr-press-releases/news/iera-award-2026-goes-to-flying-warehouse-robots-by-verity"
+        }
+      ]
     },
     "logi.warehousing.warehouse-management": {
       "weight": 1,
@@ -613,21 +697,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Forklift Operation in Warehousing (Transportation & Logistics).",
         "zh-TW": "交通與物流・倉儲中「堆高機操作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Autonomous forklifts are a commercial product at thousand-unit scale: Seegrid has deployed 2,500+ units across hundreds of facilities and 50+ customers, Linde has sold 1,500+ globally and Yale has hundreds in North America (DC Velocity, Oct 2026); Symbotic acquired Fox Robotics in February 2026, gaining ~25 customers including a Walmart pilot. Autonomous forklifts complete most pallet moves in deployed sites; humans monitor and handle exceptions — level 2.",
+        "zh-TW": "自動堆高機已是數千台量級的商用產品：Seegrid 已部署逾 2,500 台、遍及數百座設施與 50 多家客戶，Linde 全球售出逾 1,500 台、Yale 在北美有數百台（DC Velocity，2026 年 10 月）；Symbotic 於 2026 年 2 月收購 Fox Robotics，取得約 25 個客戶（含 Walmart 試點）。自動堆高機在已部署場域完成大部分棧板搬運、人力監控並處理例外，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-10-19",
+          "direction": "up",
+          "fingerprint": "76e55b466ed7699b6affdfaa05cca443403cf7d7",
+          "publisher": "DC Velocity",
+          "summary": {
+            "en": "Seegrid has shipped and deployed 2,500+ automated forklifts across hundreds of facilities and 50+ customers; Linde has sold 1,500+ globally; Yale has hundreds in North America with 50+ customers; Rocrich has 500+ units at 70-75 sites. An Interact Analysis survey (June 2026, 270+ buyers) found two-thirds plan to increase automated forklift spending within 12 months.",
+            "zh-TW": "Seegrid 已出貨部署逾 2,500 台自動堆高機，遍及數百座設施、50 多家客戶；Linde 全球售出逾 1,500 台；Yale 在北美有數百台、50 多家客戶；Rocrich 逾 500 台、70–75 個據點。Interact Analysis 2026 年 6 月對逾 270 名買家的調查顯示，三分之二計畫在 12 個月內增加自動堆高機支出。"
+          },
+          "tier": "B",
+          "title": "Automated forklifts: Hot or not?",
+          "type": "industry-report",
+          "url": "https://www.dcvelocity.com/material-handling/automated-forklifts-hot-or-not"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-02-13",
+          "direction": "up",
+          "fingerprint": "67feb8b7538b9e4fc0514b65ff2303f1ee21d420",
+          "publisher": "Food Logistics",
+          "summary": {
+            "en": "Warehouse automation leader Symbotic announced the acquisition of autonomous forklift developer Fox Robotics (FoxBot ATL) on its fiscal Q1 2026 earnings call, gaining ~25 customers including a Walmart pilot and extending its automation footprint from inside the warehouse to dock loading.",
+            "zh-TW": "倉儲自動化大廠 Symbotic 在 2026 財年第一季財報電話會議上宣布收購自動堆高機開發商 Fox Robotics（FoxBot ATL），取得約 25 個客戶（含 Walmart 試點），將自動化版圖從倉內擴至碼頭裝卸。"
+          },
+          "tier": "B",
+          "title": "Symbotic to Acquire Fox Robotics",
+          "type": "news",
+          "url": "https://www.foodlogistics.com/warehousing/material-handling-equipment/news/22960603/symbotic-symbotic-to-acquire-fox-robotics"
+        }
+      ]
     },
     "logi.planning.route-optimization": {
       "weight": 1,

@@ -32,41 +32,109 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-07#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of CNC Machining in Production (Manufacturing).",
         "zh-TW": "製造業・生產作業中「CNC 加工操作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI now assists CNC programming at commercial scale: CloudNC's CAM Assist plugs into Autodesk Fusion and Mastercam, selects tools, approach directions and cutting parameters and drafts the machine code; more than 1,000 machine shops worldwide use it, with the programmer reviewing, editing and approving the result (TechCrunch, Sept 2026). AI assists part of the programming subtask; the human leads and owns every judgment — level 1.",
+        "zh-TW": "AI 已大規模輔助 CNC 程式設計：CloudNC CAM Assist 嵌入 Autodesk Fusion 與 Mastercam，自動選擇刀具、進刀方向與切削參數並起草機台程式碼，全球逾 1,000 間工廠使用，程式設計師審核、編輯後放行（TechCrunch，2026 年 9 月）。AI 協助部分程式設計子任務、人類主導並負責全部判斷，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-09-09",
+          "direction": "up",
+          "fingerprint": "ac4a430a6fad0683d62c8205c35bf74c947cd27d",
+          "publisher": "TechCrunch",
+          "summary": {
+            "en": "CloudNC's AI-powered CAM Assist plugs into traditional CAM software (Autodesk Fusion, Mastercam), selects tools, approach directions and cutting feeds/speeds, and drafts the machine code; the user reviews, edits and approves the result. More than 1,000 machine shops worldwide use CAM Assist.",
+            "zh-TW": "CloudNC 的 AI CAM Assist 嵌入傳統 CAM 軟體（Autodesk Fusion、Mastercam），自動選擇刀具、進刀方向與切削參數並起草機台程式碼，使用者審核、編輯後放行；全球逾 1,000 間工廠使用 CAM Assist。"
+          },
+          "tier": "B",
+          "title": "CloudNC raises $20M to automate manufacturing's most pressing bottlenecks",
+          "type": "news",
+          "url": "https://techcrunch.com/2026/09/08/cloudnc-raises-20m-to-automate-manufacturings-most-pressing-bottlenecks/"
+        }
+      ]
     },
     "mfg.production.welding": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Welding in Production (Manufacturing).",
         "zh-TW": "製造業・生產作業中「焊接」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Robots complete most welding output on indoor shipyard lines: at HD Hyundai's Ulsan panel factory, 12 ceiling-mounted welding robots confirm weld positions and weld on their own, one operator managing up to 4 robots at over 3x the productivity of manual welding (Aju Press, Nov 2026); indoor production automation across cutting, welding, assembly and surface treatment has reached 75%, with one supervisor's output equal to six workers (Ship & Offshore, Nov 2026). Robots do most of the welding; humans set up, monitor and handle exceptions — level 2.",
+        "zh-TW": "機器人已完成室內船廠產線的大部分焊接產出：HD Hyundai 蔚山面板工廠 12 台懸掛式焊接機器人自行確認焊位並施焊，一人管理最多 4 台，生產力為人工焊接 3 倍以上（Aju Press，2026 年 11 月）；室內生產流程（切割、焊接、組裝、表面處理）自動化率已達 75%，一名監管人員產出相當於六名工人（Ship & Offshore，2026 年 11 月）。機器人完成大部分焊接、人類設定、監控與處理例外，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-11-10",
+          "direction": "up",
+          "fingerprint": "14772a1d56b22de89f07c6c407ae0755042b3e19",
+          "publisher": "Aju Press",
+          "summary": {
+            "en": "On-site report (visit 2026-11-05) from HD Hyundai Heavy Industries' Ulsan shipyard panel factory: 12 ceiling-mounted welding robots confirm weld positions from operator-entered hull data and weld on their own; one operator manages up to 4 robots; productivity over 3x vs manual and trailer welding; the lifting-lug line runs 24-hour unmanned production, saving ~KRW 500M a year.",
+            "zh-TW": "記者 11 月 5 日實地走訪 HD Hyundai 蔚山船廠面板工廠：12 台天花板懸掛式焊接機器人依操作員輸入的船體資訊自行確認焊位並施焊，一人可管理最多 4 台，生產力較傳統人工與拖車式焊接提升 3 倍以上；吊耳產線已是 24 小時無人化自動生產，年省約 5 億韓元。"
+          },
+          "tier": "B",
+          "title": "Inside HD Hyundai Heavy Industries' Smart Shipyard: Robots and Workers Collaborate",
+          "type": "news",
+          "url": "https://m.ajupress.com/view/20261110140470256"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-11-12",
+          "direction": "up",
+          "fingerprint": "598096778116fc668b16ceec2bfed119281304d8",
+          "publisher": "Ship & Offshore",
+          "summary": {
+            "en": "HD Hyundai's Ulsan yard has reached 75% automation across indoor production (cutting, welding, assembly, surface treatment); panel gap-welding robots work without human intervention once target data is loaded; one supervisor's output equals six workers; the group runs ~260 robots today, targeting 3,000 by 2030.",
+            "zh-TW": "HD Hyundai 蔚山船廠室內生產流程（切割、焊接、組裝、表面處理）自動化率已達 75%；面板狹縫焊接機器人載入目標數據後無需人類介入即可作業，一名監管人員的產出相當於六名工人；集團現有約 260 台機器人，目標 2030 年達 3,000 台。"
+          },
+          "tier": "B",
+          "title": "South Korean shipbuilder targets 3,000 robots in automation drive",
+          "type": "industry-report",
+          "url": "https://www.shipandoffshore.net/newships/inside-reports/detail/news/south-korean-shipbuilder-targets-3000-robots-in-automation-drive.html"
+        }
+      ]
     },
     "mfg.production.injection-molding-operation": {
       "weight": 1,
@@ -112,21 +180,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Packaging in Production (Manufacturing).",
         "zh-TW": "製造業・生產作業中「包裝」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "End-of-line packaging is largely automated at scale: Amazon's packaging automation measures each order and forms and heat-seals a fitted paper bag, with 120+ machines across 20+ US fulfillment centers and 1M+ robots network-wide (Amazon, June 2026); at MODEX 2026, Fanuc demonstrated AI-vision stacking of mixed-SKU pallets and Lucas Systems' AI pallet-building software decides stacking in real time, one customer saving nearly $1M a month (Packaging OEM, April 2026). Machines complete most bagging, sorting and palletizing output; humans monitor, change over lines and do quality control — level 2.",
+        "zh-TW": "末端包裝已大規模自動化：Amazon 包裝自動化系統量測訂單尺寸、自動製成合身紙袋並熱封，120 多台機器分布於美國 20 多個履約中心、全網逾 100 萬台機器人（Amazon，2026 年 6 月）；MODEX 2026 上 Fanuc 以 AI 視覺堆疊混合 SKU 棧板，Lucas Systems 的 AI 棧板軟體依訂單即時決定堆疊方式，有客戶每月節省近 100 萬美元（Packaging OEM，2026 年 4 月）。機器完成大部分製袋、分揀與堆疊產出、人類監控、換線與品管，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-06-04",
+          "direction": "up",
+          "fingerprint": "ab9cca1327cbae5557bcdc13281f303d34c0fc1a",
+          "publisher": "Amazon",
+          "summary": {
+            "en": "Amazon's packaging automation measures each order and automatically forms a fitted paper bag and heat-seals it; 120+ machines retrofitted across 20+ US fulfillment centers; over 1M robots deployed network-wide; Robin and Cardinal arms sort parcels with AI vision while staff handle picking and quality control.",
+            "zh-TW": "Amazon 官方說明其包裝自動化系統以感測器量測訂單尺寸，自動製成合身的紙袋並熱封，已在美國 20 多個履約中心改裝 120 多台機器；全網已部署逾 100 萬台機器人；Robin 與 Cardinal 機械臂以 AI 視覺分揀包裹，人類員工負責揀貨與品管。"
+          },
+          "tier": "A",
+          "title": "Amazon robotics: Meet the robots inside fulfillment centers",
+          "type": "company-statement",
+          "url": "https://www.aboutamazon.com/news/operations/amazon-robotics-robots-fulfillment-center"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-04-30",
+          "direction": "up",
+          "fingerprint": "36f9df0bbc3458e67966b2068752b6554fd76b09",
+          "publisher": "Packaging OEM",
+          "summary": {
+            "en": "MODEX 2026 report: Fanuc stacks mixed-SKU pallets (noodles, paper towels, zip bags) with AI vision; Lucas Systems' AI pallet-building software decides stacking in real time from orders, with one customer saving nearly $1M a month; stacking know-how is now built into the system rather than relying on veteran experience.",
+            "zh-TW": "MODEX 2026 展會報導：Fanuc 以 AI 視覺堆疊混合 SKU 棧板（泡麵、紙巾、夾鏈袋混裝），Lucas Systems 的 AI 棧板建構軟體依訂單即時決定堆疊方式，有客戶每月節省近 100 萬美元；堆疊知識已內建於系統，不再依賴老師傅經驗。"
+          },
+          "tier": "B",
+          "title": "The year of the pallet: from uniform loads to mixed-SKU, real-time builds",
+          "type": "industry-report",
+          "url": "https://www.packagingoem.com/the-year-of-the-pallet-from-uniform-loads-to-mixed-sku-real-time-builds/"
+        }
+      ]
     },
     "mfg.production.textile-sewing": {
       "weight": 1,
@@ -430,21 +540,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Predictive Maintenance in Operations (Manufacturing).",
         "zh-TW": "製造業・生產營運中「預測性維護」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Predictive maintenance is the most deployed AI use case in manufacturing facilities: Johnson Controls' 2026 report finds 53% of manufacturing executives using AI for facility performance already use it for predictive maintenance, and it is the top planned AI use (58% of executives, 55% of facility managers). Vibration-based bearing failure prediction reaches 80-90% accuracy with 5-15 days of warning (TEEPTRAK 2026 guide). AI produces most failure-prediction output; humans triage alerts and do the repairs — level 2.",
+        "zh-TW": "預測性維護是製造設施最普遍落地的 AI 用途：江森自控 2026 年報告顯示，在用 AI 改善設施績效的製造業主管中 53% 已用 AI 做預測性維護，且它是規劃中第一大用途（58% 主管、55% 設施經理正導入）；振動式軸承故障預測準確率 80–90%、可提前 5–15 天預警（TEEPTRAK 2026 指南）。AI 產出大部分故障預測、人類分流警報並動手維修，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-09-08",
+          "direction": "up",
+          "fingerprint": "7f7f2ccc52d4213d978466c35a64a3ccc73db527",
+          "publisher": "Johnson Controls",
+          "summary": {
+            "en": "Johnson Controls' 2026 AI and digital manufacturing facilities management report: among manufacturing executives using AI to improve facility performance, 53% use AI for predictive maintenance; among those planning AI adoption, 58% of executives and 55% of facility managers are deploying AI-driven predictive maintenance tools — the top planned use.",
+            "zh-TW": "江森自控《2026 AI 與數位化製造設施管理報告》調查顯示，在用 AI 改善設施績效的製造業主管中，53% 用 AI 做預測性維護；規劃導入 AI 者中，58% 的主管與 55% 的設施經理正導入 AI 驅動預測性維護工具，是規劃中第一大用途。"
+          },
+          "tier": "B",
+          "title": "AI in manufacturing facilities management",
+          "type": "industry-report",
+          "url": "https://www.johnsoncontrols.com/building-insights/feature-story/ai-manufacturing-facilities-management"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-08-26",
+          "direction": "up",
+          "fingerprint": "9a745fbfcdecb30c5e465fe7904f77991e288b52",
+          "publisher": "TEEPTRAK",
+          "summary": {
+            "en": "2026 implementation guide: vibration-based bearing failure prediction reaches 80-90% accuracy with 5-15 days of advance warning; sensor cost $300-800 per point; pragmatic mid-size factories see 3-6x ROI over three years.",
+            "zh-TW": "2026 年實施指南：振動式軸承故障預測準確率 80–90%、可提前 5–15 天預警，感測器成本每測點 300–800 美元；務實的中型工廠三年 ROI 約 3–6 倍。"
+          },
+          "tier": "C",
+          "title": "AI Predictive Maintenance – 2026 Implementation Guide",
+          "type": "industry-report",
+          "url": "https://teeptrak.com/en/ai-predictive-maintenance-2026/"
+        }
+      ]
     },
     "mfg.operations.inventory-control": {
       "weight": 1,

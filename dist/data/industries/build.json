@@ -292,21 +292,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of 3D-Printed Construction in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「3D 列印建築」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "3D-printed construction has moved from demonstration to production delivery: the U.S. Army's Fort Bliss project (July 2026) is a $62.8M production contract for 10 barracks housing 560 soldiers, printed in 58 days with delivery in about 9 months — the largest robotic construction deployment to date, at 4x the speed and 9.3% lower cost than traditional military construction; ICON's 100-home Wolf Ranch community with Lennar completed in 2025 and sold as ordinary suburban homes, with 263 printed buildings completed from 2017 to 2026 (designboom, Aug 2026). Robots print most of the wall shell; humans still do foundations, roofs, MEP and finishes — level 2.",
+        "zh-TW": "3D 列印營建已從示範走向量產交付：美軍 Fort Bliss 專案（2026 年 7 月）是 6,280 萬美元量產合約，10 棟營房容納 560 名官兵、列印僅 58 天、約 9 個月交付，是美軍迄今最大規模的機器人營建部署，速度為傳統工法 4 倍、成本低 9.3%；ICON 與 Lennar 的 Wolf Ranch 社區 100 戶已於 2025 年完工並作為一般市售住宅販售，2017–2026 年間共完成 263 棟列印建築（designboom，2026 年 8 月）。機器人完成大部分牆體列印、人類仍負責地基、屋頂、水電與裝修，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-07-28",
+          "direction": "up",
+          "fingerprint": "f73116f663f37fec9f3f9fc28a853cc0a4cf5a9d",
+          "publisher": "U.S. Army",
+          "summary": {
+            "en": "The U.S. Army unveiled the first 3D-printed barracks at Fort Bliss on 2026-07-28: 10 open-bay barracks housing 560 soldiers, printed in 58 days with about 9 months from contract to delivery; the Army calls it the largest robotic construction deployment to date, at 4x the speed and 9.3% lower cost than traditional military construction benchmarks, under a $62.8M production contract.",
+            "zh-TW": "美軍 Fort Bliss 於 2026 年 7 月 28 日為首批 3D 列印營房揭幕，10 棟開放式營房可容納 560 名官兵，列印階段僅 58 天、合約到交付約 9 個月；陸軍稱這是迄今最大規模的機器人營建部署，速度為傳統軍方營建 4 倍、成本低 9.3%。這是 6,280 萬美元量產合約，非一次性示範。"
+          },
+          "tier": "A",
+          "title": "Fort Bliss unveils new 3D-printed barracks",
+          "type": "news",
+          "url": "https://www.army.mil/article/294240/fort_bliss_unveils_new_3d_printed_barracks"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-08-29",
+          "direction": "up",
+          "fingerprint": "de9b9b8d8c36531cecebc6ce0419aa44b3c74205",
+          "publisher": "designboom",
+          "summary": {
+            "en": "ICON's Wolf Ranch community with Lennar and BIG — 100 3D-printed homes — completed in 2025 and sold as ordinary suburban homes (1,500-2,100 sq ft, with garages and solar panels); 4 Initiative 99 affordable homes completed in 2026 at Community First! Village; ICON completed 263 printed buildings and structures from 2017 to 2026.",
+            "zh-TW": "ICON 與 Lennar、BIG 合作的 Wolf Ranch 社區 100 戶 3D 列印住宅已於 2025 年完工，1,500–2,100 平方英尺、含車庫與太陽能板，作為一般市售郊區住宅販售；另有 Community First! Village 2026 年完成 4 戶 Initiative 99 平價住宅。2017–2026 年間 ICON 已完成 263 棟列印建築與結構。"
+          },
+          "tier": "B",
+          "title": "ICON uses one system to 3D-print radically different ideas of home",
+          "type": "industry-report",
+          "url": "https://www.designboom.com/architecture/icon-construction-system-3d-print-home-modes-habitation/"
+        }
+      ]
     },
     "build.site-work.rebar-tying": {
       "weight": 1,
@@ -451,21 +493,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Progress Monitoring (Drone) in Site Management (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地管理中「空拍進度監測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Drone and AI progress monitoring is a deployed commercial product class: a November 2026 comparison guide reviews 9 AI platforms (Buildots, OpenSpace Track, Doxel, DroneDeploy Progress AI, Track3D and others) that turn 360-degree and drone imagery into per-zone, per-trade progress evidence reports against BIM and schedules; ZenaTech's ZenaWorx drone platform, launched May 2026, won its first paying AI data-center construction monitoring customer in August 2026. AI produces most progress-measurement output; humans verify hidden work and exceptions — level 2.",
+        "zh-TW": "無人機＋AI 進度監測已是部署級產品類別：2026 年 11 月比較指南評比 9 款 AI 平台（Buildots、OpenSpace Track、Doxel、DroneDeploy Progress AI、Track3D 等），將 360 度與無人機影像對照 BIM 與排程，產出按工區、工種區分的進度證據報告；ZenaTech 的 ZenaWorx 無人機平台 2026 年 5 月推出，同年 8 月已取得首位 AI 資料中心營建監測付費客戶。AI 產出大部分進度量測、人類核實隱蔽工程與例外，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-11-19",
+          "direction": "up",
+          "fingerprint": "70fe766d8ed90669e539e421586f65b7fc4e8f3b",
+          "publisher": "ConstructionPlacements",
+          "summary": {
+            "en": "November 2026 comparison guide reviews 9 AI progress-monitoring platforms (Buildots, OpenSpace Track, Doxel, DroneDeploy Progress AI, Track3D and others) that compare 360-degree and drone imagery against BIM and schedules to produce per-zone, per-trade progress evidence reports instead of relying on manually entered completion percentages; cites Buildots' benchmark report published 2026-10-08.",
+            "zh-TW": "2026 年 11 月更新的比較指南評比 9 款 AI 進度監測平台（Buildots、OpenSpace Track、Doxel、DroneDeploy Progress AI、Track3D 等），能將 360 度影像、無人機影像與 BIM／排程比對，輸出按工區、工種區分的實作進度證據報告，而非僅靠人工填寫完成百分比。文中亦引述 Buildots 2026 年 10 月 8 日公布的基準報告。"
+          },
+          "tier": "B",
+          "title": "9 Best AI Construction Progress Monitoring & Tracking Software (2026)",
+          "type": "industry-report",
+          "url": "https://www.constructionplacements.com/best-construction-progress-monitoring-software/"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "robot",
+          "date": "2026-10-20",
+          "direction": "up",
+          "fingerprint": "3363a01bcc5018c0f8d1278ebbdf082a42360bb5",
+          "publisher": "ZenaTech (via GlobeNewswire/Nasdaq)",
+          "summary": {
+            "en": "ZenaTech's ZenaWorx drone-based construction intelligence software turns LiDAR aerial scans into 3D site models for progress monitoring, terrain modeling and earthwork measurement; launched May 2026, it won its first paying AI data-center construction monitoring customer in August 2026 on a subscription basis via a Drone-as-a-Service network.",
+            "zh-TW": "ZenaTech 的 ZenaWorx 無人機營建監測軟體將 LiDAR 空拍轉為 3D 工地模型，進行進度監測、地形建模與土方量測；該平台 2026 年 5 月推出，同年 8 月已取得首位 AI 資料中心營建監測付費客戶，採訂閱制、透過 Drone as a Service 網路提供服務。"
+          },
+          "tier": "C",
+          "title": "ZenaTech Details ZenaWorx Drone-Based Construction Intelligence Platform Targeting AI Data Center Development",
+          "type": "company-statement",
+          "url": "https://www.nasdaq.com/press-release/zenatech-details-zenaworx-drone-based-construction-intelligence-platform-targeting-ai"
+        }
+      ]
     },
     "build.real-estate.property-showing": {
       "weight": 1,
@@ -531,21 +615,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-07#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-07"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Listing Copywriting in Real Estate (Construction & Real Estate).",
         "zh-TW": "營建與不動產・不動產中「物件文案」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI writes most listing copy as a matter of routine: NAR's 2026 Technology Report finds writing listing descriptions is the top AI use among REALTORS at 75%, with nearly half of members using AI daily or weekly; Delta Media's January 2026 survey (via Tallbox) finds 82% of agents use AI for listing descriptions, up from 58% in 2024. AI produces most first-draft copy; agents check facts and post — level 2.",
+        "zh-TW": "AI 寫房源文案已是經紀人的日常工作流程：NAR 2026 年科技報告顯示寫房源描述以 75% 居經紀人 AI 用途之首，近半數會員每天或每週使用 AI；Delta Media 2026 年 1 月調查顯示 82% 經紀人用 AI 寫房源描述，較 2024 年的 58% 大幅上升。AI 產出大部分文案初稿、經紀人核對事實後刊登，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-09-22",
+          "direction": "up",
+          "fingerprint": "c4ea124feed570ec9b134d3d9e43ef1ffe7fdb8a",
+          "publisher": "National Association of REALTORS® (NAR)",
+          "summary": {
+            "en": "NAR's 2026 REALTORS Technology Report: nearly half of members use AI daily (23%) or weekly (25%); among members using AI, writing listing descriptions is the top use at 75%, ahead of social posts (56%) and email (52%); AI content-generation tools reach 41% usage overall.",
+            "zh-TW": "NAR 2026 年 REALTORS® Technology Report 顯示，近半數會員每天（23%）或每週（25%）使用 AI；在使用 AI 的經紀人中，寫房源描述以 75% 居所有 AI 用途之首，其次為社群貼文（56%）與 Email（52%）。AI 生成內容工具整體使用率達 41%。"
+          },
+          "tier": "B",
+          "title": "REALTORS® Adopt Technology to Save Time and Improve the Client Experience, NAR Report Finds",
+          "type": "industry-report",
+          "url": "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
+        },
+        {
+          "accessed": "2026-12-07",
+          "agent": "ai",
+          "date": "2026-07-11",
+          "direction": "up",
+          "fingerprint": "4f669fa92c7541496c9d3a0e3601bfe1732f456c",
+          "publisher": "Tallbox",
+          "summary": {
+            "en": "Citing Delta Media's January 2026 survey of real estate professionals: 82% of agents use AI to write listing descriptions, up from 58% in 2024; 97% of brokerage leaders say their agents use AI. Compass launched its AI Home Platform on 2026-07-02 covering listing marketing.",
+            "zh-TW": "引述 Delta Media 2026 年 1 月調查：82% 經紀人用 AI 寫房源描述，較 2024 年的 58% 大幅上升；97% 經紀公司主管表示旗下經紀人正在使用 AI。Compass 於 2026 年 7 月 2 日推出涵蓋房源行銷的 AI 平台。"
+          },
+          "tier": "B",
+          "title": "AI Listing Descriptions: 82% of Agents Use It. What Sells Now",
+          "type": "industry-report",
+          "url": "https://www.tallboxdesign.com/ai-listing-descriptions/"
+        }
+      ]
     },
     "build.real-estate.lease-administration": {
       "weight": 1,
