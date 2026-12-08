@@ -357,21 +357,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Performing operations by hand, e.g. removing an appendix.",
         "zh-TW": "親手執行手術，例如切除闌尾。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "Robotic-assisted surgery is moving from trials into commercial deployment: J&J's OTTAVA received FDA De Novo authorization in July 2026 and reached its first US commercial installation in November 2026, while Medtronic's Hugo performed its first US surgery at Cleveland Clinic in February 2026 and is used in 35+ countries. The AI assists the surgeon (visualization, instrument control) rather than operating autonomously — level 1.",
+        "zh-TW": "機器人輔助手術正從試驗走向商業部署：J&J OTTAVA 於 2026 年 7 月獲 FDA De Novo 授權、11 月完成美國首家商業裝機；Medtronic Hugo 於 2026 年 2 月在克里夫蘭診所完成美國首例手術，並已在 35 個以上國家使用。AI 輔助外科醫師（視覺化、器械控制），並非自主手術，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-19",
+          "direction": "up",
+          "fingerprint": "e72d4d3a439fa568035fbc7f64f13b1073103982",
+          "publisher": "Morningstar (BusinessWire)",
+          "summary": {
+            "en": "J&J announced the first US commercial installation of the OTTAVA robotic surgical system at Memorial Hermann Health System; OTTAVA received FDA De Novo authorization in July 2026.",
+            "zh-TW": "J&J 宣布 OTTAVA 機器人手術系統完成美國首家商業裝機（Memorial Hermann 醫療系統）；OTTAVA 於 2026 年 7 月獲 FDA De Novo 授權。"
+          },
+          "tier": "A",
+          "title": "Johnson & Johnson Announces First Commercial Installation of the OTTAVA Robotic Surgical System at Memorial Hermann Health System",
+          "type": "company-statement",
+          "url": "https://www.morningstar.com/news/business-wire/20261119235196/johnson-johnson-announces-first-commercial-installation-of-the-ottava-robotic-surgical-system-at-memorial-hermann-health-system"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-02-17",
+          "direction": "up",
+          "fingerprint": "ee61d0976f989c7535a6bf54948a9f6b770b0bf8",
+          "publisher": "Medtronic",
+          "summary": {
+            "en": "First US surgery with the Hugo robotic-assisted surgery system was performed at Cleveland Clinic; Hugo is now used in more than 35 countries.",
+            "zh-TW": "Hugo 機器人輔助手術系統美國首例手術於克里夫蘭診所完成；Hugo 已在 35 個以上國家使用。"
+          },
+          "tier": "A",
+          "title": "Medtronic announces first surgery with Hugo robotic-assisted surgery system in the U.S., performed at Cleveland Clinic",
+          "type": "company-statement",
+          "url": "https://news.medtronic.com/2026-02-17-Medtronic-announces-first-surgery-with-Hugo-TM-robotic-assisted-surgery-system-in-the-U-S-performed-at-Cleveland-Clinic"
+        }
+      ]
     },
     "health.treatment.robot-assisted-surgery": {
       "weight": 1,
@@ -425,21 +467,47 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Putting patients under and keeping them safe during surgery, e.g. dosing anesthetic and managing breathing.",
         "zh-TW": "麻醉病人並在手術中維持安全，例如調整麻醉藥量、管理呼吸。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "Machine-learning hypotension prediction is FDA-cleared and in clinical use: the HemoSphere Alta platform's Hypotension Prediction Index (510(k) K242451, December 2024) alerts anesthesiologists to impending low blood pressure during surgery. AI predicts; the anesthesiologist decides and acts — level 1.",
+        "zh-TW": "機器學習低血壓預測已獲 FDA 核准並用於臨床：HemoSphere Alta 平台的低血壓預測指數（510(k) K242451，2024 年 12 月）可在術中預警低血壓。AI 預測、麻醉醫師決策處置，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2024-12-09",
+          "direction": "up",
+          "fingerprint": "7d5227adedd5d1669407b8572bf80aedff9d7984",
+          "publisher": "FDA (via Innolitics)",
+          "summary": {
+            "en": "FDA cleared Edwards' HemoSphere Alta platform (510(k) K242451, December 2024), which includes the Hypotension Prediction Index — a machine-learning model that predicts intraoperative hypotension.",
+            "zh-TW": "FDA 於 2024 年 12 月核准 Edwards HemoSphere Alta 監測平台（510(k) K242451），內含機器學習低血壓預測指數（HPI），可預測術中低血壓。"
+          },
+          "tier": "A",
+          "title": "HemoSphere Alta Advanced Monitoring Platform — 510(k) K242451",
+          "type": "government-statement",
+          "url": "https://fda.innolitics.com/device/K242451"
+        }
+      ]
     },
     "health.treatment.dentistry": {
       "weight": 1,
@@ -493,21 +561,47 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Helping patients recover movement through exercise and therapy, e.g. knee rehab after surgery.",
         "zh-TW": "透過運動與治療協助病人恢復功能，例如術後膝蓋復健。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI-guided physical rehabilitation operates at commercial scale: Hinge Health's AI-led exercise therapy and coaching served 782,890 members across 2,830 clients in 2025, with revenue up 51% to $587.9M. AI guides exercise programs; clinicians oversee care plans — level 1.",
+        "zh-TW": "AI 引導的物理復健已達商業規模：Hinge Health 2025 年以 AI 主導的運動治療與指導服務 782,890 名會員、2,830 家客戶，營收成長 51% 至 5.879 億美元。AI 引導運動計畫、臨床人員監督照護方案，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-02-10",
+          "direction": "up",
+          "fingerprint": "80956d6bc52a9588b60d7256877840d8014808ec",
+          "publisher": "Hinge Health",
+          "summary": {
+            "en": "Hinge Health reported 2025 revenue of $587.9M (+51%), 2,830 clients, 25M covered lives and 782,890 members using its AI-guided digital musculoskeletal care.",
+            "zh-TW": "Hinge Health 2025 年營收 5.879 億美元（+51%），客戶 2,830 家、覆蓋 2,500 萬人、會員 782,890 人，使用其 AI 引導的數位肌肉骨骼照護。"
+          },
+          "tier": "A",
+          "title": "Hinge Health Reports Fourth Quarter and Full Year 2025 Financial Results",
+          "type": "company-statement",
+          "url": "https://www.hingehealth.com/resources/press-releases/hinge-health-reports-fourth-quarter-and-full-year-2025-financial-results/"
+        }
+      ]
     },
     "health.treatment.radiotherapy-planning": {
       "weight": 1,
@@ -561,41 +655,93 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Hands-on patient care on the ward, e.g. giving medication, changing dressings, turning patients.",
         "zh-TW": "病房中的直接照護，例如給藥、換藥、協助翻身。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "Ambient AI scribes are now deployed at scale in inpatient nursing: Penn Medicine rolled them out to 550 inpatient nurses with about 20% documentation-time reduction, and Advocate Health uses Dragon Copilot. The AI drafts notes and nurses review and sign — level 1.",
+        "zh-TW": "環境式 AI 紀錄已在住院護理大規模部署：Penn Medicine 導入 550 名住院護理師，文件時間減少約 20%；Advocate Health 採用 Dragon Copilot。AI 起草紀錄、護理師審核簽署，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-18",
+          "direction": "up",
+          "fingerprint": "b3c20c6f1ae73585d5ba49c673f96c38411152bd",
+          "publisher": "HealthTech Magazine",
+          "summary": {
+            "en": "Penn Medicine deployed ambient AI documentation for about 1,300 physicians and 600+ nurses, including 550 inpatient nurses, cutting documentation time by about 20%; Advocate Health uses Dragon Copilot.",
+            "zh-TW": "Penn Medicine 為約 1,300 名醫師與 600 多名護理師導入環境式 AI 紀錄，含 550 名住院護理師，文件時間減少約 20%；Advocate Health 採用 Dragon Copilot。"
+          },
+          "tier": "B",
+          "title": "Clinician Perspective: Ambient AI Is Returning Joy Back to Medicine",
+          "type": "news",
+          "url": "https://healthtechmagazine.net/article/2026/08/clinician-perspective-ambient-ai-returning-joy-back-medicine"
+        }
+      ]
     },
     "health.nursing-pharmacy.medication-dispensing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Checking prescriptions and preparing medicines, e.g. a pharmacist filling and verifying an order.",
         "zh-TW": "審核處方並調配藥品，例如藥師調劑並覆核。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "Robotic pharmacy dispensing is operating at production scale: Fairview runs the BD Vmax 160 at about 20,000 scripts a week with 99.8% accuracy, with robots handling the core dispensing task while pharmacists focus on clinical work — level 2.",
+        "zh-TW": "機器人藥局配藥已達生產規模：Fairview 的 BD Vmax 160 每週約配發 20,000 張處方、準確率 99.8%，機器人執行核心配藥、藥師轉向臨床工作，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-14",
+          "direction": "up",
+          "fingerprint": "885c894c4d9dee70dc9c8d64ae311ef01f37c076",
+          "publisher": "BD",
+          "summary": {
+            "en": "Fairview is the first US health system to deploy BD's Vmax 160 intelligent pharmacy robot, dispensing about 20,000 prescriptions a week at 99.8% accuracy.",
+            "zh-TW": "Fairview 為美國首家導入 BD Vmax 160 智慧藥局機器人的醫療體系，每週約配發 20,000 張處方，準確率 99.8%。"
+          },
+          "tier": "A",
+          "title": "BD Advances Intelligent Robotics to Transform the Future of Pharmacy Care at Fairview",
+          "type": "company-statement",
+          "url": "https://news.bd.com/2026-09-14-BD-Advances-Intelligent-Robotics-to-Transform-the-Future-of-Pharmacy-Care-at-Fairview"
+        }
+      ]
     },
     "health.nursing-pharmacy.patient-monitoring": {
       "weight": 1,
@@ -649,21 +795,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Drawing blood samples, e.g. finding a vein and collecting tubes for lab tests.",
         "zh-TW": "抽取血液檢體，例如找血管並採集檢驗試管。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "Aletta performs the whole blood draw autonomously — vein location by near-infrared and Doppler ultrasound, tourniquet, needle insertion, tube changes and bandaging — under a trained phlebotomist's supervision. It is FDA-authorized (De Novo, August 2026), validated in a 1,633-patient trial at 94.5% first-stick success, and is being adopted by health systems (BayCare pilot from Q4 2027; a Danish hospital has ordered devices). The machine does the core task; the human supervises — level 2.",
+        "zh-TW": "Aletta 可自主完成整個抽血流程——近紅外線與都卜勒超音波定位靜脈、上止血帶、進針、換管、貼絃帶——由受訓抽血員監督。2026 年 8 月獲 FDA De Novo 授權，1,633 人試驗首次進針成功率 94.5%，醫療體系開始採用（BayCare 2027 年第四季起試點；丹麥醫院已下單）。機器執行核心任務、人類監督，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-21",
+          "direction": "up",
+          "fingerprint": "586de9cc858e26721fd999351dea8c1366682814",
+          "publisher": "Cybernews",
+          "summary": {
+            "en": "The FDA authorized Aletta, the first autonomous blood-drawing robot, on 2026-08-19 for supervised adult outpatient use; in a 1,633-patient trial it succeeded on first needle insertion 94.5% of the time, with 0.6% mild adverse events, and one phlebotomist can supervise up to 3 devices.",
+            "zh-TW": "FDA 於 2026-08-19 授權首款自主抽血機器人 Aletta（成人門診、須有人監督）；1,633 人試驗中首次進針成功率 94.5%，輕微不良事件 0.6%，一名抽血員可同時監督 3 台。"
+          },
+          "tier": "B",
+          "title": "FDA authorizes a blood-drawing robot",
+          "type": "news",
+          "url": "https://cybernews.com/tech/robot-draw-blood/"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-02",
+          "direction": "up",
+          "fingerprint": "3b0a6b80fbaab85c0c3e87a9e48c106d94efda8c",
+          "publisher": "Journal of Urgent Care Medicine",
+          "summary": {
+            "en": "BayCare Health System plans to pilot Aletta at two Florida outpatient locations, launching Q4 2027 for 18–24 months; Northwestern Medicine, Mayo Clinic and Baylor Scott & White were premarket clinical study sites.",
+            "zh-TW": "BayCare 計畫於佛州 2 間門診試點 Aletta，預計 2027 年第四季啟動、為期 18–24 個月；Northwestern、Mayo Clinic、Baylor Scott & White 曾為上市前臨床試驗據點。"
+          },
+          "tier": "B",
+          "title": "BayCare Pilots Robotic Blood-Draw Technology in Florida",
+          "type": "news",
+          "url": "https://www.jucm.com/baycare-pilots-robotic-blood-draw-technology-in-florida/"
+        }
+      ]
     },
     "health.medical-admin.clinical-documentation": {
       "weight": 1,
@@ -835,41 +1023,93 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Booking and managing patient appointments, e.g. arranging a follow-up visit.",
         "zh-TW": "安排與管理病人預約，例如排定回診。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI scheduling agents are in live clinical use: athenahealth's AI agent books appointments and manages patient engagement, in beta at a family practice. AI handles routine booking; staff handle complex cases — level 1.",
+        "zh-TW": "AI 預約代理已在臨床實際使用：athenahealth 的 AI 代理可預約掛號並處理病人聯絡，於一家家庭診所測試中。AI 處理常規預約、人員處理複雜個案，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-02-18",
+          "direction": "up",
+          "fingerprint": "d8dc228229f62847ea5195794f0a32180ce17eae",
+          "publisher": "TechTarget",
+          "summary": {
+            "en": "athenahealth added an AI scheduling agent that books appointments and handles patient outreach; it was in beta at Red River Family Practice.",
+            "zh-TW": "athenahealth 新增 AI 預約代理，可預約掛號並處理病人聯絡；當時於 Red River Family Practice 測試中。"
+          },
+          "tier": "B",
+          "title": "Athenahealth expands AI-driven patient engagement capabilities",
+          "type": "news",
+          "url": "https://www.techtarget.com/searchhealthit/news/366639165/Athenahealth-expands-AI-driven-patient-engagement-capabilities"
+        }
+      ]
     },
     "health.medical-admin.insurance-claims-medical": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Preparing and submitting insurance claims for care delivered, e.g. filing a national health insurance claim.",
         "zh-TW": "準備並送出醫療保險申報，例如健保申報。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI is now running the payment layer at national scale: UnitedHealth's Optum Real handled 500M transactions in 2026 with about 95% e-prior-authorization and about 96% first-pass approval, cutting manual-contact cost by 76%. AI adjudicates routine claims end-to-end; humans handle exceptions — level 2.",
+        "zh-TW": "AI 已在全國規模運作醫療支付層：聯合健康 Optum Real 於 2026 年處理 5 億筆交易，電子事前授權約 95%、首次送件核准率約 96%，人工聯絡成本降低 76%。AI 端到端處理常規理賠、人力處理例外，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-04-21",
+          "direction": "up",
+          "fingerprint": "edadd1855b90e2d0ca59b079cefb4f9cae0d74cb",
+          "publisher": "PYMNTS",
+          "summary": {
+            "en": "UnitedHealth's Optum Real processed 500 million transactions in 2026, cutting manual-contact cost by 76%, with about 95% electronic prior authorization and about 96% first-pass claim approval.",
+            "zh-TW": "聯合健康 Optum Real 於 2026 年處理 5 億筆交易，人工聯絡成本降低 76%，電子事前授權約 95%、首次送件核准率約 96%。"
+          },
+          "tier": "B",
+          "title": "UnitedHealth's AI Is Rebuilding the Payment Layer of American Healthcare",
+          "type": "news",
+          "url": "https://www.pymnts.com/healthcare/2026/unitedhealths-ai-is-rebuilding-the-payment-layer-of-american-healthcare/"
+        }
+      ]
     },
     "health.mental-health.psychotherapy": {
       "weight": 1,
@@ -895,21 +1135,47 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Assessing people for mental health risks, e.g. depression questionnaires in primary care.",
         "zh-TW": "評估心理健康風險，例如基層醫療的憂鬱量表篩檢。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI mental-health screening is entering clinical deployment: Hope Therapeutics is integrating Emobot's AI depression-screening tool across its interventional psychiatry network. AI screens; clinicians diagnose and treat — level 1.",
+        "zh-TW": "AI 心理健康篩檢正進入臨床部署：Hope Therapeutics 將於其介入精神科診所網絡導入 Emobot 的 AI 憂鬱篩檢工具。AI 篩檢、臨床醫師診斷治療，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-03-30",
+          "direction": "up",
+          "fingerprint": "21b2e848632504b810676f39991d1b407e9c861a",
+          "publisher": "Hope Therapeutics / NRx Pharmaceuticals (via GlobeNewswire)",
+          "summary": {
+            "en": "Hope Therapeutics will integrate Emobot's AI-powered \"Depression Thermometer\" across its interventional psychiatry clinic network to screen for depression severity.",
+            "zh-TW": "Hope Therapeutics 將於其介入精神科診所網絡導入 Emobot 的 AI「憂鬱溫度計」，篩檢憂鬱嚴重程度。"
+          },
+          "tier": "A",
+          "title": "Hope Therapeutics, an NRx Pharmaceuticals Subsidiary (Nasdaq: NRXP), Announces Strategic Partnership with Emobot to Integrate Its AI-Powered Depression Thermometer Across Its Interventional Psychiatry Network",
+          "type": "company-statement",
+          "url": "https://www.centralcharts.com/en/2656689-nrx-pharmaceuticals-inc/news/5533284-hope-therapeutics-an-nrx-pharmaceuticals-subsidiary-nasdaq-nrxp-announces-strategic-partnership-with-emobot-to-integrate-its-ai-powered-depression-thermometer-across-its-interventional-psychiatry-network"
+        }
+      ]
     },
     "health.mental-health.crisis-hotline": {
       "weight": 1,
@@ -983,81 +1249,201 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Running clinical studies, e.g. recruiting patients and tracking safety data.",
         "zh-TW": "執行臨床試驗，例如招募受試者、追蹤安全性資料。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI trial matching is deployed system-wide at a major academic medical center: Mount Sinai launched the Triomics PRISM/OncoLLM platform across its system in January 2026 to match cancer patients to trials. AI screens and matches; trial staff confirm eligibility — level 1.",
+        "zh-TW": "AI 試驗配對已在大型學術醫學中心全院部署：西奈山 2026 年 1 月全院上線 Triomics PRISM/OncoLLM 平台，為癌症病人配對臨床試驗。AI 篩選配對、試驗人員確認資格，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-01-08",
+          "direction": "up",
+          "fingerprint": "517e9f798794e2f28a020011fcceb8f3c739c697",
+          "publisher": "Mount Sinai",
+          "summary": {
+            "en": "Mount Sinai launched Triomics' PRISM/OncoLLM platform system-wide to match cancer patients to clinical trials using AI.",
+            "zh-TW": "西奈山全院導入 Triomics PRISM/OncoLLM 平台，以 AI 為癌症病人配對臨床試驗。"
+          },
+          "tier": "A",
+          "title": "Mount Sinai Launches AI-Powered Clinical Trial Matching Platform to Expand Access to Cancer Research",
+          "type": "company-statement",
+          "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-launches-ai-powered-clinical-trial-matching-platform-to-expand-access-to-cancer-research"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-01-08",
+          "direction": "up",
+          "fingerprint": "fddbbdcee91c3d91dc2c6b7386638ec672ad4af2",
+          "publisher": "Becker's Hospital Review",
+          "summary": {
+            "en": "Becker's reports Mount Sinai's system-wide launch of an AI clinical-trial matching platform for cancer research.",
+            "zh-TW": "Becker's 報導西奈山全院上線 AI 臨床試驗配對平台，用於癌症研究。"
+          },
+          "tier": "B",
+          "title": "Mount Sinai launches AI platform for clinical trial matching",
+          "type": "news",
+          "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/mount-sinai-launches-ai-platform-for-clinical-trial-matching/"
+        }
+      ]
     },
     "health.life-sciences.medical-literature-review": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Searching and summarizing medical research, e.g. a systematic review of a treatment.",
         "zh-TW": "檢索並整理醫學研究，例如針對某療法的系統性回顧。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI literature-review assistants are in routine use by researchers, with peer-reviewed evidence of real assistance: Elicit helped screen systematic reviews and surfaced studies a classical search missed, though with lower recall (17.6% of finally included studies) and repeatability limits. AI assists screening; researchers verify — level 1.",
+        "zh-TW": "AI 文獻回顧助手已為研究者日常使用，且有同行評審證據顯示實質助益：Elicit 輔助篩選系統性回顧並找到傳統搜尋遺漏的文獻，但召回率較低（僅傳統方法最終納入文獻的 17.6%）、重複性有限。AI 輔助篩選、研究者核實，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2025-03-18",
+          "direction": "up",
+          "fingerprint": "8687ea7aa8277c2cdb208835727005e677ba9882",
+          "publisher": "BMC Medical Research Methodology (Springer Nature)",
+          "summary": {
+            "en": "A peer-reviewed evaluation found Elicit can assist systematic-review screening: it found 3 studies missed by the classical search, but only 17.6% of the studies finally included by the classical method, with repeatability and reliability limitations.",
+            "zh-TW": "同行評審研究發現 Elicit 可輔助系統性文獻回顧篩選：找到 3 篇傳統搜尋遺漏的文獻，但僅找出傳統方法最終納入文獻的 17.6%，重複性與可靠性仍有限。"
+          },
+          "tier": "B",
+          "title": "Using artificial intelligence for systematic review: the example of Elicit",
+          "type": "journal",
+          "url": "https://link.springer.com/article/10.1186/s12874-025-02528-y"
+        }
+      ]
     },
     "health.animal-health.veterinary-medicine": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Diagnosing and treating animals, e.g. vaccinating a dog or treating a sick cow.",
         "zh-TW": "診斷與治療動物，例如替狗打疫苗、醫治生病的牛。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI tools are reaching real scale in veterinary practice: Digitail serves 10,000+ veterinarians and 3M pet owners, and Lupa Pets operates in 200+ clinics, covering records, client communication and diagnostics support. AI assists across the workflow; veterinarians remain responsible — level 1.",
+        "zh-TW": "AI 工具已在獸醫實務達到實質規模：Digitail 服務 10,000 多名獸醫與 300 萬寵物主人，Lupa Pets 進駐 200 多間診所，涵蓋病歷、客戶溝通與診斷輔助。AI 輔助全流程、獸醫負責，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-19",
+          "direction": "up",
+          "fingerprint": "c6c8414056438e9f4166dd269a3cabc848089cf1",
+          "publisher": "BCC Research (via GlobeNewswire)",
+          "summary": {
+            "en": "The same BCC Research report notes Digitail serves 10,000+ veterinarians and 3M pet owners, and Lupa Pets operates in 200+ clinics.",
+            "zh-TW": "同份 BCC Research 報告指出 Digitail 服務 10,000 多名獸醫與 300 萬寵物主人，Lupa Pets 進駐 200 多間診所。"
+          },
+          "tier": "B",
+          "title": "AI Is Reshaping Veterinary Medicine: Investment Surges as Diagnostic, Documentation, and Remote Monitoring Technologies Gain Traction",
+          "type": "report",
+          "url": "https://pr.midvalejournal.com/article/AI-Is-Reshaping-Veterinary-Medicine-Investment-Surges-as-Diagnostic-Documentation-and-Remote-Monitoring-Technologies-Gain-Traction/6a85b8e6e2557832e110fcf1"
+        }
+      ]
     },
     "health.animal-health.veterinary-imaging": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Reading X-rays and scans of animals, e.g. checking a dog's hip X-ray.",
         "zh-TW": "判讀動物的 X 光與影像，例如檢查狗的髖關節 X 光。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI veterinary imaging is commercially deployed: SK Telecom's X Caliber analyzes canine X-rays in about 30 seconds and is marketed to clinics, with investment surging across veterinary AI diagnostics. AI reads images; veterinarians confirm diagnoses — level 1.",
+        "zh-TW": "AI 獸醫影像已商業部署：SK Telecom 的 X Caliber 約 30 秒可分析犬隻 X 光片並向診所推廣，獸醫 AI 診斷投資快速成長。AI 讀片、獸醫確認診斷，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-19",
+          "direction": "up",
+          "fingerprint": "c6c8414056438e9f4166dd269a3cabc848089cf1",
+          "publisher": "BCC Research (via GlobeNewswire)",
+          "summary": {
+            "en": "BCC Research reports AI veterinary diagnostics gaining traction, including SK Telecom's X Caliber, which analyzes canine X-rays in about 30 seconds.",
+            "zh-TW": "BCC Research 報告指出 AI 獸醫診斷技術加速普及，包括 SK Telecom 的 X Caliber，可在約 30 秒內分析犬隻 X 光片。"
+          },
+          "tier": "B",
+          "title": "AI Is Reshaping Veterinary Medicine: Investment Surges as Diagnostic, Documentation, and Remote Monitoring Technologies Gain Traction",
+          "type": "report",
+          "url": "https://pr.midvalejournal.com/article/AI-Is-Reshaping-Veterinary-Medicine-Investment-Surges-as-Diagnostic-Documentation-and-Remote-Monitoring-Technologies-Gain-Traction/6a85b8e6e2557832e110fcf1"
+        }
+      ]
     }
   }
 }

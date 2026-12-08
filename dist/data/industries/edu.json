@@ -12,81 +12,201 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#45",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Subject Tutoring in Teaching (Education).",
         "zh-TW": "教育・教學中「學科家教」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI tutoring is operating at national scale: Khanmigo reached 2M users, 770K US students and 795 districts in 2024–25, with registrations up 731%, and an NBER randomized trial found math gains of +0.06–0.08 SD. AI tutors; teachers guide and verify — level 1.",
+        "zh-TW": "AI 家教已在全國規模運作：Khanmigo 於 2024–25 年達 200 萬使用者、77 萬名美國學生、795 個學區，註冊成長 731%，NBER 隨機試驗發現數學成績提升 +0.06–0.08 個標準差。AI 輔導、老師引導與驗證，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-23",
+          "direction": "up",
+          "fingerprint": "031a504c8abd1f470d212fd2c90991c74e2cfc6e",
+          "publisher": "AI Lately",
+          "summary": {
+            "en": "Khanmigo in 2024–25 reached 2M users, 770K US students and 795 districts, with registrations up 731%; an NBER randomized trial found math gains of +0.06–0.08 SD.",
+            "zh-TW": "Khanmigo 於 2024–25 年達 200 萬使用者、77 萬名美國學生、795 個學區，註冊成長 731%；NBER 隨機試驗發現數學成績提升 +0.06–0.08 個標準差。"
+          },
+          "tier": "B",
+          "title": "Khanmigo Spreads Faster: Evidence",
+          "type": "news",
+          "url": "https://ailately.com/articles/khanmigo-spreads-faster-evidence"
+        }
+      ]
     },
     "edu.teaching.language-teaching": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#46",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Language Teaching in Teaching (Education).",
         "zh-TW": "教育・教學中「語言教學」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI language tutoring is a live product feature at scale: Duolingo Max (GPT-4) offers Explain My Answer free to all users since January 2026, plus Video Call with Lily and Roleplay, though only in a few languages. AI tutors conversation; learners and teachers verify — level 1.",
+        "zh-TW": "AI 語言家教已為大規模上線的產品功能：Duolingo Max（GPT-4）自 2026 年 1 月起將 Explain My Answer 免費開放給所有使用者，並提供與 Lily 視訊對話與角色扮演，但僅限少數語言。AI 輔導對話、學習者與老師驗證，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-30",
+          "direction": "up",
+          "fingerprint": "3c0fc695c4fb60af4adae267066b61053f16ae4c",
+          "publisher": "Tested Intelligence",
+          "summary": {
+            "en": "Duolingo Max (GPT-4) offers Explain My Answer free for all users since January 2026, plus Video Call with Lily and Roleplay; the AI features cover only a few languages.",
+            "zh-TW": "Duolingo Max（GPT-4）自 2026 年 1 月起將 Explain My Answer 免費開放給所有使用者，並提供與 Lily 視訊對話與角色扮演；AI 功能僅覆蓋少數語言。"
+          },
+          "tier": "B",
+          "title": "Duolingo Max Review 2026",
+          "type": "report",
+          "url": "https://testedintelligence.com/duolingo-max-review-2026/"
+        }
+      ]
     },
     "edu.teaching.classroom-teaching-k-12": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#47",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Classroom Teaching (K-12) in Teaching (Education).",
         "zh-TW": "教育・教學中「中小學課堂教學」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Generative AI is now a routine classroom tool: 80% of teachers use GenAI (TPT survey, 11,500 educators), with 59% of US K-12 teachers using AI in 2025–26 (Gallup/Walton, n=1,952), mainly to make resources (44%). AI prepares materials; teachers teach and decide — level 1.",
+        "zh-TW": "生成式 AI 已為課堂常規工具：80% 教師使用 GenAI（TPT 調查，11,500 名教育工作者），美國 K-12 教師在 2025–26 年使用 AI 的比例為 59%（Gallup／Walton，n=1,952），主要用於製作教材（44%）。AI 準備材料、老師教學與決策，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-04-22",
+          "direction": "up",
+          "fingerprint": "36c9723eda9bf2add782bfb3adafa98a028097ad",
+          "publisher": "THE Journal",
+          "summary": {
+            "en": "A TPT survey of 11,500 educators found 80% use GenAI; the top use is making resources (44%).",
+            "zh-TW": "TPT 調查 11,500 名教育工作者，80% 使用 GenAI；最常見用途為製作教學資源（44%）。"
+          },
+          "tier": "B",
+          "title": "80% of Teachers Are Using AI Tools in the Classroom",
+          "type": "news",
+          "url": "https://thejournal.com/articles/2026/04/22/80-of-teachers-are-using-ai-tools-in-the-classroom.aspx"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-09",
+          "direction": "up",
+          "fingerprint": "1af013e66f5b11aa9e211f01bf961cabe907479d",
+          "publisher": "TaygoTech",
+          "summary": {
+            "en": "Gallup/Walton (n=1,952) found 59% of US K-12 teachers used AI in 2025–26, while 74% never use AI with students.",
+            "zh-TW": "Gallup／Walton（n=1,952）發現 59% 的美國 K-12 教師於 2025–26 年使用 AI，但 74% 從未與學生一同使用 AI。"
+          },
+          "tier": "B",
+          "title": "Wrong Gate: Use Is Up to 80 Percent, Trust Is Down",
+          "type": "news",
+          "url": "https://taygotech.org/content/articles/2026-11-09-wrong-gate-use-is-up-to-80-percent-trust-is-down-classroom-adoption.html"
+        }
+      ]
     },
     "edu.teaching.university-lecturing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#48",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of University Lecturing in Teaching (Education).",
         "zh-TW": "教育・教學中「大學授課」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI lecturing assistants are deployed at universities: Google's Gemini for Education and NotebookLM are in use at Case Western Reserve, Virginia Tech, UC Riverside and Oxford (June 2026). AI prepares lectures and materials; lecturers teach and assess — level 1.",
+        "zh-TW": "AI 講堂助手已部署於大學：Google 的 Gemini for Education 與 NotebookLM 於 Case Western Reserve、弗吉尼亚理工、加州大學河濱分校與牛津大學使用中（2026 年 6 月）。AI 準備講義與材料、講師授課與評估，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-06-17",
+          "direction": "up",
+          "fingerprint": "70dfbdd7d3b65ec98a1f7478a9bd30803ae446fd",
+          "publisher": "Google",
+          "summary": {
+            "en": "Google's Gemini for Education and NotebookLM are deployed at Case Western Reserve, Virginia Tech, UC Riverside and Oxford.",
+            "zh-TW": "Google 的 Gemini for Education 與 NotebookLM 於 Case Western Reserve、弗吉尼亚理工、加州大學河濱分校與牛津大學部署使用。"
+          },
+          "tier": "A",
+          "title": "Higher Education: Gemini and NotebookLM",
+          "type": "company-statement",
+          "url": "https://blog.google/products-and-platforms/products/education/higher-education-gemini-notebooklm/"
+        }
+      ]
     },
     "edu.teaching.vocational-training": {
       "weight": 1,
@@ -112,41 +232,93 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#49",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Coding Instruction in Teaching (Education).",
         "zh-TW": "教育・教學中「程式教學」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI coding tutors are live in major learning platforms: Codecademy has an AI Learning Assistant, CodeSignal Learn has Cosmo, and Khanmigo supports coding learners. AI explains code and gives feedback; instructors set curriculum and assess — level 1.",
+        "zh-TW": "AI 程式教學已在主要學習平台上線：Codecademy 有 AI 學習助手、CodeSignal Learn 有 Cosmo、Khanmigo 支援程式學習者。AI 解釋程式與給予回饋、教師設定課程與評估，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-12-01",
+          "direction": "up",
+          "fingerprint": "fd15c59ba3683c60a3145042ecf0067f7dcec53f",
+          "publisher": "Lilach Bullock",
+          "summary": {
+            "en": "Codecademy offers an AI Learning Assistant, CodeSignal Learn offers Cosmo, and Khanmigo supports coding learners.",
+            "zh-TW": "Codecademy 提供 AI 學習助手、CodeSignal Learn 提供 Cosmo、Khanmigo 支援程式學習者。"
+          },
+          "tier": "B",
+          "title": "Best AI Tutors for Coding",
+          "type": "report",
+          "url": "https://www.lilachbullock.com/best-ai-tutors-for-coding/"
+        }
+      ]
     },
     "edu.assessment.homework-grading": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#50",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Homework Grading in Assessment (Education).",
         "zh-TW": "教育・評量中「作業批改」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI grading is validated against human raters and operating at scale: CoGrader's October 2026 validation against Texas STAAR raters reached 80.4% exact agreement and 98.3% within one point (1,764 essays), with 100,000+ teachers, 16,000 schools and 2.5M essays graded. AI grades; teachers review and finalize — level 1.",
+        "zh-TW": "AI 批改已與人類評分員對照驗證並達規模運作：CoGrader 2026 年 10 月對照德州 STAAR 評分員的驗證達精確一致率 80.4%、一分內一致率 98.3%（1,764 篇作文），服務 100,000 多名老師、16,000 所學校、批改 250 萬篇作文。AI 批改、老師審核定稿，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-23",
+          "direction": "up",
+          "fingerprint": "185d024f82eb4fd7ef6b313d4c64e23981118db1",
+          "publisher": "Edutrion",
+          "summary": {
+            "en": "CoGrader's October 2026 validation against Texas STAAR raters reached 80.4% exact agreement and 98.3% within one point (1,764 essays); CoGrader serves 100,000+ teachers, 16,000 schools and has graded 2.5M essays.",
+            "zh-TW": "CoGrader 2026 年 10 月對照德州 STAAR 評分員的驗證達精確一致率 80.4%、一分內一致率 98.3%（1,764 篇作文）；CoGrader 服務 100,000 多名老師、16,000 所學校、已批改 250 萬篇作文。"
+          },
+          "tier": "B",
+          "title": "Best AI Grading Tools",
+          "type": "report",
+          "url": "https://www.edutrion.com/blog/best-ai-grading-tools"
+        }
+      ]
     },
     "edu.assessment.exam-item-writing": {
       "weight": 1,
@@ -269,61 +441,172 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#51",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Proctoring in Assessment (Education).",
         "zh-TW": "教育・評量中「監考」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI proctoring is now standard practice in higher education: Respondus Monitor serves 1,500 universities, Proctorio has proctored 200M+ exams since 2013, and Proctortrack reports 15M exams across 150 countries; the University of Florida lists Honorlock and Proctorio as its preferred proctoring suppliers. AI monitors and flags; instructors review and decide — level 2.",
+        "zh-TW": "AI 監考已為高等教育標準做法：Respondus Monitor 服務 1,500 所大學、Proctorio 自 2013 年起監考超過 2 億場考試、Proctortrack 累計 1,500 萬場考試橫跨 150 國；佛羅里達大學將 Honorlock 與 Proctorio 列為首選監考供應商。AI 監測與標記、教師審核決定，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-23",
+          "direction": "up",
+          "fingerprint": "2a5e978f38b9b326b5be1f2d4c1d90ca19578aba",
+          "publisher": "Edutrion",
+          "summary": {
+            "en": "Respondus Monitor is used at 1,500 universities; Proctorio is an AI-only proctoring platform; Proctortrack reports more than 15 million exams proctored across 150 countries.",
+            "zh-TW": "Respondus Monitor 用於 1,500 所大學；Proctorio 為純 AI 監考平台；Proctortrack 累計監考超過 1,500 萬場考試、橫跨 150 國。"
+          },
+          "tier": "B",
+          "title": "8 Best Exam Proctoring Software in 2026 (Compared)",
+          "type": "report",
+          "url": "https://www.edutrion.com/blog/best-exam-proctoring-software"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-26",
+          "direction": "up",
+          "fingerprint": "2b76b294a044f91e9c54873860383d7093374f45",
+          "publisher": "Serpastra",
+          "summary": {
+            "en": "Proctorio has proctored more than 200 million exams since 2013 for organizations such as Purdue, Stanford and McGraw Hill; Honorlock serves higher education including the University of Florida.",
+            "zh-TW": "Proctorio 自 2013 年起已監考超過 2 億場考試，客戶包括 Purdue、史丹佛、McGraw Hill；Honorlock 服務高等教育，包括佛羅里達大學。"
+          },
+          "tier": "B",
+          "title": "6 Best Proctoring Software Tools in 2026",
+          "type": "report",
+          "url": "https://serpastra.com/blog/best-proctoring-software",
+          "dateNote": "頁面標示 2026-11-26 為最後核實日。"
+        }
+      ]
     },
     "edu.curriculum.curriculum-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#52",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Curriculum Design in Curriculum (Education).",
         "zh-TW": "教育・課程中「課程設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI lesson planning is in wide use with measured time savings: MagicSchool passed 6 million educator sign-ups and 10,000+ partner schools, weekly AI users save 5.9 hours a week (RAND/Gallup), and an EEF randomized trial (December 2024) cut preparation from 81.5 to 56.2 minutes a week (-31%) with no quality drop. AI drafts plans; teachers adapt and teach — level 1.",
+        "zh-TW": "AI 教案設計已廣泛使用且有實測的時間節省：MagicSchool 教育者註冊超過 600 萬、合作學校 10,000 多所，每週使用 AI 的老師節省 5.9 小時（RAND／Gallup），EEF 隨機試驗（2024 年 12 月）將備課時間從每週 81.5 分鐘降至 56.2 分鐘（-31%）且品質無下降。AI 起草教案、老師調整與授課，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-10-09",
+          "direction": "up",
+          "fingerprint": "bab87da521c929b312723291f8975df98d7d5249",
+          "publisher": "ForaSoft",
+          "summary": {
+            "en": "MagicSchool passed 6 million educator sign-ups and 10,000+ partner schools; RAND/Gallup found weekly AI users save 5.9 hours a week; an EEF randomized trial (December 2024) cut preparation from 81.5 to 56.2 minutes a week (-31%) with no quality drop.",
+            "zh-TW": "MagicSchool 教育者註冊超過 600 萬、合作學校 10,000 多所；RAND／Gallup 發現每週使用 AI 的老師節省 5.9 小時；EEF 隨機試驗（2024 年 12 月）將備課時間從每週 81.5 分鐘降至 56.2 分鐘（-31%）且品質無下降。"
+          },
+          "tier": "B",
+          "title": "Automated Lesson Plan Generation Software",
+          "type": "report",
+          "url": "https://www.forasoft.com/blog/article/automated-lesson-plan-generation-software"
+        }
+      ]
     },
     "edu.curriculum.instructional-video-production": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#53",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Instructional Video Production in Curriculum (Education).",
         "zh-TW": "教育・課程中「教學影片製作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI video generation has replaced traditional production for training content: Synthesia cuts video production from days to hours and from thousands of dollars to dollars per video, used by Zoom, Reuters and Heineken for training, with 140+ languages and 180–240 avatars across Synthesia, HeyGen and Colossyan. AI generates the video; trainers set content and review — level 2.",
+        "zh-TW": "AI 影片生成已取代傳統製作方式，用於培訓內容：Synthesia 將製作從數天縮短至數小時、成本從數千美元降至數美元，Zoom、路透社、喜力用於培訓，支援 140 多種語言、180–240 個虛擬人像。AI 生成影片、培訓人員設定內容與審核，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-09",
+          "direction": "up",
+          "fingerprint": "9851cf7583132f3ea9de36394168adb25ee5b0be",
+          "publisher": "AI Price Radar",
+          "summary": {
+            "en": "Synthesia cuts video production from days to hours and from thousands of dollars to dollars per video; Zoom, Reuters and Heineken use it for training.",
+            "zh-TW": "Synthesia 將影片製作從數天縮短至數小時、成本從數千美元降至數美元；Zoom、路透社、喜力用於培訓。"
+          },
+          "tier": "B",
+          "title": "Synthesia Review",
+          "type": "report",
+          "url": "https://aipriceradar.com/tool/synthesia-review"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-12-03",
+          "direction": "up",
+          "fingerprint": "511029bef34a54d1c26d5b9f9f51fd5ff1aca971",
+          "publisher": "Teachfloor",
+          "summary": {
+            "en": "Synthesia, HeyGen and Colossyan cover 140+ languages with 180–240 avatars for corporate training video generation.",
+            "zh-TW": "Synthesia、HeyGen 與 Colossyan 為企業培訓影片生成提供 140 多種語言、180–240 個虛擬人像。"
+          },
+          "tier": "B",
+          "title": "Best AI Video Generators for Corporate Training",
+          "type": "report",
+          "url": "https://www.teachfloor.com/blog/best-ai-video-generators-for-corporate-training"
+        }
+      ]
     },
     "edu.curriculum.textbook-writing": {
       "weight": 1,
@@ -349,21 +632,47 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#54",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Special Education in Care & Special Ed (Education).",
         "zh-TW": "教育・照顧與特教中「特殊教育」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is widely used in special education: 57% of special-education teachers used AI for IEP/504 plans in 2024–25 (CDT survey via EdWeek), up from 39%, with MagicSchool's IEP generator among the tools; IEP teams must review and sign. AI drafts plans; teachers and teams finalize — level 1.",
+        "zh-TW": "AI 已在特殊教育廣泛使用：57% 的特教老師於 2024–25 年使用 AI 撰寫 IEP／504 計畫（CDT 調查，經 EdWeek），從 39% 上升，MagicSchool 的 IEP 生成器為其中工具之一；IEP 團隊須審核簽署。AI 起草計畫、老師與團隊定稿，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-25",
+          "direction": "up",
+          "fingerprint": "b49cbeaffa90421551786c07db017eda6345cf00",
+          "publisher": "Edutrion",
+          "summary": {
+            "en": "A CDT survey via EdWeek found 57% of special-education teachers used AI for IEP/504 plans in 2024–25, up from 39%; MagicSchool's IEP generator is among the tools, and IEP teams must review and sign.",
+            "zh-TW": "CDT 調查（經 EdWeek）發現 57% 的特教老師於 2024–25 年使用 AI 撰寫 IEP／504 計畫，從 39% 上升；MagicSchool 的 IEP 生成器為其中工具之一，IEP 團隊須審核簽署。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Special Education Teachers",
+          "type": "report",
+          "url": "https://www.edutrion.com/blog/best-ai-tools-for-special-education-teachers"
+        }
+      ]
     },
     "edu.care-special-ed.early-childhood-education": {
       "weight": 1,
@@ -389,41 +698,110 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#55",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of School Counseling in Care & Special Ed (Education).",
         "zh-TW": "教育・照顧與特教中「學校輔導」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI counseling chatbots are deployed in schools at scale: Alongside's Kiwi operates in 200+ schools across 19 states, serving about 31,000 students for about 28,000 hours in a year, and flagged 1,800+ students for urgent intervention with a counselor notified within 5 minutes. AI screens and supports; counselors intervene — level 1.",
+        "zh-TW": "AI 輔導聊天機器人已在學校大規模部署：Alongside 的 Kiwi 進駐 200 多所學校、19 個州，一年內服務約 31,000 名學生、約 28,000 小時，標記 1,800 多名學生需緊急干預並在 5 分鐘內通知輔導老師。AI 篩檢與支援、輔導老師干預，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-10",
+          "direction": "up",
+          "fingerprint": "c74bcff7cfeb1b1c7b1d56ff86c9eb6cf48e3f34",
+          "publisher": "EdSource",
+          "summary": {
+            "en": "Alongside's Kiwi operates in 200+ schools across 19 states, serving about 31,000 students for about 28,000 hours in a year, and flagged 1,800+ students for urgent intervention, with a counselor notified within 5 minutes.",
+            "zh-TW": "Alongside 的 Kiwi 進駐 200 多所學校、19 個州，一年內服務約 31,000 名學生、約 28,000 小時，標記 1,800 多名學生需緊急干預並在 5 分鐘內通知輔導老師。"
+          },
+          "tier": "B",
+          "title": "AI Chatbot Mental Health",
+          "type": "news",
+          "url": "https://edsource.org/2026/ai-chatbot-mental-health/765694",
+          "dateNote": "頁面於 2026-09-12 更新。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-10",
+          "direction": "up",
+          "fingerprint": "d60014939d77849618b44308f572b4049e65efeb",
+          "publisher": "Counseling Psychology",
+          "summary": {
+            "en": "The US average is 372 students per school counselor, versus the ASCA-recommended 250:1 ratio, driving schools to adopt AI chatbots for support.",
+            "zh-TW": "美國平均每位學校輔導老師負責 372 名學生，遠高於 ASCA 建議的 250:1，推動學校採用 AI 聊天機器人支援。"
+          },
+          "tier": "B",
+          "title": "AI Chatbots in Schools",
+          "type": "news",
+          "url": "https://www.counselingpsychology.org/articles/ai-chatbots-in-schools-2026-09-10/"
+        }
+      ]
     },
     "edu.admin.admissions-counseling": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#56",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Admissions Counseling in Admin (Education).",
         "zh-TW": "教育・教務行政中「招生諮詢」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI admissions agents are in production at universities: an INSEAD + PwC case study (2026-10-13) found 75–80% accuracy, about 38% deflection and 5–10 minutes saved per FAQ enquiry, and NMIMS announced Salesforce Agentforce in April 2026. AI answers routine enquiries; admissions staff handle decisions — level 1.",
+        "zh-TW": "AI 招生代理已在大學投入生產：INSEAD 與 PwC 案例研究（2026-10-13）顯示準確率 75–80%、分流率約 38%、每個常見問題節省 5–10 分鐘，NMIMS 於 2026 年 4 月宣布導入 Salesforce Agentforce。AI 回答常規諮詢、招生人員處理決策，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-04",
+          "direction": "up",
+          "fingerprint": "140e65df8ca6d26b0e11ce668a823361992f22b4",
+          "publisher": "Incresco",
+          "summary": {
+            "en": "An INSEAD + PwC case study (2026-10-13) found 75–80% accuracy, about 38% deflection and 5–10 minutes saved per FAQ enquiry; NMIMS announced Salesforce Agentforce on 2026-04-09.",
+            "zh-TW": "INSEAD 與 PwC 案例研究（2026-10-13）顯示準確率 75–80%、分流率約 38%、每個常見問題節省 5–10 分鐘；NMIMS 於 2026-04-09 宣布導入 Salesforce Agentforce。"
+          },
+          "tier": "B",
+          "title": "AI Agents in University Admissions",
+          "type": "report",
+          "url": "https://www.increscotech.com/blog/ai-agents-university-admissions"
+        }
+      ]
     },
     "edu.admin.academic-advising": {
       "weight": 1,
@@ -449,21 +827,47 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#57",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of School Administration in Admin (Education).",
         "zh-TW": "教育・教務行政中「教務行政」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is used for school administration tasks: 17% of teachers use AI for admin work (THE Journal, April 2026), alongside wider classroom adoption. AI drafts notices and summaries; administrators decide — level 1.",
+        "zh-TW": "AI 已用於學校行政工作：17% 教師使用 AI 處理行政事務（THE Journal，2026 年 4 月），並有更廣的課堂採用。AI 起草通知與摘要、行政人員決策，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-04-22",
+          "direction": "up",
+          "fingerprint": "36c9723eda9bf2add782bfb3adafa98a028097ad",
+          "publisher": "THE Journal",
+          "summary": {
+            "en": "The same TPT survey (11,500 educators) found 17% of teachers use AI for administrative work.",
+            "zh-TW": "同份 TPT 調查（11,500 名教育工作者）發現 17% 教師使用 AI 處理行政工作。"
+          },
+          "tier": "B",
+          "title": "80% of Teachers Are Using AI Tools in the Classroom",
+          "type": "news",
+          "url": "https://thejournal.com/articles/2026/04/22/80-of-teachers-are-using-ai-tools-in-the-classroom.aspx"
+        }
+      ]
     }
   }
 }

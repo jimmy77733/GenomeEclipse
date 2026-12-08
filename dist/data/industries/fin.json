@@ -75,21 +75,48 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#14",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Accounts Payable/Receivable in Accounting (Finance & Insurance).",
         "zh-TW": "金融與保險・會計中「應付應收」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is now routine in accounts payable: 44% of AP teams use AI (Ardent 2025 survey of 204 leaders), with straight-through processing at 35.4% and AI exception management at 41% (IOFM 2025). AI processes routine invoices; staff handle exceptions — level 1.",
+        "zh-TW": "AI 已成為應付帳款常規工具：44% 的 AP 團隊使用 AI（Ardent 2025 年調查，204 位主管），發票直通處理率 35.4%、AI 例外管理使用率 41%（IOFM 2025）。AI 處理常規發票、人員處理例外，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-10-21",
+          "direction": "up",
+          "fingerprint": "1a792a0d3d4d5e0cc802d2885a2bd80e1e661e64",
+          "publisher": "cfopresso",
+          "summary": {
+            "en": "Ardent's State of ePayables 2025 survey (Mar–May 2025, 204 leaders) found 44% of AP teams use AI; 35.4% of invoices go straight-through and 51.0% of best-in-class teams do; IOFM 2025 found 69% use capture automation and 41% use AI exception management.",
+            "zh-TW": "Ardent《2025 年應付帳款現況》調查（2025 年 3–5 月，204 位主管）顯示 44% 的應付帳款團隊使用 AI；35.4% 發票直通處理、最佳實務團隊達 51.0%；IOFM 2025 年調查顯示 69% 使用擷取自動化、41% 使用 AI 例外管理。"
+          },
+          "tier": "B",
+          "title": "AP Automation Statistics 2026",
+          "type": "report",
+          "url": "https://cfopresso.com/blog/ap-automation-statistics-2026",
+          "dateNote": "頁面標示之日期為資料讀取日；底層數據為 Ardent 2025 年調查（2025 年 3–5 月，204 位主管）。"
+        }
+      ]
     },
     "fin.accounting.financial-statement-preparation": {
       "weight": 1,
@@ -178,61 +205,156 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#15",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Tax Filing in Accounting (Finance & Insurance).",
         "zh-TW": "金融與保險・會計中「稅務申報」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is now embedded in tax practice: 74% of tax professionals use AI several times a week and 44% automate up to a quarter of their workflow (Thomson Reuters 2026 report, 600+ respondents), with 57% ranking AI their top investment priority. AI drafts and checks filings; professionals review and sign — level 1.",
+        "zh-TW": "AI 已深入稅務實務：74% 稅務專業人士每週多次使用 AI、44% 已自動化高達四分之一工作流程（Thomson Reuters 2026 年報告，600 多位受訪者），57% 將 AI 列為首要投資。AI 起草與核對申報、專業人士審核簽署，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-10-30",
+          "direction": "up",
+          "fingerprint": "29af74390c949a48cb3ebb7b7d02a3da732559e0",
+          "publisher": "Thomson Reuters",
+          "summary": {
+            "en": "Thomson Reuters' 2026 State of Tax Professionals Report (600+ respondents) found 57% rank AI as their top investment priority, 74% use AI several times a week, and 44% already automate up to a quarter of their workflow.",
+            "zh-TW": "Thomson Reuters《2026 年稅務專業人士現況》報告（600 多位受訪者）顯示 57% 將 AI 列為首要投資、74% 每週多次使用 AI、44% 已自動化高達四分之一的工作流程。"
+          },
+          "tier": "B",
+          "title": "Tax Industry Trends 2026: Why Accuracy Is the New Standard for AI",
+          "type": "report",
+          "url": "https://tax.thomsonreuters.com/blog/tax-industry-trends-2026-why-accuracy-is-the-new-standard-for-ai/",
+          "dateNote": "頁面未標示發佈日；日期 2026-10-30 為搜尋索引的最後更新日推估，月份（2026 年 10 月）已確認。"
+        }
+      ]
     },
     "fin.accounting.payroll": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#16",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Payroll in Accounting (Finance & Insurance).",
         "zh-TW": "金融與保險・會計中「薪資作業」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI payroll tools are widely adopted: 78% of payroll professionals use AI (Symmetry survey, n=300), with 39% using it broadly. AI runs calculations and checks; payroll staff verify compliance — level 1.",
+        "zh-TW": "AI 薪資工具已廣泛採用：78% 薪資專業人士使用 AI（Symmetry 調查，n=300），39% 廣泛使用。AI 執行計算與核對、薪資人員確認合規，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-07-08",
+          "direction": "up",
+          "fingerprint": "3feb341aa836ec21101ba99ee82190ae859a0ae3",
+          "publisher": "HR Dive",
+          "summary": {
+            "en": "A Symmetry survey of 300 payroll professionals found 78% use AI in payroll and 39% use it broadly, but only 45% connect live compliance data to keep calculations tax-accurate.",
+            "zh-TW": "Symmetry 調查 300 名薪資專業人士，78% 在薪資作業使用 AI、39% 廣泛使用，但僅 45% 接通即時法規資料以維持稅務準確。"
+          },
+          "tier": "B",
+          "title": "Payroll AI adoption hits 78%, but only 45% can keep it tax-accurate",
+          "type": "news",
+          "url": "https://www.hrdive.com/press-release/20260708-payroll-ai-adoption-hits-78-but-only-45-can-keep-it-tax-accurate-symme/"
+        }
+      ]
     },
     "fin.investment.equity-research": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#17",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Equity Research in Investment (Finance & Insurance).",
         "zh-TW": "金融與保險・投資中「投資研究」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI research assistants are in production at major banks: Morgan Stanley's AskResearchGPT and RBC's Aiden are live, with Aiden lifting analyst coverage from 14.5 to 17.5 tickers, and Morningstar documents AI-assisted research across active fund management. AI drafts research; analysts verify and decide — level 1.",
+        "zh-TW": "AI 研究助手已在大型銀行投入生產：摩根士丹利 AskResearchGPT 與 RBC Aiden 已上線，Aiden 使分析師覆蓋標的從 14.5 檔增至 17.5 檔；Morningstar 報告亦記錄主動式基金管理的 AI 輔助研究。AI 起草研究、分析師核實決策，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-06-08",
+          "direction": "up",
+          "fingerprint": "b51527ea3c389c942ec0c105cdd3db6b5a7f1c6b",
+          "publisher": "Morningstar",
+          "summary": {
+            "en": "Morningstar's 2026 report documents AI adoption across active fund management, including AI-assisted research workflows at major asset managers.",
+            "zh-TW": "Morningstar 2026 年報告記錄主動式基金管理中 AI 的採用情況，包括大型資產管理公司的 AI 輔助研究流程。"
+          },
+          "tier": "B",
+          "title": "AI in Active Fund Management 2026",
+          "type": "report",
+          "url": "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt1ca9b02ee23c99d4/AI-in-Active-Fund-Management-2026.pdf"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-12-07",
+          "direction": "up",
+          "fingerprint": "a2f6bca0a8ff3ae6353bb80f97c4e3e42906c683",
+          "publisher": "BankingNewsAI",
+          "summary": {
+            "en": "Morgan Stanley's AskResearchGPT and RBC's Aiden are in production use; Aiden raised analyst coverage from 14.5 to 17.5 tickers per analyst.",
+            "zh-TW": "摩根士丹利 AskResearchGPT 與 RBC Aiden 已投入生產使用；Aiden 使每位分析師覆蓋標的從 14.5 檔增至 17.5 檔。"
+          },
+          "tier": "B",
+          "title": "AI in Investment Banking",
+          "type": "news",
+          "url": "https://www.bankingnewsai.com/ai-in-investment-banking"
+        }
+      ]
     },
     "fin.investment.quantitative-trading": {
       "weight": 1,
@@ -258,21 +380,48 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#18",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Portfolio Management in Investment (Finance & Insurance).",
         "zh-TW": "金融與保險・投資中「投資組合管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Robo-advisors manage tens of billions with AI-driven allocation: Vanguard Digital Advisor held $31B at mid-2026 (+63% in two years) and Wealthfront $47.7B. AI allocates and rebalances; humans set strategy and handle complex cases — level 1.",
+        "zh-TW": "機器人投顧以 AI 配置管理數百億美元：Vanguard Digital Advisor 截至 2026 年中管理 310 億美元（兩年成長 63%）、Wealthfront 477 億美元。AI 配置與再平衡、人類訂定策略並處理複雜個案，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-07",
+          "direction": "up",
+          "fingerprint": "be408f3ba394da7b061f4e62bcde98a6a417d260",
+          "publisher": "Axis Intelligence",
+          "summary": {
+            "en": "Vanguard Digital Advisor held $31B at 2026-06-30, up 63% in two years; digital advice is 6.37% of advised assets versus $456B human-assisted; Wealthfront reported $47.7B in its Form ADV.",
+            "zh-TW": "Vanguard Digital Advisor 截至 2026-06-30 管理 310 億美元、兩年成長 63%；數位投顧占投顧資產 6.37%，人工輔助為 4,560 億美元；Wealthfront Form ADV 申報 477 億美元。"
+          },
+          "tier": "B",
+          "title": "Robo-Advisor Statistics",
+          "type": "report",
+          "url": "https://axis-intelligence.com/robo-advisor-statistics/",
+          "dateNote": "頁面標示 2026-09-07 為資料彙整／檢索日。"
+        }
+      ]
     },
     "fin.investment.financial-advising": {
       "weight": 1,
@@ -381,61 +530,171 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#19",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Credit Underwriting in Banking (Finance & Insurance).",
         "zh-TW": "金融與保險・銀行中「信貸審核」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI credit underwriting is operating at scale: Upstart fully automated 91% of loans in Q2 2026 ($4.2B, 558,014 loans), and Better's Tinman AI decided credit in a 2m24s median versus a 21-day industry average, handling about 35% of Q4 2025 volume. AI decides routine credit; humans handle exceptions and appeals — level 2.",
+        "zh-TW": "AI 信用核貸已達規模化運作：Upstart 2026 年第二季 91% 貸款全自動化（42 億美元、558,014 筆）；Better Tinman AI 決策仲位數 2 分 24 秒，對比業界平均 21 天，約占 2025 年第四季貸款量 35%。AI 決定常規授信、人力處理例外與申訴，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-03-05",
+          "direction": "up",
+          "fingerprint": "851e1e61217322412398e2ec1f32134a4f467633",
+          "publisher": "Better Home & Finance",
+          "summary": {
+            "en": "Better's Tinman AI credit decision engine reached a fastest decision in 47 seconds and a 2m24s median, versus a 21-day industry average, and handled about 35% of Q4 2025 loan volume.",
+            "zh-TW": "Better 的 Tinman AI 信用決策引擎最快 47 秒、仲位數 2 分 24 秒完成決策，對比業界平均 21 天；約占 2025 年第四季貸款量的 35%。"
+          },
+          "tier": "A",
+          "title": "Better Announces First Conversational Credit Decision Engine in ChatGPT with OpenAI",
+          "type": "company-statement",
+          "url": "https://investors.better.com/2026-03-05-Better-Announces-First-Conversational-Credit-Decision-Engine-in-ChatGPT-with-OpenAI"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-04",
+          "direction": "up",
+          "fingerprint": "e3f939bb597dbdbd862a27ab58c1601d6c8e068c",
+          "publisher": "Upstart Holdings (SEC filing)",
+          "summary": {
+            "en": "Upstart's Q2 2026 results (SEC 8-K exhibit): 91% of loans fully automated, 558,014 loans originated, $4.2B in originations.",
+            "zh-TW": "Upstart 2026 年第二季財報（SEC 8-K 附件）：91% 貸款全自動化，發放 558,014 筆貸款、總額 42 億美元。"
+          },
+          "tier": "A",
+          "title": "Upstart Announces Second Quarter 2026 Results",
+          "type": "company-statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763926000062/upst991prq22026.htm"
+        }
+      ]
     },
     "fin.banking.loan-processing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#20",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Loan Processing in Banking (Finance & Insurance).",
         "zh-TW": "金融與保險・銀行中「放款作業」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI agents now run commercial loan processing at a real bank: Customers Bank's multi-agent system cut selected commercial-loan closings from 30–60 days to 7 days in a Q2 2026 pilot and scaled in October 2026, with humans approving every memo. AI prepares and processes; humans approve — level 1.",
+        "zh-TW": "AI 代理已在真實銀行執行商業貸款處理：Customers Bank 的多代理系統於 2026 年第二季試點將部分商業貸款結案從 30–60 天縮短至 7 天，並於 2026 年 10 月擴大實施，每份授信備忘錄皆由人類核准。AI 準備與處理、人力核准，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-19",
+          "direction": "up",
+          "fingerprint": "8901557c65afe0d0aa8d8a3dc31eb5ac3cd49069",
+          "publisher": "case-studies.ai",
+          "summary": {
+            "en": "Customers Bank's multi-agent underwriting system (built with OpenAI) closed selected commercial loans in 7 days versus 30–60 days in a Q2 2026 pilot, cutting cycle time by 95%, and scaled in October 2026; humans approve every credit memo.",
+            "zh-TW": "Customers Bank 的多代理核貸系統（與 OpenAI 合作）於 2026 年第二季試點將部分商業貸款結案時間從 30–60 天縮短至 7 天，週期縮短 95%，並於 2026 年 10 月擴大實施；每份授信備忘錄皆由人類核准。"
+          },
+          "tier": "B",
+          "title": "PA-013: Commercial Loan Closing Agents — Customers Bank",
+          "type": "report",
+          "url": "https://case-studies.ai/case-studies/process-automation/PA-013-commercial-loan-closing-agents-customers-bank/"
+        }
+      ]
     },
     "fin.banking.kyc-aml-checks": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#21",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of KYC / AML Checks in Banking (Finance & Insurance).",
         "zh-TW": "金融與保險・銀行中「KYC／洗錢防制」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI now runs KYC/AML at banking scale: 86% of UK financial firms use AI (Bank of England/FCA, 196 firms), HSBC screens about 980M transactions a month with AML AI (alerts down over 60%), and agent products like FIS's AML Investigations Agent are in production deployment. AI screens and drafts; compliance officers decide — level 2.",
+        "zh-TW": "AI 已在銀行規模執行 KYC／AML：英國 86% 金融機構使用 AI（英格蘭銀行／FCA，196 家），匯豐每月以 AML AI 篩查約 9.8 億筆交易（警示減少逾 60%），FIS AML 調查代理等產品已投入生產部署。AI 篩查與起草、合規人員決策，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-10-26",
+          "direction": "up",
+          "fingerprint": "3bcfa66392250101f3e9e37caa8b3e8851a35f0f",
+          "publisher": "Bank of England / FCA",
+          "summary": {
+            "en": "The Bank of England/FCA survey of 196 firms found 86% use AI (up from 75% in 2024) and 80% run AI agents, with AML/KYC among the most common use cases.",
+            "zh-TW": "英格蘭銀行／FCA 調查 196 家機構，86% 使用 AI（2024 年為 75%）、80% 運行 AI 代理，AML／KYC 為最常見應用之一。"
+          },
+          "tier": "A",
+          "title": "Artificial Intelligence in UK Financial Services 2026",
+          "type": "report",
+          "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-19",
+          "direction": "up",
+          "fingerprint": "614fd42e8592fc9dfae3991e2b27d03d734c0aab",
+          "publisher": "RegTech Post",
+          "summary": {
+            "en": "HSBC runs about 980M transactions a month through Google Cloud AML AI, cutting alerts by over 60%; FIS's AML Investigations Agent became available 2026-10-15, with Amalgamated Bank deploying; SAR narrative drafting time is projected to fall 80%.",
+            "zh-TW": "匯豐每月約 9.8 億筆交易經 Google Cloud AML AI 處理，警示減少逾 60%；FIS 的 AML 調查代理於 2026-10-15 上線，Amalgamated Bank 導入中；SAR 敘述撰寫時間預計減少 80%。"
+          },
+          "tier": "B",
+          "title": "AI Compliance Software: AML, KYC, SAR",
+          "type": "news",
+          "url": "https://regtechpost.com/ai/ai-compliance-software-aml-kyc-sar/"
+        }
+      ]
     },
     "fin.banking.fraud-detection": {
       "weight": 1,
@@ -504,41 +763,126 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#22",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Claims Adjusting in Insurance (Finance & Insurance).",
         "zh-TW": "金融與保險・保險中「保險理賠」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI claims handling is at production scale: AI photo estimating covers 26.4% of repairable-claims inspections (CCC 2026), simple claims reach 70–90% straight-through processing, and Aviva's 80+ AI models cut liability-determination time by 23 days. AI estimates and settles routine claims; adjusters handle complex cases — level 2.",
+        "zh-TW": "AI 理賠處理已達生產規模：AI 照片估價占可修復理賠查勘的 26.4%（CCC 2026），簡單理賠直通處理率達 70–90%，Aviva 的 80 多個 AI 模型使責任認定時間縮短 23 天。AI 估價與結案常規理賠、理算人員處理複雜案件，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-27",
+          "direction": "up",
+          "fingerprint": "03f7995d081fe73afa66d79d4587993a4dd327ae",
+          "publisher": "Penny Pincher",
+          "summary": {
+            "en": "CCC's Crash Course 2026 found AI photo estimating in 26.4% of repairable-claims inspections, cutting cycle time from 10 days to about 36 hours, with straight-through processing at 70–90% for simple claims.",
+            "zh-TW": "CCC《Crash Course 2026》顯示 AI 照片估價占可修復理賠查勘的 26.4%，處理時間從 10 天縮短至約 36 小時，簡單理賠直通處理率達 70–90%。"
+          },
+          "tier": "B",
+          "title": "AI-Powered Car Insurance Claims Automation 2026",
+          "type": "news",
+          "url": "https://pennypincher.com/articles/insurance/auto/ai-powered-car-insurance-claims-automation-2026"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-10-07",
+          "direction": "up",
+          "fingerprint": "597ffdf8caa2265c4f3847c1b6a116c933bce084",
+          "publisher": "Vantage Point",
+          "summary": {
+            "en": "Aviva runs 80+ AI models, cutting liability-determination time by 23 days and complaints by 65%, with about £60M annual value (the page's FAQ states £80M — figures differ within the source).",
+            "zh-TW": "Aviva 運行 80 多個 AI 模型，責任認定時間縮短 23 天、客訴減少 65%，年效益約 6,000 萬英鎊（該頁 FAQ 另稱 8,000 萬英鎊，同一來源內數字不一致）。"
+          },
+          "tier": "B",
+          "title": "Insurtech Trends 2026: AI Claims & Underwriting",
+          "type": "report",
+          "url": "https://www.vantagepoint.io/blog/ai/insights/insurtech-trends-2026-ai-claims-underwriting",
+          "dateNote": "初版 2026-03-13；引用數據見 2026-10-07 更新版。"
+        }
+      ]
     },
     "fin.insurance.insurance-underwriting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#23",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Insurance Underwriting in Insurance (Finance & Insurance).",
         "zh-TW": "金融與保險・保險中「核保」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI underwriting is in production at major carriers: Sixfold's AI Underwriter serves $270B GWP of customers, AIG's assistant reviewed 500,000+ submissions at 90%+ accuracy, Hiscox cut cycle time from about 3 days to 3 minutes, and STP reaches 70–90% for standard risks. AI underwrites standard risks; underwriters handle complex and large risks — level 2.",
+        "zh-TW": "AI 核保已在大型保險公司投入生產：Sixfold AI Underwriter 客戶保費規模 2,700 億美元，AIG 助手審閱 50 萬多件送件、準確率逾 90%，Hiscox 作業週期從約 3 天縮至 3 分鐘，標準風險直通處理率達 70–90%。AI 核保標準風險、核保人員處理複雜與大額風險，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-07-21",
+          "direction": "up",
+          "fingerprint": "bf3eb320eabe62162f2aea8605023b30b7579376",
+          "publisher": "Actuary.info",
+          "summary": {
+            "en": "Sixfold's AI Underwriter launched June 2026 serving $270B GWP of customers including Zurich and Generali; an AIG assistant reviewed 500,000+ E&S submissions with accuracy rising from about 75% to over 90%; Hiscox cut cycle time from about 3 days to 3 minutes.",
+            "zh-TW": "Sixfold AI Underwriter 於 2026 年 6 月上線，客戶保費規模達 2,700 億美元（含 Zurich、Generali）；AIG 助手審閱 50 萬多件超額與剩餘市場送件，準確率從約 75% 提升至 90% 以上；Hiscox 作業週期從約 3 天縮短至 3 分鐘。"
+          },
+          "tier": "B",
+          "title": "AI Underwriting, Risk Prevention & Loss Cost Assumptions 2026",
+          "type": "report",
+          "url": "https://actuary.info/insights/ai-underwriting-risk-prevention-loss-cost-assumptions-2026"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-09",
+          "direction": "up",
+          "fingerprint": "2db85214054386a1dc02a392eea19eaebc2708b4",
+          "publisher": "CGAI Group",
+          "summary": {
+            "en": "Straight-through processing reaches 70–90% for standard risks versus a 10–15% baseline; the article notes it was written with AI assistance.",
+            "zh-TW": "標準風險直通處理率達 70–90%，對比基線 10–15%；該文註明以 AI 輔助撰寫。"
+          },
+          "tier": "B",
+          "title": "Agentic Underwriting Governance in Insurance",
+          "type": "report",
+          "url": "https://blog.thecgaigroup.com/agentic-underwriting-governance-insurance"
+        }
+      ]
     },
     "fin.insurance.actuarial-analysis": {
       "weight": 1,
@@ -564,81 +908,233 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#24",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Insurance Sales in Insurance (Finance & Insurance).",
         "zh-TW": "金融與保險・保險中「保險業務」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI sales tools are being deployed across insurance distribution: State Farm is sending its OpenAI-based Navi assistant to 19,200 agent offices, and OpenAI products are in nine of ten carrier AI stacks. AI quotes and guides buyers; licensed agents close sales — level 1.",
+        "zh-TW": "AI 銷售工具正於保險通路大規模部署：State Farm 將 OpenAI 架構的 Navi 助手推廣至 19,200 間代理辦公室，OpenAI 產品進入九成保險公司 AI 技術棧。AI 報價與引導客戶、持牌代理人完成銷售，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-12-02",
+          "direction": "up",
+          "fingerprint": "1de75d8ca5b4f9e1afcffd65e529d52247c8eabb",
+          "publisher": "Actuary.info",
+          "summary": {
+            "en": "OpenAI products sit in nine of ten carrier AI stacks (IA Capital survey); State Farm's Navi assistant, built on OpenAI, is going to 19,200 agent offices; Travelers says AI agents handle 35% of low-complexity claims.",
+            "zh-TW": "OpenAI 產品進入九成保險公司 AI 技術棧（IA Capital 調查）；State Farm 的 Navi 助手（基於 OpenAI）將推廣至 19,200 間代理辦公室；Travelers 表示 AI 代理處理 35% 低複雜度理賠。"
+          },
+          "tier": "B",
+          "title": "AI in Insurance: How the Big AI Companies Are Moving In",
+          "type": "news",
+          "url": "https://actuary.info/insights/ai-companies-build-insurance-expertise-legacy-systems-anthropic-openai-palantir-2026"
+        }
+      ]
     },
     "fin.compliance-risk.regulatory-compliance": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#25",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Regulatory Compliance in Compliance & Risk (Finance & Insurance).",
         "zh-TW": "金融與保險・法遵與風控中「法遵」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI compliance tools are in production use across banks: compliance-AI spend reached $703.7M in 2026 (about 30% of regtech budgets), Corlytics serves 40% of the top-30 systemically important banks, and BMO runs Tavily AML in production. AI monitors and flags; compliance officers decide — level 1.",
+        "zh-TW": "AI 合規工具已在銀行投入生產使用：2026 年合規 AI 支出達 7.037 億美元（約占監管科技預算 30%），Corlytics 服務前 30 大系統重要性銀行中的 40%，BMO 的 Tavily AML 為生產級應用。AI 監測與示警、合規人員決策，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-27",
+          "direction": "up",
+          "fingerprint": "1412e015bc4c9e8542f5e8d0e6d807f209f37b67",
+          "publisher": "fintech.global",
+          "summary": {
+            "en": "A survey of 300 institutions and 100 vendors found 2026 compliance-AI spend of $703.7M, about 30% of regtech budgets, with 95% of scaled RegTech users applying it in at least one area.",
+            "zh-TW": "調查 300 家機構與 100 家廠商，2026 年合規 AI 支出達 7.037 億美元、約占監管科技預算 30%，規模化使用監管科技的機構 95% 至少在一個領域應用。"
+          },
+          "tier": "B",
+          "title": "How Does AI Spend Vary Across Financial Institution Sizes?",
+          "type": "report",
+          "url": "https://fintech.global/2026/11/27/how-does-ai-spend-vary-across-financial-institution-sizes/"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-19",
+          "direction": "up",
+          "fingerprint": "614fd42e8592fc9dfae3991e2b27d03d734c0aab",
+          "publisher": "RegTech Post",
+          "summary": {
+            "en": "Corlytics serves 40% of the top-30 systemically important banks; BMO's Tavily AML is cited as a first production use case.",
+            "zh-TW": "Corlytics 服務前 30 大系統重要性銀行中的 40%；BMO 的 Tavily AML 被列為首個生產級應用案例。"
+          },
+          "tier": "B",
+          "title": "AI Compliance Software: AML, KYC, SAR",
+          "type": "news",
+          "url": "https://regtechpost.com/ai/ai-compliance-software-aml-kyc-sar/"
+        }
+      ]
     },
     "fin.compliance-risk.risk-modeling": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#26",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Risk Modeling in Compliance & Risk (Finance & Insurance).",
         "zh-TW": "金融與保險・法遵與風控中「風險模型」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI risk models are both validated and deployed: a peer-reviewed study of 500,000+ US commercial loans found AI models beat logistic regression by 25% AUC, and Upstart's AI credit models fully automated 91% of its Q2 2026 loans. AI scores risk; humans set policy and limits — level 1.",
+        "zh-TW": "AI 風險模型兼具驗證與部署：同行評審研究分析 50 萬多筆美國商業貸款，AI 模型 AUC 較邏輯回歸提升 25%；Upstart 的 AI 信用模型使其 2026 年第二季 91% 貸款全自動化。AI 評分風險、人類訂定政策與限額，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-04",
+          "direction": "up",
+          "fingerprint": "e3f939bb597dbdbd862a27ab58c1601d6c8e068c",
+          "publisher": "Upstart Holdings (SEC filing)",
+          "summary": {
+            "en": "Upstart's Q2 2026 results (SEC 8-K exhibit): 91% of loans fully automated, 558,014 loans originated, $4.2B in originations — automation driven by AI credit models.",
+            "zh-TW": "Upstart 2026 年第二季財報（SEC 8-K 附件）：91% 貸款全自動化，發放 558,014 筆、總額 42 億美元，自動化由 AI 信用模型驅動。"
+          },
+          "tier": "A",
+          "title": "Upstart Announces Second Quarter 2026 Results",
+          "type": "company-statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763926000062/upst991prq22026.htm"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-03-26",
+          "direction": "up",
+          "fingerprint": "438adc6c92ae2ad7e8501e7a3035b53ae0392c8d",
+          "publisher": "The Sankalpa",
+          "summary": {
+            "en": "A peer-reviewed study of 500,000+ US commercial loans (2018–2025) found AI models improved AUC by 25% over logistic regression in credit risk prediction.",
+            "zh-TW": "同行評審研究分析 50 萬多筆美國商業貸款（2018–2025），AI 模型在信用風險預測的 AUC 較邏輯回歸提升 25%。"
+          },
+          "tier": "B",
+          "title": "The Impact of Artificial Intelligence on Credit Risk Assessment in Commercial Banking",
+          "type": "journal",
+          "url": "https://www.thesankalpa.org/article/224/pdf"
+        }
+      ]
     },
     "fin.compliance-risk.internal-control-review": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#27",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Internal Control Review in Compliance & Risk (Finance & Insurance).",
         "zh-TW": "金融與保險・法遵與風控中「內控檢查」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is entering internal audit practice: 41% of internal-audit functions routinely use AI (Optro, 211 respondents, up from 25% in 2025) and 83% are piloting or using it (Gartner, January 2026). AI drafts, summarizes and samples; auditors test and conclude — level 1.",
+        "zh-TW": "AI 正進入內部稽核實務：41% 內部稽核職能常規使用 AI（Optro，211 位受訪者，2025 年為 25%），83% 正在試點或使用（Gartner，2026 年 1 月）。AI 起草、摘要與抽樣、稽核人員測試與結論，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-12-01",
+          "direction": "up",
+          "fingerprint": "ab6fec64aef07742bde8a33c55fade0a1ae0a99a",
+          "publisher": "Optro (via CentralCharts)",
+          "summary": {
+            "en": "An Optro survey of 211 internal-audit respondents found 41% of internal-audit functions routinely use AI (up from 25% in 2025); 66% draft or summarize with GenAI and 24% use automated testing or sampling.",
+            "zh-TW": "Optro 調查 211 名內部稽核受訪者，41% 的內部稽核職能常規使用 AI（2025 年為 25%）；66% 以生成式 AI 起草或摘要、24% 使用自動化測試或抽樣。"
+          },
+          "tier": "B",
+          "title": "Internal Audit's Evolution From Watchdog to Strategic Partner Reaches an AI Crossroads, Optro Report Finds",
+          "type": "report",
+          "url": "https://www.centralcharts.com/en/news/5881500-eqs-news-internal-audit-s-evolution-from-watchdog-to-strategic-partner-reaches-an-ai-crossroads-optro-report-finds"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-10",
+          "direction": "up",
+          "fingerprint": "21ebb396b29316ed6ebe08159106c7467d38a304",
+          "publisher": "Netscribes",
+          "summary": {
+            "en": "Gartner (January 2026) found 83% of internal-audit functions are piloting or using AI.",
+            "zh-TW": "Gartner（2026 年 1 月）調查顯示 83% 內部稽核職能正在試點或使用 AI。"
+          },
+          "tier": "B",
+          "title": "Internal Audit Benchmarks 2026: Transaction Coverage, Automation Adoption & Maturity Gap",
+          "type": "report",
+          "url": "https://www.netscribes.com/internal-audit-benchmarks-2026-transaction-coverage-automation-adoption-maturity-gap/"
+        }
+      ]
     }
   }
 }

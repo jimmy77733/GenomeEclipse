@@ -74,41 +74,93 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#28",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Legal Research in Legal Practice (Law & Public Administration).",
         "zh-TW": "法律與公共行政・法律實務中「法律研究」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI legal research agents are in production at scale: 68% of surveyed firms and legal teams have deployed Harvey agents, 21% of firms run 50+ agents in production, and heavy users save about 11 hours a week (RSGI, April–June 2026). AI researches and drafts; lawyers verify and argue — level 2.",
+        "zh-TW": "AI 法律研究代理已大規模投入生產：68% 受訪律所與法務團隊已部署 Harvey 代理，21% 律所在生產環境運行 50 個以上代理，重度使用者每週節省約 11 小時（RSGI，2026 年 4–6 月）。AI 研究與起草、律師核實與辯護，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-06-17",
+          "direction": "up",
+          "fingerprint": "f049692e96df7f42e552f35f6f4b8de2bd6b2c48",
+          "publisher": "LexBlog",
+          "summary": {
+            "en": "RSGI's survey (April–June 2026, 87 respondents, 60 firms + 27 legal teams) found 68% have deployed Harvey agents, 21% of firms run 50+ agents in production, and heavy users save about 11 hours a week.",
+            "zh-TW": "RSGI 調查（2026 年 4–6 月，87 位受訪者，60 家律所＋27 個法務團隊）顯示 68% 已部署 Harvey 代理，21% 律所生產環境運行 50 個以上代理，重度使用者每週節省約 11 小時。"
+          },
+          "tier": "B",
+          "title": "RSGI's Second Harvey Report Shows Jump in Adoption",
+          "type": "news",
+          "url": "https://www.lexblog.com/2026/06/17/rsgis-second-harvey-report-shows-jump-in-adoption/"
+        }
+      ]
     },
     "law.legal-practice.litigation-drafting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#29",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Litigation Drafting in Legal Practice (Law & Public Administration).",
         "zh-TW": "法律與公共行政・法律實務中「訴訟書狀」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI litigation drafting has moved from pilot to paid commercial deployment: Wilson Sonsini, an Am Law 100 firm, signed a commercial licence for LexText, and Stanford Law licensed it in February 2026. AI drafts litigation documents; lawyers review, edit and file — level 2.",
+        "zh-TW": "AI 訴訟文書起草已從試點走向付費商業部署：Am Law 100 律所 Wilson Sonsini 簽署 LexText 商業授權，史丹佛法學院於 2026 年 2 月授權使用。AI 起草訴訟文件、律師審閱編輯後遞交，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-01",
+          "direction": "up",
+          "fingerprint": "431f4e996a96015719bbaad9723b60d8b878a61c",
+          "publisher": "Legal IT Insider",
+          "summary": {
+            "en": "Wilson Sonsini signed a paid commercial licence for LexText, the first Am Law 100 firm on a commercial licence rather than a pilot; Stanford Law licensed LexText in February 2026.",
+            "zh-TW": "Wilson Sonsini 簽署 LexText 付費商業授權，為首家採用商業授權（非試點）的 Am Law 100 律所；史丹佛法學院於 2026 年 2 月授權使用。"
+          },
+          "tier": "B",
+          "title": "Wilson Sonsini licenses LexText for litigation practice",
+          "type": "news",
+          "url": "https://legaltechnology.com/wilson-sonsini-licenses-lextext-for-litigation-practice/"
+        }
+      ]
     },
     "law.legal-practice.court-advocacy": {
       "weight": 1,
@@ -212,81 +264,201 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#43",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Notarization in Legal Practice (Law & Public Administration).",
         "zh-TW": "法律與公共行政・法律實務中「公證」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Remote online notarization is mainstream in 2026: services like Proof and Notarize operate 24/7 with a $25 first seal, and AI is used in identity verification (knowledge-based authentication, biometrics). AI verifies identity; a commissioned notary performs the notarization — level 1.",
+        "zh-TW": "遠端線上公證已在 2026 年成為主流：Proof、Notarize 等服務 24 小時運作、首個印章 25 美元，AI 用於身分驗證（知識型驗證、生物識別）。AI 驗證身分、持牌公證人執行公證，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-18",
+          "direction": "up",
+          "fingerprint": "ef689c37c42fba0c0b497faf04b9fb083206b769",
+          "publisher": "Kurums",
+          "summary": {
+            "en": "Remote online notarization is mainstream in 2026; Proof/Notarize operate 24/7 with a $25 first seal; AI is used only in identity verification — knowledge-based authentication and biometrics.",
+            "zh-TW": "遠端線上公證已在 2026 年成為主流；Proof、Notarize 24 小時運作、首個印章 25 美元；AI 僅用於身分驗證——知識型驗證、生物識別。"
+          },
+          "tier": "B",
+          "title": "Best Remote Online Notary Services 2026 Comparison",
+          "type": "report",
+          "url": "https://kurums.com/best-remote-online-notary-services-2026-comparison/"
+        }
+      ]
     },
     "law.legal-practice.legal-consultation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#30",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Legal Consultation in Legal Practice (Law & Public Administration).",
         "zh-TW": "法律與公共行政・法律實務中「法律諮詢」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI legal consultation is regulator-authorized and operating: Garfield.Law, the first AI-driven law firm in England and Wales, handles small-debt claims under £10,000 under a human solicitor's accountability (SRA, May 2025). AI advises on routine claims; a solicitor remains accountable — level 1.",
+        "zh-TW": "AI 法律諮詢已獲監管核准並實際運作：Garfield.Law 為英格蘭與威爾士首家 AI 驅動律所，處理 1 萬英鎊以下小額債務索賠，由人類律師負責（SRA，2025 年 5 月）。AI 提供常規索賠建議、律師負責，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2025-05-06",
+          "direction": "up",
+          "fingerprint": "606e8c60bb41078983bd99f1f0ad91b74298d9fe",
+          "publisher": "UK Solicitors Regulation Authority",
+          "summary": {
+            "en": "The SRA authorized Garfield.Law, the first AI-driven law firm in England and Wales, handling small-debt claims under £10,000 with a human solicitor accountable; it gives no case-law advice.",
+            "zh-TW": "英國律師監管局核准 Garfield.Law，為英格蘭與威爾士首家 AI 驅動律所，處理 1 萬英鎊以下小額債務索賠，由人類律師負責；不提供判例法建議。"
+          },
+          "tier": "A",
+          "title": "Garfield AI",
+          "type": "government-statement",
+          "url": "https://www.sra.org.uk/garfield-ai"
+        }
+      ]
     },
     "law.intellectual-property.patent-search": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#31",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Patent Search in Intellectual Property (Law & Public Administration).",
         "zh-TW": "法律與公共行政・智慧財產中「專利檢索」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI patent search is mandatory in examination: USPTO examiners use SimSearch, and its use is mandatory for plant and utility applications (memo, October 2025). AI searches prior art; examiners decide patentability — level 2.",
+        "zh-TW": "AI 專利檢索已成為審查強制工具：美國專利商標局審查員使用 SimSearch，植物與實用新型申請強制使用（2025 年 10 月備忘錄）。AI 檢索先前技術、審查員決定可專利性，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2025-08-14",
+          "direction": "up",
+          "fingerprint": "ffe722ca9558350bc0af81ec161df5b4e900220b",
+          "publisher": "USPTO",
+          "summary": {
+            "en": "The USPTO announced SimSearch, an AI-assisted examination tool, is in use by patent examiners.",
+            "zh-TW": "美國專利商標局宣布 AI 輔助審查工具 SimSearch 已由專利審查員使用。"
+          },
+          "tier": "A",
+          "title": "Another USPTO AI-Assisted Examination Tool Ready for Prime Time",
+          "type": "government-statement",
+          "url": "https://www.uspto.gov/about-us/news-updates/another-uspto-ai-assisted-examination-tool-ready-prime-time"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2025-10-24",
+          "direction": "up",
+          "fingerprint": "647e039ec1593f0f14327554df6ae1960ce1986a",
+          "publisher": "USPTO",
+          "summary": {
+            "en": "A USPTO memo made SimSearch use mandatory for plant and utility applications, with the ASAP! pilot running from 2025-10-08.",
+            "zh-TW": "美國專利商標局備忘錄規定植物與實用新型申請須強制使用 SimSearch，ASAP! 試點自 2025-10-08 起運行。"
+          },
+          "tier": "A",
+          "title": "MPEP Similarity Search",
+          "type": "government-statement",
+          "url": "https://www.uspto.gov/sites/default/files/documents/MPEP-similarity-search.pdf"
+        }
+      ]
     },
     "law.intellectual-property.patent-drafting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#32",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Patent Drafting in Intellectual Property (Law & Public Administration).",
         "zh-TW": "法律與公共行政・智慧財產中「專利撰寫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI patent drafting is producing real output at volume: DeepIP has drafted about 8,500 applications with up to 50% time reduction, and Rowan Patents reports 36% productivity gains. AI drafts claims and specifications; patent attorneys review and file — level 2.",
+        "zh-TW": "AI 專利撰寫已產出實質數量：DeepIP 已起草約 8,500 件申請、起草時間最多減少 50%，Rowan Patents 回報生產力提升 36%。AI 起草請求項與說明書、專利律師審閱後遞交，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-07-17",
+          "direction": "up",
+          "fingerprint": "249cd2e872cc36e7ff041a9dda3530b3547a7caa",
+          "publisher": "Rework",
+          "summary": {
+            "en": "DeepIP has drafted about 8,500 patent applications with up to 50% drafting-time reduction, and Rowan Patents reports a 36% productivity gain — all vendor-reported and unverified.",
+            "zh-TW": "DeepIP 已起草約 8,500 件專利申請、起草時間最多減少 50%，Rowan Patents 回報生產力提升 36%，皆為廠商自述、未經核實。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Patent Drafting 2026",
+          "type": "report",
+          "url": "https://resources.rework.com/tools/ai-tools/best-ai-tools-for-patent-drafting-2026"
+        }
+      ]
     },
     "law.intellectual-property.trademark-monitoring": {
       "weight": 1,
@@ -312,81 +484,201 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#34",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Judicial Decision in Judiciary (Law & Public Administration).",
         "zh-TW": "法律與公共行政・司法中「法官判決」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is assisting judicial decision-making in a live court pilot: 6 Los Angeles Superior Court civil judges use Learned Hand AI for summaries and tentative-ruling drafts (from February 2026). AI drafts; judges decide — level 1.",
+        "zh-TW": "AI 已在真實法庭試點中輔助司法決策：洛杉磯高等法院 6 名民事法官自 2026 年 2 月起使用 Learned Hand AI 撰寫案件摘要與暫定裁決草稿。AI 起草、法官決策，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-03-22",
+          "direction": "up",
+          "fingerprint": "9cb42513ca5be70c63aba19fa4c8a41bc2da0b73",
+          "publisher": "Decrypt",
+          "summary": {
+            "en": "Los Angeles Superior Court's pilot (from February 2026) has 6 civil judges using Learned Hand AI for case summaries and tentative-ruling drafts, under an about-$300K contract running to early 2027; criminal cases are excluded.",
+            "zh-TW": "洛杉磯高等法院試點（2026 年 2 月起）由 6 名民事法官使用 Learned Hand AI 撰寫案件摘要與暫定裁決草稿，合約約 30 萬美元至 2027 年初；刑事案件排除在外。"
+          },
+          "tier": "B",
+          "title": "AI Enters the Courtroom: Los Angeles Pilot Program",
+          "type": "news",
+          "url": "https://decrypt.co/361852/ai-enters-courtroom-los-angeles-pilot-program?amp=1"
+        }
+      ]
     },
     "law.judiciary.court-transcription": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#33",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Court Transcription in Judiciary (Law & Public Administration).",
         "zh-TW": "法律與公共行政・司法中「法庭記錄」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI court transcription is deployed and validated: Whisper large-v2 reached 96.5% accuracy on 100 Queensland sentencing hearings (October 2026), and BEINCOURT's CourtCapture AI is deployed in 1,250+ US/Canadian courtrooms. AI transcribes; court staff verify the record — level 2.",
+        "zh-TW": "AI 法庭轉錄已部署並經驗證：Whisper large-v2 在 100 場昆士蘭量刑庭審達 96.5% 準確率（2026 年 10 月），BEINCOURT CourtCapture AI 已部署於美加 1,250 多間法庭。AI 轉錄、法庭人員核對紀錄，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-12-03",
+          "direction": "up",
+          "fingerprint": "25ba4fd07d79b39d4b8aa85379b7df78e5483721",
+          "publisher": "SpeechFlux",
+          "summary": {
+            "en": "The Queensland Sentencing Advisory Council (October 2026) tested Whisper large-v2 on 100 sentencing hearings, reaching 96.5% accuracy (3.5% WER), with 91% of cases under 10% error; SoniClear RealTime 10 launched 2026-09-08.",
+            "zh-TW": "昆士蘭量刑諮詢委員會（2026 年 10 月）以 Whisper large-v2 測試 100 場量刑庭審，準確率 96.5%（錯誤率 3.5%），91% 案件錯誤率低於 10%；SoniClear RealTime 10 於 2026-09-08 上線。"
+          },
+          "tier": "B",
+          "title": "Speech Recognition & Legal Transcription",
+          "type": "report",
+          "url": "https://www.speechflux.com/2026/12/speech-recognition-legal-transcription.html"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-12-07",
+          "direction": "up",
+          "fingerprint": "302fcc2da821e496780571037dc8008ec150e514",
+          "publisher": "BEINCOURT (via Morningstar/BusinessWire)",
+          "summary": {
+            "en": "BEINCOURT launched CourtCapture AI, a court transcription platform it says is deployed in 1,250+ US and Canadian courtrooms (vendor announcement).",
+            "zh-TW": "BEINCOURT 推出 CourtCapture AI 法庭轉錄平台，宣稱已部署於美國與加拿大 1,250 多間法庭（廠商公告）。"
+          },
+          "tier": "C",
+          "title": "BEINCOURT Launches Modular Edge AI Platform for Courts Running on HP Z Workstations Powered by Intel",
+          "type": "company-statement",
+          "url": "https://www.morningstar.com/news/business-wire/20261207800437/beincourt-launches-modular-edge-ai-platform-for-courts-running-on-hp-z-workstations-powered-by-intel"
+        }
+      ]
     },
     "law.judiciary.case-triage": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#35",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Case Triage in Judiciary (Law & Public Administration).",
         "zh-TW": "法律與公共行政・司法中「案件分流」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI case triage is operating in a live court: Los Angeles Superior Court's Learned Hand pilot triages civil cases from intake through draft rulings (from February 2026). AI sorts and summarizes; judges decide — level 1.",
+        "zh-TW": "AI 案件分流已在真實法庭運作：洛杉磯高等法院 Learned Hand 試點自 2026 年 2 月起對民事案件從受理到裁決草稿進行分流。AI 分類摘要、法官決策，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-03-22",
+          "direction": "up",
+          "fingerprint": "9cb42513ca5be70c63aba19fa4c8a41bc2da0b73",
+          "publisher": "Decrypt",
+          "summary": {
+            "en": "The same LA pilot's Learned Hand AI covers intake through draft rulings for civil cases, triaging and summarizing cases before judges.",
+            "zh-TW": "同一洛杉磯試點的 Learned Hand AI 涵蓋民事案件從受理到裁決草稿，於法官審理前分流與摘要案件。"
+          },
+          "tier": "B",
+          "title": "AI Enters the Courtroom: Los Angeles Pilot Program",
+          "type": "news",
+          "url": "https://decrypt.co/361852/ai-enters-courtroom-los-angeles-pilot-program?amp=1"
+        }
+      ]
     },
     "law.public-administration.administrative-paperwork": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#44",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Administrative Paperwork in Public Administration (Law & Public Administration).",
         "zh-TW": "法律與公共行政・公共行政中「行政文書」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI drafting assistants are deployed in government administration: France's DINUM Albert, a sovereign LLM assistant, has been deployed since April 2024 in civil courts and France Services counters, drafting and summarizing for civil servants. AI drafts; civil servants review and decide — level 1.",
+        "zh-TW": "AI 起草助手已部署於政府行政：法國 DINUM 的 Albert（主權大型語言模型助手）自 2024 年 4 月起部署於民事法院與 France Services 櫃檯，為公務員起草與摘要文件。AI 起草、公務員審核決定，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-04-26",
+          "direction": "up",
+          "fingerprint": "24dd61f2e0df56f84530dbf449a21bf6d31fed3a",
+          "publisher": "DestiLabs",
+          "summary": {
+            "en": "Compiled in April 2026 from primary sources, the tracker records France's DINUM Albert sovereign LLM assistant, deployed in April 2024 in civil courts and France Services counters, drafting and summarizing for civil servants.",
+            "zh-TW": "該追蹤器於 2026 年 4 月從主要來源彙整，記錄法國 DINUM Albert 主權 LLM 助手於 2024 年 4 月部署於民事法院與 France Services 櫃檯，為公務員起草與摘要。"
+          },
+          "tier": "B",
+          "title": "Government AI Tracker",
+          "type": "report",
+          "url": "https://www.destilabs.com/government-ai-tracker"
+        }
+      ]
     },
     "law.public-administration.policy-research": {
       "weight": 1,
@@ -412,141 +704,371 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#36",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Permit Processing in Public Administration (Law & Public Administration).",
         "zh-TW": "法律與公共行政・公共行政中「許可審查」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI permit processing is cutting real wait times: Honolulu's CivCheck cut median permit waits by 40% (4 to 2.5 months), Denver launched AI Pre-check in November 2026, and Syracuse saved 3,100+ staff hours in a year. AI pre-checks applications; officials approve — level 1.",
+        "zh-TW": "AI 建照處理已實質縮短等待時間：檀香山 CivCheck 將中位等待時間縮短 40%（4 個月至 2.5 個月），丹佛於 2026 年 11 月上線 AI 預審，雪城一年節省 3,100 多小時人力。AI 預審申請、官員核准，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-08-21",
+          "direction": "up",
+          "fingerprint": "405dcf9bee15df71168207268947028763fceec6",
+          "publisher": "Stateline (via KCN Online)",
+          "summary": {
+            "en": "Honolulu's CivCheck cut the median housing-permit wait from 4 to 2.5 months (-40%), review cycles from 3.4 to 1.4, and applicant time from 73 to 32.5 days.",
+            "zh-TW": "檀香山的 CivCheck 將住宅建照中位等待時間從 4 個月縮短至 2.5 個月（-40%），審查輪次從 3.4 降至 1.4，申請人耗時從 73 天降至 32.5 天。"
+          },
+          "tier": "B",
+          "title": "Cities Turn to AI to Speed Housing Permitting",
+          "type": "news",
+          "url": "https://www.kcnonline.com/wp/2026/08/21/cities-turn-to-ai-to-speed-housing-permitting/"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-19",
+          "direction": "up",
+          "fingerprint": "f4a9351972b7dd178e2746f8342f0330a5325d60",
+          "publisher": "Clariti (via PR Newswire)",
+          "summary": {
+            "en": "Denver launched AI Pre-check in November 2026; Honolulu and Toronto decisions were 55% faster, and Syracuse saved 3,100+ staff hours in its first 12 months.",
+            "zh-TW": "丹佛於 2026 年 11 月上線 AI 預審；檀香山與多倫多決策速度提升 55%，雪城首 12 個月節省 3,100 多小時人力。"
+          },
+          "tier": "C",
+          "title": "Cities Modernize Community Development Processes with Clariti to Speed Up Permitting",
+          "type": "company-statement",
+          "url": "https://www.prnewswire.com/news-releases/cities-modernize-community-development-processes-with-clariti-to-speed-up-permitting-302944733.html"
+        }
+      ]
     },
     "law.public-administration.public-service-counter": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#37",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Public Service Counter in Public Administration (Law & Public Administration).",
         "zh-TW": "法律與公共行政・公共行政中「公務櫃台」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI public-service counters are live at national scale: the UK's GOV.UK Chat answered 15,000+ citizen questions in its first weeks (7,800+ users), with pilot accuracy improving from 76% to 90%. AI answers routine queries; staff handle complex cases — level 1.",
+        "zh-TW": "AI 公共服務櫃檯已在國家規模上線：英國 GOV.UK Chat 首數週回答 15,000 多個民眾問題（7,800 多名使用者），試點準確率從 76% 提升至 90%。AI 回答常規問題、人員處理複雜個案，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-05-14",
+          "direction": "up",
+          "fingerprint": "e13e06cf0a23fd3c21347eca0ad83dd61b0f161a",
+          "publisher": "UK Government Digital Service",
+          "summary": {
+            "en": "GOV.UK Chat (Claude via Amazon Bedrock) soft-launched 2026-03-26, serving 7,800+ users and 15,000+ questions in its first weeks.",
+            "zh-TW": "GOV.UK Chat（Claude，經 Amazon Bedrock）於 2026-03-26 軟上線，首數週服務 7,800 多名使用者、回答 15,000 多個問題。"
+          },
+          "tier": "A",
+          "title": "GOV.UK Chat launches",
+          "type": "government-statement",
+          "url": "https://gds.blog.gov.uk/2026/05/14/gov-uk-chat-launches/"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-03-16",
+          "direction": "up",
+          "fingerprint": "0d5ccf4e76e14c0085a179011a0d1ddc45018628",
+          "publisher": "UK Government Digital Service",
+          "summary": {
+            "en": "Two GOV.UK Chat pilots reached 10,136 users and 26,508 questions, with answer accuracy improving from 76% to 90%.",
+            "zh-TW": "兩次 GOV.UK Chat 試點共 10,136 名使用者、26,508 個問題，回答準確率從 76% 提升至 90%。"
+          },
+          "tier": "A",
+          "title": "5 things we learned testing GOV.UK Chat, an AI assistant for government",
+          "type": "government-statement",
+          "url": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government/"
+        }
+      ]
     },
     "law.public-administration.statistical-surveys": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#38",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Statistical Surveys in Public Administration (Law & Public Administration).",
         "zh-TW": "法律與公共行政・公共行政中「統計調查」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is being built into national statistics: the DHS Program (90+ countries, 450+ surveys) pilots AI for anomaly detection, report drafting and a data assistant, and Hong Kong's Census & Statistics Department will use internally developed AI tools to integrate administrative data in its 2026 census, interviewing only about 10% of households in detail. AI assists processing; statisticians validate — level 1.",
+        "zh-TW": "AI 正被建入國家統計：DHS 計畫（90 多國、450 多次調查）試點以 AI 進行異常偵測、報告起草與資料助手，香港統計處將於 2026 年人口普查以自行開發的 AI 工具整合行政資料，僅約一成家戶需接受詳細訪問。AI 輔助處理、統計人員驗證，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-10-22",
+          "direction": "up",
+          "fingerprint": "6624ab0523fd3565939447ca6e00ca5997b2534a",
+          "publisher": "DHS Program (IUSSP–PAA webinar)",
+          "summary": {
+            "en": "The DHS Program (90+ countries, 450+ surveys) is piloting AI in anomaly detection, report drafting and a data assistant.",
+            "zh-TW": "DHS 計畫（90 多國、450 多次調查）正試點以 AI 進行異常偵測、報告起草與資料助手。"
+          },
+          "tier": "A",
+          "title": "Use of AI in the DHS Program",
+          "type": "report",
+          "url": "https://iussp.org/sites/default/files/Madeleine%20Short%20Fabic_Use_of_AI_in_the_DHS_Program_IUSSP-PAA_Webinar.pdf"
+        },
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-03-19",
+          "direction": "up",
+          "fingerprint": "a60ffe5819686d9903c2b1c42d8022b330decf25",
+          "publisher": "Hong Kong Census and Statistics Department",
+          "summary": {
+            "en": "From the 2026 Population Census, C&SD will integrate government administrative data through internally developed AI tools, selecting about one tenth of households for detailed interviews with a shortened questionnaire.",
+            "zh-TW": "自 2026 年人口普查起，統計處將以自行開發的 AI 工具整合各政府行政資料，僅選約一成家戶進行詳細訪問（縮短問卷）。"
+          },
+          "tier": "A",
+          "title": "Counting Smarter: How Administrative Data Enhances the Quality of Social Statistics",
+          "type": "government-statement",
+          "url": "https://www.censtatd.gov.hk/en/chat20260319.html"
+        }
+      ]
     },
     "law.public-safety-border.police-patrol": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#41",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Police Patrol in Public Safety & Border (Law & Public Administration).",
         "zh-TW": "法律與公共行政・治安與邊境中「警察巡邏」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI patrol tools are in live police use: Lakeland, Florida police use Axon body-cam AI, cutting report writing time by 30–50%, and ALPR in patrol; an LA review found 337 stolen cars recovered but 161 misidentifications. AI drafts reports and flags plates; officers verify and act — level 1.",
+        "zh-TW": "AI 巡邏工具已在警方實際使用：佛羅里達州湖兰德警局使用 Axon 官目相機 AI，報告撰寫時間減少 30–50%，並使用車牌識別系統；洛杉磯審查發現找回 337 輛失竊車、但有 161 次誤識。AI 起草報告與標記車牌、警員驗證處理，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-04-28",
+          "direction": "up",
+          "fingerprint": "ccc1a5e0bc43e2548292434d83ae41f86834e6ff",
+          "publisher": "The Ledger",
+          "summary": {
+            "en": "Lakeland FL police use Axon body-cam AI, cutting report writing time by 30–50%, and ALPR in patrol; an LA review found 337 stolen cars recovered but 161 misidentifications.",
+            "zh-TW": "佛羅里達州湖兰德警局使用 Axon 官目相機 AI，報告撰寫時間減少 30–50%，並在巡邏使用車牌識別；洛杉磯審查發現找回 337 輛失竊車、但有 161 次誤識。"
+          },
+          "tier": "B",
+          "title": "Lakeland Florida police seek AI-equipped tools for officers",
+          "type": "news",
+          "url": "https://www.theledger.com/story/news/crime/2026/04/28/lakeland-florida-police-seek-ai-equipped-tools-for-officers/89823583007/"
+        }
+      ]
     },
     "law.public-safety-border.customs-inspection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#39",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Customs Inspection in Public Safety & Border (Law & Public Administration).",
         "zh-TW": "法律與公共行政・治安與邊境中「海關檢查」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI customs screening is deployed at a national border: Lithuanian Customs' DIRVA system (built with Novian) analyzes about 1,000 X-ray images a day, scoring risk and prioritizing wagons, with full wagon analysis in under 4–5 minutes (was 8). AI recommends; analysts make the final decision — level 1.",
+        "zh-TW": "AI 海關篩查已在國家邊境部署：立陶宛海關的 DIRVA 系統（與 Novian 合作建立）每日分析約 1,000 張 X 光圖像，評分風險並優先排序車匢，整車匢分析不到 4–5 分鐘（原為 8 分鐘）。AI 建議、分析員做最終決定，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-11-24",
+          "direction": "up",
+          "fingerprint": "bb1dc83f6823d67cfeed625a2623f29619337600",
+          "publisher": "World Trade Organization",
+          "summary": {
+            "en": "Lithuanian Customs' DIRVA system (with Novian) reviews about 1,000 X-ray images a day, gives risk scores and prioritizes wagons; full analysis of a railway wagon takes under 4–5 minutes (was 8 minutes). DIRVA makes no legally binding decisions; analysts decide.",
+            "zh-TW": "立陶宛海關的 DIRVA 系統（與 Novian 合作）每日審查約 1,000 張 X 光圖像，給出風險評分並優先排序車匢；整車匢分析不到 4–5 分鐘（原為 8 分鐘）。DIRVA 不做具法律效力的決定，由分析員決定。"
+          },
+          "tier": "A",
+          "title": "Smarter Screening: How AI Helps Lithuanian Customs Analyze Risk",
+          "type": "report",
+          "url": "https://www.wto.org/english/tratop_e/dtt_e/aicasestudy/customs-lithuania_e.htm"
+        }
+      ]
     },
     "law.public-safety-border.traffic-enforcement": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-08#40",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Traffic Enforcement in Public Safety & Border (Law & Public Administration).",
         "zh-TW": "法律與公共行政・治安與邊境中「交通執法」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Automated speed enforcement is live and scaling: San Francisco's cameras cut speeding by 80% at monitored sites with fatalities down about 50% in 2025, and Los Angeles awarded Verra Mobility a contract for 125 camera sites by end 2026. AI detects violations; officers review and issue citations — level 2.",
+        "zh-TW": "自動超速執法已上線並擴大中：舊金山相機站點超速減少 80%、2025 年死亡人數約降一半，洛杉磯已授予 Verra Mobility 合約、預計 2026 年底前建立 125 處相機站點。AI 偵測違規、警員審核開單，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-06-15",
+          "direction": "up",
+          "fingerprint": "81b9eb53f995f724d9cb6955c75f424949a7197e",
+          "publisher": "Auto Connected Car",
+          "summary": {
+            "en": "Los Angeles council awarded Verra Mobility a contract for automated speed enforcement, with 125 camera sites by end 2026; San Francisco is already live, with speeding down 80% at monitored sites and fatalities down about 50% in 2025.",
+            "zh-TW": "洛杉磯市議會授予 Verra Mobility 自動超速執法合約，預計 2026 年底前建立 125 處相機站點；舊金山已上線，監測站點超速減少 80%、2025 年死亡人數約降一半。"
+          },
+          "tier": "B",
+          "title": "Automated Speed Enforcement Coming to Los Angeles with Verra Mobility",
+          "type": "news",
+          "url": "https://www.autoconnectedcar.com/2026/06/automated-speed-enforcement-coming-to-los-angeles-with-verra-mobility/"
+        }
+      ]
     },
     "law.public-safety-border.forensic-analysis": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-08#42",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-08"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Forensic Analysis in Public Safety & Border (Law & Public Administration).",
         "zh-TW": "法律與公共行政・治安與邊境中「鑑識分析」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Rapid DNA analysis is deployed at police booking stations: Arkansas launched Rapid DNA at booking stations in September 2026, producing a CODIS profile in about 90 minutes, as the third US state to do so under FBI authorization from summer 2026. AI-assisted DNA matching speeds identification; analysts confirm — level 1.",
+        "zh-TW": "快速 DNA 分析已部署於警方拘留站：阿肯薩州於 2026 年 9 月在拘留站啟用快速 DNA，約 90 分鐘可產出 CODIS 檔案，為美國第三個在 FBI 授權下（2026 年夏季）實施的州。AI 輔助 DNA 比對加速身分確認、分析員確認，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-08",
+          "agent": "ai",
+          "date": "2026-09-29",
+          "direction": "up",
+          "fingerprint": "957716cbe741684cc3f7b6f7319fd9a6b5cf8b87",
+          "publisher": "Arkansas Department of Public Safety",
+          "summary": {
+            "en": "Arkansas launched Rapid DNA at booking stations, producing a CODIS profile in about 90 minutes; it is the third US state to do so, FBI-authorized in summer 2026.",
+            "zh-TW": "阿肯薩州在拘留站啟用快速 DNA，約 90 分鐘可產出 CODIS 檔案；為美國第三個實施的州，於 2026 年夏季獲 FBI 授權。"
+          },
+          "tier": "A",
+          "title": "Arkansas Launches Rapid DNA Technology at Booking Station",
+          "type": "government-statement",
+          "url": "https://dps.arkansas.gov/news/arkansas-launches-rapid-dna-technology-at-booking-station/"
+        }
+      ]
     }
   }
 }
