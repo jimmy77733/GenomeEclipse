@@ -12,7 +12,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-15",
+      "lastReviewed": "2026-12-09",
       "history": [
         {
           "date": "2026-10-15",
@@ -21,6 +21,14 @@
           "proposal": "2026-10-15#10",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-10-15T10:34:17+08:00"
+        },
+        {
+          "date": "2026-12-09",
+          "from": 2,
+          "to": 3,
+          "proposal": "2026-12-09#25",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
         }
       ],
       "disputes": [],
@@ -29,111 +37,44 @@
         "zh-TW": "零售與餐旅・零售中「收銀」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": 2,
+      "level": 3,
       "confidence": "medium",
       "rationale": {
-        "en": "SenseTime's SenseMartGo robot convenience stores operate in 20+ locations (SenseTime says dozens) across Shanghai, Hefei, Shenzhen, Qingdao and Yancheng with no on-site staff or checkout counter; customers scan to order and a robot picks and hands over goods (fastest 15 s), averaging 0.2–0.3 staff per store. Independently reported by Xinmin Evening News and Shanghai Securities News; verifiable via SenseTime's newsroom and product page. A commercial product performs the cashier core task unattended, but at tiny scale — level 3.",
-        "zh-TW": "商湯善惠「燒賣購」機器人便利店已在上海、合肥、深圳、青島、鹽城等城市營運 20 餘家（官方稱「幾十家」），店內無店員、無收銀台，顧客掃碼下單後由機器人取貨交付（最快 15 秒），單店平均人力 0.2–0.3 人。新民晚報與上海證券報兩家主流媒體獨立報道，商湯官方新聞與商用產品頁可驗證。收銀核心任務已有商用產品可無人完成，但規模相對整體零售極小，評 3。"
+        "en": "SenseTime's SenseMartGo robot stores now operate unmanned end-to-end (ordering, picking, payment, restocking decisions) in 20+ stores across five Chinese cities, with average staffing of 0.2-0.3 workers per store. Robots complete the core cashier transaction with no real-time human intervention, at commercial scale beyond a single pilot.",
+        "zh-TW": "商湯 SenseMartGo 機器人便利店已在 5 個城市 20 多家門市無人營運端到端交易（點單、取貨、結帳、補貨決策），平均每店僅 0.2–0.3 名員工，機器人無需即時人力介入即可完成收銀核心任務，規模已超出單店試點。"
       },
       "evidence": [
         {
-          "url": "https://therobotdaily.com/sensetime-shaomaigou-robot-stores-golden-week",
-          "title": "SenseTime's robot-run 'Shaomaigou' stores ride the Golden Week wave",
-          "publisher": "The Robot Daily",
-          "date": null,
-          "accessed": "2026-10-14",
-          "type": "news",
-          "tier": "C",
-          "direction": "up",
+          "accessed": "2026-12-09",
           "agent": "robot",
-          "summary": {
-            "en": "20+ robot-run convenience stores with no cashier on site; 0.2-0.3 staff per store; citing Xinmin Evening News.",
-            "zh-TW": "20 多家機器人便利店、無收銀員；每店 0.2–0.3 名員工；引述新民晚報。"
-          },
-          "dateNote": "發布日未確認（2026-10 上旬，國慶黃金週後）",
-          "fingerprint": "a056083a4050ebc83d80e43dacbab2474035074f"
-        },
-        {
-          "url": "https://yangtzeer.com/opinion/editors-view/sensetime-robot-stores-test-scale/",
-          "title": "For SenseTime's robot-run stores, the real test is whether they can scale",
-          "publisher": "The Yangtzeer",
-          "date": null,
-          "accessed": "2026-10-14",
-          "type": "news",
-          "tier": "C",
-          "direction": "context",
-          "agent": "robot",
-          "summary": {
-            "en": "Confirms 20+ stores and staffing claims; flags robot maintenance/after-sales as the main weakness.",
-            "zh-TW": "確認 20 多家店與人力數字；指出機器人維修是主要弱點。"
-          },
-          "dateNote": "發布日未確認（2026-10 上旬，國慶黃金週後）",
-          "fingerprint": "7c045a4edde569a9cf9aebf4f966dec6e7381eaa"
-        },
-        {
-          "url": "https://www.sensetime.com/cn/news/sense-mart-os",
-          "title": "让机器人从会干活走向会经营，商汤善惠以 SenseMart OS 定义零售物理操作系统",
-          "publisher": "SenseTime（商汤科技）",
           "date": "2026-07-24",
-          "accessed": "2026-10-15",
-          "type": "company-statement",
+          "direction": "up",
+          "fingerprint": "982ec2bef303650c062cf6fc3cbb1b41174ca03f",
+          "publisher": "SenseTime",
+          "summary": {
+            "en": "SenseTime Smart Retail says its SenseMart Go robot store has been deployed and is operating at multiple Shanghai locations, with orders completed in as little as 15 seconds and a validated single-store payback of about 12 months; its solution is deployed in dozens of stores across cities.",
+            "zh-TW": "商湯智慧零售稱 SenseMart Go 機器人商店已在上海多處部署營運，訂單最快 15 秒完成，單店約 12 個月回本，方案已部署於數十家門市。"
+          },
           "tier": "A",
-          "direction": "up",
-          "agent": "robot",
-          "summary": {
-            "en": "SenseTime official newsroom: SenseMart deployed its robot-store solution to dozens of stores across cities; fastest order in 15 s; remote operations and takeover; single-store profitability validated with ~12-month payback.",
-            "zh-TW": "商湯官方新聞：善惠已將方案部署到幾十家門店、跨多城市；最快 15 秒完成一單；遠端運維與接管；單店盈利模型已驗證、約 12 個月回本。"
-          },
-          "fingerprint": "66eea8a4d0f5f02f1c2a020dcbef93581bdf355f"
+          "title": "Taking robots from performing tasks to running businesses: SenseTime Smart Retail defines the retail physical operating system with SenseMart OS",
+          "type": "company-statement",
+          "url": "https://www.sensetime.com/en/news/sense-mart-os"
         },
         {
-          "url": "https://www.sensetime.com/cn/product-detail?categoryId=51134673&gioNav=1",
-          "title": "烧卖购机器人店-便利店智能化",
-          "publisher": "SenseTime（商汤科技）",
-          "date": null,
-          "accessed": "2026-10-15",
-          "type": "product",
-          "tier": "C",
-          "direction": "up",
+          "accessed": "2026-12-09",
           "agent": "robot",
+          "date": "2026-09-29",
+          "direction": "up",
+          "fingerprint": "2cd9ed7e7d36b2e0972e449852ccc489c4ccfc62",
+          "publisher": "TechNode",
           "summary": {
-            "en": "Commercial product page for the SenseMartGo robot store: robot handles greeting, ordering, picking, restocking and counting; 24-hour operation; target sites listed with business-cooperation contact.",
-            "zh-TW": "燒賣購機器人店商用產品頁：機器人完成招攬、點單、抓取、補貨、清點；24 小時值守；列出目標點位與商務合作窗口。"
+            "en": "SenseMart Go now operates more than 20 stores in Shanghai, Hefei, Shenzhen, Qingdao and Yancheng; one employee supports three to five stores, cutting average staffing to about 0.2-0.3 workers per location; robots handle picking, preparation, delivery and replenishment.",
+            "zh-TW": "SenseMart Go 已在上海、合肥、深圳、青島、鹽城等城市營運 20 多家店；一名員工可支援 3–5 家店，平均每店約 0.2–0.3 名員工；機器人負責取貨、製作、交付與補貨。"
           },
-          "dateNote": "產品頁無發布日",
-          "fingerprint": "958ce6bcc36def24a505e98abef0d2ad713f5423"
-        },
-        {
-          "url": "https://finance.sina.com.cn/jjxw/2026-10-05/doc-iniueeuf9646665.shtml",
-          "title": "机器人“店长”国庆业绩喜人（新民晚报）",
-          "publisher": "新民晚报（新浪财经转载）",
-          "date": "2026-10-05",
-          "accessed": "2026-10-15",
-          "type": "news",
           "tier": "B",
-          "direction": "up",
-          "agent": "robot",
-          "summary": {
-            "en": "Xinmin Evening News: no staff on site and no checkout counter; robot takes orders, picks and hands over goods (fastest 15 s); 20+ stores in Shanghai, Hefei, Shenzhen, Qingdao, Yancheng; 0.2–0.3 staff per store vs 2 for a conventional store; repair network flagged as the main bottleneck.",
-            "zh-TW": "新民晚報：店內無店員、無收銀台，機器人接單抓貨遞出（最快 15 秒）；上海、合肥、深圳、青島、鹽城 20 餘家門店；單店人力 0.2–0.3 人，傳統便利店需 2 人輪班；維修體系是主要瓶頸。"
-          },
-          "fingerprint": "0c7b22f867c333f45d121aae1e032cb3756b6df5"
-        },
-        {
-          "url": "https://finance.sina.com.cn/roll/2026-09-23/doc-inisvivz5295930.shtml",
-          "title": "商汤善惠发布零售物理操作系统SenseMart OS（上海证券报）",
-          "publisher": "上海证券报·中国证券网（新浪财经转载）",
-          "date": "2026-09-23",
-          "accessed": "2026-10-15",
+          "title": "SenseTime Launches SenseMart OS to Bring Embodied Intelligence Into Retail",
           "type": "news",
-          "tier": "B",
-          "direction": "up",
-          "agent": "robot",
-          "summary": {
-            "en": "Shanghai Securities News: SenseMart OS launched on 23 Sept with 20+ SenseMartGo robot stores in operation across multiple cities; 'thousand cities, ten-thousand stores' plan with operators such as COFCO, Ubox.",
-            "zh-TW": "上海證券報：SenseMart OS 9/23 發布，20 餘家燒賣購機器人店已在多城營運；與中糧智尚、友寶等啟動「千城萬店計劃」。"
-          },
-          "fingerprint": "34cdeaf29bcbfc2b7fe0be89146267b4a4247f71"
+          "url": "https://technode.com/2026/09/29/sensetime-launches-sensemart-os-embodied-intelligence-retail/"
         }
       ]
     },
@@ -181,21 +122,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#27",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Store Inventory in Retail (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・零售中「門市盤點」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Simbe's Tally shelf-scanning robot is deployed at commercial scale: Kroger reached its 500th Tally in August 2026 across its store network, and Simbe reports 3,000+ units under contract across 75+ banners. Tally autonomously completes shelf-condition checks (out-of-stocks, price errors, misplaced items); staff act on the findings.",
+        "zh-TW": "Simbe Tally 货架掃描機器人已達商業規模：Kroger 於 2026 年 8 月部署第 500 台，Simbe 稱全球 75 個以上連鎖品牌共簽約 3,000 多台。Tally 自主完成貨架狀況檢查（缺貨、標價錯誤、錯置商品），員工再依結果處理。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-08-30",
+          "direction": "up",
+          "fingerprint": "3071f1cf82d16786279bb429a8015ad6af585780",
+          "publisher": "Retail Technology Innovation Hub",
+          "summary": {
+            "en": "500 of Simbe's Tally inventory robots are now in operation across Kroger's store network, the milestone reached at its Smith's Marketplace location.",
+            "zh-TW": "Simbe Tally 庫存機器人已有 500 台在 Kroger 全國門市運作，里程碑達成於 Smith's Marketplace 門市。"
+          },
+          "tier": "B",
+          "title": "Sainsbury's says sorry and Walmart admits defeat: the stand out retail technology plays from August",
+          "type": "news",
+          "url": "https://retailtechinnovationhub.com/home/2026/8/30/sainsburys-says-sorry-and-walmart-admits-defeat-the-stand-out-retail-technology-plays-from-august"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-11-11",
+          "direction": "up",
+          "fingerprint": "c185752dab88761d4343d999612357be2c009fa4",
+          "publisher": "Grocery Store Robots",
+          "summary": {
+            "en": "Kroger piloted Tally from late 2024 and had 500 in stores by August 2026; Tally scans shelves for empty spots, wrong prices and misplaced products and turns findings into tasks for staff, but puts nothing on the shelf.",
+            "zh-TW": "Kroger 自 2024 年底試點 Tally，至 2026 年 8 月已有 500 台；Tally 掃描貨架空缺、錯價與錯置商品並轉為員工任務，但本身不上架。"
+          },
+          "tier": "C",
+          "title": "The Kroger robot (Tally): what it does and doesn't do",
+          "type": "news",
+          "url": "https://grocerystorerobots.org/store-robots/tally-kroger"
+        }
+      ]
     },
     "retail.retail.visual-merchandising": {
       "weight": 1,
@@ -221,21 +204,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#26",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Order Taking in Food & Beverage (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・餐飲中「點餐」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Voice AI now takes drive-thru orders end-to-end at scale: Taco Bell with Omilia is live in 890+ US restaurants across 38 states (July 2026), with top sites handling over 90% of orders without staff intervention. AI completes most of the order-taking output; staff handle exceptions, payment and kitchen work.",
+        "zh-TW": "語音 AI 已大規模端到端接單：Taco Bell 搭配 Omilia 於 2026 年 7 月在全美 38 州 890 多家餐廳上線，表現最佳的門市逾 90% 訂單無需員工介入。AI 完成接單大部分產出，員工僅處理例外、付款與廚房工作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-07-07",
+          "direction": "up",
+          "fingerprint": "1911bc0e7eaa9da2510c7c0bb2226e8cc25e8524",
+          "publisher": "Business Wire (Omilia)",
+          "summary": {
+            "en": "Omilia and Taco Bell extend their partnership; Omilia Voice AI has scaled to 890+ US Taco Bell restaurants across 38 states, automating order taking at the drive-thru speaker, adapting to menus and real-time stock.",
+            "zh-TW": "Omilia 與 Taco Bell 擴大合作；Omilia 語音 AI 已擴至全美 38 州 890 多家 Taco Bell 餐廳，在得來速點餐處自動接單，並依菜單與即時庫存調整。"
+          },
+          "tier": "A",
+          "title": "Omilia Powers Taco Bell's Expansion of Voice AI Across 890+ U.S. Drive-Thrus",
+          "type": "company-statement",
+          "url": "https://www.businesswire.com/news/home/20260707542838/en/Omilia-Powers-Taco-Bells-Expansion-of-Voice-AI-Across-890-U.S.-Drive-Thrus"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-07-07",
+          "direction": "up",
+          "fingerprint": "e47399b8484d7c9545a5e37f9b233a48490282ed",
+          "publisher": "Restaurant Dive",
+          "summary": {
+            "en": "Taco Bell expands its Omilia voice AI partnership; the technology is in over 890 US units across 38 states and automates order taking, adapting to each restaurant's menu and real-time stock levels.",
+            "zh-TW": "Taco Bell 擴大與 Omilia 的語音 AI 合作；該技術已進駐全美 38 州逾 890 家門市，可自動接單並依各店菜單與即時庫存調整。"
+          },
+          "tier": "B",
+          "title": "Taco Bell revs up drive-thru AI deployment",
+          "type": "news",
+          "url": "https://www.restaurantdive.com/news/taco-bell-omilia-drive-thru-ai-deployment/824564/"
+        }
+      ]
     },
     "retail.food-beverage.line-cooking": {
       "weight": 1,
@@ -444,81 +469,249 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#31",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Dishwashing in Food & Beverage (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・餐飲中「洗碗」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial robotic dishwashing is sold as a service: Nala Robotics' Spotless automates detection, pre-cleaning, rinsing, washing, drying, stacking and storing, offered on a Robotics-as-a-Service rental from about $2,995/month. Dishcraft's cafeteria dishwashing service is a second commercial example. Robots assist a large subtask of the dishroom workflow; staff still sort and handle non-standard ware.",
+        "zh-TW": "商用機器人洗碗已有服務模式：Nala Robotics Spotless 可自動偵測、預洗、沖洗、清洗、烘乾、堆疊與收納，以機器人即服務月租約 2,995 美元起提供；Dishcraft 自助餐廳洗碗服務為另一商用案例。機器人協助洗碗間大部分流程，但分類與非標準餐具仍需人力。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-08-18",
+          "direction": "up",
+          "fingerprint": "3f32f272d35a0655f2fd5ea3a1022be741592787",
+          "publisher": "iTechGuides",
+          "summary": {
+            "en": "Nala Robotics' Spotless is the strongest verified on-site robotic dishwasher, offered via rental/RaaS from about $2,995 per month, marketed as autonomously detecting, pre-cleaning, rinsing, washing, drying, stacking and storing cookware, cutlery, dishware and glassware.",
+            "zh-TW": "Nala Robotics Spotless 是目前驗證最充分的現場機器人洗碗機，以月租約 2,995 美元起提供，宣稱可自主偵測、預洗、沖洗、清洗、烘乾、堆疊與收納鍋具、餐具、盤碗與玻璃杯。"
+          },
+          "tier": "B",
+          "title": "Robotic Dishwashers and Dishwashing as a Service: Do They Work?",
+          "type": "news",
+          "url": "https://www.itechguides.com/robotic-dishwashers-and-dishwashing-as-a-service-what-exists-how-it-works-and-who-it-suits/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-09-21",
+          "direction": "up",
+          "fingerprint": "54c6a00414229202ec99343c6fa3eb8a2bd47639",
+          "publisher": "The Stable Job",
+          "summary": {
+            "en": "Dishcraft Robotics and Nala Robotics have built commercial robotic dishwashing systems, but Dishcraft only cleans specially made magnetic-base plates, and total kitchen-robot adoption stays under 2% of US quick-service locations.",
+            "zh-TW": "Dishcraft 與 Nala 已建成商用機器人洗碗系統，但 Dishcraft 僅能清洗特製磁吸底盤餐盤，且廚房機器人合計部署不到全美快餐門市的 2%。"
+          },
+          "tier": "C",
+          "title": "Dishwasher: AI-Proof Career",
+          "type": "industry-report",
+          "url": "https://www.thestablejob.com/jobs/dishwasher"
+        }
+      ]
     },
     "retail.food-beverage.food-running": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#28",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Food Running in Food & Beverage (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・餐飲中「送餐」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Bear Robotics Servi food-runner robots are commercially deployed at scale (16,000+ robots shipped to 5,000+ sites in 20+ countries, including Denny's and a 61-store Chili's pilot). They autonomously carry food from kitchen to table, assisting a substantial subtask of food running while staff still load, unload and serve.",
+        "zh-TW": "Bear Robotics Servi 送餐機器人已大規模商用（逾 16,000 台出貨至 5,000 多個據點、20 多國，包括 Denny's 與 61 家 Chili's 試點）。機器人自主將餐點從廚房送至餐桌，協助送餐的重要子任務，但上下菜仍由員工處理。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-11-18",
+          "direction": "up",
+          "fingerprint": "308288aca47e08b340fc0623db556ce00f0fcf4a",
+          "publisher": "Robotics Reviewed",
+          "summary": {
+            "en": "Bear Robotics reports more than 16,000 Servi robots shipped to more than 5,000 sites in 20+ countries, with over 300 million tasks completed; Servi runs food and buses dishes, and one restaurant runs 30+ robots around the clock.",
+            "zh-TW": "Bear Robotics 稱 Servi 機器人已出貨逾 16,000 台至 5,000 多個據點、20 多國，累計完成逾 3 億次任務；Servi 負責送餐與收盤，某餐廳全天候運作 30 多台。"
+          },
+          "tier": "B",
+          "title": "Bear Robotics Review 2026: Pricing, History and Alternatives",
+          "type": "industry-report",
+          "url": "https://roboticsreviewed.com/reviews/bear-robotics/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-07-07",
+          "direction": "up",
+          "fingerprint": "90a1f5ef54e8885d80a9c5d0eedac1c3c727fe45",
+          "publisher": "The Hotelier Times",
+          "summary": {
+            "en": "Bear Robotics' Servi robots are used for room service, food running and bussing; Bear says the robots can cut food-runner labor by up to 75%, and Hilton uses them across hundreds of properties.",
+            "zh-TW": "Bear Robotics Servi 機器人用於客房送餐、跑菜與收盤；Bear 稱可減少跑菜人力達 75%，Hilton 已在數百家物業使用。"
+          },
+          "tier": "B",
+          "title": "Hotel Robots: The Rise of Robotics in U.S. Hospitality",
+          "type": "news",
+          "url": "https://hoteliertimes.com/the-rise-of-robotics-in-u-s-hospitality/"
+        }
+      ]
     },
     "retail.hospitality.hotel-front-desk": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#29",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Hotel Front Desk in Hospitality (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・旅宿中「旅館櫃檯」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Henn na Hotel's robot front desks handle standard check-in and payment without staff: a typical ~100-room property runs with 7-8 employees and 2 per shift, about one-third of comparable hotels, across 21 domestic properties (May 2025). Robots complete most routine check-in output; humans handle exceptions and back-of-house roles.",
+        "zh-TW": "Henn na 飯店機器人櫃檯可無人辦理標準入住與付款：約 100 間房的門市僅 7–8 名員工、每班 2 人，約為同規模飯店的三分之一，全日本 21 處據點（2025 年 5 月）。機器人完成多數例行入住產出，人類處理例外與後勤。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-08-12",
+          "direction": "up",
+          "fingerprint": "58a24d62dc10156c2605d0632f52c8df0bb87016",
+          "publisher": "Honto Japan",
+          "summary": {
+            "en": "Henn na Hotel's robot front desks and self check-in kiosks handle standard check-in (as fast as 5-10 seconds via Express Check-in), but human staff remain on site 24 hours a day for payment exceptions and anything the kiosk cannot parse.",
+            "zh-TW": "Henn na 飯店機器人櫃檯與自助入住機可辦理標準入住（快速入住僅 5–10 秒），但人類員工 24 小時在場處理付款例外與機器無法處理的事項。"
+          },
+          "tier": "B",
+          "title": "Henn na Hotel Tokyo (2026): The Robot Hotel, Honestly",
+          "type": "news",
+          "url": "https://hontojapan.com/henn-na-hotel-tokyo/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-10-13",
+          "direction": "up",
+          "fingerprint": "894944f8d0259304ccaa9d282a0dea5d1badefc1",
+          "publisher": "MetaRoles",
+          "summary": {
+            "en": "Counted from the operator's site as of Oct 2026: Henn na lists 22 hotels, with dinosaur robots assisting check-in at 10 and humanoid robots at 5; one property runs 7 staff for 144 rooms, down from 30 at opening.",
+            "zh-TW": "依營運商網站統計（2026 年 10 月）：Henn na 共 22 間飯店，恐龍機器人協助入住者 10 間、人形機器人 5 間；某分店 144 間房僅 7 名員工，開幕時為 30 人。"
+          },
+          "tier": "C",
+          "title": "Robot Receptionists, Kiosks and AI Avatars Compared",
+          "type": "industry-report",
+          "url": "https://metaroles.ai/posts/robot-ai-receptionists"
+        }
+      ]
     },
     "retail.hospitality.housekeeping": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#30",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Housekeeping in Hospitality (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・旅宿中「房務清潔」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Autonomous floor-cleaning robots (SoftBank Whiz, Avidbots Neo) are commercially deployed across hotels for hallway and public-area vacuuming/scrubbing, e.g. Hilton Garden Inn Gilroy, freeing housekeeper time. They automate one subtask of housekeeping; bed-making, bathrooms and linen remain human work.",
+        "zh-TW": "自主地面清潔機器人（SoftBank Whiz、Avidbots Neo）已在飯店商用部署，負責走廊與公共區域吸塵／洗地，例如 Hilton Garden Inn Gilroy，可為房務員爭取時間。僅自動化房務的一項子任務；鋪床、浴室與布草仍由人力負責。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-07-07",
+          "direction": "up",
+          "fingerprint": "90a1f5ef54e8885d80a9c5d0eedac1c3c727fe45",
+          "publisher": "The Hotelier Times",
+          "summary": {
+            "en": "Cleaning robots, notably SoftBank's Whiz, are gaining traction for autonomous floor scrubbing in hallways and public spaces; at Hilton Garden Inn Gilroy deployment lifted guest cleanliness scores to 90% and gave housekeepers about one extra minute per room.",
+            "zh-TW": "清潔機器人（尤以 SoftBank Whiz）正用於走廊與公共區域自主洗地；Hilton Garden Inn Gilroy 部署後賓客清潔評分升至 90%，每間房為房務員爭取約一分鐘。"
+          },
+          "tier": "B",
+          "title": "Hotel Robots: The Rise of Robotics in U.S. Hospitality",
+          "type": "news",
+          "url": "https://hoteliertimes.com/the-rise-of-robotics-in-u-s-hospitality/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-08-17",
+          "direction": "up",
+          "fingerprint": "b0a4f1826eaeed74dbf6a4293643e88906fed51b",
+          "publisher": "The Stable Job",
+          "summary": {
+            "en": "Floor-cleaning robots (Whiz, Maidbot's Rosie) are commercially deployed across hotel chains, but only for the floor-vacuuming portion of the job; housekeepers remain responsible for bed-making, bathroom sanitizing, linen changes and restocking.",
+            "zh-TW": "地面清潔機器人（Whiz、Maidbot Rosie）已在連鎖飯店商用部署，但僅限吸塵子任務；鋪床、浴室消毒、更換布草與補貨仍由房務員負責。"
+          },
+          "tier": "C",
+          "title": "Housekeeper (Hotel / Hospitality): AI-Proof Career",
+          "type": "industry-report",
+          "url": "https://www.thestablejob.com/jobs/housekeeper"
+        }
+      ]
     },
     "retail.hospitality.concierge": {
       "weight": 1,

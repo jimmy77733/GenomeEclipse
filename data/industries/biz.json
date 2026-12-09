@@ -52,21 +52,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#20",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Ad Buying in Marketing (Business & Marketing).",
         "zh-TW": "商業與行銷・行銷中「廣告投放」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Programmatic buying is software that evaluates each impression and decides bids without human intervention per transaction; humans set budgets, targeting and strategy and review results. IAB/PwC (industry-body data, A-level) puts US programmatic revenue at $162.4B in 2025 (+20.5% YoY) versus only $18.0B non-programmatic placements, and EMARKETER forecasts programmatic at roughly 88-92% of US digital display spend. This is the industry-standard workflow, matching level 2.",
+        "zh-TW": "程序化購買由軟體逐次評估曝光並決定出價，單筆交易無需人工介入；人類負責設定預算、定向與策略並檢視成效。IAB/PwC（產業機構數據，A 級）顯示 2025 年美國程序化廣告營收 1,624 億美元（年增 20.5%），對比非程序化版位僅 180 億美元；EMARKETER 預估程序化約占美國數位展示廣告支出 88-92%。此為業界標準流程，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-04-16",
+          "direction": "up",
+          "fingerprint": "c87673f676f945d30fa64290a53a7abc60724958",
+          "publisher": "IAB / PwC",
+          "summary": {
+            "en": "US programmatic advertising revenue reached $162.4 billion in 2025, up 20.5% YoY (+$27.6B), versus $18.0 billion for non-programmatic placements (excluding search). Programmatic is software-automated, impression-level ad buying. PwC does not audit the seller-reported figures.",
+            "zh-TW": "2025 年美國程序化廣告營收達 1,624 億美元，年增 20.5%（增加 276 億美元），對比非程序化版位（不含搜尋）僅 180 億美元。程序化是以軟體自動化、逐次曝光競價的廣告購買方式。PwC 不對賣方回報數據做審計。"
+          },
+          "tier": "A",
+          "title": "IAB/PwC Internet Advertising Revenue Report, Full Year 2025",
+          "type": "industry-report",
+          "url": "https://www.iab.com/wp-content/uploads/2026/04/IAB_PwC_Internet_Ad_Revenue_Report_Full_Year_2025_April_2026.pdf"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2025-06-15",
+          "direction": "up",
+          "fingerprint": "67e4359692cabd09aaac03864fe8090898ef3b7e",
+          "publisher": "EMARKETER",
+          "summary": {
+            "en": "EMARKETER's programmatic forecast (June 2025): programmatic accounts for about 88% of US digital display ad spend in 2025, with US programmatic display spend over $180 billion; its January 2026 FAQ put the share at approximately 92%.",
+            "zh-TW": "EMARKETER 程序化預測（2025 年 6 月）：程序化約占 2025 年美國數位展示廣告支出 88%，美國程序化展示廣告支出逾 1,800 億美元；其 2026 年 1 月 FAQ 將占比上修至約 92%。"
+          },
+          "tier": "B",
+          "title": "Programmatic Advertising - Reports, Statistics & Marketing Trends",
+          "type": "industry-report",
+          "url": "https://www.emarketer.com/topics/topic/programmatic-advertising"
+        }
+      ]
     },
     "biz.marketing.seo": {
       "weight": 1,
@@ -172,21 +214,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#21",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Lead Generation in Sales (Business & Marketing).",
         "zh-TW": "商業與行銷・業務中「名單開發」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI SDR products now autonomously research accounts, personalize outreach, qualify replies and book meetings, i.e. most of the lead-generation output, with humans reviewing and handling conversion. Salesforce's 7th State of Sales survey (4,050 sales professionals, Aug-Sep 2025) found 55% use AI for prospecting and 54% have used AI agents; the AI SDR market was $4.12B in 2025. Confidence is medium: the market report measures vendor revenue, not audited deployment outcomes, and practitioners report data-quality problems degrading execution.",
+        "zh-TW": "商用 AI SDR 產品現已能自主研究客戶、撰寫個人化開發信、篩選回覆並預約會議，即完成開發潛客的大部分產出，人類負責審核與成交環節。Salesforce 第 7 版 State of Sales 調查（4,050 名銷售人員，2025 年 8-9 月）顯示 55% 用 AI 做潛客開發、54% 用過 AI agent；AI SDR 市場規模 2025 年為 41.2 億美元。信心「中」：市場報告衡量的是廠商營收而非經審計的部署成效，且實務上資料品質問題常拖累執行。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2025-10-14",
+          "direction": "up",
+          "fingerprint": "d0e30948afec5f876fe899a6db66110c1a614a78",
+          "publisher": "ResearchAndMarkets (via Business Wire)",
+          "summary": {
+            "en": "AI SDR market $4.12B in 2025, forecast $15.01B by 2030 (29.5% CAGR). AI SDRs cover prospecting, outreach, appointment scheduling, follow-up, research and CRM data management; mid-market is the fastest-growing segment and cloud-native SaaS the dominant deployment model.",
+            "zh-TW": "AI SDR 市場規模 2025 年 41.2 億美元，預估 2030 年達 150.1 億美元（年複合成長率 29.5%）。AI SDR 涵蓋潛客開發、對外聯繫、預約排程、跟進、研究與 CRM 資料管理；中型市場成長最快，雲端原生 SaaS 為主流部署模式。"
+          },
+          "tier": "B",
+          "title": "AI Sales Development Representative (SDR) Market Global Research Report 2025",
+          "type": "industry-report",
+          "url": "https://markets.financialcontent.com/chroniclejournal/article/bizwire-2025-10-14-ai-sales-development-representative-sdr-market-global-research-report-2025-researchandmarketscom"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2025-09-30",
+          "direction": "up",
+          "fingerprint": "de1ff3faae830771d1440433749b7b6c1b17dc58",
+          "publisher": "Empact Partners (summarizing Salesforce)",
+          "summary": {
+            "en": "Salesforce State of Sales 7th edition (survey of 4,050 sales professionals in 22 countries, fielded August-September 2025): 87% of sales organizations use some form of AI, 55% of sales professionals use AI for prospecting, and 54% have used AI agents. Secondary summary; the underlying report is Salesforce's own survey.",
+            "zh-TW": "Salesforce 第 7 版 State of Sales（22 國 4,050 名銷售人員，2025 年 8-9 月調查）：87% 銷售組織使用某種 AI，55% 銷售人員用 AI 做潛客開發，54% 用過 AI agent。為二手整理，原始報告為 Salesforce 自家調查。"
+          },
+          "tier": "C",
+          "title": "81 AI in B2B Sales Statistics (summarizing Salesforce State of Sales, 7th edition)",
+          "type": "industry-report",
+          "url": "https://www.empact.partners/empact-zone/ai-in-b2b-sales-statistics"
+        }
+      ]
     },
     "biz.sales.negotiation": {
       "weight": 1,
@@ -498,61 +582,187 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#23",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Recruiting in Human Resources (Business & Marketing).",
         "zh-TW": "商業與行銷・人力資源中「人資招募」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assists recruiting subtasks at scale (job-description drafting, candidate search, applicant messaging) while humans still interview, judge and decide, matching level 1. SHRM 2025: 51% of organizations use AI for recruiting, the most common HR application. Kept at level 1, not 2, because the core judgment (who to interview and hire) remains human and the screening subtask is rated separately.",
+        "zh-TW": "AI 已大規模協助招聘子任務（撰寫職缺描述、搜尋候選人、聯繫應徵者），但面試、判斷與錄用決策仍由人類主導，符合 1 級。SHRM 2025：51% 組織用 AI 做招聘，為 HR 領域最常見的 AI 應用。維持 1 級而非 2 級，因為核心判斷（面試與錄用誰）仍在人類手中，且篩選子任務已另立節點評級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2025-07-25",
+          "direction": "up",
+          "fingerprint": "7e3c7355a21eb9b0575b8e520d583392053260e7",
+          "publisher": "SHRM",
+          "summary": {
+            "en": "SHRM 2025 Talent Trends (2,040 HR professionals, Feb 2025): 51% of organizations use AI to support recruiting, the leading HR use case. Common uses: writing job descriptions (66% of AI users), screening resumes (44%), automating candidate searches (32%), customizing job postings (31%), communicating with applicants (29%).",
+            "zh-TW": "SHRM 2025 Talent Trends（2,040 名 HR 專業人士，2025 年 2 月）：51% 組織用 AI 支援招聘，為 HR 領域最常見的 AI 應用。常見用途：撰寫職缺描述（66%）、履歷篩選（44%）、自動化搜尋候選人（32%）、客製化職缺刊登（31%）、聯繫應徵者（29%）。"
+          },
+          "tier": "B",
+          "title": "SHRM AI in the Workplace Playbook (2025 Talent Trends)",
+          "type": "industry-report",
+          "url": "https://www.shrm.org/content/dam/en/shrm/topics-tools/topics/ai-in-the-workplace-playbook.pdf"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-11",
+          "direction": "context",
+          "fingerprint": "fdad64f9dafef3921d64281eff3b4e25406946eb",
+          "publisher": "Reuters",
+          "summary": {
+            "en": "Mobley v. Workday (N.D. Cal. No. 3:23-cv-00770) is the landmark AI hiring-discrimination case; Workday's tools screen applicants for hundreds of employers and 11,500+ organizations use its software. The case tests whether an AI vendor can be liable as employers' agent.",
+            "zh-TW": "Mobley v. Workday 為 AI 招聘歧視指標案件；Workday 工具為數百家雇主篩選應徵者，逾 11,500 個組織使用其軟體。本案關鍵在於 AI 廠商是否須以雇主代理人身分承擔歧視責任。"
+          },
+          "tier": "B",
+          "title": "Workday says millions of job applicants can't sue as a group over AI screening",
+          "type": "news",
+          "url": "https://www.reuters.com/legal/government/workday-says-millions-job-applicants-cant-sue-group-over-ai-screening-2026-11-11/"
+        }
+      ]
     },
     "biz.human-resources.resume-screening": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#22",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Resume Screening in Human Resources (Business & Marketing).",
         "zh-TW": "商業與行銷・人力資源中「履歷篩選」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI now performs the first-pass filter/ranking of most resumes and humans review the shortlist, matching level 2. SHRM 2025 Talent Trends: 51% of organizations use AI for recruiting and, among those, 44% use it for resume screening; 99% of Fortune 500 use some hiring automation. Confidence is medium because adoption is proven but outcome quality is contested, and the node is controversial (bias litigation), so it is flagged special.",
+        "zh-TW": "AI 現已承擔履歷初篩／排序的大部分工作，人類只審核入選名單，符合 2 級。SHRM 2025 Talent Trends：51% 組織用 AI 做招聘，其中 44% 用於履歷篩選；99% 財富五百大企業使用某種招聘自動化。信心「中」：採用率已證實，但成效品質具爭議，且本節點涉及歧視訴訟爭議，故列為特別項目。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2025-07-25",
+          "direction": "up",
+          "fingerprint": "7e3c7355a21eb9b0575b8e520d583392053260e7",
+          "publisher": "SHRM",
+          "summary": {
+            "en": "SHRM 2025 Talent Trends (survey of 2,040 HR professionals, Feb 2025; findings released July 25, 2025): 51% of organizations use AI to support recruiting. Among AI recruiting users, 66% use it to write job descriptions, 44% for resume screening, 32% for candidate search automation; 89% report time savings or efficiency gains.",
+            "zh-TW": "SHRM 2025 Talent Trends（2,040 名 HR 專業人士調查，2025 年 2 月；結果 2025 年 7 月 25 日發布）：51% 組織用 AI 支援招聘。使用 AI 招聘者中，66% 用於撰寫職缺描述、44% 用於履歷篩選、32% 用於自動化搜尋候選人；89% 表示節省時間或提升效率。"
+          },
+          "tier": "B",
+          "title": "SHRM AI in the Workplace Playbook (2025 Talent Trends)",
+          "type": "industry-report",
+          "url": "https://www.shrm.org/content/dam/en/shrm/topics-tools/topics/ai-in-the-workplace-playbook.pdf"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2024-10-31",
+          "direction": "context",
+          "fingerprint": "b6dcd7a757b7a2addb979346917637a56983aaae",
+          "publisher": "University of Washington",
+          "summary": {
+            "en": "Wilson & Caliskan, AAAI/ACM AIES 2024 (presented Oct 22, 2024): over 550 real resumes and 500+ job listings, 3M+ comparisons; LLMs favored white-associated names in 85.1% of cases and never favored Black male-associated names over white male names. Lead author: 'The use of AI tools for hiring procedures is already widespread.' Documents both deployment scale and bias risk.",
+            "zh-TW": "Wilson 與 Caliskan，AAAI/ACM AIES 2024（2024 年 10 月 22 日發表）：550 份以上真實履歷、500 份以上職缺、300 萬次以上比較；LLM 在 85.1% 案例中偏好白人姓名，從未在比較中偏好黑人男性姓名。第一作者：「AI 招聘工具的使用已相當普遍。」同時證實部署規模與偏見風險。"
+          },
+          "tier": "A",
+          "title": "AI tools show biases in ranking job applicants' names according to perceived race and gender",
+          "type": "paper",
+          "url": "https://www.washington.edu/news/2024/10/31/ai-bias-resume-screening-race-gender/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-11",
+          "direction": "context",
+          "fingerprint": "fdad64f9dafef3921d64281eff3b4e25406946eb",
+          "publisher": "Reuters",
+          "summary": {
+            "en": "Mobley v. Workday Inc (N.D. Cal. No. 3:23-cv-00770): Workday's screening tool compares skills on an applicant's resume to those in a job posting; more than 11,500 organizations use Workday software. A judge conditionally certified an age-discrimination collective of 15,000+ people in May 2025; the case is ongoing with no finding of discrimination.",
+            "zh-TW": "Mobley v. Workday（加州北區聯邦地院，案號 3:23-cv-00770）：Workday 篩選工具比對履歷技能與職缺要求；逾 11,500 個組織使用 Workday 軟體。法院 2025 年 5 月准許 15,000 人以上的年齡歧視集體訴訟；案件進行中，尚未認定歧視成立。"
+          },
+          "tier": "B",
+          "title": "Workday says millions of job applicants can't sue as a group over AI screening",
+          "type": "news",
+          "url": "https://www.reuters.com/legal/government/workday-says-millions-job-applicants-cant-sue-group-over-ai-screening-2026-11-11/"
+        }
+      ]
     },
     "biz.human-resources.employee-training": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#24",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Employee Training in Human Resources (Business & Marketing).",
         "zh-TW": "商業與行銷・人力資源中「員工訓練」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assists training work (generating training content, personalized learning paths, answering learner questions) while humans still design curricula and judge competence, matching level 1. SHRM 2025: 35% of organizations use AI for learning and development, the second-most common HR application after recruiting.",
+        "zh-TW": "AI 協助培訓工作（生成教材、個人化學習路徑、回答學員問題），但課程設計與能力評斷仍由人類主導，符合 1 級。SHRM 2025：35% 組織用 AI 做學習與發展，為 HR 領域第二常見的 AI 應用，僅次於招聘。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2025-07-25",
+          "direction": "up",
+          "fingerprint": "7e3c7355a21eb9b0575b8e520d583392053260e7",
+          "publisher": "SHRM",
+          "summary": {
+            "en": "SHRM 2025 Talent Trends: 43% of HR professionals report their organizations use AI to support HR activities (up from 26% in 2024), most commonly recruiting (51%), learning and development (35%), and HR technology and systems management (34%).",
+            "zh-TW": "SHRM 2025 Talent Trends：43% HR 專業人士表示其組織用 AI 支援 HR 活動（2024 年為 26%），最常見為招聘（51%）、學習與發展（35%）、HR 科技與系統管理（34%）。"
+          },
+          "tier": "B",
+          "title": "SHRM AI in the Workplace Playbook (2025 Talent Trends)",
+          "type": "industry-report",
+          "url": "https://www.shrm.org/content/dam/en/shrm/topics-tools/topics/ai-in-the-workplace-playbook.pdf"
+        }
+      ]
     },
     "biz.human-resources.hr-administration": {
       "weight": 1,

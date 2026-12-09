@@ -12,61 +12,189 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#32",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Seeding in Crops (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・作物中「播種」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "FarmDroid FD20 autonomously sows precision row crops: the farmer sets field parameters in an app, the solar robot places each seed with ~8 mm RTK accuracy, logs every seed position, and works up to 24 h, stopping and alerting the farmer on deviation. Commercial since 2019-2020 with 250+ units in 18 countries (2023) and 500+ robots across 26 countries by Aug 2026. The robot completes most of the seeding output; the human sets up, transports it between fields and handles stops.",
+        "zh-TW": "FarmDroid FD20 可自主播種精密行栽作物：農民在 App 設定田區參數後，太陽能機器人以 RTK 約 8 mm 精度逐粒播種並記錄每粒種子位置，可連續運作至 24 小時，異常時自動停機並通知農民。2019-2020 年起商用，2023 年已有 250 台以上分布 18 國，2026 年 8 月達 500 台以上、26 國。機器人完成大部分播種產出，人類負責設定、田間搬運與異常處理。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2023-12-14",
+          "direction": "up",
+          "fingerprint": "200d2b36aebbf2ca77fbd58cc137ef253b804415",
+          "publisher": "Direct Driller",
+          "summary": {
+            "en": "UK trade report: FarmDroid FD20 marketed in the UK by Opico since early 2022, 16 units on UK farms; first production version shown at Agritechnica 2019, 12 machines working on Danish farms by 2020. The robot sows and weeds autonomously using RTK seed-position records. Note: page shows no exact publication date; 2023-12-14 is derived from the source's last-updated metadata and Dec 2023 image uploads.",
+            "zh-TW": "英國農機貿易報導：FarmDroid FD20 自 2022 年初由 Opico 在英國銷售，英國農場已有 16 台；2019 年 Agritechnica 首展量產版，2020 年丹麥農場已有 12 台運作。機器人利用 RTK 種子位置紀錄自主播種與除草。註：頁面未標示確切發布日，日期依來源最後更新資訊推估為 2023 年 12 月中旬。"
+          },
+          "tier": "B",
+          "title": "Robots find their way into farmers fields",
+          "type": "news",
+          "url": "https://directdriller.com/robots-find-their-way-into-farmers-fields/",
+          "dateNote": "頁面未標示確切發布日，日期依來源最後更新資訊推估為 2023 年 12 月中旬。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-06-24",
+          "direction": "up",
+          "fingerprint": "a9d13b2b7904c17a59ee17bdc3d4e277cbb2cbaf",
+          "publisher": "QuintaEarth",
+          "summary": {
+            "en": "2026 season review: the FD20 fleet seeded 5,503 ha and weeded 22,526 ha; a University of Hohenheim study (Weed Research, 2023) found the FD20 controlled 92-94% of weeds in sugar beet and oilseed rape trials.",
+            "zh-TW": "2026 季度回顧：FD20 機隊播種 5,503 公頃、除草 22,526 公頃；霍恩海姆大學研究（Weed Research，2023）在甜菜與油菜試驗中發現 FD20 除草率達 92-94%。"
+          },
+          "tier": "C",
+          "title": "FarmDroid FD20: the Danish solar robot that remembers every seed it sows",
+          "type": "industry-report",
+          "url": "https://www.quintaearth.com/stories/farmdroid-fd20"
+        }
+      ]
     },
     "agri.crops.harvesting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#34",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Harvesting in Crops (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・作物中「採收」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Tokuiten's suction-type cherry tomato robot completed its pilot and entered routine production use at its own 2,000 sqm organic farm in Chita, Japan (May 2026): it navigates greenhouse rows autonomously for ~5 h per session, picking ~31 kg/day, about half a human picker's output per session, with staff starting it and collecting fruit. Across the sector, most harvesting robots remain pilots or small fleets (Tortuga ~150 robots; Dogtooth ~half human rate; apple robots picked 30-45% per pass). AI assists part of harvesting; humans still do most picking and all judgement.",
+        "zh-TW": "Tokuiten 吸入式小番茄採收機器人已完成試點，2026 年 5 月起在其愛知縣知多市 2,000 平方公尺有機農場進入常態生產：每週兩次自主行走溫室約 5 小時、日採約 31 公斤，約為人力採收者每場次產量的一半，由人員啟動並收果。全行業多數採收機器人仍處試點或小規模機隊（Tortuga 約 150 台、Dogtooth 約人力一半速率、蘋果機器人每趟採收率 30-45%）。AI 僅協助部分採收，人類仍主導大部分採收與全部判斷。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-06-01",
+          "direction": "up",
+          "fingerprint": "13ce023363973480e51713a4dfc0399e213f5f91",
+          "publisher": "HortiDaily",
+          "summary": {
+            "en": "Tokuiten's cherry tomato harvesting robot entered full production use at its own organic farm in Chita, Aichi, on 25 May 2026; it autonomously navigates greenhouse rows, uses an onboard camera and AI to assess ripeness, harvests 31 kg/day with one unit, and all produce ships through regular commercial channels. Note: 2026-06-01 is the article's publication date derived from the source's last-updated metadata and image paths.",
+            "zh-TW": "Tokuiten 小番茄採收機器人於 2026 年 5 月 25 日在其愛知縣知多市自有有機農場進入全面生產使用；以車載相機與 AI 判斷成熟度自主行走溫室採收，單機日採 31 公斤，全部產品經正常商業通路出貨。註：日期依來源最後更新資訊推估為 2026 年 6 月 1 日刊出。"
+          },
+          "tier": "B",
+          "title": "Japanese agri-tech startup puts cherry tomato harvesting robot into routine production use",
+          "type": "news",
+          "url": "https://www.hortidaily.com/article/9842754/japanese-agri-tech-startup-puts-cherry-tomato-harvesting-robot-into-routine-production-use/",
+          "dateNote": "日期依來源最後更新資訊與圖片路徑推估為 2026 年 6 月 1 日刊出。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-12-03",
+          "direction": "up",
+          "fingerprint": "4b085f60fe02a693bd5501a69f2cbe020bf5fe33",
+          "publisher": "Servospace",
+          "summary": {
+            "en": "Independent analysis (retrieved 3 Dec 2026): a few fruit-picking robots work commercially in small fleets, mostly strawberries and greenhouse tomatoes; largest fleet claimed is Tortuga AgTech's 150 robots; Dogtooth averages 12.5 kg/h, about half a human's 24 kg; best-documented apple machine picked 30-45% per pass in 2024 before its maker ran out of money.",
+            "zh-TW": "獨立分析（2026 年 12 月 3 日取用）：少數採果機器人已商業運作，多為草莓與溫室番茄的小規模機隊；最大機隊為 Tortuga AgTech 約 150 台；Dogtooth 平均每小時 12.5 公斤、約人力 24 公斤的一半；紀錄最完整的蘋果採收機 2024 年每趟採收率 30-45%，其製造商隨後資金耗盡。"
+          },
+          "tier": "B",
+          "title": "Fruit-picking robots in 2026: rates, fleets and growers",
+          "type": "industry-report",
+          "url": "https://servospace.io/guides/fruit-harvesting-robot-grower-evidence"
+        }
+      ]
     },
     "agri.crops.weeding": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#33",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Weeding in Crops (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・作物中「除草」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Peer-reviewed Cornell/Rutgers trials (Pest Management Science, 2025) found Carbon Robotics laser weeding as effective as common herbicides on East Coast peas, beets and spinach, cutting weed biomass by 97% with <1% crop stunting. About 100 laser weeders sold, in use on 100+ growers across North America, Europe and Australia, including three onion farms in New York. The AI completes most of the weeding output; a human still drives the tractor and handles edge cases.",
+        "zh-TW": "康乃爾／羅格斯同儕審查試驗（Pest Management Science，2025）證實 Carbon Robotics 雷射除草在美東豌豆、甜菜、菠菜田的效果等同常用除草劑，雜草生物量減少 97%、作物抑制低於 1%。已售出約 100 台，於北美、歐洲、澳洲 100 多位種植者處使用，含紐約 3 座洋蔥農場。AI 完成大部分除草產出，人類仍駕駛拖拉機並處理邊緣案例。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2025-06-24",
+          "direction": "up",
+          "fingerprint": "2fb6b0262331dbe10bf91328f7fd31519cfad3e5",
+          "publisher": "Pest Management Science",
+          "summary": {
+            "en": "Peer-reviewed study: three 2024 field trials in New Jersey and New York; laser weeding was as effective as or superior to S-metolachlor, bentazon and phenmedipham herbicides on erect annual weeds; weed cover -45%, density -66%, biomass -97% vs untreated controls; crop stunting under 1%, biomass +30% vs herbicide plots.",
+            "zh-TW": "同儕審查論文：2024 年於紐澤西與紐約三場田間試驗，雷射除草對直立一年生雜草的效果等同或優於三種常用除草劑；相較未處理對照組，雜草覆蓋 -45%、密度 -66%、生物量 -97%；作物抑制低於 1%，生物量較除草劑組高 30%。"
+          },
+          "tier": "A",
+          "title": "Deep learning-based laser weed control compared to conventional herbicide application across three vegetable production systems",
+          "type": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12268811/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2025-06-25",
+          "direction": "up",
+          "fingerprint": "51fd3e6cedcaa82fa9c95a9acf115c9c997be129",
+          "publisher": "Cornell Chronicle",
+          "summary": {
+            "en": "Cornell University news on the peer-reviewed study: Carbon Robotics has sold around 100 laser weeders at up to $1.5M each, and three onion farms in New York are using them.",
+            "zh-TW": "康乃爾大學新聞報導該同儕審查研究：Carbon Robotics 已售出約 100 台雷射除草機、單價最高 150 萬美元，紐約已有 3 座洋蔥農場使用。"
+          },
+          "tier": "B",
+          "title": "Lasers match common herbicides at zapping East Coast weeds",
+          "type": "news",
+          "url": "https://news.cornell.edu/stories/2025/06/lasers-match-common-herbicides-zapping-east-coast-weeds"
+        }
+      ]
     },
     "agri.crops.pest-disease-detection": {
       "weight": 1,
@@ -132,21 +260,64 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#35",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Produce Grading in Crops (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・作物中「農產品分級」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI optical grading is now standard packhouse practice: Eagle Eye Produce (Idaho Falls) runs AI-powered graders and robotic sorters at 100 picks/minute with capacity up to 40 tons/hour, and BIOMETiC's AI-based Q Eye Smart sorter is sold for in-line fruit and vegetable grading. AI completes most grading output (defect/size/ripeness classification per item); humans handle QA, exceptions and line oversight.",
+        "zh-TW": "AI 光學分級已是包裝場常態：Eagle Eye Produce（愛達荷州）以 AI 分級機與機器手臂分選，每分鐘 100 次精準取放、產能達每小時 40 噸；BIOMETiC 的 AI 光學分選機 Q Eye Smart 亦銷售用於蔬果產線分級。AI 完成大部分分級產出（逐件缺陷／大小／成熟度判定），人類負責品管、異常處理與產線監督。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2025-05-01",
+          "direction": "up",
+          "fingerprint": "06228466fcd5cc920f76a39030a8a6f724c16a7a",
+          "publisher": "PotatoPro",
+          "summary": {
+            "en": "Potato industry trade report: Eagle Eye Produce's Idaho Falls facility uses AI-powered graders (cameras and sensors analysing each potato in real time) and robotic sorters making 100 picks per minute; a rebuilt yellow potato line uses an AI optical sorter taking 7-9 photos of every potato; capacity up to 40 tons per hour.",
+            "zh-TW": "馬鈴薯產業貿易報導：Eagle Eye Produce 愛達荷廠使用 AI 分級機（相機與感測器即時分析每顆馬鈴薯）與機器手臂分選（每分鐘 100 次取放）；重建的黃馬鈴薯產線採用 AI 光學分選機、每顆馬鈴薯拍攝 7-9 張照片；產能達每小時 40 噸。"
+          },
+          "tier": "B",
+          "title": "Eagle Eye Produce Revolutionizes Potato Sorting with AI-Powered Technology",
+          "type": "news",
+          "url": "https://www.potatopro.com/news/2025/eagle-eye-produce-revolutionizes-potato-sorting-ai-powered-technology"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-01-29",
+          "direction": "up",
+          "fingerprint": "bcd96328eeb50094e8936884cd317cc2cfda3dd8",
+          "publisher": "BIOMETiC",
+          "summary": {
+            "en": "Vendor page: Q Eye Smart is an optical sorter fully based on AI (BIOMETiC Ai) for continuous fruit and vegetable sorting, detecting external quality defects at high speed for packhouses. Note: 2026-01-29 is derived from the source's last-updated metadata.",
+            "zh-TW": "廠商頁：Q Eye Smart 為完全基於 AI 的光學分選機，供包裝場高速連續分選蔬果、偵測外部品質缺陷。註：日期依來源最後更新資訊推估。"
+          },
+          "tier": "C",
+          "title": "Q Eye Smart - Unique AI Optical Sorter for Fruit & Veg",
+          "type": "product",
+          "url": "https://www.biometic.com/food-inspection-systems/optical-sorter-q-eye-smart/",
+          "dateNote": "日期依來源最後更新資訊推估。"
+        }
+      ]
     },
     "agri.livestock.animal-husbandry": {
       "weight": 1,
@@ -234,21 +405,65 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#36",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Livestock Health Monitoring in Livestock (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・畜牧中「牲畜健康監測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "GEA's CattleEye (acquired Mar 2024) uses a 2D camera plus AI to detect and predict lameness and score body condition daily at milking-parlour exits, monitoring 100,000+ cows worldwide at acquisition (200,000+ cattle across 140+ farms in 23 countries by 2026); its body-condition scoring was validated in a University of Liverpool study published in the Journal of Dairy Science. AI assists health monitoring and alerts; farmers and vets still make all treatment decisions.",
+        "zh-TW": "GEA 的 CattleEye（2024 年 3 月收購）以 2D 相機加 AI 在擠乳出口每日偵測並預測跛行、評估體態評分，收購時已監測全球 10 萬頭以上乳牛，2026 年達 20 萬頭以上、140 多座牧場、23 國；其體態評分經利物浦大學研究驗證並發表於 Journal of Dairy Science。AI 僅協助監測與示警，治療決策仍由農民與獸醫主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2024-03-13",
+          "direction": "up",
+          "fingerprint": "c350341e72b3b6456a50634355d45b4417ab725a",
+          "publisher": "Dairy Network",
+          "summary": {
+            "en": "Dairy trade report on GEA's acquisition of CattleEye: the AI system detects and predicts lameness in dairy cows and assesses body condition score from a 2D camera; launched April 2021 and monitoring over 100,000 cows worldwide. Note: 2024-03-13 is derived from the source's last-updated metadata.",
+            "zh-TW": "乳業貿易報導 GEA 收購 CattleEye：該 AI 系統以 2D 相機偵測並預測乳牛跛行、評估體態評分；2021 年 4 月推出，當時已監測全球 10 萬頭以上乳牛。註：日期依來源最後更新資訊推估為 2024 年 3 月中旬。"
+          },
+          "tier": "B",
+          "title": "GEA Adds Proven AI Solution To Portfolio With CattleEye Acquisition",
+          "type": "news",
+          "url": "https://www.dairynetwork.com/doc/gea-adds-proven-ai-solution-to-portfolio-with-cattleeye-acquisition-0001",
+          "dateNote": "日期依來源最後更新資訊推估為 2024 年 3 月中旬。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-09-29",
+          "direction": "up",
+          "fingerprint": "33369b855b95a4c52dce8a3cdd38fb8a95e27ae1",
+          "publisher": "Akta",
+          "summary": {
+            "en": "Company profile: CattleEye monitors over 200,000 cattle across 140+ farms in 23 countries; detects lameness up to 23 days before visible symptoms; validated against veterinarians across 11 commercial farms and supported by peer-reviewed studies. Note: 2026-09-29 is derived from the source's last-updated metadata.",
+            "zh-TW": "公司檔案：CattleEye 監測 23 國 140 多座牧場、20 萬頭以上牛隻；可在可見症狀出現前 23 天偵測跛行；經 11 座商業牧場獸醫驗證並有多篇同儕審查研究支持。註：日期依來源最後更新資訊推估。"
+          },
+          "tier": "C",
+          "title": "CattleEye company profile: firmographics, business model, customers, competitors",
+          "type": "industry-report",
+          "url": "https://akta.pro/company-profiles/0002svw/cattleeye",
+          "dateNote": "日期依來源最後更新資訊推估。"
+        }
+      ]
     },
     "agri.livestock.feed-formulation": {
       "weight": 1,
@@ -294,101 +509,298 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#37",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Aquaculture in Fisheries (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・漁業中「水產養殖」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Aquabyte's AI underwater cameras (800+ systems in pens) automatically count sea lice, measure individual fish weight and estimate biomass daily without handling fish, serving most of the world's largest salmon producers; Mowi Ireland began a trial in autumn 2025 and uses the weight data for harvest planning. AI assists monitoring and forecasting; farm staff still decide treatments, feeding and harvest.",
+        "zh-TW": "Aquabyte 的 AI 水下相機（800 多套系統佈署於魚塭）可自動計數海蝨、量測個別魚體重並估算生物量，無需撈魚處理，服務全球多數大型鮭魚業者；Mowi 愛爾蘭於 2025 年秋季開始試用，並以體重數據規劃採收。AI 僅協助監測與預測，治療、餵飼與採收決策仍由人員主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2025-10-24",
+          "direction": "up",
+          "fingerprint": "fc509fc7c4dc591fa5d6b62c8ccf7c24f7839ff5",
+          "publisher": "Maritime Technology Review",
+          "summary": {
+            "en": "Maritime trade report: Aquabyte uses AI and machine learning to give real-time data on fish health and behaviour; its camera-based system tracks fish weight and growth and welfare indicators, and automatically counts sea lice so farmers can act pre-emptively.",
+            "zh-TW": "海事貿易報導：Aquabyte 以 AI 與機器學習提供魚群健康與行為即時數據；相機系統追蹤魚體重、成長與福利指標，並自動計數海蝨，讓農民提前因應。"
+          },
+          "tier": "B",
+          "title": "Tech Battles Climate Change in Aquaculture's Frontline Fight",
+          "type": "news",
+          "url": "https://maritimetechnologyreview.com/2025/10/24/tech-battles-climate-change-in-aquacultures-frontline-fight/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-12-03",
+          "direction": "up",
+          "fingerprint": "50d8d1c852fafd1217fdcb72322e575679da6dd5",
+          "publisher": "Serpastra",
+          "summary": {
+            "en": "Comparison (last verified 3 Dec 2026): Aquabyte is an AI and computer-vision platform for fish farms; each camera captures 1.3 million images a day, with more than 800 systems in pens and eight years of data collection; offers automatic lice counting and forecasts, appetite prediction and planning support.",
+            "zh-TW": "評比文章（2026 年 12 月 3 日最後核對）：Aquabyte 為魚場 AI 電腦視覺平台，每台相機每日拍攝 130 萬張影像，800 多套系統佈署於魚塭、累積 8 年數據；提供自動海蝨計數與預測、食慾預測與規劃支援。"
+          },
+          "tier": "C",
+          "title": "8 Best AI Aquaculture Software in 2026, Compared",
+          "type": "industry-report",
+          "url": "https://serpastra.com/blog/best-ai-aquaculture-software"
+        }
+      ]
     },
     "agri.fisheries.fish-processing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#38",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Fish Processing in Fisheries (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・漁業中「漁獲處理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Mowi's Blar Mhor salmon plant (Fort William, upgraded 2025) runs six Baader 144 gutting machines with AI-powered camera grading, two Marel graders at 120 fish/minute, and a fully automated boxing/labelling/icing/palletising line with Samey robots handling over 90% of boxes; a hand line remains only for fish unsuited to automation. AI/robotics complete most processing output; humans supervise and handle exceptions.",
+        "zh-TW": "Mowi 位於威廉堡的 Blar Mhor 鮭魚加工廠（2025 年升級）使用 6 台配備 AI 相機分級的 Baader 144 去內臟機、2 台每分鐘 120 條魚的 Marel 分級機，以及全自動裝箱／貼標／加冰／棧板產線，Samey 機器人處理 90% 以上的箱子；僅不適合自動化的魚才走人工產線。AI 與機器人完成大部分加工產出，人類負責監督與異常處理。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-08-30",
+          "direction": "up",
+          "fingerprint": "a9aba4814ece6ced2cadfe515c99037b4bcdff74",
+          "publisher": "Emergen Research",
+          "summary": {
+            "en": "Industry report: automated filleting machines use vision-based species recognition and geometry scanning to adapt cutting to individual fish; Marel introduced RoboPacker and continued deployment of RoboBatcher and RoboOptimizer systems in April 2025; BAADER presented its 221 pin bone remover with AI-controlled mechanism. Note: 2026-08-30 is derived from the source's last-updated metadata.",
+            "zh-TW": "產業報告：自動去骨切片機以視覺辨識魚種與幾何掃描調整切割；Marel 於 2025 年 4 月推出 RoboPacker 並持續佈署 RoboBatcher 與 RoboOptimizer 系統；BAADER 展示具 AI 控制機制的 221 拔刺機。註：日期依來源最後更新資訊推估。"
+          },
+          "tier": "B",
+          "title": "Fish Processing Equipment Market Size, Share & Trends | Industry Report 2035",
+          "type": "industry-report",
+          "url": "https://www.emergenresearch.com/industry-report/fish-processing-equipment-market/toc",
+          "dateNote": "日期依來源最後更新資訊推估。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2025-07-07",
+          "direction": "up",
+          "fingerprint": "ce571836e312443326e17e623dfef199ab48660b",
+          "publisher": "Mowi",
+          "summary": {
+            "en": "Mowi company blog: Blar Mhor processing facility installed six Baader 144 gutting machines with AI-powered camera technology as part of grading, two Marel graders at up to 120 fish per minute, and a fully automated packing line; Samey robots consistently handle over 90% of boxes produced.",
+            "zh-TW": "Mowi 公司部落格：Blar Mhor 加工廠安裝 6 台配備 AI 相機分級技術的 Baader 144 去內臟機、2 台每分鐘最高 120 條魚的 Marel 分級機，以及全自動包裝產線；Samey 機器人穩定處理 90% 以上的產出箱數。"
+          },
+          "tier": "C",
+          "title": "Blar Mhor transformation provides a healthy boost",
+          "type": "company-statement",
+          "url": "https://mowi.com/uk/blog/2025/07/07/blar-mhor-transformation-provides-a-healthy-boost/"
+        }
+      ]
     },
     "agri.forestry.logging": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#40",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Logging in Forestry (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・林業中「伐木」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Nordic Forestry Automation's in-cabin AI assistant is in commercial thinning operations across seven markets on three continents (20,000+ operating hours), showing harvester operators which stems to cut; Weyerhaeuser is also testing a semi-autonomous skidder with remote operation. This is decision support: the operator stays fully in control, so it is level 1, not higher.",
+        "zh-TW": "Nordic Forestry Automation 的駕駛艙 AI 輔助系統已在三大洲七個市場的商業疏伐作業中使用（運作 2 萬小時以上），提示伐木機操作員應砍伐哪些樹幹；Weyerhaeuser 亦在測試可遠端操作的半自動集材機。此為決策支援，操作員仍完全掌控，故僅提 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "robot",
+          "date": "2026-04-25",
+          "direction": "up",
+          "fingerprint": "23deb665139475a91aadaf6b564d3dae4bb25764",
+          "publisher": "Wood Central",
+          "summary": {
+            "en": "Forestry trade report: Weyerhaeuser is working with Nordic Forestry Automation on an in-cabin AI assistant showing harvesters which trees to cut during thinning; it is also testing semi-autonomous logging equipment, with a driverless skidder dragging felled trees at a Southern site using AI-assisted navigation while the operator controlled it from 400 miles away.",
+            "zh-TW": "林業貿易報導：Weyerhaeuser 與 Nordic Forestry Automation 合作，在疏伐時以駕駛艙 AI 輔助系統提示伐木機應砍伐哪些樹；另在南部場址測試半自動伐木設備，由操作員在 400 英里外遙控一台無人集材機拖運已伐木材。"
+          },
+          "tier": "B",
+          "title": "Weyerhaeuser Trains AI to Map Every Tree in its 10M-Acre Estate",
+          "type": "news",
+          "url": "https://woodcentral.com.au/weyerhaeuser-trains-ai-to-map-every-tree-in-its-10m-acre-estate/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2024-12-11",
+          "direction": "up",
+          "fingerprint": "4b38339bb6b848f1c82a8b159455eada26c4eda1",
+          "publisher": "Lesprom",
+          "summary": {
+            "en": "Forestry trade news: Södra and Nordic Forestry Automation signed a letter of intent to implement driver assistance technology for thinning operations under Södra's management, with installations to begin in the second half of 2025; the system also collects data on individual trees. Note: 2024-12-11 is derived from the source's last-updated metadata.",
+            "zh-TW": "林業貿易新聞：Södra 與 Nordic Forestry Automation 簽署意向書，將在 Södra 管理的疏伐作業導入駕駛輔助技術，預定 2025 年下半年開始安裝；系統亦會收集單株樹木數據。註：日期依來源最後更新資訊推估。"
+          },
+          "tier": "B",
+          "title": "Södra introduces AI system for driver assistance in forestry operations",
+          "type": "news",
+          "url": "https://lesprom.com/en/news/S%C3%B6dra_introduces_AI_system_for_driver_assistance_in_forestry_operations_116370/",
+          "dateNote": "日期依來源最後更新資訊推估。"
+        }
+      ]
     },
     "agri.forestry.forest-inventory": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#39",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Forest Inventory in Forestry (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・林業中「森林資源調查」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Weyerhaeuser (America's largest private landowner, 10.4M acres) is building an AI model on satellite imagery, drone footage and LiDAR to identify tree size, species and spacing for every tree, and has trained an AI model on drone footage to count seedling survival, replacing manual counts by foresters in steep terrain. AI assists inventory; foresters still verify, calibrate and make management decisions.",
+        "zh-TW": "Weyerhaeuser（美國最大私人林地主，1,040 萬英畝）正以衛星影像、無人機影像與 LiDAR 建立 AI 模型，辨識每棵樹的大小、樹種與間距，並以無人機影像訓練 AI 計算幼苗存活率，取代林務員在陡峭地形的人工計數。AI 僅協助盤點，林務員仍負責驗證、校準與經營決策。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-04-25",
+          "direction": "up",
+          "fingerprint": "23deb665139475a91aadaf6b564d3dae4bb25764",
+          "publisher": "Wood Central",
+          "summary": {
+            "en": "Forestry trade report on a Wall Street Journal interview with Weyerhaeuser CEO Devin Stockfish: the company will run 125 years of forest-growth records through a digital model identifying tree size, species and spacing across 10.4M acres using satellite imagery, drone footage and LiDAR; an AI model trained on drone footage now delivers seedling survival counts faster and cheaper than manual counts.",
+            "zh-TW": "林業貿易報導引述華爾街日報對 Weyerhaeuser 執行長專訪：公司將 125 年林木生長紀錄輸入數位模型，以衛星影像、無人機影像與 LiDAR 辨識 1,040 萬英畝林地每棵樹的大小、樹種與間距；以無人機影像訓練的 AI 模型現已能更快、更便宜地完成幼苗存活計數，取代人工計數。"
+          },
+          "tier": "B",
+          "title": "Weyerhaeuser Trains AI to Map Every Tree in its 10M-Acre Estate",
+          "type": "news",
+          "url": "https://woodcentral.com.au/weyerhaeuser-trains-ai-to-map-every-tree-in-its-10m-acre-estate/"
+        }
+      ]
     },
     "agri.forestry.wildfire-detection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#41",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Wildfire Detection in Forestry (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・林業中「森林火災偵測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Pano AI's AI camera networks are in commercial service with 250+ public safety agencies and 15 utilities covering nearly 30 million acres (mid-2025), with contracted revenue over $100M after four years of growth; Xcel Energy's Pano cameras detected lightning-caused smoke and helicopters were dispatched within 30 minutes, limiting the fire to 3 acres. AI completes most detection output (continuous scanning, smoke classification, triangulation, alerting); human analysts verify detections before dispatch.",
+        "zh-TW": "Pano AI 的 AI 相機網路已商業服務 250 多個公共安全機構與 15 家公用事業，覆蓋近 3,000 萬英畝（2025 年中），連續四年成長後合約收入逾 1 億美元；Xcel Energy 的 Pano 相機偵測到雷擊引起的煙霧，30 分鐘內即派出直升機，將火勢控制在 3 英畝。AI 完成大部分偵測產出（持續掃描、煙霧分類、定位、示警），人類分析師在通報前驗證。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2024-12-03",
+          "direction": "up",
+          "fingerprint": "984c62d4b1b2c022caf52f65d1c581810b4c7266",
+          "publisher": "Renewable Energy World",
+          "summary": {
+            "en": "Energy trade report: Xcel Energy is partnering with Pano AI to install 50+ camera stations; in June, Xcel/CORE Electric cameras detected wildfire smoke from a lightning strike and helicopters were dispatched within 30 minutes, limiting the fire to 3 acres; Austin Energy is deploying Pano AI across its 437-square-mile territory; Portland General Electric has achieved 100% camera detection coverage.",
+            "zh-TW": "能源貿易報導：Xcel Energy 與 Pano AI 合作安裝 50 多座相機站；6 月時 Xcel 與 CORE Electric 的相機偵測到雷擊野火煙霧，30 分鐘內派出直升機，將火勢控制在 3 英畝；Austin Energy 在其 437 平方英里轄區全面佈署 Pano AI；Portland General Electric 已達 100% 相機偵測覆蓋。"
+          },
+          "tier": "B",
+          "title": "Another Texas utility is using AI cameras to help detect wildfires",
+          "type": "news",
+          "url": "https://www.renewableenergyworld.com/power-grid/outage-management/another-texas-utility-is-using-ai-cameras-to-help-detect-wildfires/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-08-30",
+          "direction": "up",
+          "fingerprint": "05c9350d315ca07ef2a43f974e576010a36407d9",
+          "publisher": "Emergen Research",
+          "summary": {
+            "en": "Industry report: Pano AI disclosed contracted revenue exceeding $100M after four consecutive years of growth as of June 2025, covering nearly 30 million acres across the US, Canada and Australia; its camera platform served more than 250 public safety agencies and 15 utility companies as of mid-2025. Note: 2026-08-30 is derived from the source's last-updated metadata.",
+            "zh-TW": "產業報告：Pano AI 截至 2025 年 6 月連續四年成長、合約收入逾 1 億美元，覆蓋美、加、澳近 3,000 萬英畝；截至 2025 年中，其相機平台服務 250 多個公共安全機構與 15 家公用事業。註：日期依來源最後更新資訊推估。"
+          },
+          "tier": "B",
+          "title": "Forest Wildfire Detection System Market Size, Share & Trends | Industry Report 2035",
+          "type": "industry-report",
+          "url": "https://www.emergenresearch.com/industry-report/forest-wildfire-detection-system-market",
+          "dateNote": "日期依來源最後更新資訊推估。"
+        }
+      ]
     }
   }
 }

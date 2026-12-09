@@ -12,21 +12,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Copywriting in Writing (Creative & Media).",
         "zh-TW": "創意與媒體・文字中「文案」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Salesforce State of Marketing 2026: 87% of marketers use generative AI in a recurring workflow (up from 51% in Q1 2024); HubSpot AI Trends 2026 puts content marketers at 96%. Jasper/Copy.ai run brief-to-published pipelines with brand voice; 9 in 10 campaigns now include at least one AI-generated element. AI produces most draft copy, humans edit and approve before publication — the standard marketing workflow, not a demo.",
+        "zh-TW": "Salesforce 2026 年調查：87% 行銷人員在固定流程中使用生成式 AI（2024 年 Q1 僅 51%）；HubSpot 2026 年內容行銷採用率 96%。Jasper、Copy.ai 已是 brief 到發佈的生產管線，九成廣告活動含 AI 生成元素。AI 產出大部分初稿、人工審核後交付，屬業界常見流程。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-05-06",
+          "direction": "up",
+          "fingerprint": "1f0568b89ecfedff8067657f613478f2897495aa",
+          "publisher": "WriteNexa",
+          "summary": {
+            "en": "Cites Salesforce State of Marketing 2026 (87% of marketers use gen AI in a recurring workflow) and HubSpot AI Trends 2026 (96% of content marketers). Describes Jasper Content Pipelines moving work from brief to published asset with human editing before publication.",
+            "zh-TW": "引用 Salesforce 2026 年調查（87% 行銷人員固定流程用生成式 AI）與 HubSpot 2026 年調查（內容行銷 96%），描述 Jasper 從 brief 到發佈的管線、文案經人工編輯後才發佈。"
+          },
+          "tier": "B",
+          "title": "Best AI Content Tools for Marketers",
+          "type": "industry-report",
+          "url": "https://www.writenexa.com/blog/best-ai-content-tools-for-marketers/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-08-06",
+          "direction": "up",
+          "fingerprint": "bcf0cd5d57317a5bcf64733b95627586278dc6d0",
+          "publisher": "Techraisal",
+          "summary": {
+            "en": "Cites eMarketer 2026 MarTech Report (90.3% of marketing orgs use AI agents somewhere in workflow) and Statista (78% of marketing agencies use gen AI in campaign work, up 42% since 2023). AI copy is now baseline equipment across marketing.",
+            "zh-TW": "引用 eMarketer 2026 年報告（90.3% 行銷組織流程中有 AI）與 Statista（78% 行銷代理商在廣告活動用生成式 AI，較 2023 年升 42%）。AI 文案已是行銷業標準配備。"
+          },
+          "tier": "B",
+          "title": "The Best AI Tools for Ad and Sales Copy",
+          "type": "industry-report",
+          "url": "https://www.techraisal.com/blog/the-best-ai-tools-for-ad-and-sales-copy/"
+        }
+      ]
     },
     "creative.writing.news-writing": {
       "weight": 1,
@@ -112,21 +154,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Editing & Proofreading in Writing (Creative & Media).",
         "zh-TW": "創意與媒體・文字中「編輯校對」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Grammarly serves 30M+ daily users and 70,000 teams and is embedded in 500,000+ apps; G2's analysis of 3,450+ verified reviews (Oct 2025–Sep 2026) found 55% of proofreading-tool reviewers used AI features. AI flags grammar, style and tone issues, but the human decides every change — classic level-1 assistance.",
+        "zh-TW": "Grammarly 每日用戶逾 3000 萬、7 萬團隊，嵌入 50 萬個以上應用；G2 分析 3450 則以上驗證評論（2025 年 10 月至 2026 年 9 月），55% 校對工具使用者用過 AI 功能。AI 標示文法、風格問題，最終每處修改仍由人決定，屬典型 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-09-30",
+          "direction": "up",
+          "fingerprint": "fb8658422ef286ab578c203a8dd5d1eaa2a31808",
+          "publisher": "G2",
+          "summary": {
+            "en": "G2 analysis of 3,450+ verified proofreading reviews and 1,070+ AI-usage responses (Oct 2025–Sep 2026): 55.2% of reviewers used AI features in their proofreading tool; Grammarly accounts for 1,000+ of the responses and 14,000+ all-time reviews.",
+            "zh-TW": "G2 分析 3450 則以上校對類驗證評論與 1070 則以上 AI 使用回覆（2025 年 10 月至 2026 年 9 月）：55.2% 使用過校對工具的 AI 功能；Grammarly 佔 1000 則以上回覆、累計 1.4 萬則評論。"
+          },
+          "tier": "B",
+          "title": "State of Proofreading Software in 2026: The AI Trust Gap",
+          "type": "industry-report",
+          "url": "https://learn.g2.com/proofreading?hs_amp=true"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-05-06",
+          "direction": "up",
+          "fingerprint": "dba4bf0de46baaaa2037eaaf5379762544e5cd46",
+          "publisher": "WriteNexa",
+          "summary": {
+            "en": "Describes the 2026 creator stack as research with Perplexity, drafting with Claude, polishing with Grammarly, distribution with Buffer; Grammarly serves 30M+ daily users and 70,000 teams with real-time grammar, clarity and tone suggestions.",
+            "zh-TW": "描述 2026 年創作者工作流：Perplexity 研究、Claude 起草、Grammarly 潤飾、Buffer 發佈；Grammarly 每日用戶逾 3000 萬、7 萬團隊，提供即時文法、清晰度與語氣建議。"
+          },
+          "tier": "B",
+          "title": "The New Creator Stack: AI Research, Writing, Editing, and Distribution",
+          "type": "industry-report",
+          "url": "https://www.writenexa.com/blog/the-new-creator-stack-ai-research-writing-editing-and-distribution/"
+        }
+      ]
     },
     "creative.writing.translation": {
       "weight": 1,
@@ -178,181 +262,559 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Interpretation in Writing (Creative & Media).",
         "zh-TW": "創意與媒體・文字中「口譯」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Real-time AI interpretation is now a shipped product, not a demo: OpenAI GPT-Realtime-Translate (7 May 2026), Google Gemini 3.5 Live Translate (9 Jun 2026), Azure Live Interpreter GA, and voice translation built into Zoom, Teams and Google Meet (63 languages). OneMeta's VerbumOnSite delivered live translation to 24,000 attendees at Silicon Slopes Summit 2026. AI produces the translated speech/captions live; humans oversee quality and high-stakes settings.",
+        "zh-TW": "即時 AI 口譯已是正式產品：OpenAI GPT-Realtime-Translate（2026 年 5 月 7 日）、Google Gemini Live Translate（2026 年 6 月 9 日）、Azure Live Interpreter 正式上線，Zoom、Teams、Google Meet 內建語音翻譯（63 語）。OneMeta VerbumOnSite 在 2026 年 Silicon Slopes 高峰會為 2.4 萬人提供即時翻譯。AI 即時產出翻譯語音與字幕，人類負責品管與高風險場景。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-10",
+          "direction": "up",
+          "fingerprint": "4a9560fc298a8d25091d3284daff0ad495c3c646",
+          "publisher": "ForaSoft",
+          "summary": {
+            "en": "OpenAI GPT-Realtime-Translate shipped 7 May 2026 (70+ input languages, $0.034/min); Google Gemini 3.5 Live Translate followed 9 Jun 2026; Zoom, Teams and Google Meet now ship voice translation inside meetings; real-time interpretation is now a default expectation in webinars and e-learning.",
+            "zh-TW": "OpenAI GPT-Realtime-Translate 於 2026 年 5 月 7 日上線（70 種以上輸入語言）；Google Gemini Live Translate 於 6 月 9 日跟進；Zoom、Teams、Google Meet 已內建語音翻譯；即時口譯已成線上會議與教學的預設功能。"
+          },
+          "tier": "B",
+          "title": "AI Interpretation Tools 2026: 5 Engines, Prices & Latency",
+          "type": "industry-report",
+          "url": "https://www.forasoft.com/blog/article/ai-based-realtime-language-interpretation"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-02-02",
+          "direction": "up",
+          "fingerprint": "40a07342cb7d47affa8c9f3d954100173450e775",
+          "publisher": "TechBuzz News",
+          "summary": {
+            "en": "OneMeta deployed VerbumOnSite at Silicon Slopes SUMMIT 2026 (4–7 Feb, up to 24,000 attendees), delivering live captions and translation in seven languages at ~200ms latency via QR code in session rooms.",
+            "zh-TW": "OneMeta 在 2026 年 Silicon Slopes 高峰會（2 月 4–7 日，最多 2.4 萬人）部署 VerbumOnSite，掃描 QR code 即可以約 200 毫秒延遲取得七種語言的即時字幕與翻譯。"
+          },
+          "tier": "B",
+          "title": "OneMeta to Deliver First-Ever Real-Time Multilingual Translation Services at Silicon Slopes SUMMIT 2026",
+          "type": "news",
+          "url": "https://www.techbuzznews.com/onemeta-to-deliver-first-ever-real-time-multilingual-translation-services-at-silicon-slopes-summit-2026/"
+        }
+      ]
     },
     "creative.writing.subtitling": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Subtitling in Writing (Creative & Media).",
         "zh-TW": "創意與媒體・文字中「字幕」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Netflix confirmed in its Q4 2025 shareholder letter (20 Jan 2026) that it is using AI to improve subtitle localization across its catalogue. AI captioning tools reach 95%+ accuracy on clear English speech with human review, and live AI subtitling was used at the Milano Cortina 2026 Paralympic Winter Games. AI generates the timed transcript and first-pass translation; humans review before delivery — the standard localization workflow.",
+        "zh-TW": "Netflix 在 2025 年 Q4 股東信（2026 年 1 月 20 日）確認以 AI 改善字幕在地化。AI 字幕工具在清晰英語語音上準確率逾 95%，並經人工審核；2026 年米蘭冬帕運亦使用 AI 即時字幕。AI 產出時間軸字幕與第一版翻譯、人工審核後交付，已是標準在地化流程。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-01-21",
+          "direction": "up",
+          "fingerprint": "63ce43d190a37422722b21811eafed8ac20423eb",
+          "publisher": "Anime Corner",
+          "summary": {
+            "en": "Quotes Netflix's Q4 2025 shareholder letter (20 Jan 2026): 'In content production and promotion, we're using AI to improve subtitle localization, making it easier for our titles to reach more viewers around the world.'",
+            "zh-TW": "引述 Netflix 2025 年 Q4 股東信（2026 年 1 月 20 日）：「在內容製作與推廣上，我們正以 AI 改善字幕在地化，讓作品更容易觸及全球更多觀眾。」"
+          },
+          "tier": "B",
+          "title": "The Future of Anime Eyes AI Localization As Netflix Tells Shareholders This Week It's Using AI to Improve Subtitling",
+          "type": "news",
+          "url": "https://animecorner.me/the-future-of-anime-eyes-ai-localization-as-netflix-tells-shareholders-this-week-its-using-ai-to-improve-subtitling/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-10-04",
+          "direction": "up",
+          "fingerprint": "ea1bea1a32dea66761c2c81f9587c89c83abbc50",
+          "publisher": "Verbit",
+          "summary": {
+            "en": "AI video captioning tools reach over 95% accuracy on clear English speech and support 100+ languages; professional platforms pair AI transcription with optional human review for broadcast and accessibility compliance.",
+            "zh-TW": "AI 字幕工具在清晰英語語音準確率逾 95%，支援 100 種以上語言；專業平台將 AI 轉錄搭配可選人工審核，以符合廣播與無障礙合規標準。"
+          },
+          "tier": "C",
+          "title": "10 Best AI Video Captioning Tools for 2026-2027",
+          "type": "industry-report",
+          "url": "https://verbit.ai/resources/10-best-ai-video-captioning-tools-for-2026-2027-top-picks-for-media-business-video-creators/"
+        }
+      ]
     },
     "creative.visual-arts.illustration": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Illustration in Visual Arts (Creative & Media).",
         "zh-TW": "創意與媒體・視覺藝術中「插畫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Midjourney v7 is the aesthetic benchmark for AI image generation in 2026 with commercial rights on paid plans; creator surveys show ~60% of active users employ it for pre-production moodboards and pitch decks, and editorial illustrators use it for article headers. AI assists ideation and draft illustration; humans finish and deliver.",
+        "zh-TW": "Midjourney v7 是 2026 年 AI 圖像生成的美學標竿，付費方案含商業使用權；創作者調查顯示約 60% 活躍用戶用於前期情緒板與提案，編輯插畫師用於文章首圖。AI 協助發想與草圖插畫，人類完稿交付。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-05-27",
+          "direction": "up",
+          "fingerprint": "9aaabca937134f7ca9012395227b7214cc0a08b8",
+          "publisher": "Presenc.ai",
+          "summary": {
+            "en": "Midjourney v7 is the aesthetic benchmark in 2026; ~60% of active users in creator surveys use it for pre-production moodboards and client pitch decks rather than final deliverables, with Photoshop/Lightroom used for finishing; commercial licensing included in paid plans.",
+            "zh-TW": "Midjourney v7 為 2026 年美學標竿；創作者調查約 60% 活躍用戶用於前期情緒板與客戶提案而非最終成品，完稿用 Photoshop／Lightroom；付費方案含商業授權。"
+          },
+          "tier": "B",
+          "title": "How Creators Use Midjourney (2026)",
+          "type": "industry-report",
+          "url": "https://presenc.ai/research/how-creators-use-midjourney-2026"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-05-04",
+          "direction": "up",
+          "fingerprint": "2677211903a4ecc29ad0ea89652f670e0ff73aef",
+          "publisher": "Kinja",
+          "summary": {
+            "en": "Midjourney at $10/month is the price-to-aesthetic leader for mood boards and concept exploration, unmatched at atmosphere, color and visual narrative, but unsuited to production work needing brand match or typography.",
+            "zh-TW": "Midjourney 每月 10 美元是情緒板與概念探索的性價比首選，在氛圍、色彩與視覺敘事上無可匹敵，但不適合需品牌一致性或字體的正式製作。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Graphic Designers in 2026",
+          "type": "industry-report",
+          "url": "https://kinja.com/ai/best-ai-tools-for-graphic-designers-2026"
+        }
+      ]
     },
     "creative.visual-arts.graphic-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Graphic Design in Visual Arts (Creative & Media).",
         "zh-TW": "創意與媒體・視覺藝術中「平面設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Clutch's March 2026 survey: 88% of businesses use AI design tools (Canva Magic Studio 43%, Adobe Firefly 41%, Figma AI 32%). The standard production workflow is AI generates 10 variations, the designer picks two, AI generates 10 more, the designer finishes one manually. AI produces most of the draft volume for routine assets; humans curate, enforce brand and finish.",
+        "zh-TW": "Clutch 2026 年 3 月調查：88% 企業使用 AI 設計工具（Canva Magic Studio 43%、Adobe Firefly 41%、Figma AI 32%）。標準生產流程是 AI 生成 10 個版本、設計師挑 2 個、AI 再生成 10 個、設計師手動完成 1 個。常規素材大部分由 AI 產出，人類負責篩選、品牌把關與完稿。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-05-04",
+          "direction": "up",
+          "fingerprint": "2677211903a4ecc29ad0ea89652f670e0ff73aef",
+          "publisher": "Kinja",
+          "summary": {
+            "en": "Reports Clutch's March 2026 survey: 88% of businesses use AI design tools, only 18% say AI reduced their need for human designers, 90% still hire designers. Documents the standard workflow: AI generates 10 variations, designer picks two, AI generates 10 more, designer finishes one manually.",
+            "zh-TW": "報導 Clutch 2026 年 3 月調查：88% 企業使用 AI 設計工具，僅 18% 表示 AI 減少設計師需求，90% 仍聘用人類設計師。記錄標準流程：AI 生成 10 個版本、設計師挑 2 個、AI 再生成 10 個、設計師手動完成 1 個。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Graphic Designers in 2026",
+          "type": "industry-report",
+          "url": "https://kinja.com/ai/best-ai-tools-for-graphic-designers-2026"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-07-13",
+          "direction": "up",
+          "fingerprint": "496d64c1e9c83b1b6deae1a7153b4119516569ab",
+          "publisher": "Axis Intelligence",
+          "summary": {
+            "en": "Cites the Designer Fund / Foundation Capital AI in Design 2026 survey of 900+ designers: weekly AI usage jumped from 54% (2025) to 91% (2026), 75% use it daily. Adobe Firefly has generated 24B+ assets since 2023.",
+            "zh-TW": "引用 Designer Fund／Foundation Capital 2026 年設計 AI 調查（900 位以上設計師）：每週使用 AI 的比例從 2025 年 54% 躍升至 2026 年 91%，75% 每日使用。Adobe Firefly 自 2023 年以來已生成超過 240 億個素材。"
+          },
+          "tier": "B",
+          "title": "AI Graphic Design Statistics 2026: Adoption, Market Size, and the Shift That Changed Everything",
+          "type": "industry-report",
+          "url": "https://axis-intelligence.com/ai-graphic-design-statistics/"
+        }
+      ]
     },
     "creative.visual-arts.photography": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Photography in Visual Arts (Creative & Media).",
         "zh-TW": "創意與媒體・視覺藝術中「攝影」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is embedded in the standard professional photography workflow: Lightroom AI denoise, AI masking (sky/subject/skin in seconds) and Firefly Generative Remove are documented Adobe features in commercial use since 2024–2025 and updated June 2026. AI assists parts of the job (cleanup, masking, denoise); the photographer still shoots, selects and makes all creative judgments.",
+        "zh-TW": "AI 已嵌入專業攝影標準流程：Lightroom AI 降噪、AI 遮罩（數秒分離天空／主體／膚色）與 Firefly 生成式移除皆為 Adobe 正式功能，2026 年 6 月仍在更新。AI 協助清理、遮罩、降噪等部分子任務；拍攝、選片與創意判斷仍由攝影師主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-06-05",
+          "direction": "up",
+          "fingerprint": "67d0b90be35dcf2200cafc66810b70ac04695017",
+          "publisher": "Adobe",
+          "summary": {
+            "en": "Adobe's official documentation: Generative Remove uses Adobe Firefly generative AI to remove distractions and generate realistic fill content; available as a premium feature in Lightroom. Last updated 5 Jun 2026.",
+            "zh-TW": "Adobe 官方文件：生成式移除使用 Firefly 生成式 AI 移除干擾物並生成逼真填補內容，為 Lightroom 付費功能。2026 年 6 月 5 日更新。"
+          },
+          "tier": "B",
+          "title": "Remove objects with Generative AI in Lightroom",
+          "type": "product",
+          "url": "https://helpx.adobe.com/lightroom/mobile/heal-clone-and-remove/remove-objects-with-generative-remove.html?linkId=100000333476695"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-19",
+          "direction": "up",
+          "fingerprint": "b83f68bd8aafc336e8f566e92a3baa12e3768c05",
+          "publisher": "Future AI Wire",
+          "summary": {
+            "en": "As of November 2026, Adobe Lightroom is the strongest all-round choice for professional photographers, with AI denoise, masking and Generative Remove powered by Firefly; outputs from non-beta features can be used in commercial projects.",
+            "zh-TW": "截至 2026 年 11 月，Adobe Lightroom 是專業攝影師最全面的選擇，具備 AI 降噪、遮罩與 Firefly 生成式移除；非測試版功能的輸出可用於商業專案。"
+          },
+          "tier": "C",
+          "title": "What Is the Best AI for Professional Photos? 7 Proven Picks for 2026",
+          "type": "industry-report",
+          "url": "https://futureaiwire.com/what-is-the-best-ai-for-professional-photos/"
+        }
+      ]
     },
     "creative.visual-arts.photo-retouching": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Photo Retouching in Visual Arts (Creative & Media).",
         "zh-TW": "創意與媒體・視覺藝術中「修圖」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Generative Remove in Lightroom Classic lets photographers erase complex distractions (graffiti walls, logos, power lines) with a rough brush stroke and AI-generated fill, without leaving the app — a documented, widely used professional retouching workflow in 2026. AI performs the fill subtask; the retoucher selects the area, reviews and refines.",
+        "zh-TW": "Lightroom Classic 生成式移除讓修圖師以粗略筆刷塗抹即可清除複雜干擾物（塗鴉牆、標誌、電線）並由 AI 生成填補，不必離開應用程式，2026 年已是廣泛使用的專業修圖流程。AI 執行填補子任務，修圖師選區、審核與微調。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-06-05",
+          "direction": "up",
+          "fingerprint": "67d0b90be35dcf2200cafc66810b70ac04695017",
+          "publisher": "Adobe",
+          "summary": {
+            "en": "Adobe's official documentation: Generative Remove analyzes the photo and automatically generates realistic fill content that blends with the surrounding area; offers three AI-generated variation options.",
+            "zh-TW": "Adobe 官方文件：生成式移除分析照片後自動生成與周圍融合的逼真填補內容，並提供三種 AI 生成變化選項。"
+          },
+          "tier": "B",
+          "title": "Remove objects with Generative AI in Lightroom",
+          "type": "product",
+          "url": "https://helpx.adobe.com/lightroom/mobile/heal-clone-and-remove/remove-objects-with-generative-remove.html?linkId=100000333476695"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-07-09",
+          "direction": "up",
+          "fingerprint": "cb3c32fa59b5627e7c5ed37a5e0817f350a282dc",
+          "publisher": "Photo Review",
+          "summary": {
+            "en": "Hands-on review (9 Jul 2026) of Generative Remove in Lightroom Classic: the author tested it on batches of location portraits with messy graffiti backgrounds, replacing a workflow that previously required exporting to Photoshop and reimporting.",
+            "zh-TW": "2026 年 7 月 9 日實測評論：作者在一批背景雜亂塗鴉牆的外景人像上測試生成式移除，取代了以往需匯出至 Photoshop 再匯回的流程。"
+          },
+          "tier": "B",
+          "title": "Lightroom's Generative Remove Is the Background Cleanup Tool I've Been Waiting For",
+          "type": "industry-report",
+          "url": "https://www.photoreview.co/posts/lightrooms-generative-remove-is-the-background-cleanup-tool-ive-been-waiting-for/"
+        }
+      ]
     },
     "creative.visual-arts.concept-art": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Concept Art in Visual Arts (Creative & Media).",
         "zh-TW": "創意與媒體・視覺藝術中「概念美術」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Midjourney v7 and Adobe Firefly are the workhorses for rapid concept ideation in game art in 2026; studios report 20–40% faster iteration on concept and texture tasks when AI is integrated deliberately. AI handles exploration volume (dozens of direction options); artists handle selection, coherence and production fidelity, and repaint finals.",
+        "zh-TW": "Midjourney v7 與 Adobe Firefly 是 2026 年遊戲概念美術快速發想的主力工具；工作室回報刻意導入 AI 後概念與貼圖任務迭代快 20–40%。AI 負責發想量（數十個方向選項），美術師負責篩選、一致性與製作品質，並重繪最終稿。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-09-07",
+          "direction": "up",
+          "fingerprint": "f5bfa8755bafca11d5cf42577e082370023edfc5",
+          "publisher": "ArtStation (RetroStyle Games)",
+          "summary": {
+            "en": "Midjourney v7 is the industry's most-used concept ideation tool in 2026; studios report 20–40% faster iteration on concept and texture tasks with deliberate AI integration; most AI 3D meshes still need manual retopology before shipping.",
+            "zh-TW": "Midjourney v7 是 2026 年業界最常用的概念發想工具；工作室回報刻意導入 AI 後概念與貼圖任務迭代快 20–40%；多數 AI 生成 3D 網格出貨前仍需手動拓撲。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Game Artists in 2026",
+          "type": "industry-report",
+          "url": "https://retrostyle-games1.artstation.com/blog/n73Go/best-ai-tools-for-game-artists-in-2026"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-06-30",
+          "direction": "up",
+          "fingerprint": "08a01f67b41c5f67eaaff00523da515925a94953",
+          "publisher": "ArtStation (RetroStyle Games)",
+          "summary": {
+            "en": "Cites GDC 2024 survey: ~49% of developers used AI tools in production. In 2026 AI accelerates upstream work (mood boards, concept iteration, texture variation) while humans own downstream decisions; raw AI output is raw material, not a finished deliverable.",
+            "zh-TW": "引用 GDC 2024 年調查：約 49% 開發者已在製作流程使用 AI 工具。2026 年 AI 加速上游工作（情緒板、概念迭代、貼圖變化），人類掌握下游決策；AI 原始輸出是素材而非成品。"
+          },
+          "tier": "B",
+          "title": "AI in Game Art: What Studios Actually Ship in 2026",
+          "type": "industry-report",
+          "url": "https://retrostyle-games1.artstation.com/blog/PQMXE/ai-in-game-art-what-studios-actually-ship-in-2026"
+        }
+      ]
     },
     "creative.visual-arts.game-art": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Game Art in Visual Arts (Creative & Media).",
         "zh-TW": "創意與媒體・視覺藝術中「遊戲美術」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Same evidence base as concept art: GDC 2024 survey ~49% of developers use AI in production, concentrated in pre-production and 2D generation; 2026 studio practice is AI for exploration volume and texture variation, humans for selection and production fidelity. AI assists parts of the art pipeline; it does not deliver finished game art.",
+        "zh-TW": "與概念美術同一證據基礎：GDC 2024 年調查約 49% 開發者已在製作流程使用 AI，集中於前期與 2D 生成；2026 年工作室實務是 AI 負責發想量與貼圖變化，人類負責篩選與製作品質。AI 協助美術管線部分環節，無法直接交付成品遊戲美術。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-06-30",
+          "direction": "up",
+          "fingerprint": "08a01f67b41c5f67eaaff00523da515925a94953",
+          "publisher": "ArtStation (RetroStyle Games)",
+          "summary": {
+            "en": "Cites GDC 2024 survey (~49% of developers use AI in production, mostly pre-production and 2D). AI handles exploration volume while artists handle selection, coherence and production fidelity; covers Steam AI disclosure policy and platform rules.",
+            "zh-TW": "引用 GDC 2024 年調查（約 49% 開發者已在製作流程使用 AI，多為前期與 2D）；AI 負責發想量，美術師負責篩選、一致性與製作品質；並說明 Steam AI 揭露政策與平台規範。"
+          },
+          "tier": "B",
+          "title": "AI in Game Art: What Studios Actually Ship in 2026",
+          "type": "industry-report",
+          "url": "https://retrostyle-games1.artstation.com/blog/PQMXE/ai-in-game-art-what-studios-actually-ship-in-2026"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-09-07",
+          "direction": "up",
+          "fingerprint": "f5bfa8755bafca11d5cf42577e082370023edfc5",
+          "publisher": "ArtStation (RetroStyle Games)",
+          "summary": {
+            "en": "Purpose-built AI assistants (Midjourney, Firefly, Stable Diffusion + ControlNet, Poly, Meshy, Kaedim) integrate with Maya, Blender, Substance and Unreal and cut iteration time 30–50% on tasks that used to need multiple revision rounds.",
+            "zh-TW": "專用 AI 輔助工具（Midjourney、Firefly、Stable Diffusion＋ControlNet、Poly、Meshy、Kaedim）整合 Maya、Blender、Substance 與 Unreal，在以往需多輪修改的任務上縮短迭代時間 30–50%。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Game Artists in 2026",
+          "type": "industry-report",
+          "url": "https://retrostyle-games1.artstation.com/blog/n73Go/best-ai-tools-for-game-artists-in-2026"
+        }
+      ]
     },
     "creative.visual-arts.logo-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Logo Design in Visual Arts (Creative & Media).",
         "zh-TW": "創意與媒體・視覺藝術中「Logo 設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI logo tools (Recraft native SVG, Midjourney concepts) cut logo design time from ~13 hours to ~3 hours (77% faster) per 2026 workflow data, and Recraft is the only tool in the field generating SVG natively. AI assists concept generation and vector output; brand strategy, typography and final judgment remain human.",
+        "zh-TW": "AI 標誌工具（Recraft 原生 SVG、Midjourney 概念生成）將標誌設計時間從約 13 小時縮至 3 小時（快 77%），Recraft 是同類唯一原生輸出 SVG 的工具。AI 協助概念生成與向量輸出；品牌策略、字體與最終判斷仍由人主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-05-04",
+          "direction": "up",
+          "fingerprint": "2677211903a4ecc29ad0ea89652f670e0ff73aef",
+          "publisher": "Kinja",
+          "summary": {
+            "en": "Recraft generates SVG natively — the only tool in the field that does — delivering vectors that import cleanly into Illustrator; for brand designers that is the difference between a finished asset and a starting point.",
+            "zh-TW": "Recraft 原生生成 SVG，是同類唯一做到的工具，輸出向量可直接匯入 Illustrator；對品牌設計師而言，這是成品與起點的差別。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Graphic Designers in 2026",
+          "type": "industry-report",
+          "url": "https://kinja.com/ai/best-ai-tools-for-graphic-designers-2026"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-01-20",
+          "direction": "up",
+          "fingerprint": "c9f2695e1d358a89fda88f1f767c54884aa40e8a",
+          "publisher": "Hashmeta",
+          "summary": {
+            "en": "Reports logo design time dropping from 13 hours to 3 hours (77% faster) with AI tools; Midjourney and Adobe Firefly generate concept directions and designers curate and vectorize the winner.",
+            "zh-TW": "報導 AI 工具將標誌設計時間從 13 小時縮至 3 小時（快 77%）；Midjourney 與 Firefly 生成概念方向，設計師篩選優勝者並向量化。"
+          },
+          "tier": "C",
+          "title": "Generative AI Design: Complete Guide to AI-Powered Design Tools",
+          "type": "industry-report",
+          "url": "http://hashmeta.ai/generative-ai-design"
+        }
+      ]
     },
     "creative.video-animation.video-editing": {
       "weight": 1,
@@ -457,41 +919,109 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of 3D Modeling in Video & Animation (Creative & Media).",
         "zh-TW": "創意與媒體・影音與動畫中「3D 建模」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI mesh tools (Meshy, Kaedim) are integrated into game art pipelines with Maya/Blender/Unreal in 2026, but sources are explicit that most AI-generated meshes are still not clean enough to ship as final hero assets without significant manual retopology and UV cleanup. AI assists base-mesh and texture generation; humans own production fidelity.",
+        "zh-TW": "AI 網格工具（Meshy、Kaedim）2026 年已整合進遊戲美術管線（Maya／Blender／Unreal），但來源明確指出多數 AI 生成網格未經大量手動拓撲與 UV 清理，仍無法作為最終主角資產出貨。AI 協助基礎網格與貼圖生成，人類掌握製作品質。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-09-07",
+          "direction": "up",
+          "fingerprint": "f5bfa8755bafca11d5cf42577e082370023edfc5",
+          "publisher": "ArtStation (RetroStyle Games)",
+          "summary": {
+            "en": "3D mesh creation tools Meshy and Kaedim are mapped as production pipeline tools integrating with Maya, Blender, Substance and Unreal at $20–$120/month per seat; most AI-generated 3D meshes in 2026 are still not clean enough to ship as final hero assets without significant manual retopology and UV cleanup.",
+            "zh-TW": "Meshy 與 Kaedim 列為整合 Maya、Blender、Substance 與 Unreal 的生產管線工具，每席每月 20–120 美元；2026 年多數 AI 生成 3D 網格未經大量手動拓撲與 UV 清理，仍無法作為最終主角資產出貨。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Game Artists in 2026",
+          "type": "industry-report",
+          "url": "https://retrostyle-games1.artstation.com/blog/n73Go/best-ai-tools-for-game-artists-in-2026"
+        }
+      ]
     },
     "creative.video-animation.vfx-compositing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of VFX Compositing in Video & Animation (Creative & Media).",
         "zh-TW": "創意與媒體・影音與動畫中「特效合成」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Generative video entered final broadcast production: Netflix's The Eternaut used a generative-AI VFX sequence (building collapse completed ~10x faster), confirmed by co-CEO Ted Sarandos on the July 2025 earnings call and reported by Bloomberg June 2026. Lionsgate extended its Runway equity stake (June 2026) to co-develop series from its library. AI assists specific VFX shots under human supervision; full VFX pipelines remain human-led.",
+        "zh-TW": "生成式影片已進入最終播出製作：Netflix《永恆者》的生成式 AI 特效鏡頭（建築倒塌快約 10 倍），由共同執行長 Ted Sarandos 在 2025 年 7 月財報電話會議確認，Bloomberg 2026 年 6 月報導。Lionsgate 2026 年 6 月加碼 Runway 股權以共同開發影集。AI 在人工監督下協助特定特效鏡頭，完整特效管線仍由人主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-08-03",
+          "direction": "up",
+          "fingerprint": "6ca3103537ded4ea39839925f241f99347a3fffa",
+          "publisher": "Lowdown",
+          "summary": {
+            "en": "Citing Bloomberg (1 Jun 2026): Ted Sarandos confirmed Runway's tool generated a VFX sequence in Netflix's The Eternaut, the first publicly confirmed use of generative video in a Netflix final broadcast production. Lionsgate extended its Runway equity stake on 12 Jun 2026; BBC, Fremantle and WPP named as UK enterprise customers.",
+            "zh-TW": "引述 Bloomberg（2026 年 6 月 1 日）：Sarandos 確認 Runway 工具為 Netflix《永恆者》生成特效鏡頭，是首次公開確認生成式影片用於 Netflix 最終播出製作。Lionsgate 於 2026 年 6 月 12 日加碼 Runway 股權；BBC、Fremantle 與 WPP 列為英國企業客戶。"
+          },
+          "tier": "B",
+          "title": "Runway | Media's AI Pivot",
+          "type": "news",
+          "url": "https://lowdown.today/e/runway"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-04",
+          "direction": "up",
+          "fingerprint": "4d947422756c4b32950955f0ba701a293acd253e",
+          "publisher": "AI+",
+          "summary": {
+            "en": "Netflix co-CEO Ted Sarandos confirmed in July 2025 that generative AI touched about 300 titles; a building-collapse shot in The Eternaut completed about ten times faster than conventional VFX work. Lionsgate bought equity in Runway; Disney quietly adopted Runway tools.",
+            "zh-TW": "Netflix 共同執行長 Sarandos 2025 年 7 月確認生成式 AI 觸及約 300 部作品；《永恆者》建築倒塌鏡頭比傳統特效快約 10 倍。Lionsgate 入股 Runway，Disney 亦悄悄採用 Runway 工具。"
+          },
+          "tier": "C",
+          "title": "Generative AI in Media and Entertainment",
+          "type": "industry-report",
+          "url": "https://www.aiplusinfo.com/blog/generative-ai-fuels-innovation-in-media/"
+        }
+      ]
     },
     "creative.video-animation.stock-footage-production": {
       "weight": 1,
@@ -557,41 +1087,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#14",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Voice Acting in Audio & Music (Creative & Media).",
         "zh-TW": "創意與媒體・聲音與音樂中「配音」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "ElevenLabs crossed $600M ARR by September 2026 with 55%+ from enterprise customers; 41% of Fortune 500 use the platform, and its Dubbing product had localized 1M+ hours of audio by January 2025. In commercial voiceover (e-learning, corporate narration, IVR, low-budget explainers) AI TTS now delivers finished narration at near-zero cost with human script review — the middle market has largely been displaced. Union-covered animation, AAA games and major audiobooks remain human.",
+        "zh-TW": "ElevenLabs 2026 年 9 月年化經常性收入達 6 億美元，逾 55% 來自企業客戶；財富 500 強有 41% 使用其平台，配音產品至 2025 年 1 月已在地化逾 100 萬小時音訊。商業配音（線上課程、企業旁白、語音應答、低預算解說）現由 AI 語音合成交付成品，經人工審稿，中端市場多已取代；工會動畫、3A 遊戲與主流有聲書仍由人類演出。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-12-04",
+          "direction": "up",
+          "fingerprint": "d4cc234e96c637f4db9c12af563a3d432d2ded1b",
+          "publisher": "AI Magazine",
+          "summary": {
+            "en": "ElevenLabs ended 2025 at $350M ARR; by September 2026 ARR reached $600M with over 55% from enterprise customers. Klarna's ElevenLabs voice agent serves 35M US customers; Revolut deployed across UK/Europe for 4M+ customers; IBM combined ElevenLabs speech with watsonx Orchestrate in June 2026.",
+            "zh-TW": "ElevenLabs 2025 年底年化收入 3.5 億美元，2026 年 9 月達 6 億美元，逾 55% 來自企業客戶。Klarna 的 ElevenLabs 語音客服服務 3500 萬美國客戶；Revolut 在英國與歐洲為 400 萬以上客戶部署；IBM 2026 年 6 月將 ElevenLabs 語音結合 watsonx Orchestrate。"
+          },
+          "tier": "B",
+          "title": "ElevenLabs: Voice Agents, US$600m ARR and US$11bn Valuation",
+          "type": "news",
+          "url": "https://aimagazine.com/news/elevenlabs-voice-agents-us-600m-arr-and-us-11bn-valuation"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-18",
+          "direction": "up",
+          "fingerprint": "ad6d15714b1dc1b3796de196ce2746c1cbb615dc",
+          "publisher": "Vinc",
+          "summary": {
+            "en": "Guide checked 18 Nov 2026: ElevenLabs dubbing covers 94 languages; cloning someone else's voice needs their consent; under the 2026 SAG-AFTRA TV/Theatrical Agreement, dubbing a performer's digital replica into another language needs consent on pictures starting principal photography on or after 1 July 2027.",
+            "zh-TW": "2026 年 11 月 18 日查核的指南：ElevenLabs 配音涵蓋 94 種語言；複製他人聲音須經本人同意；依 2026 年 SAG-AFTRA 電視／電影合約，2027 年 7 月 1 日後開拍作品的表演者數位分身配音須經本人同意。"
+          },
+          "tier": "B",
+          "title": "AI voice and dubbing tools: prices, consent, unions",
+          "type": "industry-report",
+          "url": "https://vinc.ai/blog/ai-voice-and-dubbing-tools"
+        }
+      ]
     },
     "creative.audio-music.music-composition": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#15",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Music Composition in Audio & Music (Creative & Media).",
         "zh-TW": "創意與媒體・聲音與音樂中「作曲」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI music generation is commercially deployed at scale: Suno passed 100M users and $300M ARR by February 2026 (~7M songs generated per day); Deezer disclosed 44% of daily uploads (about 75,000 tracks/day) were fully AI-generated in April 2026, rising to nearly 90,000/day by June. Paid tiers (Suno Pro, Stable Audio) grant commercial licenses used for ads, background music and social content. AI completes full tracks; humans curate, select and deliver.",
+        "zh-TW": "AI 音樂生成已大規模商用：Suno 2026 年 2 月用戶破 1 億、年化收入 3 億美元（每日生成約 700 萬首）；Deezer 揭露 2026 年 4 月每日上傳中有 44%（約 7.5 萬首）為全 AI 生成，6 月升至近 9 萬首。付費方案（Suno Pro、Stable Audio）授權商業使用於廣告、背景音樂與社群內容。AI 完成整首曲目，人類篩選與交付。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-02",
+          "direction": "up",
+          "fingerprint": "8dddd768b4075adba58ea2593a14b0a03aa6dc9e",
+          "publisher": "Rework",
+          "summary": {
+            "en": "Suno users generate ~7M songs a day and the platform passed 100M users and $300M ARR by Feb 2026 (TechCrunch); 44% of all new tracks uploaded to Deezer each day (~75,000) are fully AI-generated, per Deezer's April 2026 newsroom disclosure; LANDR's Nov 2025 study of 1,241 creators found 87% use AI somewhere in production.",
+            "zh-TW": "Suno 用戶每日生成約 700 萬首歌，2026 年 2 月用戶破 1 億、年化收入 3 億美元（TechCrunch）；Deezer 每日新上傳曲目中有 44%（約 7.5 萬首）為全 AI 生成（Deezer 2026 年 4 月新聞室揭露）；LANDR 2025 年 11 月調查（1241 位創作者）顯示 87% 在製作流程某處使用 AI。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Music Production in 2026: 13 Tools Ranked by Use Case",
+          "type": "industry-report",
+          "url": "https://resources.rework.com/tools/ai-tools/best-ai-tools-for-music-production-2026"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-10",
+          "direction": "up",
+          "fingerprint": "8664303b2befa15c14bd74707750a2221d797196",
+          "publisher": "Kult Studios",
+          "summary": {
+            "en": "Timeline of label settlements: Universal–Udio settled 29 Oct 2025, Warner–Udio 19 Nov 2025, Warner–Suno in 2025, with new models trained on licensed catalogues; as of Nov 2026 Sony and Universal are suing Suno again and a German court sided with GEMA.",
+            "zh-TW": "唱片公司和解時序：Universal–Udio 2025 年 10 月 29 日、Warner–Udio 2025 年 11 月 19 日、Warner–Suno 2025 年和解，新模型以授權曲庫訓練；截至 2026 年 11 月 Sony 與 Universal 再度起訴 Suno，德國法院判 GEMA 勝訴。"
+          },
+          "tier": "B",
+          "title": "AI music licensing: what changes for ads and video",
+          "type": "industry-report",
+          "url": "https://kult-studios.com/en/blog/musica-ai-licenze-etichette"
+        }
+      ]
     },
     "creative.audio-music.music-arrangement": {
       "weight": 1,
@@ -617,41 +1231,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#16",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Mixing & Mastering in Audio & Music (Creative & Media).",
         "zh-TW": "創意與媒體・聲音與音樂中「混音與母帶」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "LANDR's AI in Music Study 2025 (1,241 creators, fieldwork 30 Sep–6 Oct 2025): 87% use AI somewhere in workflow and 79% use it for technical work (mixing, mastering, restoration) — the most normalized AI entry point in music. LANDR has mastered 25M+ songs for 5M+ artists. AI mastering completes the master; humans review and release. Tracklib's broader producer sample (32% use any AI) tempers the headline figure.",
+        "zh-TW": "LANDR 2025 年音樂 AI 研究（1241 位創作者，2025 年 9 月 30 日至 10 月 6 日調查）：87% 在流程某處使用 AI，79% 用於技術工作（混音、母帶、修復），是音樂製作中最普及的 AI 切入點。LANDR 已為 500 萬以上藝人母帶處理逾 2500 萬首歌。AI 完成母帶，人類審核後發行。Tracklib 較廣泛的製作人樣本（32% 使用任何 AI）使整體數字較為保守。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-10-03",
+          "direction": "up",
+          "fingerprint": "9d061d22e14713ab777ede6f5976ad5b711edba3",
+          "publisher": "VoxBooster",
+          "summary": {
+            "en": "Aggregates LANDR AI in Music Study 2025 (87% use AI somewhere; 79% for mixing/mastering/restoration), Tracklib 2025 (32% of 1,734 producers use any AI tool), Luminate 2025 (106,000 new tracks/day), and Deezer data (fully AI-generated tracks passed 50% of new deliveries on peak days in June 2026).",
+            "zh-TW": "彙整 LANDR 2025 年研究（87% 某處用 AI；79% 用於混音／母帶／修復）、Tracklib 2025 年（1734 位製作人中 32% 使用任何 AI 工具）、Luminate 2025 年（每日 10.6 萬首新曲）與 Deezer 數據（2026 年 6 月高峰日全 AI 曲目逾新上傳半數）。"
+          },
+          "tier": "B",
+          "title": "AI Audio Mastering Adoption Statistics (2026)",
+          "type": "industry-report",
+          "url": "https://voxbooster.com/blog/ai-audio-mastering-adoption-statistics-2026/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-02",
+          "direction": "up",
+          "fingerprint": "8dddd768b4075adba58ea2593a14b0a03aa6dc9e",
+          "publisher": "Rework",
+          "summary": {
+            "en": "LANDR and iZotope handle AI-assisted mixing and mastering; LANDR published a study of 1,241 music creators in November 2025 showing 87% already use AI somewhere in production, the clearest production-focused adoption data available.",
+            "zh-TW": "LANDR 與 iZotope 提供 AI 輔助混音與母帶；LANDR 2025 年 11 月發表 1241 位音樂創作者研究，87% 已在製作流程使用 AI，是目前最明確的製作端採用數據。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Music Production in 2026: 13 Tools Ranked by Use Case",
+          "type": "industry-report",
+          "url": "https://resources.rework.com/tools/ai-tools/best-ai-tools-for-music-production-2026"
+        }
+      ]
     },
     "creative.audio-music.podcast-production": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-09#17",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Podcast Production in Audio & Music (Creative & Media).",
         "zh-TW": "創意與媒體・聲音與音樂中「Podcast 製作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI now runs most of podcast post-production as the standard solo-creator workflow: Descript transcript-based editing + Studio Sound + filler-word removal, Auphonic AI loudness mastering, and NotebookLM Audio Overviews turning documents into two-host podcasts. A 60-minute episode goes from raw recording to published in ~30 minutes of human work vs ~3 hours pre-AI. AI completes editing, cleanup, mastering and show notes; humans record, host and review.",
+        "zh-TW": "AI 已成為 Podcast 後製標準流程：Descript 文字稿剪輯＋Studio Sound＋填充詞移除、Auphonic AI 響度母帶、NotebookLM Audio Overviews 將文件轉為雙主持人 Podcast。60 分鐘節目從原始錄音到發佈僅需約 30 分鐘人工，AI 之前約需 3 小時。AI 完成剪輯、清理、母帶與節目筆記，人類負責錄製、主持與審核。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-02-05",
+          "direction": "up",
+          "fingerprint": "972a50764c04dd78c05bbe61230549ec5708ffac",
+          "publisher": "ByteLedger",
+          "summary": {
+            "en": "NotebookLM Audio Overviews went mainstream in late 2025; Descript Studio Sound 2 and Auphonic made post-production a 10-minute job for a 60-minute episode; a 60-minute episode goes from raw recording to published in ~30 minutes of human work vs ~3 hours pre-AI.",
+            "zh-TW": "NotebookLM Audio Overviews 於 2025 年底成為主流；Descript Studio Sound 2 與 Auphonic 讓 60 分鐘節目的後製縮為 10 分鐘工作；60 分鐘節目從原始錄音到發佈僅需約 30 分鐘人工，AI 之前約需 3 小時。"
+          },
+          "tier": "B",
+          "title": "AI podcast tools in 2026: full guide & workflow",
+          "type": "industry-report",
+          "url": "https://byteledger.vizleo.com/blog/ai-podcast-tools-2026"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-11-20",
+          "direction": "up",
+          "fingerprint": "9da2cf56d7f325bf6b60a5b0f4ce91bc9949562f",
+          "publisher": "Yuzoki",
+          "summary": {
+            "en": "Descript is the top pick for 2026: transcript editing, Studio Sound, Remove Filler Words, and its Underlord co-editor; since Sep 2026 it also generates background music and sound effects; ElevenLabs v4 (28 Sep 2026) handles multi-speaker dialogue; Gemini Notebook Audio Overviews is the best free option.",
+            "zh-TW": "Descript 為 2026 年首選：文字稿剪輯、Studio Sound、填充詞移除與 Underlord 協同編輯器；2026 年 9 月起亦可生成背景音樂與音效；ElevenLabs v4（2026 年 9 月 28 日）支援多人對話；Gemini Notebook Audio Overviews 為最佳免費選項。"
+          },
+          "tier": "B",
+          "title": "Best AI for podcasts in 2026: Descript, ElevenLabs, free pick",
+          "type": "industry-report",
+          "url": "https://www.yuzoki.com/best/ai-for-podcasts"
+        }
+      ]
     },
     "creative.audio-music.sound-effects-design": {
       "weight": 1,
@@ -677,21 +1375,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#18",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of UI Design in Product Design (Creative & Media).",
         "zh-TW": "創意與媒體・產品設計中「UI 設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Figma's State of the Designer 2026 (906 designers): 72% use generative AI, weekly AI use jumped from 54% (2025) to 91% (2026), 89% say they work faster and 91% say quality improves. Figma First Draft generates initial UI layouts from a text prompt; designers select, refine and finish by hand. AI assists layout drafts and production tasks; judgment stays human.",
+        "zh-TW": "Figma 2026 年設計師現況報告（906 位設計師）：72% 使用生成式 AI，每週使用率從 2025 年 54% 躍升至 2026 年 91%，89% 表示工作更快、91% 表示品質提升。Figma First Draft 可依文字提示生成初始 UI 版面，設計師再篩選、微調與手動完稿。AI 協助版面草稿與製作任務，判斷仍由人主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-08-29",
+          "direction": "up",
+          "fingerprint": "948b8c2e93cfd0e1313bf4b5be74845393d755c0",
+          "publisher": "Kompozy",
+          "summary": {
+            "en": "Cites Figma State of the Designer 2026 (906 designers): 72% use generative AI, 98% increased usage over the previous year, weekly AI use jumped from 54% in 2025 to 91% in 2026; 91% say AI improves quality, 89% faster, 80% better collaboration. Figma First Draft generates initial UI layouts from a text prompt.",
+            "zh-TW": "引用 Figma 2026 年設計師現況報告（906 位設計師）：72% 使用生成式 AI，98% 較前一年增加使用量，每週使用率從 2025 年 54% 躍升至 2026 年 91%；91% 認為 AI 提升品質、89% 更快、80% 協作更好。Figma First Draft 可依文字提示生成初始 UI 版面。"
+          },
+          "tier": "B",
+          "title": "How I design with AI (2026): the practitioner workflow",
+          "type": "industry-report",
+          "url": "https://kompozy.io/guides/how-i-design-with-ai"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-07-13",
+          "direction": "up",
+          "fingerprint": "496d64c1e9c83b1b6deae1a7153b4119516569ab",
+          "publisher": "Axis Intelligence",
+          "summary": {
+            "en": "Cites the Designer Fund / Foundation Capital AI in Design 2026 survey of 900+ designers: 91% use AI for design tasks at least weekly in 2026, up from 54% in 2025; 75% use it daily. Covers tech designers specifically, including product/UI designers.",
+            "zh-TW": "引用 Designer Fund／Foundation Capital 2026 年設計 AI 調查（900 位以上設計師）：2026 年每週使用 AI 做設計任務者達 91%，高於 2025 年 54%；75% 每日使用。調查對象為科技業設計師，含產品／UI 設計師。"
+          },
+          "tier": "B",
+          "title": "AI Graphic Design Statistics 2026: Adoption, Market Size, and the Shift That Changed Everything",
+          "type": "industry-report",
+          "url": "https://axis-intelligence.com/ai-graphic-design-statistics/"
+        }
+      ]
     },
     "creative.product-design.ux-research": {
       "weight": 1,
@@ -717,21 +1457,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-09#19",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-09"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Web Design in Product Design (Creative & Media).",
         "zh-TW": "創意與媒體・產品設計中「網頁設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Figma's 2026 report documents AI reshaping web production: designers generate working code directly from components (a process that took two weeks of back-and-forth now regularly completes in hours), and 51% of Figma users build AI agents into the interfaces they design. Evidence is thinner than for UI design — mostly vendor survey data — so confidence is low and level 1 only.",
+        "zh-TW": "Figma 2026 年報告記錄 AI 重塑網頁製作：設計師可直接從元件生成可用程式碼（以往需兩週來回的流程現常在數小時內完成），51% Figma 用戶在設計的介面中內建 AI 代理。證據比 UI 設計薄弱，多為廠商調查數據，故僅提 1 級、信心低。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-07-04",
+          "direction": "up",
+          "fingerprint": "85749fa33c6d987015ee8aee89ab803a09fd6f40",
+          "publisher": "CyTek Studios",
+          "summary": {
+            "en": "Summarizes Figma's 2026 State of the Designer report: 72% of designers use generative AI; code generation from design files means a process that once took two weeks of back-and-forth now regularly completes in hours; 51% of Figma users build AI agents into the interfaces they design.",
+            "zh-TW": "摘要 Figma 2026 年設計師現況報告：72% 設計師使用生成式 AI；從設計檔生成程式碼使以往兩週來回的流程現常在數小時內完成；51% Figma 用戶在設計的介面中內建 AI 代理。"
+          },
+          "tier": "B",
+          "title": "What the Figma 2026 Designer Report Says About AI and Your Next Website",
+          "type": "industry-report",
+          "url": "http://cytekstudios.com/blog/figma-state-of-designer-ai-adoption-2026/"
+        },
+        {
+          "accessed": "2026-12-09",
+          "agent": "ai",
+          "date": "2026-08-29",
+          "direction": "up",
+          "fingerprint": "948b8c2e93cfd0e1313bf4b5be74845393d755c0",
+          "publisher": "Kompozy",
+          "summary": {
+            "en": "Figma Make generates several design and technical approaches at once, speeding prototyping; Add Interactions proposes an interaction model refined by hand; the mechanical loop is model generates options, designer selects, refines and finishes by hand.",
+            "zh-TW": "Figma Make 可一次生成多種設計與技術方案，加速原型製作；Add Interactions 提出互動模型再由人工微調；標準流程為模型生成選項、設計師篩選、微調並手動完稿。"
+          },
+          "tier": "B",
+          "title": "How I design with AI (2026): the practitioner workflow",
+          "type": "industry-report",
+          "url": "https://kompozy.io/guides/how-i-design-with-ai"
+        }
+      ]
     },
     "creative.product-design.presentation-design": {
       "weight": 1,

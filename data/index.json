@@ -1,6 +1,6 @@
 {
   "version": "0.2.7",
-  "generatedAt": "2026-12-08T21:59:00+08:00",
+  "generatedAt": "2026-12-09T22:03:00+08:00",
   "license": "CC BY 4.0",
   "schema": "schema/node-status.schema.json",
   "industries": [
@@ -56,25 +56,25 @@
       "id": "creative",
       "file": "industries/creative.json",
       "nodeCount": 33,
-      "assessed": 2
+      "assessed": 21
     },
     {
       "id": "biz",
       "file": "industries/biz.json",
       "nodeCount": 24,
-      "assessed": 2
+      "assessed": 7
     },
     {
       "id": "retail",
       "file": "industries/retail.json",
       "nodeCount": 22,
-      "assessed": 2
+      "assessed": 8
     },
     {
       "id": "agri",
       "file": "industries/agri.json",
       "nodeCount": 17,
-      "assessed": 1
+      "assessed": 11
     },
     {
       "id": "energy",
