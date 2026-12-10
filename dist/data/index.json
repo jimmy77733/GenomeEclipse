@@ -1,6 +1,6 @@
 {
   "version": "0.2.7",
-  "generatedAt": "2026-12-09T22:03:00+08:00",
+  "generatedAt": "2026-12-10T22:02:00+08:00",
   "license": "CC BY 4.0",
   "schema": "schema/node-status.schema.json",
   "industries": [
@@ -80,19 +80,19 @@
       "id": "energy",
       "file": "industries/energy.json",
       "nodeCount": 15,
-      "assessed": 1
+      "assessed": 15
     },
     {
       "id": "sci",
       "file": "industries/sci.json",
       "nodeCount": 16,
-      "assessed": 4
+      "assessed": 14
     },
     {
       "id": "care",
       "file": "industries/care.json",
       "nodeCount": 14,
-      "assessed": 1
+      "assessed": 13
     },
     {
       "id": "security",

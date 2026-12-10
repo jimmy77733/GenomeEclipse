@@ -12,261 +12,961 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Grid Dispatch in Power (Energy & Environment).",
         "zh-TW": "能源與環境・電力中「電網調度」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Swissgrid's Optimizer Autopilot has run in fully automatic mode since April 2025, deciding which balancing energy is needed and activating it without an operator placing each call (about 96% of activations; tens of millions of CHF saved per the 2025 annual report), while operators supervise and review results. This is deployed human-AI collaboration, not a demo. The 2026-10-15 rejection is addressed: a specific Swissgrid article URL plus an independent second source (case-studies.ai, citing a June 2026 Electric Power Systems Research paper). Full dispatch (generation scheduling, security assessment, emergency response) remains human-led, so level 3 is not proposed.",
+        "zh-TW": "瑞士輸電網營運商 Swissgrid 的 Optimizer Autopilot 自 2025 年 4 月起以全自動模式執行平衡電力（控制能量）啟用，AI 自行決定需要哪種備轉電力並直接啟用，約 96% 的啟用由自動駕駛完成，2025 年報稱已節省數千萬瑞士法郎；操作員仍負責監督與覆核。這是已部署的商用人機協作，而非 demo。先前 2026-10-15 退回的問題已補正：本次附 Swissgrid 官方文章具體網址＋獨立第二來源（case-studies.ai，引用 2026 年 6 月刊於 Electric Power Systems Research 的論文）。但完整調度任務（發電排程、安全評估、緊急應變）仍由人類主導，故不提 3 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-02-18",
+          "direction": "up",
+          "fingerprint": "bcbbf2155b4f74e076fb99e0a8425e3d7f48090e",
+          "publisher": "Swissgrid",
+          "summary": {
+            "en": "Swissgrid's official account: the Optimizer Autopilot uses AI to monitor grid balance and activate control energy fully automatically; it entered productive operation between January and May 2025. AI takes over routine deployment while system operators maintain oversight and regularly check and categorise results.",
+            "zh-TW": "Swissgrid 官方說明：Optimizer Autopilot 以 AI 監控電網平衡並全自動啟用控制能量，2025 年 1–5 月投入生產運作；AI 接手例行部署工作，系統操作員維持全局監督並定期檢查、分類結果。"
+          },
+          "tier": "A",
+          "title": "Artificial intelligence in grid operations",
+          "type": "company-statement",
+          "url": "https://swissgrid.ch/en/home/newsroom/blog/2026/20260218-01.html"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "e6b7b60277bf49900e2dbfc262543ad1dffdb27c",
+          "publisher": "case-studies.ai",
+          "summary": {
+            "en": "Independent case study: the Optimizer Autopilot has run in autopilot mode since spring 2025, carrying out about 96% of balancing activations; in January 2026 Swissgrid reported a 22% fall in secondary control energy activations, partly attributed to the AI.",
+            "zh-TW": "獨立案例整理：Optimizer Autopilot 自 2025 年春季起自動駕駛，執行約 96% 的平衡能量啟用；2026 年 1 月 Swissgrid 通報次級控制能量啟用減少 22%，部分歸因於該 AI。"
+          },
+          "tier": "B",
+          "title": "Swissgrid automates balancing energy with an AI autopilot",
+          "type": "industry-report",
+          "url": "https://case-studies.ai/case-studies/operational-technology/OT-122-balancing-energy-activation-swissgrid",
+          "dateNote": "頁面未標示發布日期；內容引用 Swissgrid 2026 年 1 月報告（次級控制能量啟用減少 22%）及 2026 年 6 月刊於 Electric Power Systems Research 的論文，推估為 2026 年中以後整理。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "6c90fa7b42ba627dec0bc9f70b0cc5b1c4b06a62",
+          "publisher": "Swissgrid",
+          "summary": {
+            "en": "2025 annual report: the AI-assisted Optimizer Autopilot has already saved tens of millions of Swiss francs on control energy and improved reserve availability.",
+            "zh-TW": "2025 年報：AI 輔助的 Optimizer Autopilot 已為控制能量節省數千萬瑞士法郎，並提升備轉電力可用性。"
+          },
+          "tier": "A",
+          "title": "Swissgrid Annual Report 2025",
+          "type": "company-statement",
+          "url": "https://report.swissgrid.ch/download/2025/en/jahresbericht_2025.pdf",
+          "dateNote": "2025 財年年報，2026 年發布；頁面未標示精確日期。"
+        }
+      ]
     },
     "energy.power.power-plant-operation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Power Plant Operation in Power (Energy & Environment).",
         "zh-TW": "能源與環境・電力中「電廠維運」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI in power plant operation is currently deployed at scale for monitoring, anomaly detection and predictive maintenance: GE Vernova monitors over 1,000 generation plants and Siemens Energy over 800 units; a 2025 peer-reviewed review confirms GE SmartSignal, Siemens ATOM and the EPRI turbine digital twin are used for real-time gas-turbine diagnostics and predictive maintenance. This is deployed assistive use, meeting the level-1 threshold. Closed-loop autonomous control evidence exists only for gas/chemical plants (e.g. Yokogawa x Aramco Fadhili, 2025-10-29), not power plants, so no higher level is proposed.",
+        "zh-TW": "電廠運作的 AI 目前以監測、異常偵測與預測性維護為主且已大規模部署：GE Vernova 監測逾 1,000 座發電廠、Siemens Energy 監測逾 800 台機組；2025 年同儕審查綜述確認 GE SmartSignal、Siemens ATOM、EPRI 數位孿生已用於燃氣渦輪即時診斷與預測性維護。這是已部署的輔助應用，符合 1 級門檻（≥1 個 B 級以上來源）。閉迴路自主控制證據僅見於燃氣／化工廠（如 Yokogawa × Aramco Fadhili 2025-10-29），非發電廠，故不提 2 級以上。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-10-20",
+          "direction": "up",
+          "fingerprint": "41b59092a51087c685f12702b13387e749a3c1c7",
+          "publisher": "Energies (MDPI)",
+          "summary": {
+            "en": "Peer-reviewed review: hybrid-AI digital twins are used for real-time gas-turbine diagnostics, predictive maintenance and performance optimisation, with industrial cases including GE Vernova SmartSignal, Siemens' Autonomous Turbine Operation and Maintenance (ATOM) and the EPRI turbine digital twin.",
+            "zh-TW": "同儕審查綜述：混合 AI 數位孿生已用於燃氣渦輪即時診斷、預測性維護與性能優化，工業案例包括 GE Vernova SmartSignal、Siemens 自主渦輪運維（ATOM）與 EPRI 渦輪數位孿生。"
+          },
+          "tier": "A",
+          "title": "Physics-Informed Machine Learning for Intelligent Gas Turbine Digital Twins: A Review",
+          "type": "paper",
+          "url": "https://mdpi-res.com/d_attachment/energies/energies-18-05523/article_deploy/energies-18-05523.pdf"
+        }
+      ]
     },
     "energy.power.solar-installation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Solar Installation in Power (Energy & Environment).",
         "zh-TW": "能源與環境・電力中「太陽能安裝」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AES's Maximo robot has commercially installed over 180,000 modules (over 100 MW at the Bellefield site), reaching a 20 MW-per-month pace in December 2025–January 2026; robots handle lifting, placement and fastening while human crews do electrical connections and supervision, achieving up to 24 modules per person per shift hour, roughly double the traditional rate. Independent cases (Leapting's commercial deployment at Culcairn, Australia; Rosendin's Texas demonstration at 350–400 modules/day with a two-person crew) confirm an industry trend. Robots still work alongside crews, so level 2, not 3.",
+        "zh-TW": "AES 的 Maximo 機器人已在實體案場商業化安裝逾 180,000 片模組（逾 100 MW，Bellefield 案場），2025 年 12 月至 2026 年 1 月達到每月 20 MW 的安裝速度，機器人負責搬運、放置與鎖固，搭配人類施工隊完成電氣接線與監督，人均每班小時安裝達 24 片，約為傳統方式兩倍。另有 Leapting（澳洲 Culcairn 商用部署）、Rosendin（美國德州展示，兩人班組每日 350–400 片）等獨立案例佐證此為產業趨勢。機器人仍須與人類協作，故為 2 級而非 3 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2026-08-10",
+          "direction": "up",
+          "fingerprint": "61aa6763ce6a1411f6acaa2163da8db2e2677e98",
+          "publisher": "Robotics & Automation News",
+          "summary": {
+            "en": "Interview with Maximo's CCO: robots have installed over 180,000 modules (over 100 MW), exceeding 500 per day, reaching a 20 MW/month pace in Dec 2025–Jan 2026; crews using Maximo install up to 24 modules per person per shift hour; Maximo cannot replace workers but can shave up to two months off utility-scale timelines.",
+            "zh-TW": "專訪 Maximo 商務長：機器人已安裝逾 180,000 片模組（逾 100 MW），每日逾 500 片，2025 年 12 月至 2026 年 1 月達每月 20 MW；使用 Maximo 的班組人均每班小時安裝 24 片；Maximo 無法取代工人，但能縮短工期最多兩個月。"
+          },
+          "tier": "B",
+          "title": "Maximo robots surpass 180,000 solar panel installations",
+          "type": "news",
+          "url": "https://roboticsandautomationnews.com/2026/08/10/interview-with-maximos-nick-hegeman-180000-robotic-installations-of-solar-panels-and-counting/104039"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "dc952b57f7122a7545382a6d193c28cfa963ecaa",
+          "publisher": "Renewable Energy World",
+          "summary": {
+            "en": "Maximo passed 100 MW at Bellefield in spring 2026 with a fleet of four 3.0 units working in parallel, sustaining over one module per minute; the milestone marks the transition of robotic module installation from early deployment validation to sustained commercial production.",
+            "zh-TW": "Maximo 於 2026 年春季在 Bellefield 突破 100 MW，4 台 3.0 版機器人並行作業，安裝速度持續逾每分鐘一片；報導指出此里程碑標誌機器人模組安裝從早期驗證轉為持續商業生產。"
+          },
+          "tier": "B",
+          "title": "Are AI-powered robots the future of solar construction?",
+          "type": "news",
+          "url": "https://renewableenergyworld.com/solar/utility-scale/are-ai-powered-robots-the-future-of-solar-construction",
+          "dateNote": "頁面未標示精確日期；內容述及 Maximo 於 2026 年春季在 Bellefield 突破 100 MW 里程碑，推估為 2026 年報導。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "051318b972551922106e004bec913aa7b2f93a0c",
+          "publisher": "AES Corporation",
+          "summary": {
+            "en": "AES official announcement: Maximo is the first AI-enabled solar installation robot, working alongside construction teams and providing full end-to-end mechanical installation; AES expects it to help build up to 5 GW of its solar backlog over three years.",
+            "zh-TW": "AES 官方：Maximo 是全球首款 AI 太陽能安裝機器人，與施工隊並肩作業，提供完整端到端機械安裝，預計協助建設 AES 未來三年最多 5 GW 太陽能案量。"
+          },
+          "tier": "A",
+          "title": "Meet Maximo – the AI-powered robot changing the solar energy sector",
+          "type": "company-statement",
+          "url": "https://aes.com/energy-insights/meet-maximo-ai-powered-robot-changing-solar-energy-sector",
+          "dateNote": "AES 官方 2024 年發表文，頁面未標示精確日期；數據為發表當時（已安裝近 10 MW），僅作產品存在與定位佐證，規模數據以 2026 年獨立報導為準。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-04-25",
+          "direction": "up",
+          "fingerprint": "d87ba031216516207f7ead1a1bf6d81857007af5",
+          "publisher": "CleanTechnica",
+          "summary": {
+            "en": "Leapting's robot was commercially deployed at the Culcairn project in Australia, using AI-guided vacuum gripping and SLAM navigation to move, align and place modules autonomously at about 60 panels per hour — the output of a three-to-four-person crew.",
+            "zh-TW": "Leapting 機器人在澳洲 Culcairn 大型案場商用部署，以 AI 導引真空吸盤與 SLAM 導航自主移動、對位與放置模組，約每小時 60 片，相當於 3–4 名安裝工的產出。"
+          },
+          "tier": "B",
+          "title": "Meet The Robot Replacing Four Workers At A Time On Solar Projects",
+          "type": "news",
+          "url": "https://cleantechnica.com/2025/04/25/meet-the-robot-replacing-four-workers-at-a-time-on-solar-projects"
+        }
+      ]
     },
     "energy.power.wind-turbine-maintenance": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Wind Turbine Maintenance in Power (Energy & Environment).",
         "zh-TW": "能源與環境・電力中「風機維修」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Wind turbine blade inspection can now be done fully automatically by drones: the 2025 peer-reviewed IEEE TASE paper BladeView, validated in 9,239 field runs, automatically computes turbine parameters, plans flight paths and covers all three blades; the commercial Clobotics IBIS system uses lidar and vision for autonomous flight, cutting inspection time from 6+ hours to 15–25 minutes per turbine, with AI analysing imagery and grading defect severity. AI/drones handle inspection and defect identification while humans review findings and perform repairs — level 2.",
+        "zh-TW": "風機葉片檢查已可由無人機全自動完成：IEEE TASE 2025 年同儕審查論文 BladeView 經 9,239 次實地飛行驗證，可自動計算渦輪參數、規劃路徑並完整覆蓋三片葉片；商用產品 Clobotics IBIS 以光達＋視覺自主飛行，將單台檢查時間由 6 小時以上縮至 15–25 分鐘，並以 AI 分析影像、標記缺陷嚴重度。AI／無人機負責檢查與缺陷辨識，人類覆核並執行維修，故為 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2024-09-26",
+          "direction": "up",
+          "fingerprint": "63cd75f6798abc1c75c68872282934547c9c02b5",
+          "publisher": "IEEE Transactions on Automation Science and Engineering",
+          "summary": {
+            "en": "Peer-reviewed paper: BladeView, a fully automatic UAV blade-inspection method, validated in 100,000 simulations and 9,239 field runs across offshore, desert, mountainous and other wind farms; it automatically computes turbine parameters and plans flight paths covering all three blades.",
+            "zh-TW": "同儕審查論文：BladeView 全自動無人機葉片檢查法，經 100,000 次模擬與 9,239 次實地飛行驗證（涵蓋離岸、沙漠、山區等多種風場），可自動計算渦輪參數並規劃完整覆蓋三片葉片的飛行路徑。"
+          },
+          "tier": "A",
+          "title": "BladeView: Toward Automatic Wind Turbine Inspection With Unmanned Aerial Vehicle",
+          "type": "paper",
+          "url": "https://pure.hw.ac.uk/ws/files/148114638/BladeView_Toward_Automatic_Wind_Turbine_Inspection_With_Unmanned_Aerial_Vehicle.pdf",
+          "dateNote": "首次發表 2024-09-26，現行版本 2025-03-21，刊於 IEEE TASE 2025 年第 22 卷（頁 7530–7545）。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "26483a19a76e82ff5ab8ca68bc89f1f582ab0608",
+          "publisher": "Clobotics",
+          "summary": {
+            "en": "Commercial product page: IBIS autonomous UAV computes its inspection path without a pre-built turbine model, launches with one command and captures all four blade surfaces; imagery uploads to the IRIS platform for AI defect analysis. An operator still checks equipment, stops and positions the turbine per procedure, and manages the mission.",
+            "zh-TW": "商用產品頁：IBIS 自主無人機無須預建渦輪模型即可計算檢查路徑，一鍵啟動後自主拍攝葉片四面，影像上傳 IRIS 平台由 AI 分析缺陷；操作員仍須檢查設備、依程序停機定位並管理任務。"
+          },
+          "tier": "C",
+          "title": "Autonomous Wind Turbine Blade Inspection with IBIS",
+          "type": "product",
+          "url": "https://clobotics.com/industries/wind/ibis-blade-inspection",
+          "dateNote": "商用產品頁，頁面未標示日期；2026-12-10 存取時內容為現行產品說明。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "2bf13e532b11bd4f2e9114c5e85fdd66abc20624",
+          "publisher": "Ouster",
+          "summary": {
+            "en": "Vendor case study: the lidar-equipped IBIS drone reduced blade inspection time from 6+ hours to 15–25 minutes, with no human intervention during the flight.",
+            "zh-TW": "Ouster 合作案例：搭載光達的 IBIS 無人機將葉片檢查時間由 6 小時以上縮至 15–25 分鐘，且無須人類介入飛行過程。"
+          },
+          "tier": "C",
+          "title": "Fully autonomous turbine inspection with Clobotics and Ouster",
+          "type": "company-statement",
+          "url": "https://ouster.com/insights/blog/fully-autonomous-turbine-inspection-with-clobotics-and-ouster?cacheBuster=1755021779237",
+          "dateNote": "廠商合作部落格，頁面未標示精確日期；URL 快取參數顯示 2025 年 8 月左右發布。"
+        }
+      ]
     },
     "energy.power.power-line-inspection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Power Line Inspection in Power (Energy & Environment).",
         "zh-TW": "能源與環境・電力中「輸電線巡檢」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "On 2025-09-04 National Grid formally announced that its sees.ai centralised autonomous drone inspection system had moved from R&D to business-as-usual operations, capturing images and data on high-voltage pylons and conductors across England and Wales, with AI/ML-optimised close inspection data. New Civil Engineer independently reported the same deployment on the same day, and Exelon/Deloitte/NVIDIA's OptoAI deployment in the US provides a second utility example (drones autonomously locating assets, edge vision AI detecting defects). This fits Level 2 (collaboration): drones fly autonomously and AI processes imagery and flags defects, but a remote pilot in a central control room still monitors flights in real time and humans still make maintenance and investment decisions; National Grid also did not disclose the initial deployment scale, so Level 3 is not claimed. This directly answers the 2026-10-15 rejection: specific article URLs are provided, with two independent utilities (National Grid in the UK, Exelon in the US), not a single-utility waiver or a magazine homepage link.",
+        "zh-TW": "National Grid 2025-09-04 正式宣布 sees.ai 中央集中式自主無人機巡檢由研發轉為日常營運（business-as-usual），用於英格蘭及威爾斯輸電網的高壓電塔與導線拍攝與資料收集，AI/ML 優化近距離巡檢資料；獨立媒體 New Civil Engineer 同日獨立報導同一部署，另有 Exelon/Deloitte/NVIDIA 的 OptoAI 在美國部署為第二家業者佐證（無人機自主定位資產、邊緣視覺 AI 辨識缺陷）。這符合第 2 級「人機協作」：無人機可自主飛行、AI 自動處理影像與初步缺陷辨識，但仍由中央控制室遠端飛行員即時監控，維修與投資決策仍由人類依資料決定，且 National Grid 未披露初始部署規模，故不提 3 級。此組證據直接回應 2026-10-15 退回理由：附具體文章網址，且有 National Grid（英國）與 Exelon（美國）兩家獨立業者，不再是單一業者豁免或雜誌首頁連結。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-09-04",
+          "direction": "up",
+          "fingerprint": "8cfbb88e810c4688481123f416779e8cb83a3c46",
+          "publisher": "National Grid",
+          "summary": {
+            "en": "National Grid formally announced the world's first centralised autonomous aerial inspection capability (sees.ai technology), moving from R&D to business-as-usual after a four-year innovation programme; drones fly BVLOS close to live infrastructure, piloted from a central control room, primarily photographing pylons and conductors, with the data informing transmission maintenance and investment decisions.",
+            "zh-TW": "National Grid 正式宣布推出全球首個中央集中式自主空中巡檢能力（sees.ai 技術），經四年創新計畫後由研發轉為日常營運；無人機可在中央控制室飛行員操作下於帶電基礎設施附近進行超視距飛行，主要拍攝高壓電塔與導線，資料用於輸電網維護與投資決策。"
+          },
+          "tier": "A",
+          "title": "Powering the Future: National Grid Rolls Out Centralised Autonomous Drone Inspections across its network",
+          "type": "company-statement",
+          "url": "https://nationalgrid.com/powering-future-national-grid-rolls-out-centralised-autonomous-drone-inspections-across-its-network"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-09-04",
+          "direction": "up",
+          "fingerprint": "fbeb3c1dcb2e153aba32bd2957af7dd005c10aa4",
+          "publisher": "New Civil Engineer",
+          "summary": {
+            "en": "Independent reporting confirms National Grid has begun routine use of autonomous drones to inspect high-voltage transmission infrastructure, provided by sees.ai after a four-year programme, marking a shift from R&D to business-as-usual; it also notes the operator did not disclose the scale of the initial deployment or expansion pace, and that BVLOS operations still face technical and regulatory scrutiny.",
+            "zh-TW": "獨立報導確認 National Grid 已開始常規使用自主無人機巡檢高壓輸電設施，系統由 sees.ai 提供、經四年計畫後部署，標誌由研發轉為日常營運；同時指出未披露初始部署規模與擴展速度，且超視距運作仍面臨技術與法規審查。"
+          },
+          "tier": "B",
+          "title": "National Grid starts 'world first' autonomous drone inspections of transmission infrastructure",
+          "type": "news",
+          "url": "https://newcivilengineer.com/latest/national-grid-starts-world-first-autonomous-drone-inspections-of-transmission-infrastructure-04-09-2025"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "495c4ad4da5b6d0e5dd4b06c874ee37067e214bd",
+          "publisher": "NVIDIA",
+          "summary": {
+            "en": "Exelon (via BGE) with Deloitte and NVIDIA deployed OptoAI: on-board Jetson edge vision AI lets drones autonomously locate assets such as poles and detect defects (e.g. broken crossarms, leaning poles); drone operation time fell from up to one hour to about 30 seconds, with field teams receiving prioritised inspection reports in real time.",
+            "zh-TW": "Exelon（旗下 BGE）與 Deloitte、NVIDIA 部署 OptoAI 自主無人機方案：機載 Jetson 邊緣視覺 AI 讓無人機自主定位電桿等資產並辨識缺陷（如斷裂橫擔、傾斜電桿），無人機作業時間由最長 1 小時縮至約 30 秒，現場人員即時收到優先排序的巡檢報告。"
+          },
+          "tier": "C",
+          "title": "Exelon Leads Utility Innovation With Deloitte in Autonomous Drones for Grid Asset Inspection",
+          "type": "company-statement",
+          "url": "https://nvidia.com/en-us/case-studies/exelon",
+          "dateNote": "頁面未標示發布日期；內文稱 Deloitte、Exelon 與 NVIDIA 自 2022 年起合作部署，頁面於 2026-12-10 實際打開確認內容，僅作補充證據。"
+        }
+      ]
     },
     "energy.power.energy-trading": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-10#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Energy Trading in Power (Energy & Environment).",
         "zh-TW": "能源與環境・電力中「能源交易」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "In wholesale power markets, battery-storage trading already has commercial products that complete the core bidding-and-dispatch task without per-trade human intervention: Tesla's official Autobidder page describes it as a real-time trading and control platform that can autonomously monetise Megapack dispatch, covering more than 30 global projects and more than 8 GWh, with sites consistently ranked in the top quartiles for revenue. Independent analysis by Trefis (2026-04-02) confirms Autobidder uses machine learning to forecast spot prices and execute trading decisions autonomously, so utilities do not need to rely on traders around the clock. Gridmatic's 2024-12-10 announcement is a second independent commercial example: 300 MW / 1 GWh under management, with ERCOT battery revenue of $113/kW/year in H1 2024, 61% above the market average. This meets the Level 3 bar (verifiable commercial product page + one B-tier independent report, plus a second commercial operator). Confidence is only medium because Level 3 applies to wholesale battery/storage trading; OTC gas trading still explicitly keeps a human in the loop, and long-term hedging and strategy-setting remain human decisions.",
+        "zh-TW": "批發電力市場的電池儲能交易已有可商用產品可在無逐筆人類即時介入下完成投標與調度核心任務：Tesla Autobidder 官方產品頁稱其為即時交易與控制平台，可「自主地」（autonomously）將 Megapack 調度變現，涵蓋 30 多個全球專案、逾 8 GWh，且站點收益持續位居市場前段；獨立分析 Trefis（2026-04-02）確認 Autobidder 用機器學習預測現貨電價並自主執行交易決策，公用事業不再需要依賴交易員全天候操作。Gridmatic 2024-12-10 公告為第二個獨立商用例證：管理 300 MW／1 GWh 儲能，2024 上半年 ERCOT 電池收益為 113 美元/kW/年，較市場平均高 61%。符合 3 級門檻（可驗證商用產品頁＋1 個 B 級獨立報導，另有第二家商用業者）。信心僅為「中」，因為 3 級適用範圍是批發市場電池／儲能交易，OTC 天然氣等場外交易仍明確有人類在環，長期避險與策略設定仍由人類決定。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "89d1af8ec8d4e49c312fec8cb656aefe76bbae01",
+          "publisher": "Tesla",
+          "summary": {
+            "en": "Tesla's official product page: Autobidder is a real-time trading and control platform that lets independent power producers, utilities and capital partners autonomously monetise Megapack dispatch in wholesale electricity markets; it uses advanced energy price, load and generation forecasting to make bids and dispatches, across more than 30 global projects and more than 8 GWh, with optimised sites consistently ranked in the top quartiles for revenue, and an in-house Tesla machine-learning team providing performance oversight.",
+            "zh-TW": "Tesla 官方產品頁：Autobidder 是即時交易與控制平台，讓獨立發電商、公用事業與資本方能自主地在批發電力市場將 Megapack 調度變現；以先進電價、負載與發電預測進行投標與調度，涵蓋 30 多個全球專案、逾 8 GWh，優化站點收益持續位居市場前段，另有 Tesla 內部機器學習團隊提供績效監督。"
+          },
+          "tier": "C",
+          "title": "Autobidder | Tesla Support",
+          "type": "product",
+          "url": "https://tesla.com/support/energy/tesla-software/autobidder",
+          "dateNote": "官方支援產品頁未標示發布日期；頁面於 2026-12-10 實際打開確認內容，數據為頁面當時刊載的現況（30 多個專案、逾 8 GWh）。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-04-02",
+          "direction": "up",
+          "fingerprint": "e76b338fe6a074bf94021465edef75a654362d12",
+          "publisher": "Trefis",
+          "summary": {
+            "en": "Independent analysis states Autobidder uses machine learning to forecast spot electricity prices and execute trading decisions autonomously — essentially an algorithmic trading system for wholesale power markets, running continuously in real time, so utilities do not need to rely on energy traders; it also cites Tesla's 2025 Energy segment revenue of $12.7 billion and 46.7 GWh of storage deployed.",
+            "zh-TW": "獨立分析指出 Autobidder 用機器學習預測現貨電價並自主執行交易決策，實質上是批發電力市場的演算法交易系統，可全天候即時運作，公用事業不再需要依賴交易員；並稱 Tesla 2025 年能源部門營收 127 億美元、儲能部署 46.7 GWh。"
+          },
+          "tier": "B",
+          "title": "The 30% Margin Cash Cow Funding Tesla's Trillion-Dollar AI Bet",
+          "type": "news",
+          "url": "https://trefis.com/stock/tsla/articles/595664/the-30-margin-cash-cow-funding-teslas-trillion-dollar-ai-bet/2026-04-02"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2024-12-10",
+          "direction": "up",
+          "fingerprint": "f05f1a282d3c1e10bf08990e5c320e9491c8e188",
+          "publisher": "Business Wire (Gridmatic announcement)",
+          "summary": {
+            "en": "Gridmatic announced it had cumulatively inked 300 MW / 1 GWh of storage under management (including an Energy Vault system in Texas), with ERCOT battery revenue of $113/kW/year annualised in H1 2024, 61% above the $70/kW/year market average for the same period, and described itself as the leader in ERCOT day-ahead real-time trading.",
+            "zh-TW": "Gridmatic 公告：AI 驅動的電力行銷商已累計管理 300 MW／1 GWh 儲能（含 Energy Vault 在德州的系統），2024 上半年 ERCOT 電池收益年化為 113 美元/kW，較同期市場平均 70 美元/kW 高 61%，並稱其為 ERCOT 日前即時交易的領先者。"
+          },
+          "tier": "C",
+          "title": "Gridmatic Surpasses 1GWh of Energy Storage Under Management and Sees Major Growth in Retail Business",
+          "type": "company-statement",
+          "url": "https://businesswire.com/news/home/20241210579395/en"
+        }
+      ]
     },
     "energy.oil-gas-mining.seismic-interpretation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Seismic Interpretation in Oil, Gas & Mining (Energy & Environment).",
         "zh-TW": "能源與環境・石油、天然氣與礦業中「震測解釋」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI now collaborates with interpreters on core subtasks in commercial workflows: SLB Petrel's CNN fault-prediction module achieved Dice >0.85 on field data and cut interpretation time by over 80%, but still needs sparse interpreter labels and validation; TGS's seismic foundation model has a multi-year commercial contract with an IOC to accelerate structural and stratigraphic interpretation. SPE JPT also reports AI-assisted interpretation gains at ADNOC ENERGYai. Humans still own final geological judgement, so this is collaborative (Level 2), not Level 3.",
+        "zh-TW": "AI 已在商用流程中與解釋人員協作完成斷層辨識、構造與地層解釋等核心子任務：SLB Petrel 的 CNN 斷層預測模組在實地資料上 Dice >0.85、解釋時間減少逾 80%，但仍需解釋人員提供少量標籤並驗證；TGS 地震基礎模型已獲國際石油公司多年商業合約，用於加速結構與地層解釋。SPE JPT 亦指出 ADNOC ENERGYai 等平台以 AI 輔助加速解釋速度與品質。人類仍主導最終地質判斷，故為協作（2 級），未達可無人即時介入完成核心任務的 3 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-08-18",
+          "direction": "up",
+          "fingerprint": "e38bfeabb7bad72dc91afd7fd0bc6dd8ff78995e",
+          "publisher": "TGS",
+          "summary": {
+            "en": "TGS won a multi-year contract from an IOC to use its Seismic Foundation Model to accelerate structural and stratigraphic interpretation across selected exploration and development workflows; TGS calls it a significant commercial deployment.",
+            "zh-TW": "TGS 獲國際石油公司多年合約，以 TGS 地震基礎模型加速結構與地層解釋，應用於選定勘探與開發工作流程；TGS 稱此為該模型的重大商業部署。"
+          },
+          "tier": "A",
+          "title": "TGS Awarded Multi-Year AI Seismic Foundation Model Contract",
+          "type": "company-statement",
+          "url": "https://tgs.com/press-releases/tgs-awarded-multi-year-ai-seismic-foundation-model-contract"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-08-20",
+          "direction": "up",
+          "fingerprint": "335d8b2c8996ba6ef22065087736eccfc38af075",
+          "publisher": "Scientific Reports (Springer Nature)",
+          "summary": {
+            "en": "Peer-reviewed study: SLB Petrel's CNN fault-prediction module on Egypt's Berenice Field seismic data, trained on <1% manually labelled lines, achieved Dice >0.85, delineated 65% of manually mapped faults plus previously unmapped discontinuities, and cut interpretation time by over 80%.",
+            "zh-TW": "同儕審查研究：以 SLB Petrel 的 CNN 斷層預測模組處理埃及 Berenice 油田震測資料，僅用不到 1% 測線的人工標籤訓練，Dice 係數逾 0.85，描出 65% 人工已繪斷層並發現未曾繪製的細微不連續，解釋時間減少逾 80%。"
+          },
+          "tier": "A",
+          "title": "Automated seismic fault mapping using convolutional neural networks for the Berenice Field, Western Desert, Egypt",
+          "type": "paper",
+          "url": "https://doi.org/10.1038/s41598-026-66912-4"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-03-11",
+          "direction": "up",
+          "fingerprint": "2c984f9cd208b78afd0cf4cf19ac11b0656b1847",
+          "publisher": "SPE Journal of Petroleum Technology (TWA)",
+          "summary": {
+            "en": "SPE reports Shell/SparkCognition deep learning cut seismic shots by ~99%, compressing a 9-month programme to 9 days, and ADNOC ENERGYai uses LLMs and agentic workflows to support geoscientists, with pilots showing large interpretation speed and quality gains, still framed as supporting geoscientists.",
+            "zh-TW": "SPE 報導指出 Shell 與 SparkCognition 的深度學習將震測拍攝需求減約 99%、9 個月計畫壓縮至 9 天；ADNOC ENERGYai 以 LLM 與代理工作流程支援地震、岩石物理與油藏建模，試點顯示解釋速度與品質大幅提升，但仍定位為支援地球科學家。"
+          },
+          "tier": "B",
+          "title": "AI at the Helm: Quantifying the Next Value Revolution in Upstream Oil and Gas",
+          "type": "industry-report",
+          "url": "https://jpt.spe.org/twa/ai-at-the-helm-quantifying-the-next-value-revolution-in-upstream-oil-and-gas"
+        }
+      ]
     },
     "energy.oil-gas-mining.drilling-operation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-10#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Drilling Operation in Oil, Gas & Mining (Energy & Environment).",
         "zh-TW": "能源與環境・石油、天然氣與礦業中「鑽井作業」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Closed-loop autonomous drilling has commercially demonstrated core drilling without real-time human intervention: SLB Neuro drilled 99% of a 2.6 km section in autonomous control mode at Equinor's Peregrino C, Brazil; Halliburton and Sekal delivered the world's first automated on-bottom drilling system for Equinor in the North Sea in February 2025, completing a well with closed-loop control covering autonomous directional drilling, automated wellbore hydraulics and dynamic surface rig control; Eni/SLB/Saipem deepwater and Halliburton Indonesia deepwater deployments extend this. Humans still supervise, handle exceptions and own overall well planning, so Level 3, not 4.",
+        "zh-TW": "閉環自動鑽井已在商用井段實證可無人即時介入完成鑽進核心任務：SLB Neuro 在 Equinor 巴西 Peregrino C 平台使 99% 的 2.6 公里井段處於自主控制模式；Halliburton 與 Sekal 2025 年 2 月為 Equinor 在北海交付全球首套自動化井底鑽井系統，整合 LOGIX、DrillTronics 與鑽機自動化，以閉環控制完成一口井，涵蓋自主定向鑽井、自動井筒水力與地面設備動態控制；Eni/SLB/Saipem 深水與 Halliburton 印尼深水井亦已部署閉環鑽機自動化。人員仍負責監督、異常處理與整體井建計畫，故為 3 級而非 4 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-02-26",
+          "direction": "up",
+          "fingerprint": "1d620611facadf82b4c3fdff25a94f125151c45b",
+          "publisher": "Halliburton via Business Wire",
+          "summary": {
+            "en": "Halliburton and Sekal integrated LOGIX automation and remote operations, Sekal DrillTronics and the rig automation control system to deliver a well for Equinor on the Norwegian Continental Shelf with integrated closed-loop control orchestrating autonomous directional drilling, automated wellbore hydraulics and dynamic surface rig equipment control.",
+            "zh-TW": "Halliburton 與 Sekal 整合 LOGIX 自動化與遠端作業、Sekal DrillTronics 與鑽機自動化控制系統，為 Equinor 在挪威大陸架交付一口井，採整合閉環控制，協調自主定向鑽井、自動井筒水力與地面鑽機設備動態控制。"
+          },
+          "tier": "A",
+          "title": "Halliburton and Sekal Deliver World's First Automated On-bottom Drilling System for Equinor in the North Sea",
+          "type": "company-statement",
+          "url": "https://businesswire.com/news/home/20250226207686/en"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2024-01-30",
+          "direction": "up",
+          "fingerprint": "b1ba946d9cea301c4c06052f0c599c22e008ba73",
+          "publisher": "SLB",
+          "summary": {
+            "en": "SLB combined surface automation, autonomous on-bottom drilling and directional drilling to drill 99% of a 2.6 km section in autonomous control mode at Equinor's Peregrino C platform, Brazil; Neuro autonomous solutions set the optimum trajectory and adjusted steering and drilling parameters, with 60% faster rate of penetration over a five-well programme.",
+            "zh-TW": "SLB 結合地面自動化、自主井底鑽井與定向鑽井技術，在 Equinor 巴西 Peregrino C 平台使 99% 的 2.6 公里井段以自主控制模式鑽進；Neuro 自主方案決定最佳軌跡並調整導向順序與鑽井參數，5 口井計畫的鑽速提升 60%。"
+          },
+          "tier": "A",
+          "title": "SLB and Equinor Drill Most Autonomous Well Section To-Date",
+          "type": "company-statement",
+          "url": "https://slb.com/newsroom/press-release/2024/slb-and-equinor-drill-most-autonomous-well-section-to-date"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-09-29",
+          "direction": "up",
+          "fingerprint": "eb8017c14697523493fa63ccc04d22a33c6ebed2",
+          "publisher": "AVEVA",
+          "summary": {
+            "en": "Reports Eni, SLB and Saipem's deepwater project as the first global application of autonomous drilling in deep water, with three automation systems coordinating in a closed loop; in July 2026 Eni and Halliburton deployed closed-loop rig automation on a deepwater exploration well offshore Indonesia, improving efficiency by over 15% while keeping well control within a narrow margin.",
+            "zh-TW": "報導 Eni、SLB 與 Saipem 的深水計畫為全球首個深水自主鑽井應用，三套自動化系統閉環協調；2026 年 7 月 Eni 與 Halliburton 在印尼深水探井部署閉環鑽機自動化，效率提升逾 15% 且井控維持在狹窄作業區間內。"
+          },
+          "tier": "B",
+          "title": "When the rig starts thinking: The rise of autonomous drilling",
+          "type": "news",
+          "url": "https://aveva.com/en/our-industrial-life/type/article/when-the-rig-starts-thinking-the-rise-of-autonomous-drilling"
+        }
+      ]
     },
     "energy.oil-gas-mining.mining-equipment-operation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-10#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Mining Equipment Operation in Oil, Gas & Mining (Energy & Environment).",
         "zh-TW": "能源與環境・石油、天然氣與礦業中「礦場機具操作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Driverless haulage in open-pit mining is a commercial product at scale that completes the load-haul-dump cycle without a driver on board: Komatsu FrontRunner commissioned its 1,000th ultra-class autonomous haul truck in April 2026, with customers having moved over 11.5 billion tonnes; Caterpillar MineStar Command had 690 autonomous trucks operating at end-2024, targeting over 2,000 by 2030; 60 driverless electric haul trucks at China's Zhibula copper mine have run fully autonomously since end-September 2025. Scope is mainly open-pit haulage; loading, underground mining and most smaller mines still need people, so Level 3, not 4.",
+        "zh-TW": "露天礦無人運輸卡車已是商用規模化產品，可無駕駛員即時介入完成裝載—運輸—卸載核心循環：Komatsu FrontRunner 至 2026 年 4 月已交付第 1,000 台超大型無人卡車，累計搬運逾 115 億噸物料；Caterpillar MineStar Command 至 2024 年底已有 690 台無人卡車在運，目標 2030 年逾 2,000 台；中國西藏智布拉銅礦 60 台電動無人卡車自 2025 年 9 月底起全數無人標準作業。範圍限於露天運輸為主，裝載、地下開採與多數中小型礦場仍需人力，故為 3 級而非 4 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2026-04-22",
+          "direction": "up",
+          "fingerprint": "a1d7f29376ca0dbbc88e3743d51d35403861cbf2",
+          "publisher": "Komatsu",
+          "summary": {
+            "en": "Komatsu commissioned its 1,000th autonomous ultra-class haul truck with FrontRunner (a 930E-5AT, 290-tonne payload, at Barrick's Nevada Gold Mines), the first OEM to reach this milestone; FrontRunner customers have collectively moved over 11.5 billion tonnes across mine sites in North America, South America, Australia and Europe.",
+            "zh-TW": "Komatsu 交付第 1,000 台配備 FrontRunner 自主運輸系統的超大型無人卡車（930E-5AT，290 噸載重，部署於 Barrick 內華達金礦），為首家達此里程碑的設備商；FrontRunner 客戶累計搬運逾 115 億噸物料，部署遍及北美、南美、澳洲與歐洲礦場。"
+          },
+          "tier": "A",
+          "title": "Komatsu becomes first OEM to commission 1,000 ultra-class autonomous haul trucks",
+          "type": "company-statement",
+          "url": "https://komatsu.jp/en/newsroom/2026/20260422"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-11-07",
+          "direction": "up",
+          "fingerprint": "654c6207f7f0a60d5200b5d7ab9a3a25f378bdec",
+          "publisher": "International Mining",
+          "summary": {
+            "en": "Caterpillar disclosed at its 2025 Investor Day that 690 autonomous trucks using its Command for hauling system were in operation worldwide at end-2024, with a target of over 2,000 by 2030, roughly triple the current fleet.",
+            "zh-TW": "Caterpillar 在 2025 年投資者日披露，截至 2024 年底全球有 690 台卡車使用 Command for hauling 無人系統在運，目標 2030 年增至逾 2,000 台，約為現有規模的三倍。"
+          },
+          "tier": "B",
+          "title": "Caterpillar sets out to hit over 2,000 autonomous mining trucks by 2030",
+          "type": "news",
+          "url": "https://im-mining.com/2025/11/07/caterpillar-sets-out-to-hit-over-2000-autonomous-mining-trucks-by-2030"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2026-11-09",
+          "direction": "up",
+          "fingerprint": "dc05220abac93914d2613f682fef30278224f672",
+          "publisher": "electrive",
+          "summary": {
+            "en": "60 battery-electric driverless dump trucks at China's Zhibula copper mine operate fully autonomously above 5,400 m; after validation from September 2025, 52 ran driverless regularly by March 2026 and all 60 reached fully autonomous standard operation by end-September; the operator claims ~80% fewer drivers needed and 16% more daily effective operating time.",
+            "zh-TW": "中國西藏智布拉銅礦 60 台電池電動無人傾卸卡車在海拔逾 5,400 公尺全數無人標準作業，自 2025 年 9 月起逐步驗證，2026 年 3 月已有 52 台常規無人運行、9 月底全數 60 台達標；業者稱駕駛需求減少約 80%、每日有效作業時間增加 16%。"
+          },
+          "tier": "B",
+          "title": "60 driverless electric haul trucks operating at 5,400 metres above sea level",
+          "type": "news",
+          "url": "https://electrive.com/2026/11/09/60-driverless-electric-haul-trucks-operating-at-5400-metres-above-sea-level"
+        }
+      ]
     },
     "energy.oil-gas-mining.pipeline-inspection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Pipeline Inspection in Oil, Gas & Mining (Energy & Environment).",
         "zh-TW": "能源與環境・石油、天然氣與礦業中「管線檢測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI and robots now collaborate with humans on commercial pipeline inspection data capture and defect assessment: ROSEN's RoCorr MFL-A Plus uses machine learning to evaluate in-line inspection data, reducing human-factor impact and improving corrosion defect sizing; TotalEnergies' SPE case in Qatar ran a robot for eight months with up to 14 days without intervention and over 500 elements inspected in a day, but still supervised remotely from Doha; PHMSA's April 2026 proposal confirms drones and satellites can satisfy pipeline patrol requirements. Final defect adjudication, repair decisions and regulatory accountability remain human, so Level 2.",
+        "zh-TW": "AI 與機器人已在商用管線巡檢中與人類協作完成資料採集與缺陷判讀：ROSEN 的 RoCorr MFL-A Plus 以機器學習評估內檢測資料、減少人為因素並提升腐蝕缺陷尺寸分類準確度；TotalEnergies 在卡達無人井口平台的 SPE 實證中，機器人連續運作 8 個月、最長 14 天無人介入、單日巡檢逾 500 個元件，但仍由多哈控制室遠端監督；PHMSA 2026 年 4 月提案確認無人機與衛星遙測可滿足管線巡查要求。缺陷最終判定、維修決策與法規責任仍在人類，故為協作（2 級）。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-11-03",
+          "direction": "up",
+          "fingerprint": "d3630767cb5f656ef6641903b81a015fdb472390",
+          "publisher": "SPE / OnePetro (ADIPEC 2025 proceedings)",
+          "summary": {
+            "en": "TotalEnergies' latest test, completed in 2025 on an unmanned wellhead platform in Qatar, ran one robot for eight months supervised from a central control room in Doha; it completed autonomous cycles of up to 14 days without human intervention, with mean time between interventions 2.5x higher than the previous FPSO test, inspecting over 500 elements in a single day and improving reliability by 27%.",
+            "zh-TW": "TotalEnergies 在卡達無人井口生產平台的最新測試於 2025 年完成，一台機器人連續運作 8 個月，由多哈中央控制室監督；最長自主運作週期達 14 天無人介入，平均介入間隔較前次 FPSO 測試提升 2.5 倍，單日巡檢逾 500 個元件，可靠度提升 27%。"
+          },
+          "tier": "A",
+          "title": "First Remote Operations of an Unmanned Platform in the Middle East with an Autonomous Inspection Robot",
+          "type": "paper",
+          "url": "https://onepetro.org/SPEADIP/proceedings-abstract/25ADIP/25ADIP/793461"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2026-04-24",
+          "direction": "up",
+          "fingerprint": "95394bc85ed078d5e4e8feda98c9c44de9c52062",
+          "publisher": "PHMSA, U.S. Department of Transportation (Federal Register NPRM)",
+          "summary": {
+            "en": "PHMSA's proposed rule clarifies that pipeline right-of-way patrol requirements are technology-neutral and operators may use remote sensing such as unmanned aircraft systems and satellites for gas transmission, hazardous liquid and CO2 pipeline patrols; a July 1, 2025 direct final rule had codified the same, was withdrawn after adverse comment, and is reproposed via standard notice-and-comment rulemaking.",
+            "zh-TW": "PHMSA 擬議規則澄清管線巡查要求具技術中立性，營運商可使用無人機系統與衛星等遙測技術滿足天然氣輸送、危險液體與二氧化碳管線的路權巡查；2025 年 7 月 1 日的直接最終規則曾作相同確認，後因異議撤回，本案以標準公告評論程序重新提出。"
+          },
+          "tier": "A",
+          "title": "Pipeline Safety: Integration of Innovative Remote Sensing Technologies for Right-of-Way Patrols on Gas and Hazardous Liquid Pipelines",
+          "type": "regulatory",
+          "url": "https://public-inspection.federalregister.gov/2026-08080.pdf?1776948324="
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "1d6b2afb532fca751cc022655a7542b54e586f29",
+          "publisher": "ROSEN Group",
+          "summary": {
+            "en": "ROSEN's commercial RoCorr MFL-A Plus in-line inspection service uses an AI/machine-learning approach to evaluate magnetic flux leakage data, minimising human-factor impact and improving defect dimension classification and sizing accuracy; the Ultra service adds ML and finite-element modelling to identify pinholes down to 1 mm. Tier C product page, supplementary only.",
+            "zh-TW": "ROSEN 商用內檢測服務 RoCorr MFL-A Plus 以 AI／機器學習方法評估磁漏資料，減少人為因素影響並顯著改善缺陷尺寸分類與定量準確度；Ultra 版結合機器學習與有限元素建模，可辨識小至 1 毫米的針孔。此為 C 級產品頁，僅作補充。"
+          },
+          "tier": "C",
+          "title": "In-line Inspection Services for Corrosion",
+          "type": "product",
+          "url": "https://rosen-group.com/en/expertise/product-and-service-finder/in-line-inspection-services-for-corrosion",
+          "dateNote": "產品頁未標示發布日期；於 2026-12-10 存取，內容描述現行 RoCorr MFL-A Plus／Ultra 商用服務。"
+        }
+      ]
     },
     "energy.environment.environmental-monitoring": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Environmental Monitoring in Environment (Energy & Environment).",
         "zh-TW": "能源與環境・環境中「環境監測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Percepto's autonomous drone plus AI methane detector is commercially deployed across major US oil and gas basins, and the EPA approved it in October 2025 as an Alternative Test Method under OOOOa/OOOOOb, completing scheduled flights, OGI capture and real-time emission flagging without real-time human intervention; however alerts still need verification and repair and compliance reporting remain human-led, so this is collaboration (level 2), not replaceable (level 3).",
+        "zh-TW": "Percepto 自主無人機＋AI 甲烷偵測器已在美國主要油氣盆地商用部署，EPA 於 2025 年 10 月批准其為 OOOOa/OOOOOb 下的替代檢測方法，可在無人即時介入下完成排程飛行、OGI 拍攝與即時排放標記；但警報仍需驗證、修復與合規申報仍由人負責，故為協作（2 級）而非可取代（3 級）。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-06-16",
+          "direction": "up",
+          "fingerprint": "29ca7c6a2d82d1a8b449bb8440dc280681fb444c",
+          "publisher": "Oilfield Technology",
+          "summary": {
+            "en": "Percepto launched an AI emission detector: fully autonomous drones fly scheduled optical gas imaging (OGI) missions while AI analyses footage in real time and flags methane emissions; already deployed across major US basins, with field-validated sensitivity down to 100 g/hr at 90% confidence.",
+            "zh-TW": "Percepto 推出 AI 排放偵測器，全自主無人機按排程執行光學氣體成像（OGI）任務，AI 即時分析影像並標記甲烷排放，已部署於美國主要盆地，現場驗證靈敏度達 100 克／小時、90% 信心水準。"
+          },
+          "tier": "B",
+          "title": "Percepto launches AI emission detector for remote, drone-based methane surveying",
+          "type": "news",
+          "url": "https://oilfieldtechnology.com/product-news/16062025/percepto-launches-ai-emission-detector-for-remote-drone-based-methane-surveying"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-10-29",
+          "direction": "up",
+          "fingerprint": "98ecf937a1baa2ad04d92a41351746c53f6c07cd",
+          "publisher": "DroneLife",
+          "summary": {
+            "en": "The US EPA approved Percepto's autonomous OGI drone system as an Alternative Test Method under OOOOa/OOOOOb, allowing fully remote compliance inspections; METEC controlled testing over 200 emission points showed consistent detection at 100 g/hr with 90% reliability, and one deployment found 130+ potential emission events in three months, saving over 1,000 work hours.",
+            "zh-TW": "美國環保署批准 Percepto 自主 OGI 無人機系統為 OOOOa/OOOOOb 下的替代檢測方法，可做完全遠端合規檢查；METEC 受控測試逾 200 個排放點，100 克／小時檢出率 90%；某部署三個月內發現 130 多起潛在排放事件，節省逾 1,000 工時。"
+          },
+          "tier": "B",
+          "title": "Autonomous Methane Detection Drones Earn EPA Approval for Oil and Gas Compliance",
+          "type": "regulatory",
+          "url": "https://dronelife.com/2025/10/29/autonomous-methane-detection-drones-earn-epa-approval-for-oil-and-gas-compliance"
+        }
+      ]
     },
     "energy.environment.recycling-sorting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Recycling Sorting in Environment (Energy & Environment).",
         "zh-TW": "能源與環境・環境中「回收分類」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Glacier AI-vision sorting robots were installed at Recology's King County MRF in Seattle in April 2025 (four units, two more planned), recognising 30+ material types at up to 45 picks per minute and working alongside human sorters; the robots only handle assigned materials (e.g. HDPE) while the whole plant still relies on conveyors, optical equipment and people, so this is collaboration (level 2). This submission adds the specific Waste Dive URL requested after the 2026-10-15 rejection.",
+        "zh-TW": "Glacier AI 視覺分選機器人已於 2025 年 4 月在 Recology 西雅圖 King County MRF 實裝 4 台（另計劃加 2 台），可辨識 30 多種物料、每分鐘最多 45 次抓取，與人類分選員並肩作業；機器人只負責指定物料（如 HDPE），整廠分選仍靠輸送帶、光學設備與人力，故為協作（2 級）。本次補上 Waste Dive 具體網址，補足 2026-10-15 退回原因。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-04-30",
+          "direction": "up",
+          "fingerprint": "9c5fa0d271e5c521f57c1fb653afc7e20c7909c7",
+          "publisher": "Waste Dive",
+          "summary": {
+            "en": "Waste Dive reported Glacier's $16M Series A and its deployment with Recology at the Seattle King County MRF: four robots and four vision systems sorting 30+ material types at up to 45 picks per minute, to improve worker safety, reduce contamination and provide recycling data linked to commodity pricing.",
+            "zh-TW": "Waste Dive 報導 Glacier 獲 1,600 萬美元 A 輪融資，並與 Recology 合作在西雅圖 King County MRF 部署機器人：系統含 4 台機器人與 4 套視覺系統，可分選 30 多種物料、每分鐘最多 45 次，以提升工人安全、降低污染並提供商品價格相關的回收數據。"
+          },
+          "tier": "B",
+          "title": "Glacier raises $16M in funding to advance AI-enabled sorting tech at MRFs",
+          "type": "news",
+          "url": "https://wastedive.com/news/glacier-series-a-funding-recology-seattle-mrf-robotics-ai/746774"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-05-05",
+          "direction": "up",
+          "fingerprint": "5be6ed68f7abb058ee7aeff837162355ad792210",
+          "publisher": "GeekWire",
+          "summary": {
+            "en": "GeekWire's on-site report: Glacier installed four AI-vision robots at Recology's South Seattle MRF over six months, working alongside humans — two targeting HDPE plastics and two recovering missed bottles and cans at the line's end; robots roughly match human performance, capturing about 80–90% of target plastics passing by, at a facility processing roughly 300 tons of mixed recyclables per day.",
+            "zh-TW": "GeekWire 實地報導：Glacier 在六個月內於 Recology 南西雅圖 MRF 安裝 4 台 AI 視覺機器人，與人類並肩作業，兩台專找 HDPE 塑膠，另兩台在產線末端回收漏撿的瓶罐；機器人表現約與人類相當，可捕獲約 80–90% 流過的目標塑膠；該廠每日處理約 300 噸混合回收物。"
+          },
+          "tier": "B",
+          "title": "AI robots from startup Glacier are sorting waste in Seattle",
+          "type": "news",
+          "url": "https://geekwire.com/2025/recycling-gets-smarter-ai-robots-from-amazon-backed-startup-are-sorting-waste-in-seattle"
+        }
+      ]
     },
     "energy.environment.wastewater-treatment": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Wastewater Treatment in Environment (Energy & Environment).",
         "zh-TW": "能源與環境・環境中「污水處理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Veolia and Purecontrol's AI aeration control is live at 200+ wastewater plants in France (204 sites by July 2025), with AI sending optimised aeration setpoints in real time; a 2026 CEPR discussion paper using about 2.2 million hourly observations in a quasi-experimental evaluation found continuous AI control cut whole-plant electricity by 5.4%, carbon emissions by 6% and electricity costs by 8.2%, while improving effluent nitrate and ammonium. But AI only controls the aeration subsystem and was inactive 42% of the time in practice, with overall plant operation and compliance still human-led, so this is collaboration (level 2), not level 3.",
+        "zh-TW": "Veolia 與 Purecontrol 的 AI 曝氣控制已在法國 200 多座污水廠上線（至 2025 年 7 月第二波達 204 座），AI 即時發送曝氣最佳設定值；2026 年 CEPR 討論論文以約 220 萬筆小時數據做準實驗評估，連續 AI 控制下全廠用電降 5.4%、碳排降 6%、電費降 8.2%，且出水硝酸鹽與氨氮改善。但 AI 僅控制曝氣子系統、且實務上 42% 時間處於停用狀態，整廠運作與合規仍由人主導，故為協作（2 級）而非 3 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-07-17",
+          "direction": "up",
+          "fingerprint": "443d6a8891c5450cb6ec1b0810bd5e8247353f5c",
+          "publisher": "CEPR Discussion Paper 21576 (authors: Abitbol, Aghion, Antonin, Barrage, Lengereau)",
+          "summary": {
+            "en": "A quasi-experimental study of Veolia wastewater plants in France, exploiting staggered rollout and unplanned AI outages, using about 2.2 million hourly observations from January 2022 to July 2025 (164 plants with complete data; 139 under AI management by the end): continuous AI control cut whole-plant electricity by 5.4% (95% CI 2.1–8.7%), carbon emissions by 6% and electricity costs by 8.2%, with effluent quality improving rather than worsening; AI server electricity was under 1% of the savings.",
+            "zh-TW": "以 Veolia 法國污水廠為對象的準實驗研究：利用分階段上線與非計畫停機的變異，以 2022 年 1 月至 2025 年 7 月約 220 萬筆小時數據（164 座完整數據廠，期末 139 座由 AI 管理）評估，連續 AI 控制使全廠用電降 5.4%（95% 信賴區間 2.1–8.7%）、碳排降 6%、電費降 8.2%，出水水質未惡化反而改善；AI 伺服器用電不到節省量的 1%。"
+          },
+          "tier": "B",
+          "title": "Green AI in Industry: Quasi-Experimental Evidence from the Water Treatment Sector",
+          "type": "paper",
+          "url": "https://mathias-abitbol.github.io/files/papers/Green_AI_WP.pdf"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-11-25",
+          "direction": "up",
+          "fingerprint": "cdc52014cdfaab3294fb06adc425b27efe836055",
+          "publisher": "OneStop ESG",
+          "summary": {
+            "en": "Independent reporting cross-checking the CEPR study and Veolia's 2025 Universal Registration Document: Purecontrol AI aeration had extended to 200+ sites, with Veolia's initial estimate of about 10% average energy saving; the study's realised saving including AI-inactive hours was about 3%, with AI inactive 42% of the time (unauthorised periods, AI-team decisions and connection failures); under AI control the odds of meeting the ammonium standard rose by about 79%.",
+            "zh-TW": "獨立報導核對 CEPR 研究與 Veolia 2025 年通用註冊文件：Purecontrol AI 曝氣已擴展至 200 多座廠，Veolia 初估平均節能 10%；研究指出含 AI 停用時段的實際節電約 3%，AI 停用 42% 時間，原因包括廠方未授權、AI 團隊決策與連線中斷；AI 控制下出水氨氮達標機率上升約 79%。"
+          },
+          "tier": "B",
+          "title": "Can Companies Measure What AI Saves?",
+          "type": "news",
+          "url": "https://onestopesg.com/esg-news/ai-energy-savings-sustainability-veolia-nestle"
+        }
+      ]
     },
     "energy.environment.weather-forecasting": {
       "weight": 1,
@@ -351,21 +1051,64 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#14",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of ESG Reporting in Environment (Energy & Environment).",
         "zh-TW": "能源與環境・環境中「ESG 報告」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "EnerSys already uses ESG Flo machine learning to extract Scope 1 and 2 emissions data from utility-bill PDFs across 180 sites worldwide and flag anomalies, plus ChatGPT Enterprise to assist questionnaire responses, cutting questionnaire time by roughly 50%; Holcim's pilot likewise compressed six weeks of manual aggregation across 70 operating companies to under 72 hours. AI independently completes substantive subtasks — structured data extraction, anomaly flagging and framework mapping — but narrative drafting remains unreliable and requires full expert review and human sign-off, so this is collaboration (level 2), not level 3.",
+        "zh-TW": "EnerSys 已用 ESG Flo 的機器學習從全球 180 個據點的水電帳單 PDF 提取範疇 1、2 排放數據並標記異常，另以 ChatGPT Enterprise 輔助問卷回覆，問卷耗時約減半；Holcim 試點亦顯示 70 家營運公司、六週人工彙整可縮至 72 小時內。AI 已能獨立完成結構化數據提取、異常標記與框架對照等實質子任務，但敘事撰寫仍不可靠、須經專家全文審查與人類簽核，故為協作（2 級），非 3 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "ed3b129e1f761853c487c0443a112572bdbd192c",
+          "publisher": "Thomson Reuters Institute",
+          "summary": {
+            "en": "A named Thomson Reuters case study: EnerSys's global sustainability manager said AI had been used for ESG data collection and reporting for 18 months; ESG Flo uses heat-map-based machine learning to extract date ranges, usage, cost and units from utility-bill PDFs uploaded by contacts at 180 sites, flagging anomalies so Scope 1 and 2 data collection is traceable and auditable; ChatGPT Enterprise is also used to analyse sustainability metrics and draft customer questionnaire responses, cutting that time by roughly 50%, while all external AI outputs still require human review.",
+            "zh-TW": "Thomson Reuters 具名個案：EnerSys 全球永續經理受訪表示，已用 AI 強化 ESG 數據蒐集與報告 18 個月；ESG Flo 以熱圖式機器學習從 180 個據點上傳的水電帳單 PDF 提取日期區間、用量、金額與單位，並標記異常，使範疇 1、2 數據蒐集可追溯、可稽核；另以 ChatGPT Enterprise 分析永續指標、協助回覆客戶問卷，耗時約減半，但所有對外 AI 輸出仍須人類審查。"
+          },
+          "tier": "B",
+          "title": "ESG Case study: How EnerSys uses GenAI to drive efficiency, ensure accuracy, and safeguard sustainability & ESG data",
+          "type": "news",
+          "url": "https://thomsonreuters.com/en/institute/articles/esg-case-study-enersys-genai-use",
+          "dateNote": "開啟頁面未標示發布日期；文中引用 Thomson Reuters《Future of Professionals 2024》報告並稱已使用 AI 達 18 個月，推估為 2024 年證據。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-09-17",
+          "direction": "up",
+          "fingerprint": "1b13f469b2a5882845bd42a6a4f1c0cbae14d145",
+          "publisher": "ESG Impact Weekly",
+          "summary": {
+            "en": "An investigation across 14 sustainability teams: Holcim's pilot of an AI-assisted reporting platform in late 2024 compiled data from 70 operating companies in under 72 hours versus six weeks manually, recovering 800+ person-hours in the first reporting cycle, with gap analysis against GRI and CSRD ESRS flagged automatically; but AI narrative drafts invented a non-existent industry benchmark comparison and a CDP methodology update, and the consensus was that AI works as a co-pilot for structured tasks, not as an autonomous author of qualitative disclosures.",
+            "zh-TW": "訪談 14 個永續團隊的調查：Holcim 於 2024 年底試點 AI 輔助報告平台，70 家營運公司、原本六週的人工彙整在 72 小時內完成，首個報告週期省下逾 800 人時，GRI 與 CSRD ESRS 缺口分析自動標示；但 AI 敘事草稿曾虛構不存在的行業基準比較與 CDP 方法更新，團隊共識是 AI 適合作為結構化任務的副駕駛，而非自主撰寫定性揭露的作者。"
+          },
+          "tier": "B",
+          "title": "AI-Powered ESG Reporting: Promise, Peril, and What Early Adopters Have Learned",
+          "type": "industry-report",
+          "url": "https://esgimpactweekly.com/resources/esg-technology/ai-powered-esg-reporting-promise-peril-and-what-early-adopters-have-learned.html"
+        }
+      ]
     }
   }
 }

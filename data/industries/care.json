@@ -12,141 +12,544 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#25",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Residential Elderly Care in Elderly Care (Care & Social Services).",
         "zh-TW": "照護與社會服務・長照中「機構長照」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Companion and logistics robots are commercially deployed in residential aged-care homes, handling companionship, reminders and meal delivery as assistive work, explicitly positioned as supporting rather than replacing care staff; hands-on physical care remains fully human, so this is level 1 (assistive) only.",
+        "zh-TW": "陪伴型機器人與物流機器人已在住宿式長照機構商用部署，承擔陪伴互動、提醒與送餐等輔助工作，但明確定調為協助人力而非取代照護人員；身體照護核心仍全由人類執行，故僅達 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2026-04-17",
+          "direction": "up",
+          "fingerprint": "7dd64fb6315fc2f1a89ac144ca271950792bda35",
+          "publisher": "Mecwacare",
+          "summary": {
+            "en": "Australian not-for-profit aged-care provider Mecwacare completed the country's largest rollout of humanoid companion robots: 22 Abi units from Andromeda Robotics across all 22 of its residential aged care homes, supporting 1,500+ residents, with dementia-friendly communication, 90 languages and autonomous navigation; positioned as a companionship and wellbeing tool.",
+            "zh-TW": "澳洲非營利長照業者 Mecwacare 完成全國最大規模人形陪伴機器人部署：22 台 Andromeda Robotics 的 Abi 進駐其全部 22 間住宿式長照機構，服務逾 1,500 名住民，具失智友善溝通、可說 90 種語言、自主導航；定位為提升住民福祉的陪伴工具。"
+          },
+          "tier": "A",
+          "title": "Abi joins Mecwacare homes permanently",
+          "type": "company-statement",
+          "url": "https://mecwacare.org.au/news-and-events/largest-humanoid-companion-rollout",
+          "dateNote": "頁面未標示年份，活動為「星期五 4 月 17 日」；2026 年 4 月 17 日為星期五，且獨立報導確認為 2026 年 4 月，故採 2026-04-17。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-12-03",
+          "direction": "up",
+          "fingerprint": "9dacb0c4d797a3894cf61d422131cd2aa24657a6",
+          "publisher": "Morrison County (via Morrison County Record)",
+          "summary": {
+            "en": "Little Falls Care Center in Minnesota introduced four BellaBot delivery robots in late September 2025 through a state technology grant; they deliver meals, supplies and housekeeping items and have become part of daily operations.",
+            "zh-TW": "美國明尼蘇達州 Little Falls 照護中心透過州政府科技補助，於 2025 年 9 月底引進 4 台 BellaBot 送餐機器人，負責送餐、物資與家務運送，已融入日常運作，減輕人力負擔。"
+          },
+          "tier": "B",
+          "title": "BellaBots bring automation, curiosity and cat faces to Little Falls Care Center",
+          "type": "news",
+          "url": "https://cdc.morrison.mn.us/news/p/item/65692/bellabots-bring-automation-curiosity-and-cat-faces-to-little-falls-care-center"
+        }
+      ]
     },
     "care.elderly-care.home-care": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#26",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Home Care in Elderly Care (Care & Social Services).",
         "zh-TW": "照護與社會服務・長照中「居家照顧」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Several commercial AI products now automate routine wellness calls, medication reminders, activity monitoring and caregiver scheduling in home care, freeing carers for in-person work; but hands-on in-home care remains fully human, so this is level 1 (assistive) only.",
+        "zh-TW": "居家照護出現多款商用 AI 產品，自動執行例行健康關懷電話、用藥提醒、活動監測與排班配對，讓照服員專注於面對面照護；但實際到府的身體照護仍全由人類執行，故僅達 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2025-01-06",
+          "direction": "up",
+          "fingerprint": "2c42622e7a27e3802e5fc0ac6c4901a93ce20154",
+          "publisher": "The Robot Report",
+          "summary": {
+            "en": "Intuition Robotics launched the ElliQ Caregiver Solution: the ElliQ companion robot plus a caregiver app that proactively tracks an older adult's health and activity, sets care goals, detects changes and alerts caregivers, automating routine monitoring and communication.",
+            "zh-TW": "Intuition Robotics 推出 ElliQ Caregiver Solution：ElliQ 陪伴機器人搭配照顧者 App，以 AI 主動關懷長者健康與活動、設定照護目標、偵測健康或行為變化並通知照顧者，自動化例行監測與溝通。"
+          },
+          "tier": "B",
+          "title": "Intuition Robotics launches ElliQ Caregiver Solution for remote home care",
+          "type": "news",
+          "url": "https://therobotreport.com/elliq-caregiver-solution-intuition-robotics-remote-home-care"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-09-16",
+          "direction": "up",
+          "fingerprint": "44e933fa47ac4b72a86854399ee757b75be4a199",
+          "publisher": "Aloe Care Health",
+          "summary": {
+            "en": "Aloe Care Health launched ConnectAI Beta: conversational AI makes proactive wellness calls and medication reminders for home care providers, Medicare Advantage and Medicaid providers and senior living operators, with escalation to a 24/7 emergency response team.",
+            "zh-TW": "Aloe Care Health 推出 ConnectAI Beta：對話式 AI 主動撥打關懷電話與用藥提醒，供居家照護業者、Medicare Advantage 與 Medicaid 業者及長照機構使用，可升級轉接 24/7 緊急應變團隊，讓照顧者有更多時間做一對一互動。"
+          },
+          "tier": "A",
+          "title": "Aloe Care Health Launches ConnectAI Beta",
+          "type": "company-statement",
+          "url": "https://einpresswire.com/article-print/849531670/aloe-care-health-launches-connectai-beta"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "399a987cf3d08cd1d4bab46c2d413a9cbd931682",
+          "publisher": "CareSmartz360",
+          "summary": {
+            "en": "Home care software CareSmartz360's Care First AI includes AI Smart Scheduler (matches caregivers by time, distance and cost), AI Care Insights (classifies care notes and flags high-severity events) and an AI voice bot (calls caregivers to confirm shifts and updates schedules); supplementary evidence only.",
+            "zh-TW": "居家照護軟體 CareSmartz360 的 Care First AI 包含 AI 智慧排班（依時間、距離、成本自動配對照服員）、AI 照護洞察（分類照護紀錄並標示高風險事件）與 AI 語音機器人（致電確認班表並自動更新排程），僅作補充證據。"
+          },
+          "tier": "C",
+          "title": "All-in-One Home Care Software Solution - CareSmartz360",
+          "type": "product",
+          "url": "https://stgnew.caresmartz360.com/home-care-software",
+          "dateNote": "產品行銷頁未標示發布日期；AI Smart Scheduler、AI Care Insights 與 AI 語音確認班表等功能為現行商用功能。"
+        }
+      ]
     },
     "care.elderly-care.dementia-care": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#27",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Dementia Care in Elderly Care (Care & Social Services).",
         "zh-TW": "照護與社會服務・長照中「失智照護」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Dementia care has commercial companion-robot deployments with dementia-friendly communication design, plus a year-long US university field study; but evidence covers companionship and social interaction only, while the core of dementia care (safety supervision, behaviour management, physical care) remains fully human and long-term effects are unknown, so level 1 with low confidence.",
+        "zh-TW": "失智照護已有商用陪伴機器人部署（具失智友善溝通設計），並有美國大學啟動為期一年的實地研究；但證據多為陪伴與社交互動，失智照護核心（安全監護、行為處理、身體照護）仍全由人類執行，且長期成效未知，故僅提 1 級、低信心。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2026-04-17",
+          "direction": "up",
+          "fingerprint": "7dd64fb6315fc2f1a89ac144ca271950792bda35",
+          "publisher": "Mecwacare",
+          "summary": {
+            "en": "Mecwacare's 22 deployed Abi companion robots are designed for residents living with dementia: dementia-friendly communication, eye-level engagement, audio enhanced for older hearing profiles, and safe autonomous navigation in care environments, serving 1,500+ residents.",
+            "zh-TW": "Mecwacare 部署的 22 台 Abi 陪伴機器人明確針對失智住民設計：失智友善溝通、眼平互動、針對年長聽力強化的音訊，可自主在照護環境中移動，服務逾 1,500 名住民。"
+          },
+          "tier": "A",
+          "title": "Abi joins Mecwacare homes permanently",
+          "type": "company-statement",
+          "url": "https://mecwacare.org.au/news-and-events/largest-humanoid-companion-rollout",
+          "dateNote": "頁面未標示年份，活動為「星期五 4 月 17 日」；2026 年 4 月 17 日為星期五，且獨立報導確認為 2026 年 4 月，故採 2026-04-17。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "e50167040534bcb2ea30f3e9217b84677c2d35d6",
+          "publisher": "UC Davis Health",
+          "summary": {
+            "en": "UC Davis School of Nursing launched the first long-term US nurse-led study of a humanoid robot in dementia care, observing Abi's integration into daily life at Eskaton Village's memory care community over one year with up to 25 residents; Abi was already deployed in Australian care homes and this is its first US engagement.",
+            "zh-TW": "加州大學戴維斯分校護理學院啟動美國首個由護理師主導的長期研究，觀察 Abi 陪伴機器人在 Eskaton Village 失智照護社區的日常融入情形，為期一年、追蹤至多 25 名住民；Abi 已在澳洲長照機構部署，這是其首次進入美國。"
+          },
+          "tier": "B",
+          "title": "UC Davis launches first long-term U.S. study led by nurses on humanoid robots in dementia care",
+          "type": "news",
+          "url": "https://health.ucdavis.edu/cancer/news/headlines/uc-davis-launches-first-long-term-us-study-led-by-nurses-on-humanoid-robots-in-dementia-care/2026/05",
+          "dateNote": "頁面路徑顯示 2026 年 5 月發布，頁面未標示確切日期。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "21c7dfbfa97ea86b8ef50e626747ad297b9f558d",
+          "publisher": "Service Robot Co.",
+          "summary": {
+            "en": "A Singapore community hospital group's inpatient dementia therapy program introduced the Dexie humanoid companion robot in early 2025 to lead upper-body exercise, cognitive games, conversation and music; 28 patients each completed six or more robot-led sessions, 79% of them people with dementia or cognitive impairment. Supplementary evidence only (vendor integrator case study).",
+            "zh-TW": "新加坡某社區醫院集團的住院失智症治療計畫於 2025 年初導入 Dexie 人形陪伴機器人，帶領上肢運動、認知遊戲、對話與音樂活動；28 名病人各完成 6 次以上機器人主導療程，其中 79% 為失智或認知障礙者。僅作補充證據（廠商整合商案例）。"
+          },
+          "tier": "C",
+          "title": "Humanoid Companion Robot in an Inpatient Dementia Therapy Program",
+          "type": "industry-report",
+          "url": "https://servicerobotco.com/case-studies/how-a-singapore-hospital-program-logged-28-dementia-patients-through-six-robot-sessions",
+          "dateNote": "案例頁未標示確切發布日期；內文說明試點始於 2025 年初，28 名病人各完成 6 次以上機器人主導療程。"
+        }
+      ]
     },
     "care.elderly-care.fall-detection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-10#28",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Fall Detection in Elderly Care (Care & Social Services).",
         "zh-TW": "照護與社會服務・長照中「跌倒偵測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "The core task of fall detection (detecting a fall and alerting in real time) is already performed by commercial products with no human in the loop: Sage Detect is live at Agemark, Ntelcare's 4D radar platform is rolling out nationwide, SafeSpace holds paid contracts at 8 properties, and a peer-reviewed paper reports 95% fall-detection accuracy. This meets the level-3 bar (2+ independent sources, 1+ tier A).",
+        "zh-TW": "跌倒偵測的核心任務（偵測跌倒並即時告警）已有商用產品可無人即時介入完成：Sage Detect 已在 Agemark 機構上線、Ntelcare 4D 雷達平台全美推廣、SafeSpace 與 8 間機構簽約收費，且同儕審查論文測得跌倒偵測準確率 95%。符合升 3 級門檻（≥2 獨立來源、≥1 A 級）。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-06-09",
+          "direction": "up",
+          "fingerprint": "308271ece7f80d1ae1b29e423c501cc46b668a4f",
+          "publisher": "Sage (via PRNewswire)",
+          "summary": {
+            "en": "Senior living platform Sage launched Sage Detect, which uses AI to interpret daily activity patterns and deliver real-time alerts about falls and other emergencies plus wellness trend insights; it is live at Agemark, a national senior living provider.",
+            "zh-TW": "長照營運平台 Sage 推出 Sage Detect，以 AI 解讀日常活動模式、即時偵測跌倒與緊急事件並發出告警，同時監測睡眠、行動力與水分等健康趨勢；已在全美長照業者 Agemark 上線使用。"
+          },
+          "tier": "A",
+          "title": "Sage Adds AI-Powered Fall Detection and Wellness Trend Monitoring to its All-in-One Senior Care Platform",
+          "type": "company-statement",
+          "url": "https://prnewswire.com/news-releases/sage-adds-ai-powered-fall-detection-and-wellness-trend-monitoring-to-its-all-in-one-senior-care-platform-302475863.html"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-08-05",
+          "direction": "up",
+          "fingerprint": "c4c6d99c394afca9923325a953841198c9542108",
+          "publisher": "Ntelcare (via GlobeNewswire)",
+          "summary": {
+            "en": "Ntelcare rolled out nationwide its AI-powered 4D radar monitoring platform: camera-free and wearable-free, it monitors bed-exit behaviour in real time as an early indicator of fall risk and alerts care teams before a crisis; pilot deployments in assisted living and memory care showed measurable impact.",
+            "zh-TW": "Ntelcare 全美推廣其 AI 4D 雷達監測平台：無相機、無穿戴裝置，以雷達與機器學習即時監測離床行為（跌倒風險的早期指標），在危機發生前通知照護團隊；輔助生活與失智照護試點已見可量化的成效。"
+          },
+          "tier": "A",
+          "title": "Ntelcare Launches AI-Powered Radar System to Help Prevent Falls in Senior Care",
+          "type": "company-statement",
+          "url": "https://globenewswire.com/news-release/2025/08/05/3127911/0/en/Ntelcare-Launches-AI-Powered-Radar-System-to-Help-Prevent-Falls-in-Senior-Care.html"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-05-30",
+          "direction": "up",
+          "fingerprint": "d8c67ad1ecbe038875dd175ea005c6cc8fefa6be",
+          "publisher": "Sensors (MDPI, peer-reviewed)",
+          "summary": {
+            "en": "Peer-reviewed paper: a non-contact fall-detection system combining 4D imaging radar with a CNN model achieved 98.66% posture-classification accuracy and 95% fall-detection accuracy, with no wearables and no camera privacy issues, plus immediate alerts.",
+            "zh-TW": "同儕審查論文：4D 成像雷達結合 CNN 的非接觸跌倒偵測系統，姿態分類準確率 98.66%、跌倒偵測準確率 95%，無需穿戴裝置、無相機隱私問題，並可即時告警。"
+          },
+          "tier": "A",
+          "title": "Non-Contact Fall Detection System Using 4D Imaging Radar for Elderly Safety Based on a CNN Model",
+          "type": "paper",
+          "url": "https://mdpi.com/1424-8220/25/11/3452"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "29eb3654bfbe766481950242c2f4550b5ccdeb46",
+          "publisher": "McKnight's Senior Living",
+          "summary": {
+            "en": "SafeSpace Global's AI platform is installed under paid monthly service agreements at 8 senior living and care properties (7 Signature HealthCARE, 1 Wayman Place); it detects elopement and falls in real time, replacing wearable lanyards and audible alarms, and notifies staff immediately when a resident falls.",
+            "zh-TW": "SafeSpace Global 的 AI 平台已與 8 間長照機構簽約（7 間 Signature HealthCARE、1 間 Wayman Place），按月收費；平台以 AI 即時偵測走失與跌倒，取代穿戴式掛繩與 audible 警報，跌倒時立即通知人員。"
+          },
+          "tier": "B",
+          "title": "SafeSpace Global launches AI platform to detect elopements, falls, more with contracts at 8 senior living and care properties",
+          "type": "news",
+          "url": "https://mcknightsseniorliving.com/news/safespace-global-launches-ai-platform-to-detect-elopements-falls-more-with-contracts-at-8-senior-living-and-care-properties",
+          "dateNote": "頁面未標示確切發布日期；內文指 8 間長照機構已於當月簽約安裝，依搜尋結果更新時間推估為 2026 年 4 月左右。"
+        }
+      ]
     },
     "care.social-work.case-management": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#29",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Case Management in Social Work (Care & Social Services).",
         "zh-TW": "照護與社會服務・社會工作中「個案管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI case-recording tools are deployed at scale in UK local government: St Helens Council rolled Beam's Magic Notes out to 450 frontline social workers to auto-draft assessments and case notes, with the pilot saving about 3.7 hours per practitioner per week and 71% faster submissions; a UK Department for Education report confirms such tools are spreading in children's social care. AI only drafts; professional judgement stays with the worker, so level 1 (assistive).",
+        "zh-TW": "AI 個案紀錄工具已在英國地方政府大規模商用部署：St Helens 議會 450 名一線社工用 Magic Notes 自動草擬評估與個案紀錄，試點顯示每人每週省約 3.7 小時、報告提交快 71%；英國教育部報告亦確認此類工具正在兒童社福普及。AI 只草擬、專業判斷仍歸社工，故為 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-11-26",
+          "direction": "up",
+          "fingerprint": "f70a09cf9e9fa2e55cba8c1a98659d10ae130cf3",
+          "publisher": "Enterprise AI Case Studies",
+          "summary": {
+            "en": "St Helens Borough Council rolled out Beam's Magic Notes to 450 frontline staff (social workers, occupational therapists, SEND caseworkers) to draft assessments, case notes and EHCPs from recorded conversations; the 17-person pilot saved about 3.7 hours per week and submitted reports 71% faster, with 5,000+ recordings and 249 EHCPs drafted by November 2025; every output is reviewed by a practitioner.",
+            "zh-TW": "St Helens 議會將 Beam 的 Magic Notes 推廣至 450 名一線人員（社工、職能治療師、SEND 個案員），以生成式 AI 將會談錄音轉為評估、個案紀錄與 EHCP 草稿；試點 17 人每週省約 3.7 小時、報告提交快 71%，至 2025 年 11 月已累積逾 5,000 筆錄音、起草 249 份 EHCP；每份輸出皆由人員審核。"
+          },
+          "tier": "B",
+          "title": "St Helens rolls out Magic Notes to 450 social care staff",
+          "type": "news",
+          "url": "https://case-studies.ai/case-studies/document-intelligence/DI-065-social-care-notes-st-helens",
+          "dateNote": "日期為 St Helens Borough Council 新聞稿發布日（2025-11-26），案例頁引述該新聞稿數據。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "74f4cffcbe59e26a9d24b0a53ef26295d4a35b09",
+          "publisher": "UK Department for Education (National Workload Action Group)",
+          "summary": {
+            "en": "UK Department for Education National Workload Action Group report (September 2025) reviewing AI in case recording in children's social care (transcription, generated documentation, automation, virtual assistants), finding AI can reduce unnecessary recording workload while flagging assumptions about time reallocation and record quality.",
+            "zh-TW": "英國教育部全國工作量行動小組 2025 年 9 月報告：盤點兒童社福領域 AI 個案紀錄應用（轉錄、生成文件、自動化任務、虛擬助理），確認 AI 可減輕社工不必要的紀錄負擔，但須審視時間再分配假設與紀錄品質。"
+          },
+          "tier": "A",
+          "title": "Reducing unnecessary social worker workload through the use of Artificial Intelligence (AI) in case recording",
+          "type": "regulatory",
+          "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20250926151506mp_/https://assets.publishing.service.gov.uk/media/68d51ae8275fc9339a248cc9/Artificial_Intelligence__AI__in_case_recording.pdf",
+          "dateNote": "報告標示 2025 年 9 月，頁面未標示確切日期。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "8c8801553210c8e546197062dd12a9a1612057e9",
+          "publisher": "System C",
+          "summary": {
+            "en": "Suffolk County Council piloted Liquidlogic FormFlow AI Assistant: workers record visits, AI transcribes and pre-populates assessment forms, cutting completion time by 67.9% on average across form types during the pilot; workers retain analysis and decision-making. Supplementary evidence only (vendor case study).",
+            "zh-TW": "Suffolk County Council 試用 Liquidlogic FormFlow AI Assistant：社工訪視時錄音，AI 轉錄並依評估段落預填表單，試點期間各類表單完成時間平均減少 67.9%；社工保留分析與決策權。僅作補充證據（廠商案例）。"
+          },
+          "tier": "C",
+          "title": "Supporting Social Workers with Liquidlogic FormFlow AI Assistant at Suffolk County Council",
+          "type": "product",
+          "url": "https://systemc.com/customer-stories/supporting-social-workers-with-liquidlogic-formflow-ai-assistant-at-suffolk-county-council",
+          "dateNote": "廠商案例頁未標示確切發布日期；內文指試點為 2025 年 9 月 1 日至 2026 年 1 月 30 日。"
+        }
+      ]
     },
     "care.social-work.social-benefits-assessment": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#30",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Social Benefits Assessment in Social Work (Care & Social Services).",
         "zh-TW": "照護與社會服務・社會工作中「社福資格審查」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Benefits assessment already has government systems completing some determinations with no human intervention: the US VA National Cemetery Administration's automated system completes about 30% of Pre-Need eligibility determinations within 24 hours without human intervention, and Michigan has deployed an AI case-reading tool scanning SNAP cases before payment certification (about 17,500 reads in three months). AI substantively shares determination work while humans handle complex and borderline cases, so level 2 (collaborative).",
+        "zh-TW": "福利資格評估已有政府系統在無人介入下完成部分核定：美國退伍軍人事務部國家公墓管理局的自動化系統約 30% 的預先需求資格核定在 24 小時內無人介入完成；密西根州亦已部署 AI 在 SNAP 付款認證前掃描案件（3 個月約 17,500 筆）。AI 已實質分擔核定工作、人類處理複雜與邊緣案件，故為 2 級協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "2ee4f60060d7515065bb42d89190e802bbb672df",
+          "publisher": "US federal AI use-case inventory (via tsio.si gov register)",
+          "summary": {
+            "en": "The US VA National Cemetery Administration's Automated Claims Processing system is listed in the 2025 federal AI inventory as deployed and high-impact: OCR/NLP/ML extracts document data, queries VA systems and auto-creates cases; about 30% of Veteran Pre-Need eligibility determinations are completed within 24 hours without human intervention.",
+            "zh-TW": "美國退伍軍人事務部國家公墓管理局「自動化理賠處理」系統列於 2025 年聯邦 AI 清冊、狀態為已部署：以 OCR／NLP／機器學習擷取文件、查詢各系統並自動建案，約 30% 的退伍軍人預先需求資格核定在 24 小時內無人介入完成。"
+          },
+          "tier": "A",
+          "title": "Automated Claims Processing (VA-24-1938)",
+          "type": "regulatory",
+          "url": "https://tsio.si/gov-register/case/va-24-1938",
+          "dateNote": "美國聯邦 2025 年度 AI 清冊列為「已部署」高影響力案例；頁面未標示確切日期。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-03-17",
+          "direction": "up",
+          "fingerprint": "6146a1a58f9e0f2d4976f7e9cf3fc19e23271c8a",
+          "publisher": "Legal AI Insights",
+          "summary": {
+            "en": "Michigan's health and human services agency deployed an AI case-reading tool scanning SNAP cases before payment certification to target likely fraud or payment errors; per state testimony on 17 March 2026, it performed about 17,500 case reads in three months, flagging roughly 1,500 with over $150,000 in potential payment errors.",
+            "zh-TW": "密西根州衛生與公共服務部已部署 AI 讀案工具，在 SNAP 付款認證前掃描案件、標記可能的詐欺或付款錯誤；依州官員 2026 年 3 月 17 日證詞，3 個月內完成約 17,500 筆讀案、標記約 1,500 筆、潛在付款錯誤逾 15 萬美元。"
+          },
+          "tier": "B",
+          "title": "Michigan's AI SNAP Eligibility Screen Under the 2025 Changes",
+          "type": "news",
+          "url": "https://legalaiinsights.com/risk-digest/michigan-ai-snap-eligibility-screen",
+          "dateNote": "日期為密西根州衛生與公共服務部營運長 David Knezek 向州議會作證、公開披露部署數據之日（2026-03-17）；文章查核於 2026-08-05。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "4c3ad24c17a1e869de57afcab5059fc1c6d182be",
+          "publisher": "Promise",
+          "summary": {
+            "en": "Benefits-tech company Promise's AI agent reviews benefit applications end to end (reading income documents, verifying, applying program rules, producing determinations); in its first month it accelerated approvals for nearly 14,000 applicants with precision above 96% versus a human baseline near 90%, routing complex cases to humans. Supplementary evidence only (vendor account).",
+            "zh-TW": "福利科技公司 Promise 的 AI 代理人端到端審查福利申請（讀取收入文件、查核、套用計畫規則、產出核定），上線首月加速近 14,000 名申請人核准、精確率逾 96%（高於人類審查基準約 90%），複雜案件轉人類審查。僅作補充證據（廠商自述）。"
+          },
+          "tier": "C",
+          "title": "Inside the AI agent that gets benefits to people faster",
+          "type": "product",
+          "url": "https://promise-pay.com/resources/inside-the-ai-agent-that-gets-benefits-to-people-faster",
+          "dateNote": "廠商部落格未標示確切發布日期；所述為首月營運數據。"
+        }
+      ]
     },
     "care.social-work.child-protection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#31",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Child Protection in Social Work (Care & Social Services).",
         "zh-TW": "照護與社會服務・社會工作中「兒少保護」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Child protection has field-deployed algorithmic decision support: a Colorado randomized controlled trial (N=4,681) found giving CPS investigation allocators an algorithm risk score reduced maltreatment-related hospitalizations, with child injuries down 29%; but the study itself stresses human-algorithm complementarity, and the field faces major bias controversy, with Japan's similar model postponed, so level 1 with low confidence.",
+        "zh-TW": "兒童保護已有實地部署的演算法決策支援：科羅拉多州隨機對照試驗（N=4,681）顯示，提供演算法風險分數給 CPS 調查分派人員可降低兒童受虐相關住院、兒童傷害減少 29%；但研究本身強調「人機互補」，且領域內爭議與偏見疑慮大、日本同類模型已暫緩，故僅提 1 級、低信心。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-01-14",
+          "direction": "up",
+          "fingerprint": "669a92aa45cc5314e3f8007c044bfc0d79080180",
+          "publisher": "arXiv (preprint, RCT pre-registered AEARCTR-0006311)",
+          "summary": {
+            "en": "Randomized controlled trial (N=4,681) in Colorado Child Protective Services: giving investigation allocators an algorithm's foster-care removal risk score (1-20) reduced maltreatment-related hospitalizations, cut child injuries by 29%, and reduced surveillance of Black children; authors stress human-algorithm complementarity over algorithm-only use.",
+            "zh-TW": "科羅拉多州兒童保護服務隨機對照試驗（N=4,681）：讓調查分派人員參考演算法提供的寄養移除風險分數（1-20 分），兒童受虐相關住院減少、兒童傷害下降 29%，且減少對黑人兒童的監控；作者強調演算法單獨使用不如人機互補。"
+          },
+          "tier": "B",
+          "title": "Better Together? A Field Experiment on Human-Algorithm Interaction in Child Protection",
+          "type": "paper",
+          "url": "https://arxiv.org/html/2502.08501v1"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-08-07",
+          "direction": "up",
+          "fingerprint": "667786d9447967831ae2144c2205b52f41626411",
+          "publisher": "Child Abuse & Neglect (via PubMed)",
+          "summary": {
+            "en": "Systematic review of 11 ML models for child protection prediction: performance varied, only four incorporated group fairness and only four were likely reproducible; under PROBAST criteria all studies had unclear or high risk of bias, concluding the field remains methodologically immature.",
+            "zh-TW": "系統性回顧 11 項兒童保護預測機器學習模型研究：多數使用行政、健康與司法數據，表現參差；僅 4 項納入群體公平性、僅 4 項可能可重現；依 PROBAST 標準全部研究偏見風險不明或偏高，結論為領域方法學仍不成熟。"
+          },
+          "tier": "A",
+          "title": "Understanding the development, performance, fairness, and transparency of machine learning models used in child protection prediction: A systematic review",
+          "type": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40780075",
+          "dateNote": "線上發表日 2025-08-07，期刊刊期為 2025 年 11 月。"
+        }
+      ]
     },
     "care.companionship.childcare-nanny": {
       "weight": 1,
@@ -234,101 +637,367 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#32",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Disability Assistance in Companionship (Care & Social Services).",
         "zh-TW": "照護與社會服務・陪伴中「身心障礙協助」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Disability assistance has commercial AI products substantively sharing human assistance work: Be My Eyes' Service AI uses visual AI to describe surroundings and provide 24/7 accessible service to 900,000+ blind and low-vision users, and Wandercraft Eve is an FDA-cleared self-balancing personal exoskeleton commercially launched in the US, letting people with spinal cord injuries move hands-free without crutches. Both are assistive tools, so level 1.",
+        "zh-TW": "身障協助已有商用 AI 產品實質分擔人力協助工作：Be My Eyes 的 Service AI 以視覺 AI 即時描述環境、為逾 90 萬盲人與低視能用戶提供 24/7 無障礙客服；Wandercraft Eve 為 FDA 核准的自我平衡個人外骨骼，已在美國商用上市，讓脊髓損傷者不需柺杖雙手自由行動。兩者皆為輔助工具，故為 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-10-06",
+          "direction": "up",
+          "fingerprint": "02ef9b5fa3c9ffe0fc4f78cebe9640ea162d1d04",
+          "publisher": "Be My Eyes",
+          "summary": {
+            "en": "Be My Eyes launched Service AI as a standalone product: an AI-powered virtual service agent accessible to 900,000+ blind and low-vision consumers via the Be My Eyes app, giving businesses scalable, consistent 24/7 accessible customer service.",
+            "zh-TW": "Be My Eyes 將 Service AI 作為獨立產品推出：AI 虛擬服務代理人透過 Be My Eyes App 為全球逾 90 萬盲人與低視能用戶提供 24/7 無障礙客服，企業可用其提供可擴展、一致的無障礙服務。"
+          },
+          "tier": "A",
+          "title": "Be My Eyes Launches Service AI as Standalone Product",
+          "type": "company-statement",
+          "url": "https://bemyeyes.com/news/be-my-eyes-announce-launch-of-service-ai-as-a-standalone-product"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2026-09-28",
+          "direction": "up",
+          "fingerprint": "650f38ef42b5575af4375a065ac9bb9701f7d635",
+          "publisher": "Rehab Management",
+          "summary": {
+            "en": "Wandercraft's FDA-cleared Eve self-balancing personal exoskeleton launched commercially in the US for adults with spinal cord injuries at any neurological level; its physical AI self-balances without crutches or a walker, leaving hands free for reaching, carrying, food preparation and opening doors; it requires clinical evaluation, custom fitting and training, with Medicare and other reimbursement pathways.",
+            "zh-TW": "Wandercraft 的 Eve 自我平衡個人外骨骼（FDA 核准）在美國商用上市，適用任何神經損傷程度的脊髓損傷成人；以 physical AI 自我平衡、不需柺杖或助行器，雙手可自由取物、備餐、開門；須經臨床評估、個別訂製與訓練，並有 Medicare 等給付途徑。"
+          },
+          "tier": "B",
+          "title": "Wandercraft Launches Eve Self-Balancing Personal Exoskeleton in U.S.",
+          "type": "news",
+          "url": "https://rehabpub.com/exoskeletons/wandercraft-launches-eve-self-balancing-personal-exoskeleton-in-u-s"
+        }
+      ]
     },
     "care.companionship.pet-sitting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#33",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Pet Sitting in Companionship (Care & Social Services).",
         "zh-TW": "照護與社會服務・陪伴中「寵物照顧」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "The routine core work of pet sitting (feeding, monitoring, play) is already automated by commercial AI products: AI feeders identify individual pets, adjust portions based on bowl contents and track activity by camera, and OnlyPet's companion robot lets owners drive remotely to check in and play with a laser. The smart feeder market reached about $1.07B in 2026. But in-person care (litter, health checks, emergencies) still needs humans, so level 1 with low confidence.",
+        "zh-TW": "寵物寄養的核心例行工作（餵食、監看、陪玩）已有商用 AI 產品自動執行：AI 餵食器可辨識個別寵物、依碗內餘量調整餵食並以相機追蹤活動；OnlyPet 陪伴機器人可由飼主遠端駕駛巡視、雷射逗玩。2026 年智慧餵食器市場已達約 10.7 億美元。但到府照護（貓砂、健康檢查、緊急處理）仍需人類，故僅 1 級、低信心。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "robot",
+          "date": "2026-08-06",
+          "direction": "up",
+          "fingerprint": "cf57a9164ee02a4ecb312de139252191475b17f4",
+          "publisher": "OnlyPet (via GlobeNewswire)",
+          "summary": {
+            "en": "OnlyPet launched its Pet Companion Robot in the US ($199): owners drive it via app to where their cat has settled and play remotely with a laser, teaser wands and two-way voice; a 28-day home test with 20 cats; the company states it is not a replacement for in-person sitter care but a supplement for remote participation.",
+            "zh-TW": "OnlyPet 在美國推出寵物陪伴機器人（售價 199 美元）：飼主可透過 App 遠端駕駛至貓咪所在處，以雷射、逗貓棒與雙向語音互動陪玩；28 天、20 隻貓的居家測試；官方明言不是到府照護的替代品，而是補充遠端參與。"
+          },
+          "tier": "A",
+          "title": "OnlyPet Launches Pet Companion Robot With Remote Physical Play",
+          "type": "company-statement",
+          "url": "https://globenewswire.com/news-release/2026/08/06/3340378/0/en/onlypet-launches-pet-companion-robot-with-remote-physical-play.html"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "e9aa547be3319e31b311d97875cfdcb5c3931563",
+          "publisher": "Smart Pet Insight",
+          "summary": {
+            "en": "Independent 2026 review of smart pet feeders: mainstream products from PETLIBRO, PETKIT and others include cameras, AI individual-pet recognition and feeding records, automatically dispensing food with remote monitoring; AI camera feeders are a mature/growing commercial category priced around $100-180.",
+            "zh-TW": "2026 年智慧餵食器獨立評測：PETLIBRO、PETKIT 等主流產品皆具相機、AI 個別寵物辨識與餵食紀錄，可自動餵食並遠端監看；AI 相機餵食器已是成熟／成長中的市售品類，售價約 100-180 美元。"
+          },
+          "tier": "B",
+          "title": "Best Automatic Pet Feeder 2026: 6 Smart Feeders Tested",
+          "type": "industry-report",
+          "url": "https://smartpetinsight.com/best-automatic-pet-feeder-2026",
+          "dateNote": "評測頁未標示確切發布日期；內容以 2026 年市售產品為準，依搜尋結果更新時間推估為 2026 年 11 月左右。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "697b1cb6ac8fcd5958ce6ca1a824cd90f7f81519",
+          "publisher": "Chewy",
+          "summary": {
+            "en": "HHOLOVE O Sitter AI feeder ($199 at Chewy): AI tracks eating, playing and resting, checks the bowl before feeding to prevent overfeeding, 360-degree 2K camera auto-tracks the pet, two-way audio and laser toy enable remote interaction, and alerts if the pet is unseen for 24 hours. Supplementary evidence only (retail product page).",
+            "zh-TW": "HHOLOVE O Sitter AI 餵食器（Chewy 售價 199 美元）：AI 追蹤進食、玩耍與休息，餵食前檢查碗內餘量、避免過量餵食，360 度 2K 相機自動追蹤寵物，雙向語音與雷射玩具可遠端互動，24 小時未見寵物會告警。僅作補充證據（零售產品頁）。"
+          },
+          "tier": "C",
+          "title": "HHOLOVE Sitter AI Smart 2K Camera App Control Automatic Acrylic Cat Feeder",
+          "type": "product",
+          "url": "https://chewy.com/hholove-sitter-ai-smart-2k-camera-app/dp/4552718",
+          "dateNote": "零售產品頁未標示發布日期；為現行市售產品（售價 199 美元）。"
+        }
+      ]
     },
     "care.religious-community.community-organizing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#34",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Community Organizing in Religious & Community (Care & Social Services).",
         "zh-TW": "照護與社會服務・宗教與社區中「社區營造」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Community organizing's outreach and administrative work already has commercial AI products: Citizenry uses AI to personalize civic engagement opportunities, reaching 1,000+ nonprofits and 3,000 monthly users within six months, and Goodness's AI assistant Sidekick can identify donors and draft outreach emails in 60 seconds. But the core of organizing (building trust, mobilizing people) remains fully human, so level 1 with low confidence.",
+        "zh-TW": "社區組織的對外觸及與行政工作已有 AI 產品商用：Citizenry 以 AI 個人化推薦公民參與機會，6 個月內已有逾 1,000 個非營利組織、每月 3,000 名使用者；Goodness 的 AI 助理 Sidekick 可在 60 秒內辨識捐款者並撰寫外展郵件。但組織核心（建立信任、動員人群）仍全由人類執行，故僅 1 級、低信心。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-09-10",
+          "direction": "up",
+          "fingerprint": "ed969c7dde5252013164b1fdbcd5a7879bc4cf9e",
+          "publisher": "Citizenry (via PRNewswire / Morningstar)",
+          "summary": {
+            "en": "Nonprofit civic engagement platform Citizenry moved out of beta six months after its New York launch, bringing together 1,000+ nonprofits and reaching about 3,000 people monthly; its recommendation engine and personalized dashboard organize volunteer programs, events and local resources per person, with an AI assistant for civic information.",
+            "zh-TW": "非營利公民參與平台 Citizenry 在紐約上線 6 個月後走出 beta：匯集逾 1,000 個非營利組織，每月觸及約 3,000 人；推薦引擎與個人化儀表板依個人整理志工、活動與地方資源，AI 助理協助查詢公民資訊，未來將把公開市政數據轉為白話答案。"
+          },
+          "tier": "A",
+          "title": "New Nonprofit Uses AI to Personalize Civic Engagement",
+          "type": "company-statement",
+          "url": "https://morningstar.com/news/pr-newswire/20260910ny45386/new-nonprofit-uses-ai-to-personalize-civic-engagement"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-11-18",
+          "direction": "up",
+          "fingerprint": "fb74e6da33bdeb67666f92cc92652c6ba93c1ebd",
+          "publisher": "Miami Business Magazine",
+          "summary": {
+            "en": "Nonprofit AI operating system Goodness launched, centered on AI assistant Sidekick: staff can use everyday language to identify donors, generate reports, configure donation forms and prepare email campaigns — e.g., finding top-tier donors and drafting a personalized thank-you and invitation email in 60 seconds, sent with one click.",
+            "zh-TW": "非營利 AI 作業系統 Goodness 正式上線，核心為 AI 助理 Sidekick：可用日常語言查詢捐款者、生成報表、設定捐款表單、準備郵件活動，例如 60 秒內找出年度主要捐款者、撰寫含影響力更新的感謝邀請郵件，一鍵寄出。"
+          },
+          "tier": "B",
+          "title": "Now launching: Goodness, an AI-powered operating system giving nonprofits more time to focus on their missions",
+          "type": "news",
+          "url": "https://miamibusinessmagazine.com/now-launching-goodness-an-ai-powered-operating-system-giving-nonprofits-more-time-to-focus-on-their-missions"
+        }
+      ]
     },
     "care.religious-community.funeral-services": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#35",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Funeral Services in Religious & Community (Care & Social Services).",
         "zh-TW": "照護與社會服務・宗教與社區中「殯葬服務」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Funeral services' documentation and tribute production already has mature commercial AI tools: AI obituary writers in funeral software such as Passare and Tukios cut obituary drafting from 90+ minutes to about 12 minutes, and auto-generate tribute videos, guestbook moderation and online memorial pages; but body care, ceremonies and legal filings remain fully human, so level 1 (assistive).",
+        "zh-TW": "殯葬服務的文書與追思內容製作已有成熟 AI 工具商用：Passare、Tukios 等殯葬軟體的 AI 訃聞撰寫器可將 90 分鐘以上的訃聞撰寫縮至約 12 分鐘，並自動生成追思影片、賓客留言審核與線上追思頁；但遺體處理、儀式與法律文件仍全由人類執行，故為 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "0ae01550a77c0a66dd98de82e69dffeeb0a3aecc",
+          "publisher": "Tested Intelligence",
+          "summary": {
+            "en": "Independent 2026 review of AI tools for funeral homes: Passare's AI obituary writer and document scanner are the most substantive AI in the category, drafting obituaries in eight tones; Parting Pro online arrangements and Tukios tribute videos and aftercare texting are commercially available; multiple products claim hours of paperwork saved per service.",
+            "zh-TW": "2026 年殯葬業 AI 工具獨立評測：Passare 的 AI 訃聞撰寫器與文件掃描為該類別最實質的 AI，可依 8 種語調起草訃聞；Parting Pro 線上安排、Tukios 追思影片與關懷簡訊（每支影片 20 美元起）皆已商用；多家產品皆稱可為每件服務省下數小時文書時間。"
+          },
+          "tier": "B",
+          "title": "Best AI Tools for Funeral Homes in 2026 (Less Paperwork, More Time for Families)",
+          "type": "industry-report",
+          "url": "https://testedintelligence.com/best-ai-tools-for-funeral-homes-2026",
+          "dateNote": "評測頁標示「研究審閱於 2026 年 10 月」，未標示確切發布日期。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "6b0f8e51784b2776efcea87868de42dce8d6b2ab",
+          "publisher": "Tukios",
+          "summary": {
+            "en": "Tukios AI Suite (used by 10,000+ funeral homes) includes an Obituary Writer, Heardstone (records the arrangement conference and drafts a full obituary), Photo Engine, Guestbook Moderation and Info Extractor; the vendor claims 4,200 staff hours reclaimed per year on average and a typical 12-minute obituary draft (was 90+ minutes). Supplementary evidence only (vendor product page).",
+            "zh-TW": "Tukios AI Suite（獲逾 10,000 間殯葬業者採用）包含訃聞撰寫器（由 intake 資料起草訃聞）、Heardstone（錄下家屬會談、由 AI 起草完整訃聞並同步至檔案）、照片引擎、賓客留言 AI 審核與資料擷取器；宣稱平均每案為人員省回 4,200 小時／年、訃聞草稿典型耗時 12 分鐘（原 90 分鐘以上）。僅作補充證據（廠商產品頁）。"
+          },
+          "tier": "C",
+          "title": "AI Tools for Funeral Homes | Tukios AI Suite",
+          "type": "product",
+          "url": "https://tukios.com/ai-suite",
+          "dateNote": "產品頁未標示發布日期；為現行商用產品，宣稱獲逾 10,000 間殯葬業者採用。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "28596af36d7771c42018a4ee5039c8286c293bc4",
+          "publisher": "Remembrance",
+          "summary": {
+            "en": "Online memorial platform Remembrance's AI archivist Lily generates complete memorial drafts (biography, obituary, timeline) from a family's words, captions photos, assists with eulogies and rewrites obituaries in multiple tones. Supplementary evidence only (vendor product page).",
+            "zh-TW": "線上追思平台 Remembrance 的 AI 檔案員 Lily 可依家屬口述生成完整追思草稿（傳記、訃聞、時間軸）、為照片生成說明、協助撰寫弔唁詞，並可將訃聞翻譯或改寫為多種語調。僅作補充證據（廠商產品頁）。"
+          },
+          "tier": "C",
+          "title": "Features | Remembrance Memorial Platform",
+          "type": "product",
+          "url": "https://remembrance.io/features",
+          "dateNote": "產品頁未標示發布日期；為現行商用平台。"
+        }
+      ]
     },
     "care.religious-community.volunteer-coordination": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#36",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Volunteer Coordination in Religious & Community (Care & Social Services).",
         "zh-TW": "照護與社會服務・宗教與社區中「志工協調」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Volunteer coordination's routine administrative work is already automated by AI products: Nehemiah's AI teammate onboards volunteers, chases paperwork, emails open shifts matching each volunteer's availability and fills weeks 2-4 weeks ahead; tools like Softr classify volunteer applications with AI and summarize service hours. Recruitment, training and on-site management remain human decisions, so level 1 (assistive).",
+        "zh-TW": "志工協調的例行行政工作已有 AI 產品自動執行：Nehemiah 的 AI 隊友可主動迎新、追繳文件、按志工空閒發送可認領班次並提前 2-4 週排滿班表；Softr 等工具以 AI 分類志工申請、彙整服務時數。志工招募、培訓與現場管理仍由人類決策，故為 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "552ed2b1ec8e54be2e260a4ce3d3e667e9bf1e00",
+          "publisher": "The Lead Pastor",
+          "summary": {
+            "en": "Independent 2026 review of AI volunteer management tools: mainstream platforms including VolunteerLocal, Golden, ParishSOFT and Civic Champs offer AI-assisted volunteer recruitment, scheduling, background checks and check-in; Golden centralizes onboarding, compliance and engagement, VolunteerLocal provides real-time shift tracking and completion rates.",
+            "zh-TW": "2026 年 AI 志工管理工具獨立評測：VolunteerLocal、Golden、ParishSOFT、Civic Champs 等主流平台皆具 AI 輔助的志工招募、排班、背景審查與報到管理；Golden 集中處理志工 onboarding、合規與互動，VolunteerLocal 提供即時班次追蹤與完成率。"
+          },
+          "tier": "B",
+          "title": "10 Best AI Volunteer Management Tools in 2026",
+          "type": "industry-report",
+          "url": "https://theleadpastor.com/tools/best-ai-volunteer-management-tools",
+          "dateNote": "評測頁未標示確切發布日期；內容以 2026 年市售工具為準，依搜尋結果更新時間推估為 2026 年 9 月左右。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-11-07",
+          "direction": "up",
+          "fingerprint": "64485626898105241a9ac5d600eb28e8d1e4844b",
+          "publisher": "Nehemiah (Bytesize Data Solutions)",
+          "summary": {
+            "en": "Nehemiah is volunteer management software with an AI teammate: it onboards volunteers, chases paperwork, checks the OIG exclusion list monthly, emails open shifts matching each volunteer's availability and fills weeks 2-4 weeks ahead, and sends shift reminders and thank-yous; material decisions still wait for team approval. Supplementary evidence only (vendor product page, early access).",
+            "zh-TW": "Nehemiah 為具 AI 隊友的志工管理軟體：AI 迎新志工、追繳證件、每月查核 OIG 排除名單、按志工空閒以郵件發送可認領班次並提前 2-4 週排滿班表、自動發送班次提醒與感謝訊息；重大決定仍待團隊核准。僅作補充證據（廠商產品頁，early access）。"
+          },
+          "tier": "C",
+          "title": "Nehemiah: AI volunteer management software",
+          "type": "product",
+          "url": "https://getnehemiah.com",
+          "dateNote": "日期為產品頁最後更新日（2026-11-07）；產品仍在 early access。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "38716ab5c0879625ff67b1402936cd51533c62d8",
+          "publisher": "Softr",
+          "summary": {
+            "en": "Softr's AI volunteer management tool: Database AI Agents classify volunteer applications by skills, interests and availability, AI summarizes service hours, shift coverage and participation trends for grant reviews, and workflows send reminders and notifications automatically. Supplementary evidence only (vendor product page).",
+            "zh-TW": "Softr 的 AI 志工管理工具：以 Database AI Agents 依技能、興趣與空閒時間分類志工申請，AI 彙整服務時數、班次覆蓋與參與趨勢供補助審查，並以工作流程自動發送提醒與通知。僅作補充證據（廠商產品頁）。"
+          },
+          "tier": "C",
+          "title": "The AI volunteer management tool for nonprofits | Softr",
+          "type": "product",
+          "url": "https://softr.io/create/ai-volunteer-management",
+          "dateNote": "產品頁未標示發布日期；為現行商用產品。"
+        }
+      ]
     }
   }
 }

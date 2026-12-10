@@ -92,21 +92,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#15",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Genomic Analysis in Life Sciences Research (Scientific Research).",
         "zh-TW": "科學研究・生命科學中「基因體分析」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI systems now produce most of the genomic-analysis output (variant interpretation and clinical reporting) with humans reviewing and signing off, matching level 2. A peer-reviewed AMIA 2024 paper documents a commercial AI system deployed in a real hereditary-cancer curation team processing over 3 million articles, and Thermo Fisher's Genexus Dx integrated sequencer received FDA approval in July 2025 for an automated sample-to-report NGS workflow. Confidence is medium because clinical variant classification and reporting still legally require a human geneticist's sign-off.",
+        "zh-TW": "基因組分析的核心產出（變異判讀與臨床報告）現已由 AI 系統完成大部分工作，人類只負責覆核與簽署，符合 2 級。AMIA 2024 同儕審查論文記載商用 AI 系統在真實遺傳癌症團隊部署，處理逾 300 萬篇文獻；Thermo Fisher 的 Genexus Dx 整合定序儀 2025 年 7 月獲 FDA 批准，可自動化完成從樣本製備到數據分析與報告的 NGS 流程。信心為「中」，因為臨床變異分類與報告依法仍須人類遺傳學家簽署，AI 不能獨立發報告。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-05-22",
+          "direction": "up",
+          "fingerprint": "0074ac766cd35a1bc4a671066cbbcd8d6f699ffd",
+          "publisher": "AMIA Annual Symposium Proceedings",
+          "summary": {
+            "en": "Peer-reviewed paper: an AI system deployed in a commercial hereditary-cancer variant curation team that automatically searches and evaluates variant evidence (over 3M PMIDs and 1.8M full-text articles processed), with core-model precision, recall and F1 all above 0.8.",
+            "zh-TW": "同儕審查論文：商用遺傳癌症變異策展團隊實際部署的 AI 系統，自動搜尋與評估變異證據（處理逾 300 萬篇 PMID 與 180 萬篇全文），核心模型精確率／召回率／F1 皆逾 0.8，文獻證據搜尋時間大幅縮短。"
+          },
+          "tier": "A",
+          "title": "A Comprehensive System for Searching and Evaluating Genomic Variant Evidence Using AI and Knowledge Bases to Support Personalized Medicine",
+          "type": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40417484"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-07-02",
+          "direction": "up",
+          "fingerprint": "06bc44220d7972159fe7483a3b2ca8e8f2c580cf",
+          "publisher": "Thermo Fisher Scientific",
+          "summary": {
+            "en": "FDA approval of the Oncomine Dx Express Test on the Ion Torrent Genexus Dx Integrated Sequencer as a companion diagnostic and tumor-profiling assay; the instrument automates the full NGS workflow from sample preparation to data analysis and reporting, delivering genomic results in as little as 24 hours.",
+            "zh-TW": "FDA 批准 Oncomine Dx Express Test（Ion Torrent Genexus Dx 整合定序儀）為伴隨診斷與腫瘤基因 profiling 檢測；該儀器可自動化 NGS 全流程（樣本製備到數據分析與報告），24 小時內產出基因組檢測結果，讓無 NGS 經驗的中小型實驗室也能執行。"
+          },
+          "tier": "A",
+          "title": "Thermo Fisher's NGS Assay Receives FDA Approval as a Companion Diagnostic for ZEGFROVY and for Tumor Profiling",
+          "type": "regulatory",
+          "url": "https://newsroom.thermofisher.com/newsroom/press-releases/press-release-details/2025/Thermo-Fishers-NGS-Assay-Receives-FDA-Approval-as-a-Companion-Diagnostic-for-ZEGFROVY-and-for-Tumor-Profiling/default.aspx"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-02-06",
+          "direction": "up",
+          "fingerprint": "e8eeb3aaaeb6931a061ea06f3b8a812af5eb3bd4",
+          "publisher": "medRxiv",
+          "summary": {
+            "en": "Preprint with reproducible evaluation: commercial AI system DiagAI retrospectively analyzed 966 exomes and shortlisted 94.9% of causal variants (median shortlist of 9-12 variants), outperforming Exomiser and AIMARRVEL; still a preprint without peer review.",
+            "zh-TW": "預印本（附可重現評測）：商用 AI 系統 DiagAI 回顧分析 966 例外顯子，94.9% 致病變異進入診斷短名單（中位短名單僅 9–12 個變異），表現優於 Exomiser 與 AIMARRVEL；仍為預印本，未經同儕審查。"
+          },
+          "tier": "B",
+          "title": "Clinical Evaluation of an AI System for Streamlined Variant Interpretation in Genetic Testing",
+          "type": "paper",
+          "url": "https://medrxiv.org/content/10.1101/2025.02.04.25321641v2.full.pdf"
+        }
+      ]
     },
     "sci.life-sciences-research.wet-lab-experiments": {
       "weight": 1,
@@ -152,101 +210,331 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#16",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Materials Discovery in Physical Sciences (Scientific Research).",
         "zh-TW": "科學研究・物理科學中「材料發現」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI materials-discovery platforms have entered enterprise deployment: BASF Environmental Catalyst and Metal Solutions licensed Orbital Industries' CurieOS platform in August 2026 to predict properties of new materials and advance automotive emissions catalyst R&D, and CuspAI closed a $100M+ Series A in September 2025 with paid partnerships (Hyundai, Kemira, Meta), its platform generating synthesizable candidates from target properties. AI now does most of the candidate search and screening while humans handle experimental validation and scale-up decisions, matching level 2. Confidence is medium because no AI-designed material has a public record of large-scale commercial production yet.",
+        "zh-TW": "AI 材料發現平台現已進入企業部署：BASF 環境催化與金屬解決方案部門 2026 年 8 月正式授權部署 Orbital Industries 的 CurieOS 平台，以 AI 模擬預測新材料性質、推進汽車排放催化劑研發；CuspAI 2025 年 9 月完成逾 1 億美元 A 輪，與 Hyundai、Kemira、Meta 等建立付費合作，平台可依指定性質生成可合成候選材料。AI 已承擔候選材料搜尋與篩選的大部分工作，人類負責實驗驗證與量產決策，符合 2 級。信心為「中」，因為迄今尚無 AI 設計材料大規模商業量產的公開紀錄，CuspAI 早期成果亦未超越現有材料。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-08-05",
+          "direction": "up",
+          "fingerprint": "cd754e0fd2681aeae0c989b1f45887273c75d8ca",
+          "publisher": "Hydrocarbon Processing",
+          "summary": {
+            "en": "Trade-press report: BASF ECMS licensed Orbital Industries' CurieOS AI materials-discovery platform for automotive emissions catalyst innovation; its core Orb model uses AI-accelerated simulation to predict properties of entirely new materials, compressing weeks of physical testing into hours. The platform had previously been used to develop a PFAS-free data-center cooling material.",
+            "zh-TW": "產業媒體報導：BASF ECMS 授權部署 Orbital Industries 的 CurieOS AI 材料發現平台，用於汽車排放催化劑創新；其核心 Orb 模型以 AI 加速模擬預測全新材料性質，號稱將數週的物理測試壓縮至數小時。此前該平台已用於開發無 PFAS 資料中心冷卻材料。"
+          },
+          "tier": "B",
+          "title": "BASF ECMS deploys AI materials discovery platform built by Orbital Industries",
+          "type": "news",
+          "url": "https://hydrocarbonprocessing.com/news/2026/08/basf-ecms-deploys-ai-materials-discovery-platform-built-by-orbital-industries"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "b4358567cb1e661c96f5fa8f65a4273877655076",
+          "publisher": "Emergen Research",
+          "summary": {
+            "en": "Market research report: the global AI-driven materials-discovery platforms market was USD 2.00 billion in 2025; cites DeepMind GNoME predicting 2.2M new stable crystalline materials with 736 independently synthesized, and CuspAI's USD 100M Series A on September 10, 2025.",
+            "zh-TW": "市場研究報告：2025 年全球 AI 驅動材料發現平台市場規模 20 億美元；引述 DeepMind GNoME 預測 220 萬種新穩定晶體材料、其中 736 種獲獨立實驗合成驗證，以及 CuspAI 2025 年 9 月 10 日完成 1 億美元 A 輪。"
+          },
+          "tier": "B",
+          "title": "AI-Driven Materials Discovery Platforms Market Size, Share & Trends",
+          "type": "industry-report",
+          "url": "https://emergenresearch.com/industry-report/ai-driven-materials-discovery-platforms-market",
+          "dateNote": "頁面未標示發布日；檢索於 2026-12-10，內容標示 2025 年市場規模 20 億美元。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-09-10",
+          "direction": "up",
+          "fingerprint": "bd1861af8e8412a11c225b905ea2c9dc535666ce",
+          "publisher": "CuspAI",
+          "summary": {
+            "en": "Company blog: CuspAI closed a $100M+ Series A (NEA and Temasek co-led) and built partnerships within a year with leaders in automotive, semiconductors, energy and climate (Hyundai, Kemira on PFAS removal, Meta on carbon capture); its platform generates synthesizable candidates up to 10x faster than traditional methods. Supplementary evidence only.",
+            "zh-TW": "公司官方部落格：CuspAI 完成逾 1 億美元 A 輪（NEA 與 Temasek 領投），一年內與汽車、半導體、能源與氣候領域龍頭建立合作（Hyundai、Kemira PFAS 去除、Meta 碳捕獲），平台依指定性質生成可合成候選材料的速度較傳統方法快達 10 倍。僅作補充證據。"
+          },
+          "tier": "C",
+          "title": "Securing our $100M+ Series A to revolutionise materials discovery with AI",
+          "type": "company-statement",
+          "url": "https://cusp.ai/blog/securing-our-100m-series-a-to-revolutionise-materials-discovery-with-ai"
+        }
+      ]
     },
     "sci.physical-sciences.chemical-synthesis-planning": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#17",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Chemical Synthesis Planning in Physical Sciences (Scientific Research).",
         "zh-TW": "科學研究・物理科學中「化學合成規劃」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI synthesis planning is a commercial service in pharma and chemicals: Lonza's AI-enabled route scouting service (Reaxys predictive retrosynthesis) has delivered client cases, cutting a seven-step synthesis to four steps, saving 4-6 weeks of lab time and 50% of starting-material cost; Merck KGaA's SYNTHIA retrosynthesis software is a commercial product that automatically generates and compares synthesis routes. AI produces candidate routes and human chemists evaluate and rank them, matching level 2. Confidence is medium because final route selection, experimental validation and regulatory responsibility remain with human chemists, and some figures come from vendor case studies.",
+        "zh-TW": "AI 合成規劃已是製藥與化工的商用服務：Lonza 的 AI 路線探勘服務（結合 Reaxys 預測性逆合成）實際接案，曾將七步合成縮短為四步、節省 4–6 週實驗室時間、起始原料成本降低 50%；Merck KGaA 的 SYNTHIA 逆合成軟體為市售產品，自動生成並比較多條合成路徑。AI 產出候選路徑、人類化學家評估排序，符合 2 級。信心為「中」，因為最終路線選擇、實驗驗證與法規責任仍在人類化學家手上，且部分數據來自廠商案例。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-05-22",
+          "direction": "up",
+          "fingerprint": "3db71ff208dbee6de582900ba42e33fc3c09b5d6",
+          "publisher": "Elsevier",
+          "summary": {
+            "en": "Elsevier feature on Lonza's AI-enabled route scouting service: combining its building-block library with Reaxys predictive retrosynthesis, AI generates multiple candidate routes which human experts then evaluate and rank; a case study cut a seven-step, seven-isolation synthesis to four steps and four isolations, saving 4-6 weeks of lab time, 70% of starting materials and 50% of cost.",
+            "zh-TW": "Elsevier 專題報導 Lonza 的 AI 路線探勘服務：結合自家起始原料庫與 Reaxys 預測性逆合成，AI 生成多條候選路線，再由人類專家依商業與技術優先順序評估排序；案例將七步七次分離的合成縮短為四步四次分離，節省 4–6 週實驗室時間、起始原料用量減 70%、成本降 50%。"
+          },
+          "tier": "B",
+          "title": "AI-powered synthesis planning: revolutionizing sustainability and efficiency",
+          "type": "industry-report",
+          "url": "https://elsevier.com/en-au/connect/ai-powered-synthesis-planning-revolutionizing-sustainability-and-efficiency"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "d2baf21bd4a4750af8ece46b70fe5efd730e810e",
+          "publisher": "Pharmaceutical Processing World",
+          "summary": {
+            "en": "Trade-press interview with Merck KGaA's SYNTHIA product lead: SYNTHIA retrosynthesis software uses AI to automate retrosynthetic analysis, rapidly generating and comparing viable synthetic pathways linked to commercially available starting materials, and can predict entirely new drug structures; applied across drug development from early research to industrial-scale production.",
+            "zh-TW": "產業媒體訪談 Merck KGaA SYNTHIA 產品負責人：SYNTHIA 逆合成軟體以 AI 自動化逆合成分析，快速生成並比較多條可行合成路徑、連結市售起始原料，並可預測全新藥物結構；已應用於從早期研發到工業量產的藥物開發流程。"
+          },
+          "tier": "B",
+          "title": "Merck KGaA Q&A: Solving pharma's 'make' step with SYNTHIA AI synthesis planning",
+          "type": "news",
+          "url": "https://pharmaceuticalprocessingworld.com/merck-kgaa-qa-solving-pharmas-make-step-with-synthias-ai-synthesis-planning",
+          "dateNote": "頁面未標示確切日期；訪談配合 2025 年 4 月 14–15 日 PHARMAP 2025 刊出，檢索於 2026-12-10。"
+        }
+      ]
     },
     "sci.physical-sciences.astronomical-data-analysis": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#18",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Astronomical Data Analysis in Physical Sciences (Scientific Research).",
         "zh-TW": "科學研究・物理科學中「天文資料分析」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "The core work of astronomical data analysis (classifying objects in large surveys) is now done by machine-learning models: a peer-reviewed MNRAS Letters paper (July 2025) shows transfer learning adapts a simulation-trained transient classifier to real ZTF data with 95% less labelled data, and an ApJ paper (April 2026) classifies 44,132 COSMOS2025 galaxies with a machine-learning pipeline completing in under 30 minutes on standard hardware. Humans decide follow-up observations and interpret the physics, matching level 2. Confidence is medium because classification is one step of analysis and scientific interpretation still needs humans.",
+        "zh-TW": "天文數據分析的核心工作（大規模巡天目標分類）現已由機器學習模型承擔：MNRAS Letters 2025 年 7 月同儕審查論文證實遷移學習可將模擬訓練的瞬變源分類器轉用於真實 ZTF 數據，所需標註資料減少 95%；ApJ 2026 年 4 月論文以機器學習對 COSMOS2025 星表 44,132 個星系分類，全流程在標準硬體上 30 分鐘內完成。人類負責後續觀測決策與物理詮釋，符合 2 級。信心為「中」，因為分類是分析流程的一環，科學詮釋與異常天體確認仍需人類。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-07-08",
+          "direction": "up",
+          "fingerprint": "901b81e381e3b1b8682fb3835dd3223e4db832d0",
+          "publisher": "Monthly Notices of the Royal Astronomical Society: Letters",
+          "summary": {
+            "en": "Peer-reviewed paper: machine learning has become essential for automated classification of astronomical transients; transfer learning cuts the labelled real ZTF transients needed by 95% while matching from-scratch performance, and reaches 94% of baseline when adapting ZTF models to LSST simulations, implying reliable automated classification soon after LSST begins.",
+            "zh-TW": "同儕審查論文：機器學習已成為天文瞬變源自動分類的必需工具；遷移學習使模擬訓練的模型轉用真實 ZTF 瞬變源時，所需標註資料減少 95% 且性能相當，轉用 LSST 模擬時亦達基準性能的 94%，顯示 LSST 開始運作後不久即可實現可靠自動分類。"
+          },
+          "tier": "A",
+          "title": "Transfer learning for transient classification: from simulations to real data and ZTF to LSST",
+          "type": "paper",
+          "url": "https://doi.org/10.1093/mnrasl/slaf074"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-04-22",
+          "direction": "up",
+          "fingerprint": "9ab5d4d168749404b1f05351c050bc55213ad298",
+          "publisher": "The Astrophysical Journal",
+          "summary": {
+            "en": "Peer-reviewed paper: a simulation-trained CatBoost classifier morphologically classified 44,132 COSMOS2025 galaxies (late types 98% precision/recall, early types 91% precision and 88% recall); the full pipeline completes in under 30 minutes on standard hardware, showing simulation-trained color classifiers offer a scalable route to approximate morphology for next-generation surveys.",
+            "zh-TW": "同儕審查論文：以模擬訓練的 CatBoost 分類器對 COSMOS2025 星表 44,132 個星系做早／晚型分類，晚型精確率／召回率 98%、早型 91%/88%，全流程在標準硬體上 30 分鐘內完成，證明模擬訓練的顏色分類器可為下一代大巡天提供可擴展的形態學近似分類。"
+          },
+          "tier": "A",
+          "title": "COSMOS2025: Machine Learning Classification of Early- and Late-type Galaxies at 0 < z < 3",
+          "type": "paper",
+          "url": "https://iopscience.iop.org:443/article/10.3847/1538-4357/ae4eca/pdf"
+        }
+      ]
     },
     "sci.physical-sciences.physics-simulation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#19",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Physics Simulation in Physical Sciences (Scientific Research).",
         "zh-TW": "科學研究・物理科學中「物理模擬」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI physics simulation has entered paid enterprise deployment: Neural Concept closed a $100M Series C in December 2025 with 50+ global enterprise customers (GM, GE Vernova, Safran) using its physics-aware AI platform, whose models trained on historical simulation data predict new-design performance in seconds instead of hours or days; the PINN fluid-dynamics simulation market reached $480M in 2025. But classical solvers remain the verification authority and hybrid CFD-AI workflows dominate, so AI is an accelerator and assistant, matching level 1. Confidence is medium because the evidence is mostly engineering-design simulation rather than fundamental physics research, and savings figures come from vendor releases.",
+        "zh-TW": "AI 物理模擬已進入企業付費部署：Neural Concept 2025 年 12 月完成 1 億美元 C 輪，逾 50 家全球企業（含 GM、GE Vernova、Safran）使用其物理感知 AI 平台，以歷史模擬數據訓練的模型在數秒內預測新設計性能，取代耗時數小時至數日的求解器運算；PINN 流體模擬市場 2025 年達 4.8 億美元。但傳統求解器仍是驗證權威，混合 CFD-AI 工作流程為主流，AI 屬加速與輔助角色，故只提 1 級。信心為「中」，因為證據多屬工程設計模擬而非基礎物理研究模擬，且客戶節省數字來自廠商新聞稿。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-12-18",
+          "direction": "up",
+          "fingerprint": "7504236c6b1578738f6f2d0535c7292ad980c732",
+          "publisher": "SiliconANGLE",
+          "summary": {
+            "en": "Tech-media report: Neural Concept raised a $100M Series C (Goldman Sachs Alternatives led) with 50+ global enterprise customers; its platform embeds deep learning into CAD and physics-simulation workflows to predict new-design performance from historical simulation data, with enterprise revenue up more than fourfold in 18 months.",
+            "zh-TW": "科技媒體報導：Neural Concept 完成 1 億美元 C 輪（高盛另類投資領投），逾 50 家全球企業客戶，平台將深度學習嵌入 CAD 與物理模擬流程，以歷史模擬數據預測新設計性能，18 個月內企業營收成長逾四倍。"
+          },
+          "tier": "B",
+          "title": "AI-aided design software startup Neural Concept raises $100M to accelerate product engineering",
+          "type": "news",
+          "url": "https://siliconangle.com/2025/12/18/ai-aided-design-software-startup-neural-concept-raises-100m-accelerate-product-engineering"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "77503280801b982f62bb040f4f3804c351816ba1",
+          "publisher": "Semiconductor Insight",
+          "summary": {
+            "en": "Market research report: the physics-informed neural network fluid-dynamics simulation market was USD 480M in 2025, projected to reach USD 1,230M by 2034; hybrid CFD-AI workflows account for ~36% of product revenue and AI surrogate/neural-operator platforms ~33%, while industrial buyers retain established solvers as the verification authority.",
+            "zh-TW": "市場研究報告：物理資訊神經網路流體模擬市場 2025 年 4.8 億美元，預計 2034 年達 12.3 億美元；混合 CFD-AI 工作流程約占產品營收 36%，AI 代理與神經算子平台約 33%，工業買方仍保留傳統求解器作為驗證權威。"
+          },
+          "tier": "B",
+          "title": "Physics-Informed Neural Network for Fluid Dynamics Simulation Market",
+          "type": "industry-report",
+          "url": "https://semiconductorinsight.com/report/physics-informed-neural-network-for-fluid-dynamics-simulation-market",
+          "dateNote": "頁面未標示發布日；檢索於 2026-12-10，內容標示 2025 年市場規模 4.8 億美元、預測期 2026–2034 年。"
+        }
+      ]
     },
     "sci.mathematics.theorem-proving": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#20",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Theorem Proving in Mathematics (Scientific Research).",
         "zh-TW": "科學研究・數學中「數學證明」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI can now prove new theorems with formal verification: DeepMind's AlphaProof was published in Nature in November 2025, reaching IMO 2024 silver-medal level (28/42, including the hardest problem P6); a March 2026 arXiv paper documents a single mathematician supervising AI that generated a proof, translated it to Lean and closed 111 lemmas, completing the formalization of a new theorem on Vlasov-Maxwell-Landau equilibrium in 10 days with zero lines of human-written code. Theorem statements are still proposed by humans and key definitions need human review, so level 2, not 3. Confidence is medium because new-theorem cases are still few, and competition problem-solving differs from research-level proving.",
+        "zh-TW": "AI 現已能證明新定理並通過形式化驗證：DeepMind AlphaProof 2025 年 11 月登上 Nature，在 2024 IMO 達銀牌水準（28/42 分，含最難的 P6）；2026 年 3 月 arXiv 論文記載單一數學家監督下，AI 推理模型生成證明、agent 轉譯為 Lean、專用證明器關閉 111 個引理，10 天完成 Vlasov-Maxwell-Landau 平衡態這一全新定理的形式化，人類未寫一行程式碼。定理陳述仍由人類提出、關鍵定義須人類審查，故為 2 級而非 3 級。信心為「中」，因為新定理證明案例仍屬少數，且 AlphaProof 的競賽解題與研究級證明是不同任務。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-11-12",
+          "direction": "up",
+          "fingerprint": "315f4d9b4dc0199b5744ea3e79e0da6abcbc702a",
+          "publisher": "Nature",
+          "summary": {
+            "en": "Peer-reviewed Nature paper: AlphaProof, trained with reinforcement learning on millions of autoformalized problems, solved three non-geometry problems at IMO 2024 (including the hardest, P6, solved by only 5 human contestants) and, combined with AlphaGeometry 2, reached silver-medal level (28/42) — the first medal-level AI performance; all proofs are machine-checked by the Lean kernel.",
+            "zh-TW": "Nature 同儕審查論文：AlphaProof 以強化學習在數百萬自動形式化問題上訓練，在 2024 IMO 解出三道非幾何題（含最難的 P6，僅 5 名人類選手解出），結合 AlphaGeometry 2 達銀牌水準（28/42），為 AI 首次達獎牌級表現；所有證明皆經 Lean 核心機器驗證。"
+          },
+          "tier": "A",
+          "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+          "type": "paper",
+          "url": "https://nature.com/articles/s41586-025-09833-y"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "b098e81c742e6c3dfa176f3cab1323dd82f81441",
+          "publisher": "arXiv",
+          "summary": {
+            "en": "arXiv preprint with public repository and full development logs: AI completed the Lean 4 formalization of a new theorem characterizing Vlasov-Maxwell-Landau equilibrium — Gemini DeepThink generated the proof, Claude Code translated it to Lean, the Aristotle prover closed 111 lemmas, and the Lean kernel verified it; one mathematician supervised for 10 days at $200 cost, writing zero lines of code.",
+            "zh-TW": "arXiv 預印本（附公開程式庫與完整開發紀錄）：AI 完成 Vlasov-Maxwell-Landau 平衡態刻畫這一全新定理的 Lean 4 形式化，Gemini DeepThink 生成證明、Claude Code 轉譯為 Lean、Aristotle 證明器關閉 111 個引理，Lean 核心驗證通過；單一數學家 10 天監督、成本 200 美元、未寫一行程式碼。"
+          },
+          "tier": "B",
+          "title": "Semi-Autonomous Formalization of the Vlasov-Maxwell-Landau Equilibrium",
+          "type": "paper",
+          "url": "https://ar5iv.labs.arxiv.org/html/2603.15929",
+          "dateNote": "arXiv 預印本標示 2026 年 3 月（編號 2603），未標示確切日期。"
+        }
+      ]
     },
     "sci.mathematics.competition-math-problem-solving": {
       "weight": 1,
@@ -347,21 +635,64 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#21",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Statistical Modeling in Mathematics (Scientific Research).",
         "zh-TW": "科學研究・數學中「統計建模」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AutoML and LLM-driven modeling tools now automate the mechanical parts of statistical modeling (algorithm selection, hyperparameter tuning, model validation): a peer-reviewed Frontiers in Artificial Intelligence user study (August 2025) found an LLM-based AutoML interface gave 93% of users superior model performance and cut development time by half, and Dresner's 2025 market study shows AI/data science/ML shifting from experimental to strategic enterprise tools. But problem framing, model-assumption choices and interpretation remain human-led, matching level 1. Confidence is medium because the Frontiers study had only 15 professionals and AutoML evidence is mostly commercial modeling rather than academic statistical research.",
+        "zh-TW": "AutoML 與 LLM 驅動的建模工具現已能自動執行統計建模的機械性環節（演算法選擇、超參數調校、模型驗證）：Frontiers in Artificial Intelligence 2025 年 8 月同儕審查用戶研究顯示，LLM 介面的 AutoML 使 93% 使用者取得更優模型性能、開發時間減半；Dresner 2025 年市場研究顯示 AI／資料科學／機器學習已從實驗轉為企業策略工具。但問題界定、模型假設選擇與結果詮釋仍由人類主導，故為 1 級。信心為「中」，因為 Frontiers 研究樣本僅 15 名專業人士，且 AutoML 證據多屬商業建模而非學術統計研究。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "8b0110104cafcb678eee753ad506b394e8c9bd5b",
+          "publisher": "Frontiers in Artificial Intelligence",
+          "summary": {
+            "en": "Peer-reviewed paper: a user study of 15 professionals across roles found an LLM-driven AutoML framework gave 93.34% of users superior model performance (46.67% with >25% accuracy improvement), 60% reported substantially reduced development time, and error-resolution time fell 73%.",
+            "zh-TW": "同儕審查論文：15 名跨職能專業人士的用戶研究，LLM 驅動的 AutoML 框架使 93.34% 使用者取得更優模型性能（46.67% 準確率提升逾 25%）、60% 回報開發時間大幅縮短、錯誤解決時間減少 73%，自然語言介面彌合了技術門檻。"
+          },
+          "tier": "A",
+          "title": "Evaluation of large language model-driven AutoML in data and model management from human-centered perspective",
+          "type": "paper",
+          "url": "https://doaj.org/article/fcd0cfa502144904b117362f5a1ebf6f",
+          "dateNote": "2025 年 8 月刊於 Frontiers in Artificial Intelligence，DOAJ 頁面未標示確切日期。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-09-04",
+          "direction": "up",
+          "fingerprint": "d333f5d367fce883227afdcc154e03ac456c489d",
+          "publisher": "Dresner Advisory (via PR Newswire)",
+          "summary": {
+            "en": "Industry research report (12th annual edition): most organizations say AI plays a direct or supporting strategic role and AI/data science/ML is shifting from experimental to strategic enabler; top use cases include demand forecasting, customer segmentation and predictive maintenance; generative AI is in production at 15% of organizations and agentic AI at 7%, with experimentation widespread.",
+            "zh-TW": "產業研究報告（第 12 版年度研究）：多數組織表示 AI 在業務中扮演直接或支援策略角色，AI／資料科學／機器學習正從實驗轉為策略工具；最重要應用包括需求預測、客戶分群與預測性維護；生成式 AI 上線率 15%、agentic AI 7%，實驗則廣泛展開。"
+          },
+          "tier": "B",
+          "title": "Dresner Advisory Publishes 2025 AI, Data Science, Machine Learning, and ModelOps Research",
+          "type": "industry-report",
+          "url": "https://prnewswire.com/news-releases/dresner-advisory-publishes-2025-ai-data-science-machine-learning-and-modelops-research-302546123.html"
+        }
+      ]
     },
     "sci.research-process.literature-review": {
       "weight": 1,
@@ -413,21 +744,64 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#22",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Paper Writing in Research Process (Scientific Research).",
         "zh-TW": "科學研究・研究流程中「論文撰寫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI-assisted paper writing is widespread, but 'AI independently completing a publishable paper' has only a single demonstration: Sakana AI's AI Scientist-v2 passed peer review at an ICLR 2025 workshop in March 2025 (1 of 3 submissions accepted, scores 6/7/6), the first fully AI-generated paper to pass peer review; but the paper was judged mediocre and withdrawn afterwards, and the workshop bar is lower than the main conference. A peer-reviewed benchmark study also scored AI-written papers (2.87-2.89/4) below human-written ones (up to 3.70/4). So AI is currently a writing assistant, matching level 1. Confidence is medium because the ICLR case was a single controlled experiment, not routine deployment.",
+        "zh-TW": "AI 輔助論文寫作已普及，但「AI 獨立完成可發表論文」僅有單一示範：Sakana AI 的 AI Scientist-v2 於 2025 年 3 月在 ICLR 2025 工作坊通過同儕審查（3 篇投稿、1 篇接受，評分 6/7/6），為首篇全 AI 生成且通過同儕審查的論文；但該論文品質被評為平庸、且會後撤回，工作坊門檻亦低於主會議。另有同儕審查基準研究顯示 AI 撰寫的論文評分（2.87–2.89/4）低於人類（最高 3.70/4）。故 AI 目前僅為寫作輔助，提 1 級。信心為「中」，因為 ICLR 案例為單一受控實驗，非日常部署。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "961ab51cb278ac62aa6cd17da30e30b9bffce65a",
+          "publisher": "Scientific American",
+          "summary": {
+            "en": "Mainstream science-media report: Sakana AI's AI Scientist-v2, given only a broad topic, independently generated hypotheses, designed experiments, wrote code, analyzed data and authored full manuscripts; 1 of 3 submissions was accepted at an ICLR 2025 workshop (mean score 6.33, above threshold), the first fully AI-generated paper to pass peer review — but the paper was judged mediocre and withdrawn, and the workshop bar is lower than the main conference.",
+            "zh-TW": "主流科學媒體報導：Sakana AI 的 AI Scientist-v2 在僅給定寬泛主題下獨立完成假說生成、實驗設計、程式撰寫、數據分析與全文撰寫，投稿 ICLR 2025 工作坊 3 篇、1 篇獲接受（平均分 6.33，高於接受門檻），為首篇通過同儕審查的全 AI 生成論文；但論文品質平庸、會後撤回，且工作坊門檻低於主會議。"
+          },
+          "tier": "B",
+          "title": "AI wrote a scientific paper that passed peer review",
+          "type": "news",
+          "url": "https://scientificamerican.com/article/ai-wrote-a-scientific-paper-that-passed-peer-review",
+          "dateNote": "頁面未標示確切日期；檢索於 2026-12-10，內容述及 Nature 刊載的 AI Scientist 研究與 ICLR 2025 工作坊實驗（2025 年 3 月）。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-04-01",
+          "direction": "context",
+          "fingerprint": "215b456376c3600cb2dab53339ab57e452e2c060",
+          "publisher": "Archives of Bone and Joint Surgery",
+          "summary": {
+            "en": "Peer-reviewed benchmark study: six blinded reviewers scored ChatGPT-, scite Assistant- and human-written papers; the best human paper scored 3.70/4 versus 2.78-3.02/4 for AI papers; ChatGPT papers were 97-100% factually accurate but only 69-90% accurate in citations. AI can produce near-human drafts but quality still lags.",
+            "zh-TW": "同儕審查基準研究：6 名獨立審查者盲評 ChatGPT、scite Assistant 與人類撰寫的論文，人類論文最高分 3.70/4，AI 論文 2.78–3.02/4；ChatGPT 論文事實準確率 97–100%，但引用準確率僅 69–90%。顯示 AI 可產出接近人類水準的草稿，但品質仍落後。"
+          },
+          "tier": "A",
+          "title": "From Algorithms to Academia: An Endeavor to Benchmark AI-Generated Scientific Papers against Human Standards",
+          "type": "paper",
+          "url": "https://pure.amsterdamumc.nl/en/publications/from-algorithms-to-academia-an-endeavor-to-benchmark-ai-generated"
+        }
+      ]
     },
     "sci.research-process.peer-review": {
       "weight": 1,
@@ -513,41 +887,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-10#23",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Grant Writing in Research Process (Scientific Research).",
         "zh-TW": "科學研究・研究流程中「研究計畫撰寫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI grant writing is widely adopted as an assistive tool: Elsevier's 2025 Researcher of the Future survey (3,234 researchers, 113 countries) found 41% use AI tools to draft grant proposals, and a PNAS study (August 2026) of 125,000+ NIH/NSF applications found high-LLM-involvement NIH proposals had a 4-percentage-point higher funding probability. But since September 2025 NIH treats substantially AI-developed proposals as violating originality expectations and can reject them outright, so core scientific content still requires human authorship — level 1. Confidence is medium because the PNAS study infers AI involvement from word distributions without observing actual use, and cannot establish causation.",
+        "zh-TW": "AI 計畫書撰寫已大規模普及為輔助工具：Elsevier 2025 年 Researcher of the Future 調查（3,234 名研究者、113 國）顯示 41% 用 AI 工具起草計畫書；PNAS 2026 年 8 月研究分析逾 125,000 件 NIH／NSF 申請，高度 LLM 參與的 NIH 申請獲資助機率高 4 個百分點。但 NIH 自 2025 年 9 月起將 AI 實質撰寫的提案視為違反原創性、可直接拒絕，核心科學內容仍須人類 authorship，故為 1 級。信心為「中」，因為 PNAS 研究以文字分布推估 AI 參與度、未直接觀測誰使用 AI，且無法證明因果關係。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-11-18",
+          "direction": "up",
+          "fingerprint": "e8e790bff16afdbb88a83f2c4fc33e5a305aeadb",
+          "publisher": "Morningstar (PR Newswire)",
+          "summary": {
+            "en": "Financial-media syndication: Elsevier's 2025 Researcher of the Future survey (3,234 respondents, 113 countries) found 41% of researchers use AI tools to draft grant proposals; an August 2026 PNAS study of ~5,700 confidential NIH/NSF proposals from two US universities linked higher estimated AI involvement to a ~4-percentage-point increase in NIH funding probability, with no significant association at NSF; the findings are observational and do not establish causation.",
+            "zh-TW": "財經媒體轉載：Elsevier 2025 年 Researcher of the Future 調查（3,234 名受訪者、113 國）顯示 41% 研究者用 AI 工具起草計畫書；2026 年 8 月 PNAS 研究分析約 5,700 件兩所大學的 NIH／NSF 機密提案，高 AI 參與與 NIH 獲資助機率上升約 4 個百分點相關，NSF 則無顯著關聯；該研究為觀察性，無法證明因果。"
+          },
+          "tier": "B",
+          "title": "AI Can Write the Grant. It Can't Build the Organization.",
+          "type": "news",
+          "url": "https://morningstar.com/news/pr-newswire/20261118ph00694/ai-can-write-the-grant-it-cant-build-the-organization"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-08-18",
+          "direction": "up",
+          "fingerprint": "e9e2654956702fb13c90dd317efcfb1e4ef80e43",
+          "publisher": "Inside Higher Ed",
+          "summary": {
+            "en": "Higher-education media report on the PNAS study: analyzing 125,000+ NIH and NSF applications from 2021-2025, AI use surged between 2023 and 2025; high-LLM-involvement NIH applications had a 4-percentage-point higher funding probability and 5% more resulting papers, but no advantage among the most-cited work, and high-AI proposals resembled previously funded ideas; NIH has treated substantially AI-developed applications as violating originality expectations since September 2025.",
+            "zh-TW": "高等教育媒體報導 PNAS 研究：分析 2021–2025 年逾 125,000 件 NIH 與 NSF 計畫申請（含獲資助、未獲資助與待審），2023–2025 年間 AI 使用激增；高 LLM 參與的 NIH 申請獲資助機率高 4 個百分點、產出論文多 5%，但高引用論文無優勢，且高 AI 參與的提案更像過去已獲資助的構想；NIH 自 2025 年 9 月起將 AI 實質撰寫視為違反原創性期待。"
+          },
+          "tier": "B",
+          "title": "AI Helps Researchers Win NIH Grants. Will Science Suffer?",
+          "type": "news",
+          "url": "https://stg.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/08/18/ai-helps-researchers-win-nih-grants-will"
+        }
+      ]
     },
     "sci.research-process.hypothesis-generation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-10#24",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-10"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Hypothesis Generation in Research Process (Scientific Research).",
         "zh-TW": "科學研究・研究流程中「假說生成」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI hypothesis generation has produced experimentally validated new hypotheses: Google's Co-Scientist, published in Nature in May 2026, generated novel hypotheses verified by independent in vitro experiments (AML drug-repurposing candidates, novel liver-fibrosis targets, and an independent recapitulation of an then-unpublished antimicrobial-resistance gene-transfer mechanism); a June 2025 J R Soc Interface paper showed GPT-4-proposed breast-cancer drug combinations validated in the lab, with 3 of 12 first-round combinations beating positive controls for synergy. AI now does most of the hypothesis-generation work while humans select and experimentally validate, matching level 2. Confidence is medium because validation still depends entirely on human laboratories and Co-Scientist is explicitly a scientist-in-the-loop tool.",
+        "zh-TW": "AI 假說生成已產出經實驗驗證的新假說：Google Co-Scientist 2026 年 5 月登上 Nature，多 agent 系統提出的新穎假說經獨立體外實驗驗證（急性骨髓性白血病藥物再利用候選、肝纖維化新靶點，並獨立重現一項未發表的抗藥性基因轉移機制發現）；2025 年 6 月 J R Soc Interface 論文顯示 GPT-4 提出的乳癌藥物組合假說經實驗室驗證，首輪 12 組中有 3 組協同作用超越陽性對照。AI 已承擔假說產出的大部分工作，人類負責選擇與實驗驗證，符合 2 級。信心為「中」，因為驗證仍完全依賴人類實驗室，且 Co-Scientist 定位為 scientist-in-the-loop 協作工具。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2026-05-19",
+          "direction": "up",
+          "fingerprint": "8f00efd24d479ef22827b0eb47a51518e58ea118",
+          "publisher": "Nature",
+          "summary": {
+            "en": "Peer-reviewed Nature paper: Google's multi-agent Co-Scientist system (Gemini-based) searches literature and generates, debates and evolves novel hypotheses from natural-language research goals; all three biomedical validations were confirmed by independent in vitro experiments, including AML drug-repurposing candidates and synergistic combinations, novel epigenetic targets for liver fibrosis, and an independent recapitulation of an unpublished bacterial gene-transfer mechanism.",
+            "zh-TW": "Nature 同儕審查論文：Google 多 agent 系統 Co-Scientist（Gemini 驅動）依自然語言研究目標搜尋文獻、生成並辯論演化新穎假說；三項生物醫學驗證皆經獨立體外實驗確認，包括 AML 藥物再利用候選與協同組合療法、肝纖維化新表觀遺傳靶點，以及獨立重現一項未發表的細菌基因轉移機制發現。"
+          },
+          "tier": "A",
+          "title": "Accelerating scientific discovery with Co-Scientist",
+          "type": "paper",
+          "url": "https://doi.org/10.1038/s41586-026-10644-y"
+        },
+        {
+          "accessed": "2026-12-10",
+          "agent": "ai",
+          "date": "2025-06-04",
+          "direction": "up",
+          "fingerprint": "7e41a6189aa70c584c8f1147a12ba5c73fecac0a",
+          "publisher": "Journal of The Royal Society Interface",
+          "summary": {
+            "en": "Peer-reviewed paper: GPT-4 generated hypotheses for novel synergistic pairs of FDA-approved non-cancer drugs against the MCF7 breast-cancer cell line and they were tested in the lab; 3 of 12 first-round combinations beat positive controls on synergy, and 3 of 4 second-round combinations (generated from first-round results) showed positive synergy; the authors conclude LLMs are a valuable source of scientific hypotheses.",
+            "zh-TW": "同儕審查論文：以 GPT-4 為乳癌 MCF7 細胞株生成新型 FDA 已核准非癌症藥物的協同組合假說並做實驗室驗證，首輪 12 組中有 3 組協同分數超越陽性對照，依首輪結果再生成 4 組中有 3 組具正協同作用；結論為 LLM 是有價值的科學假說來源。"
+          },
+          "tier": "A",
+          "title": "Scientific hypothesis generation by large language models: laboratory validation in breast cancer treatment",
+          "type": "paper",
+          "url": "https://research.gold.ac.uk/id/eprint/39971"
+        }
+      ]
     }
   }
 }
