@@ -12,21 +12,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#18",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Professional Athletics in Sports (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・運動中「職業運動員」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI wearables and tracking systems now assist professional athletes' training-load management, injury prevention and return-to-play work at scale — Catapult is used by 80%+ of NHL/AHL teams and 4,000+ teams across 40+ sports — but the core task, athletic performance in competition, is still performed entirely by humans. This matches level 1 (assistive, human-led), not level 2, because AI produces analysis and workload numbers, not the athletic performance itself.",
+        "zh-TW": "商用 AI 穿戴追蹤系統已大規模協助職業運動員的訓練負荷管理、傷病預防與復健回歸（Catapult 用於 80% 以上 NHL／AHL 球隊、4,000 多支隊伍、40 多種運動），但核心任務——比賽中的運動表現——仍完全由人類完成，符合 1 級（輔助、人類主導）；不是 2 級，因為 AI 產出的是分析與負荷數據，而非運動表現本身。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2024-11-11",
+          "direction": "up",
+          "fingerprint": "206bb5f9832063ca4ad137cc273bb793b9b1587c",
+          "publisher": "The Athletic",
+          "summary": {
+            "en": "More than 80% of NHL and AHL teams use Catapult wearable tracking devices; founded in 2006, Catapult is used by more than 4,000 teams across 40+ sports. The data has fundamentally changed how teams plan practice schedules and rehabilitate players from injury, with workload targets guiding return-to-play.",
+            "zh-TW": "逾 80% 的 NHL 與 AHL 球隊使用 Catapult 穿戴追蹤裝置；Catapult 創立於 2006 年，用於 4,000 多支隊伍、40 多種運動。這些數據根本改變了球隊安排訓練與傷後復健的方式，以負荷量目標引導球員重返賽場。"
+          },
+          "tier": "B",
+          "title": "How wearable tracking devices are changing the way NHL players practice and return from injuries",
+          "type": "news",
+          "url": "https://assets.msg.com/reports/November%2B2024/The+Athletic+-+How+wearable+tracking+devices+are+changing+the+way+NHL+players+practice+and+return+from+injuries.htm"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "a697419f2e3ed48192e1c14107d07681a6e75b8d",
+          "publisher": "LSC Research",
+          "summary": {
+            "en": "Reports Catapult works with 3,000+ teams globally and Liverpool FC reported a 30% reduction in muscle injuries after implementing a machine-learning workload management system tracking 200+ variables per player; states no major professional league in North America or Europe operates without AI-driven player tracking as of 2026. Page shows no publication date; content cites 2025 market data.",
+            "zh-TW": "報告指出 Catapult 全球服務 3,000 多支隊伍，利物浦導入機器學習負荷管理系統（每名球員追蹤 200 多項變數）後肌肉傷害減少 30%；並稱截至 2026 年，北美與歐洲已無主要職業聯盟不使用 AI 球員追蹤。頁面未標示發布日，內容引用 2025 年市場數據。"
+          },
+          "tier": "B",
+          "title": "AI in Professional Sports: The 2026 Landscape",
+          "type": "industry-report",
+          "url": "https://research.leaguesportsco.com/reports/ai-professional-sports-2026/"
+        }
+      ]
     },
     "sport.sports.refereeing": {
       "weight": 1,
@@ -110,41 +152,157 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#19",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Sports Coaching in Sports (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・運動中「運動教練」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI platforms now assist coaches' core preparatory work — Second Spectrum delivers real-time tactical analysis and scouting tools to MLS clubs, Sportradar's AI-enhanced Synergy platform serves NBA and other pro teams, and SprintAI runs agentic AI across the LA Rams' and Buffalo Sabres' coaching and performance workflows — but tactical decisions, training design and in-game calls remain human. Level 1 (assistive), not level 2, because AI produces analytical inputs while the coach's decisions are the output.",
+        "zh-TW": "商用 AI 平台已協助教練的核心準備工作——Second Spectrum 向 MLS 各隊提供即時戰術分析與球探工具、Sportradar 的 Synergy 平台（已導入 AI）服務 NBA 等職業隊、SprintAI 的代理式 AI 已部署於洛杉磯公羊與水牛城軍刀的教練與表現工作流程——但戰術決策、訓練設計與臨場調度仍由人類決定，符合 1 級（輔助）；不是 2 級，因為 AI 產出的是分析輸入，教練的決策才是產出。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2020-02-26",
+          "direction": "up",
+          "fingerprint": "74f0904100c33abf79f10c34337b54a7944d6637",
+          "publisher": "Major League Soccer",
+          "summary": {
+            "en": "MLS made Second Spectrum its first Official Advanced Tracking Data Provider; optical tracking installed in every MLS stadium, with AI/ML computing speed, acceleration, shot velocity, passing probability and expected goals near real time. Clubs use the software to scout and track player performance and give coaches data visualization and customized reports.",
+            "zh-TW": "MLS 指定 Second Spectrum 為首家官方進階追蹤數據供應商，光學追蹤系統裝設於每座 MLS 球場，以 AI／機器學習近即時計算速度、加速度、射門球速、傳球成功率與預期進球；各隊用該軟體球探與追蹤球員表現，並提供教練數據視覺化與客製報告。"
+          },
+          "tier": "A",
+          "title": "Major League Soccer and Second Spectrum Announce Ground Breaking Multi-Year Partnership",
+          "type": "company-statement",
+          "url": "https://www.mlssoccer.com/news/major-league-soccer-and-second-spectrum-announce-ground-breaking-multi-year"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "0517875ebd977333c21b7bc3ca6b6e948ffba707",
+          "publisher": "SPIN.ph",
+          "summary": {
+            "en": "Sportradar's Synergy Coaching & Scouting platform, used by NBA teams and leagues including the NBL, CBA, B-League and PBA, has added AI; coaches use it to break down games, prepare tactics and scout players, e.g. breaking 10 clips into 30-second clips highlighting defensive lapses. Page shows no publication date; URL slug (a4858-20241115) and image paths indicate 2024-11-15.",
+            "zh-TW": "Sportradar 的 Synergy 教練與球探平台（NBA 球隊及 NBL、CBA、B-League、PBA 等聯盟使用）已導入 AI，教練用它拆解比賽、準備戰術與球探，例如把 10 個片段切成 30 秒短片標示防守失誤。頁面未標示發布日；網址編號（a4858-20241115）與圖片路徑顯示為 2024-11-15。"
+          },
+          "tier": "B",
+          "title": "Sportradar's analytics program can elevate Philippine basketball",
+          "type": "news",
+          "url": "https://www.spin.ph/basketball/sportradar-s-analytics-platform-can-unleash-ph-basketball-s-potential-a4858-20241115-lfrm?ref=article_tag"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-09-15",
+          "direction": "up",
+          "fingerprint": "614ad76752b4ce6bfa4273111f18939a9a05b059",
+          "publisher": "sportsbiz.ai",
+          "summary": {
+            "en": "Buffalo Sabres signed a multi-year partnership for agentic AI across hockey operations, supporting performance staff and front-office decisions. Follows the LA Rams, the first NFL team to partner with SprintAI in 2024, whose deployment centralized player performance, health and coaching tools and improved player availability and readiness.",
+            "zh-TW": "水牛城軍刀簽下多年合作，將代理式 AI 導入冰球營運，支援表現團隊與管理層決策。此前洛杉磯公羊於 2024 年成為首支與 SprintAI 合作的 NFL 球隊，部署後整合了球員表現、健康與教練工具，提升了球員出賽率與備戰狀態。"
+          },
+          "tier": "B",
+          "title": "Buffalo Sabres Partner With SprintAI for AI-Native Hockey",
+          "type": "news",
+          "url": "https://www.sportsbiz.ai/buffalo-sabres-partner-with-sprintai-to-build-ai-native-hockey-operations/"
+        }
+      ]
     },
     "sport.sports.sports-analytics": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#20",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Sports Analytics in Sports (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・運動中「運動數據分析」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI tracking and analytics systems now produce most of the output of sports analytics work automatically at league scale: Second Spectrum's optical tracking runs in all 30 NBA teams and every MLS match, Hawk-Eye covers all 20 Premier League stadiums, and StatsBomb serves 1,200+ clubs; expected goals, pressing metrics, scouting reports and tactical video are generated by the systems, with human analysts reviewing and interpreting. This matches level 2 (collaborative, AI produces most output, human reviews). Not level 3 because final interpretation, scouting judgment and coaching decisions remain human.",
+        "zh-TW": "AI 追蹤與分析系統現已在聯賽規模自動產出運動數據分析工作的大部分成果：Second Spectrum 光學追蹤覆蓋全部 30 支 NBA 球隊與每場 MLS 比賽、Hawk-Eye 覆蓋英超全部 20 座球場、StatsBomb 服務 1,200 多家俱樂部；預期進球、壓迫指標、球探報告與戰術影片皆由系統自動生成，人類分析師負責覆核與解讀，符合 2 級（協作）。不是 3 級，因為最終解讀、球探判斷與教練決策仍由人類掌握。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2020-02-26",
+          "direction": "up",
+          "fingerprint": "74f0904100c33abf79f10c34337b54a7944d6637",
+          "publisher": "Major League Soccer",
+          "summary": {
+            "en": "MLS made Second Spectrum its first Official Advanced Tracking Data Provider, with optical tracking in every MLS stadium capturing every player, referee and ball 25 times per second; AI/ML computes speed, acceleration, deceleration, shot velocity, passing probability and expected goals near real time, and clubs use the software to scout and track player performance.",
+            "zh-TW": "MLS 指定 Second Spectrum 為首家官方進階追蹤數據供應商，光學追蹤裝設於每座球場，每秒 25 次捕捉每名球員、裁判與球的位置；AI／機器學習近即時計算速度、加減速、射門球速、傳球成功率與預期進球，各隊用該軟體進行球探與球員表現追蹤。"
+          },
+          "tier": "A",
+          "title": "Major League Soccer and Second Spectrum Announce Ground Breaking Multi-Year Partnership",
+          "type": "company-statement",
+          "url": "https://www.mlssoccer.com/news/major-league-soccer-and-second-spectrum-announce-ground-breaking-multi-year"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "a697419f2e3ed48192e1c14107d07681a6e75b8d",
+          "publisher": "LSC Research",
+          "summary": {
+            "en": "All 30 NBA teams use Second Spectrum optical tracking; the NFL embeds RFID chips in every player's shoulder pads via Next Gen Stats; the Premier League tracks every ball touch through Hawk-Eye's 14-camera system in all 20 stadiums. Adoption figures: Catapult 3,000+, Hudl 2,800+, StatsBomb 1,200+ clubs, Second Spectrum 550+ teams. States no major professional league in North America or Europe operates without AI-driven player tracking as of 2026. Page shows no publication date; content cites 2025 data.",
+            "zh-TW": "全部 30 支 NBA 球隊使用 Second Spectrum 光學追蹤；NFL 透過 Next Gen Stats 在每名球員護肩內嵌 RFID 晶片；英超透過 Hawk-Eye 的 14 鏡頭系統追蹤全部 20 座球場的每次觸球。採用規模：Catapult 3,000+、Hudl 2,800+、StatsBomb 1,200+ 俱樂部、Second Spectrum 550+ 隊。報告稱截至 2026 年，北美與歐洲已無主要職業聯盟不使用 AI 球員追蹤。頁面未標示發布日，內容引用 2025 年數據。"
+          },
+          "tier": "B",
+          "title": "AI in Professional Sports: The 2026 Landscape",
+          "type": "industry-report",
+          "url": "https://research.leaguesportsco.com/reports/ai-professional-sports-2026/"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "ce2a1c29969485c8c9bd0abb35e9c319111c1b47",
+          "publisher": "Digital Producer Magazine (Business Wire release)",
+          "summary": {
+            "en": "Genius Sports' Second Spectrum division to supply Benfica with AI-powered tracking, performance analysis and video augmentation; Benfica coaches get hundreds of new team and player metrics including expected goals, pressing metrics and player/shot speeds, plus unique tactical videos. Page shows no publication date; Business Wire image path suggests 2022-05-10.",
+            "zh-TW": "Genius Sports 的 Second Spectrum 部門為本菲卡提供 AI 追蹤、表現分析與影片增強工具；教練可取得數百項新的球隊與球員指標，包括預期進球、壓迫指標、球員與射門速度，以及專屬戰術影片。頁面未標示發布日；Business Wire 圖片路徑顯示為 2022-05-10。"
+          },
+          "tier": "A",
+          "title": "Genius Sports Clinches First Live Tracking Data, Analytics, and Enhanced Broadcast Partnership in Portuguese Primeira Liga with S.L. Benfica deal",
+          "type": "company-statement",
+          "url": "https://digitalproducer.com/genius-sports-clinches-first-live-tracking-data-analytics-and-enhanced-broadcast-partnership-in-portuguese-primeira-liga-with-s-l-benfica-deal/"
+        }
+      ]
     },
     "sport.sports.sports-commentary": {
       "weight": 1,
@@ -212,21 +370,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#21",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Live Music Performance in Performing Arts (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・表演藝術中「現場演奏」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Digital-avatar concerts are a commercially deployed product in which no human singer performs live on stage: ABBA Voyage runs a 90-minute avatar show in a custom 3,000-seat London venue with live musicians and passed 1.3M tickets sold by July 2023, and virtual idol group PLAVE tours stadiums with avatars driven live from backstage. This is assistive-level (1) rather than collaborative (2): the avatars are pre-recorded digital doubles of real artists or backstage-driven personas with live bands and crews, a small niche beside the overwhelmingly human live-music industry, and human presence, interaction and live musicianship remain central to the show.",
+        "zh-TW": "數位分身演唱會已是商用產品，台上沒有真人歌手現場演唱：ABBA Voyage 在倫敦 3,000 座位專用場館演出 90 分鐘分身秀、搭配現場樂手，2023 年 7 月售票已逾 130 萬張；虛擬偶像 PLAVE 以後台真人即時驅動的分身巡迴體育場。但只給 1 級（輔助）而非 2 級：分身是真人歌手的預錄數位替身或後台驅動的虛擬人設，且有現場樂手與製作團隊，仍是小眾市場；人類臨場、互動與現場演奏仍是演出的核心。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2023-07-14",
+          "direction": "up",
+          "fingerprint": "45f29f95e9e32d13bfd15cc2dd1f4f456ce3e7d1",
+          "publisher": "The Conversation (via phys.org)",
+          "summary": {
+            "en": "ABBA Voyage is a 90-minute digital concert in a custom-built 3,000-seat London venue where avatars of the pop stars perform on 65-million-pixel LED screens accompanied by live musicians; 1.3 million ticket sales by July 2023. Research shows digital performers can create a sense of co-presence with a live audience. The avatars are digitally animated likenesses of the real ABBA members, not AI-generated performers.",
+            "zh-TW": "ABBA Voyage 是在倫敦 3,000 座位專用場館演出的 90 分鐘數位演唱會，流行巨星的分身在 6,500 萬畫素 LED 牆上演出、由現場樂手伴奏；截至 2023 年 7 月售票 130 萬張。研究顯示數位表演者能與現場觀眾產生共在感。分身是真實 ABBA 成員的數位動畫化身，並非 AI 生成的表演者。"
+          },
+          "tier": "B",
+          "title": "How ABBA Voyage and other avatar or 'hologram' concert performances evoke fans' real responses",
+          "type": "news",
+          "url": "https://phys.org/news/2023-07-abba-voyage-avatar-hologram-concert.pdf"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "691aaccbac0d61019094c78f35d36050bd669517",
+          "publisher": "TourMarquee",
+          "summary": {
+            "en": "Virtual idol group PLAVE toured Asia from August 2025 (KSPO Dome, Seoul) with encores at Gocheok Sky Dome and a stadium tour from September 2026 (Incheon Munhak Main Stadium); concerts put virtual performers on large screens while live human performers drive the avatars from backstage, with live bands and dance crews on stage. Ticket/guide site; page shows no publication date; described events span Aug 2025–Jan 2027.",
+            "zh-TW": "虛擬偶像團體 PLAVE 自 2025 年 8 月起巡迴亞洲（首爾 KSPO Dome），於高尺天空巨蛋加場，並自 2026 年 9 月起巡迴體育場（仁川文鶴主競技場）；演唱會將虛擬表演者投放大螢幕，由後台真人即時驅動分身，台上另有現場樂團與舞者。此為票務／導覽網站；頁面未標示發布日，所述活動橫跨 2025 年 8 月至 2027 年 1 月。"
+          },
+          "tier": "C",
+          "title": "PLAVE Tour 2028 Tickets | Stadium Shows and Virtual Idol Concerts",
+          "type": "news",
+          "url": "https://tourmarquee.us/artists/plave/"
+        }
+      ]
     },
     "sport.performing-arts.dance": {
       "weight": 1,
@@ -272,101 +472,311 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#22",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Stand-up Comedy in Performing Arts (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・表演藝術中「單口喜劇」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "A peer-reviewed PLOS ONE study (2024) found ChatGPT 3.5's jokes were rated equally funny or funnier than human jokes, matching professional Onion satire writers, and working comedians already use LLMs as a writing-room aid for brainstorming and ordering material. This supports level 1: AI assists the joke-writing subtask while the human comedian still performs the set. Not level 2, because the study tested short written jokes, not a full live set, and delivery, timing, point of view and crowd interaction remain entirely human.",
+        "zh-TW": "同儕審查研究（PLOS ONE，2024）顯示 ChatGPT 3.5 的笑話在盲評中與人類笑話一樣好笑甚至更好笑，並與《洋蔥報》專業諷刺作家打平；實務上已有喜劇演員用 LLM 當寫作室助手協助腦力激盪與段子排序。符合 1 級：AI 協助寫段子這項子任務，演出仍由人類喜劇演員完成。不是 2 級，因為研究只測短篇文字笑話、非完整現場段子，且節奏、觀點與觀眾互動仍完全是人類的。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2024-07-03",
+          "direction": "up",
+          "fingerprint": "169c523df0120339a2632cc9cac5b3679d81a184",
+          "publisher": "PLOS ONE",
+          "summary": {
+            "en": "Pre-registered peer-reviewed study: 200 raters blind-rated jokes; ChatGPT 3.5 averaged 2.63 vs 2.20 for humans on a 0–6 scale, 69.5% preferred the AI jokes, beating 63–87% of human writers across tasks; in Study 2 its satirical headlines scored 2.37 vs 2.49 for The Onion's professional writers, not statistically significant. Tests short written jokes, not live performance.",
+            "zh-TW": "預註冊同儕審查研究：200 名評分者盲評笑話，ChatGPT 3.5 在 0–6 分量表平均 2.63 分、人類 2.20 分，69.5% 偏好 AI 笑話，在各任務中勝過 63–87% 的人類寫手；研究二中其諷刺標題 2.37 分對《洋蔥報》專業作家 2.49 分，差異未達統計顯著。測的是短篇文字笑話，非現場演出。"
+          },
+          "tier": "A",
+          "title": "How funny is ChatGPT? A comparison of human- and A.I.-produced jokes",
+          "type": "paper",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305364"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "5c1623df058c94cb3a87e44e175573ef04284d5a",
+          "publisher": "eritech360",
+          "summary": {
+            "en": "Working comedians use AI in the writing room: Anesti Danelis used ChatGPT to help write a show taken to fringe festivals in 2024, Viv Ford uses it as a test audience; Improbotics has performed hundreds of shows with human improvisers sharing the stage with a machine feeding AI-generated lines. The article's own conclusion: AI is a writing partner, not a new comedian; it cannot feel a room, time a pause, or hold a point of view. Blog post; page shows no publication date, sources listed as checked 2026-11-13.",
+            "zh-TW": "實務喜劇演員已在寫作室使用 AI：Anesti Danelis 用 ChatGPT 協助寫作並於 2024 年帶上邊緣藝術節，Viv Ford 用它當試演觀眾；Improbotics 已演出數百場人類即興演員與機器同台、由 AI 即時供詞的演出。文章本身的結論：AI 是寫作夥伴而非新喜劇演員，它無法感受現場、掌握停頓或持有觀點。此為部落格文章；頁面未標示發布日，文內來源標示查核於 2026-11-13。"
+          },
+          "tier": "C",
+          "title": "AI in Comedy: Can a Machine Make You Laugh?",
+          "type": "news",
+          "url": "https://eritech360.com/blog/ai-in-comedy-explained"
+        }
+      ]
     },
     "sport.gaming-streaming.game-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#23",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Game Design in Gaming & Streaming (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・遊戲與直播中「遊戲企劃」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Generative AI is now a routine assistant in commercial game design: GDC's 2026 survey (2,600+ professionals) found 40% of game professionals use generative AI at work, with 73% of users applying it to research/brainstorming and 37% to prototyping. Commercial tools (Unity AI, Ludo.ai, Inworld) assist ideation, concepting and prototyping, but game systems, mechanics and creative direction remain human-led. This matches level 1 (assistance on sub-tasks), not level 2, because AI does not produce most of a game's design output and shipped player-facing content is still overwhelmingly human-authored (only 6% of users apply AI to it).",
+        "zh-TW": "生成式 AI 現已是商業遊戲設計的日常輔助：GDC 2026 調查（2,600 多名從業者）顯示 40% 遊戲從業者在工作中使用生成式 AI，使用者中 73% 用於研究／腦力激盪、37% 用於原型製作。Unity AI、Ludo.ai、Inworld 等商用工具協助發想、概念與原型，但遊戲系統、機制與創意方向仍由人類主導。符合 1 級（輔助部分子任務），而非 2 級，因為 AI 未產出遊戲設計的大部分成果，且實際出貨的玩家可見內容仍絕大多數由人類撰寫（僅 6% 使用者將 AI 用於此）。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-11-12",
+          "direction": "up",
+          "fingerprint": "676859f006d3f29411bfce30abc4ab3d994ae4ea",
+          "publisher": "GameDeveloper.com",
+          "summary": {
+            "en": "GDC 2026 State of the Game Industry survey (2,600+ professionals, 69 countries): 40% use generative AI at work, up from 36%; of users, 73% use it for research/brainstorming, 37% for game prototyping, 22% for concept art and visual ideation, and only 6% for player-facing content.",
+            "zh-TW": "GDC 2026 遊戲產業現況調查（2,600 多名從業者、69 國）：40% 在工作中使用生成式 AI（前一年 36%）；使用者中 73% 用於研究／腦力激盪、37% 用於遊戲原型製作、22% 用於概念美術與視覺發想，僅 6% 用於玩家可見內容。"
+          },
+          "tier": "B",
+          "title": "Developers say they mostly use genAI for 'research and brainstorming'",
+          "type": "news",
+          "url": "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "4c68b0bb649e6b641b966aeec0c4473e172d9121",
+          "publisher": "Kurums",
+          "summary": {
+            "en": "2026 industry guide: generative AI tools are used across game production (Unity AI replaced Unity Muse in May 2026; Inworld AI and Charisma.ai handle NPC dialogue; Promethean AI assists level and environment building); QA is a major target, with Square Enix aiming to automate 70% of QA and debugging by end of 2027 (a target, not current deployment). Page last updated late November 2026 (search index showed 16 days before retrieval).",
+            "zh-TW": "2026 年產業指南：生成式 AI 工具已用於遊戲製作各環節（Unity AI 於 2026 年 5 月取代 Unity Muse；Inworld AI、Charisma.ai 處理 NPC 對話；Promethean AI 協助關卡與環境建置）；QA 是重點目標，Square Enix 目標 2027 年底前自動化 70% QA 與除錯（此為目標，非現況）。頁面最近更新於 2026 年 11 月下旬（檢索頁面標示 16 天前更新）。"
+          },
+          "tier": "C",
+          "title": "Generative AI in Game Development 2026: Code, Art, Audio & QA",
+          "type": "news",
+          "url": "https://kurums.com/generative-ai-game-development-tools/"
+        }
+      ]
     },
     "sport.gaming-streaming.level-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#24",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Level Design in Gaming & Streaming (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・遊戲與直播中「關卡設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI tools now assist level design as a sub-task: Promethean AI and Ludus AI populate and dress 3D environments from a studio's own asset library inside Unreal/Unity, and GDC's 2026 survey shows 37% of generative-AI users apply AI to game prototyping. Designers review, accept or reject the AI's placements, while layout, gameplay flow, pacing and difficulty remain human decisions. This is level 1, not 2: AI does not generate complete playable levels that ship without substantial human design, and the B-tier evidence is indirect (the survey covers prototyping broadly, not level design specifically), hence low confidence.",
+        "zh-TW": "商用 AI 工具現已能輔助關卡設計的子任務：Promethean AI、Ludus AI 可在 Unreal／Unity 內依工作室自有資產庫自動布置與裝飾 3D 環境；GDC 2026 調查顯示 37% 的生成式 AI 使用者將 AI 用於遊戲原型製作。設計師負責審核、接受或否決 AI 的擺放，布局、玩法流程、節奏與難度仍由人類決定。給 1 級而非 2 級：AI 未產出可直接出貨的完整可玩關卡；且 B 級證據為間接（調查涵蓋原型製作整體，未針對關卡設計），故信心為低。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-11-12",
+          "direction": "up",
+          "fingerprint": "676859f006d3f29411bfce30abc4ab3d994ae4ea",
+          "publisher": "GameDeveloper.com",
+          "summary": {
+            "en": "GDC 2026 survey: 37% of generative-AI users in game development apply it to game prototyping and 22% to concept art/visual ideation; evidence is for game design broadly, not level design specifically, so it supports this node only indirectly.",
+            "zh-TW": "GDC 2026 調查：遊戲開發中生成式 AI 使用者有 37% 用於遊戲原型製作、22% 用於概念美術與視覺發想；此為遊戲設計整體數據，未針對關卡設計分項，故對本節點僅為間接佐證。"
+          },
+          "tier": "B",
+          "title": "Developers say they mostly use genAI for 'research and brainstorming'",
+          "type": "news",
+          "url": "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "9d130b5f43ddd22a5b3dfd42b53f61c0658a6b7c",
+          "publisher": "Index.dev",
+          "summary": {
+            "en": "Tool roundup: Promethean AI is an AI assistant for world-building and environment design used by game studios to speed up environment creation, asset placement and scene composition inside Unreal/Unity/Blender; artists keep full creative control and the tool is described as a collaborator, not a replacement. Article updated around February 2026 (search index showed about 309 days before retrieval).",
+            "zh-TW": "工具評比：Promethean AI 是遊戲工作室用於加速世界建置、資產擺放與場景構圖的 AI 助手，整合於 Unreal／Unity／Blender 內；美術人員保有完整創意主導權，定位為協作者而非取代者。文章更新於 2026 年 2 月前後（檢索頁面標示約 309 天前更新）。"
+          },
+          "tier": "C",
+          "title": "We Recommend These 8 AI Agents for Game Development in 2026",
+          "type": "news",
+          "url": "https://www.index.dev/blog/ai-agents-for-game-development"
+        }
+      ]
     },
     "sport.gaming-streaming.game-qa-testing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#25",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Game QA Testing in Gaming & Streaming (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・遊戲與直播中「遊戲測試」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI agents now execute most of the repetitive work of game QA in commercial deployment: Filuta AI's planning-based system (IJCAI-25 paper) automates regression testing as a commercial product with real studio customers, and modl.ai's AI testers play builds, hunt crashes and draft bug reports for clients including King, N3twork and Nitro, with Side running commercial pilots in 2026. Humans define the tests, interpret results and decide escalation — AI produces most of the test execution output and humans review before delivery, matching level 2. Not level 3 because exploratory testing, game-feel judgment, balance assessment and final sign-off remain human, and fast-paced gameplay is not fully supported.",
+        "zh-TW": "AI agent 現已在商用部署中執行遊戲 QA 的大部分重複性工作：Filuta AI 的自動規劃系統（IJCAI-25 論文）以商用產品形式為真實工作室客戶自動化回歸測試；modl.ai 的 AI 測試員為 King、N3twork、Nitro 等客戶遊玩版本、找尋當機並撰寫 bug 報告，Side 亦於 2026 年進行商業試點。人類負責定義測試、解讀結果與決定升級處理——AI 產出大部分測試執行成果、交付前由人類審核，符合 2 級。未提 3 級：探索性測試、遊戲手感判斷、平衡評估與最終簽核仍由人類負責，且節奏極快的玩法尚未完全支援。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "15409a3527e528dd6466de02a2ae4aacc81fc958",
+          "publisher": "IJCAI (Proceedings of IJCAI-25, Demonstrations Track)",
+          "summary": {
+            "en": "Peer-reviewed conference paper: Filuta AI's planning-based system automates regression testing for video games (Unity/Unreal plugins), generating and maintaining test scripts from PDDL goals, supporting unattended testing with replanning; the paper states it is 'being developed as a commercial product by Filuta AI, Inc. in collaboration with real game development studios as customers.' IJCAI-25 was held in August 2025; exact publication day not shown on the page.",
+            "zh-TW": "同儕審查會議論文：Filuta AI 以自動規劃技術自動化遊戲回歸測試（Unity／Unreal 外掛），依 PDDL 目標自動生成與維護測試腳本，支援無人值守測試與動態重規劃；論文明言該系統「正由 Filuta AI 以商用產品形式開發，並與真實遊戲開發工作室客戶合作」。IJCAI-25 於 2025 年 8 月舉行，頁面未標示確切發布日。"
+          },
+          "tier": "A",
+          "title": "Using Planning for Automated Testing of Video Games",
+          "type": "paper",
+          "url": "https://ijcai.org/proceedings/2025/1250.pdf"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "85ee7ec479a3208f66c2050f36503eb117e4699e",
+          "publisher": "Expert Reviews",
+          "summary": {
+            "en": "Trade-media report: global game services provider Side (30 years in QA) signed a six-month MoU with modl.ai (August 2026, Gamescom) for product development and commercial pilots of its AI game-testing tool, with several developers and publishers in the program; modl.ai's founder calls it a 'force multiplier' for testers and stresses human input remains essential — humans task the agent and decide whether to escalate its findings. Published September 2026 (Gamescom 2026 was the prior week; image paths dated 2026/09).",
+            "zh-TW": "產業媒體報導：全球遊戲服務商 Side（QA 業務約 30 年）於 2026 年 8 月 Gamescom 與 modl.ai 簽署六個月合作備忘錄，共同開發並進行 AI 遊戲測試工具的商業試點，已有多家開發商與發行商參與；modl.ai 創辦人稱其為測試人員的「力量倍增器」，並強調人類輸入仍不可或缺——由人類指派任務、決定是否升級 AI 發現的問題。刊於 2026 年 9 月（Gamescom 2026 後一週；圖片路徑標示 2026/09）。"
+          },
+          "tier": "B",
+          "title": "Side and Modl.ai's partnership is about to change the QA game, and I'm all for it",
+          "type": "news",
+          "url": "https://www.expertreviews.co.uk/technology/gaming/side-and-modl-ai-co-op-on-video-game-qa-quest"
+        }
+      ]
     },
     "sport.gaming-streaming.live-streaming": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#26",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Live Streaming in Gaming & Streaming (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・遊戲與直播中「直播主」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI VTuber Neuro-sama performs the core job of a live streamer — chatting live, singing, playing games — autonomously and at commercial scale, becoming Twitch's most-subscribed channel in January 2026 (162,459 active subscribers, ahead of every human creator), with subscription, bits, donation and sponsorship revenue. The human creator maintains the system rather than performing. Rated level 2 rather than 3: strictly the stream output has no per-item human review, but the conservative rating reflects that AI streaming is still a niche — a single breakout channel among ~15 active AI VTubers versus 11,400+ VTuber channels — with no evidence of broad displacement of human streamers.",
+        "zh-TW": "AI 虛擬主播 Neuro-sama 能自主執行直播主的核心工作——即時聊天、唱歌、玩遊戲——且達商業規模，2026 年 1 月成為 Twitch 訂閱數最高的頻道（162,459 名活躍訂閱，超越所有真人創作者），並有訂閱、Bits、打賞與贊助收入；人類創作者負責維護系統而非親自演出。給 2 級而非 3 級：嚴格來說直播輸出並無逐則人類審核，但保守評級是因為 AI 直播仍屬利基——在 11,400 多個 VTuber 頻道中僅約 15 個活躍 AI VTuber、實為單一爆紅頻道，未見大規模取代真人直播主的證據。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-01-05",
+          "direction": "up",
+          "fingerprint": "d57f9878e7b822408de65063d0541d79e364b5c7",
+          "publisher": "Tubefilter",
+          "summary": {
+            "en": "AI VTuber Neuro-sama became Twitch's most-subscribed streamer, with over 160,000 active subscriptions, after breaking the all-time Hype Train record at level 126; the LLM-powered character was built by programmer vedal987 (Unity/C#/Python) and streams, chats, sings and plays games.",
+            "zh-TW": "AI 虛擬主播 Neuro-sama 成為 Twitch 訂閱數最高的直播主，活躍訂閱逾 160,000 個，並以 Hype Train 126 級打破平台歷史紀錄；該 LLM 驅動角色由程式設計師 vedal987 以 Unity／C#／Python 打造，可直播、聊天、唱歌與玩遊戲。"
+          },
+          "tier": "B",
+          "title": "It's happening: An AI is now the most subscribed to 'streamer' on Twitch",
+          "type": "news",
+          "url": "https://www.tubefilter.com/2026/01/05/neuro-sama-vedal987-most-subscribed-hype-train-record/"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "4b220c09b840949dad8649400735a1b3cdfdd57b",
+          "publisher": "Dexerto",
+          "summary": {
+            "en": "As of January 2, 2026, Neuro-sama (channel Vedal987) held an estimated 162,459 active Twitch subscribers according to TwitchTracker — the highest on the platform, ahead of second-place human streamer Jynxzi at 73,942. Article published in early January 2026 (reports the January 2, 2026 TwitchTracker figure).",
+            "zh-TW": "截至 2026 年 1 月 2 日，Neuro-sama（頻道 Vedal987）據 TwitchTracker 擁有約 162,459 名活躍 Twitch 訂閱者，為平台第一，遠超第二名真人直播主 Jynxzi 的 73,942 名。文章刊於 2026 年 1 月初（報導 2026 年 1 月 2 日的 TwitchTracker 數據）。"
+          },
+          "tier": "B",
+          "title": "An AI-powered VTuber is now the most subscribed Twitch streamer in the world",
+          "type": "news",
+          "url": "https://www.dexerto.com/twitch/an-ai-powered-vtuber-is-now-the-most-popular-twitch-streamer-in-the-world-3300052/"
+        }
+      ]
     },
     "sport.gaming-streaming.esports-competing": {
       "weight": 1,
@@ -392,41 +802,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#27",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Painting (Fine Art) in Fine Arts & Crafts (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・藝術與工藝中「繪畫創作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI tools now assist part of fine-art painting's creative process — composition, reference generation, and in Alexander Reben's case robot execution under the artist's code — and AI-assisted works sell in the institutional fine-art market (Christie's first AI-dedicated sale, March 2025, $728,784). Rated level 1, not 2: AI image generation is not painting; the physical execution, material decisions and authorship remain the artist's, and the auction total is tiny against the overall art market.",
+        "zh-TW": "AI 工具現已能輔助純美術繪畫創作流程的部分環節——構圖、參考圖生成，以及 Alexander Reben 案例中依藝術家程式碼由機器人執筆——且 AI 輔助作品已在制度化的美術市場成交（佳士得 2025 年 3 月首場 AI 專場，總成交 728,784 美元）。給 1 級而非 2 級：AI 生成圖不等於繪畫；顏料落筆、材質決策與作者身分仍在藝術家手中，且該拍賣總額相對整體藝術市場微不足道。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2025-03-05",
+          "direction": "up",
+          "fingerprint": "d88a735e5ae754d700848842e04d564a2cb8fd96",
+          "publisher": "Christie's (press release)",
+          "summary": {
+            "en": "Christie's 'Augmented Intelligence' (Feb 20-Mar 5, 2025), the first AI-dedicated sale at a major auction house, totaled $728,784 with 28 of 34 lots sold; top lot Refik Anadol's 'Machine Hallucinations - ISS Dreams - A' sold for $277,200; 37% of registrants were new to Christie's and 48% of bidders were Millennials/Gen Z.",
+            "zh-TW": "佳士得「Augmented Intelligence」（2025 年 2 月 20 日至 3 月 5 日）為大型拍賣行首場 AI 專場，總成交 728,784 美元，34 件拍品售出 28 件；最高價為 Refik Anadol《Machine Hallucinations - ISS Dreams - A》的 277,200 美元；37% 登記者為佳士得新客戶、48% 競標者為千禧世代／Z 世代。"
+          },
+          "tier": "A",
+          "title": "Augmented Intelligence Totals $728,784",
+          "type": "company-statement",
+          "url": "https://press.christies.com/augmented-intelligence-totals-728784?lang=eng&cache=control"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2025-03-05",
+          "direction": "up",
+          "fingerprint": "30cf5fcc1493633a5b5c1d912f8090a7224680d9",
+          "publisher": "Artnet News",
+          "summary": {
+            "en": "Mainstream art-media report on Christie's AI auction results ($728,784, exceeding estimates); notes Alexander Reben's robot painted a canvas live during the sale, producing $8,190 worth of painting, and quotes Christie's spokesperson that the artists use AI 'to enhance their bodies of work' and 'not a substitute for human agency.'",
+            "zh-TW": "主流藝術媒體報導佳士得 AI 拍賣結果（728,784 美元，超越預估）；提及 Alexander Reben 的機器人在拍賣期間現場作畫、產出價值 8,190 美元的畫作，並引述佳士得發言人稱藝術家以 AI「強化其創作本體」，「並非人類能動性的替代品」。"
+          },
+          "tier": "B",
+          "title": "Christie's All-A.I. Sale Surpasses Expectations With a Haul of More Than $700,000",
+          "type": "news",
+          "url": "https://news.artnet.com/market/christies-augmented-intelligence-ai-auction-results-2615818"
+        }
+      ]
     },
     "sport.fine-arts-crafts.sculpture": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#28",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Sculpture in Fine Arts & Crafts (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・藝術與工藝中「雕塑」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI-directed robots now execute most of the physical carving labor from a human-provided design in commercial production for paying clients (Monumental Labs: Carnegie Hall and Frick Museum restorations, plus private sculpture commissions; Hilbert AI toolpath generator deployed across the factory since 2026). Rated level 1, not 2: the creative core — deciding what is made — remains human, and hand-finishing is an integral final step; the company itself says it hires three carvers for every robot in production.",
+        "zh-TW": "AI 導向的機器人現已在商業生產中，依人類提供的設計執行大部分實體雕刻勞動並服務付費客戶（Monumental Labs：卡內基音樂廳與弗里克美術館修復案及私人雕塑委託；Hilbert AI 刀具路徑生成器自 2026 年起部署全廠）。給 1 級而非 2 級：創作核心——決定「做什麼」——仍在人類手中，且手工修飾是不可或缺的最後工序；該公司自述每台量產機器人搭配三名雕刻師。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "0898415a7614158fbb32e2e716f5a3ce896d43ff",
+          "publisher": "Fast Company",
+          "summary": {
+            "en": "Trade-media feature: Monumental Labs' robotic arms carve marble sculptures; early projects including decorative stone restorations at Carnegie Hall and the Frick Museum were 'mostly cut by robots and then hand-finished by trained stone carvers,' cutting delivery times from months to weeks; the company raised $8M and is building a factory to produce up to 100 life-sized sculptures a year. Published July 2025 (image paths dated 2025/07).",
+            "zh-TW": "產業媒體專題：Monumental Labs 的機械手臂雕刻大理石雕塑；早期專案包括卡內基音樂廳與弗里克美術館的裝飾石材修復，「大多由機器人切割、再由受訓石匠手工修飾」，交期從數月縮短至數週；公司募得 800 萬美元，正建廠目標年產多達 100 件真人尺寸雕塑。刊於 2025 年 7 月（圖片路徑標示 2025/07）。"
+          },
+          "tier": "B",
+          "title": "Stone is being carved by robots and AI. Buildings could be next",
+          "type": "news",
+          "url": "https://www.fastcompany.com/91366303/ai-robots-can-already-carve-stone-statues-entire-buildings-are-next?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "3d9e7251f96f9943ce5e3bda1da4678227a0b140",
+          "publisher": "Monumental Labs",
+          "summary": {
+            "en": "Vendor technology page: 'Hilbert' is an AI CNC toolpath generator for stone — given a design and a block, it picks tools and every cut with no human programming toolpaths; the first piece carved end to end was a marble torus in August 2026 and Hilbert 'is now being deployed across our factory.' The same page states 'Design also belongs to humans' and 'the final detail and finish are still carved by hand.' Page undated; content references August 2026, retrieved 2026-12-11.",
+            "zh-TW": "廠商技術頁：Hilbert 是石材 AI CNC 刀具路徑生成器——給定設計與石塊即可自行選擇刀具與每一刀，無須人類編寫刀具路徑；首件端到端作品為 2026 年 8 月的大理石圓環，Hilbert「現正部署於全廠」。同一頁面明言「設計也屬於人類」，且「最終細節與表面修飾仍由手工雕刻」。頁面未標示日期；內容提及 2026 年 8 月，檢索於 2026-12-11。"
+          },
+          "tier": "C",
+          "title": "Technology | Monumental Labs",
+          "type": "product",
+          "url": "https://www.monumentallabs.co/technology"
+        }
+      ]
     },
     "sport.fine-arts-crafts.handicrafts": {
       "weight": 1,

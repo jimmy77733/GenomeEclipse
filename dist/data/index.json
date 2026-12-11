@@ -1,6 +1,6 @@
 {
   "version": "0.2.7",
-  "generatedAt": "2026-12-10T22:02:00+08:00",
+  "generatedAt": "2026-12-11T22:00:00+08:00",
   "license": "CC BY 4.0",
   "schema": "schema/node-status.schema.json",
   "industries": [
@@ -98,19 +98,19 @@
       "id": "security",
       "file": "industries/security.json",
       "nodeCount": 13,
-      "assessed": 2
+      "assessed": 13
     },
     {
       "id": "sport",
       "file": "industries/sport.json",
       "nodeCount": 18,
-      "assessed": 2
+      "assessed": 13
     },
     {
       "id": "telecom",
       "file": "industries/telecom.json",
       "nodeCount": 8,
-      "assessed": 1
+      "assessed": 7
     }
   ]
 }

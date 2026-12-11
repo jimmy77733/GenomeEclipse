@@ -136,221 +136,752 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-11#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Access Control in Private Security (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・保全中「門禁管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "The core task of access control — verifying identity and granting or denying entry — is now performed by commercial facial-authentication terminals with no human in the loop per entry: Suprema BioStation 3 locks/unlocks doors through Verkada, Alcatraz provides face-only access for trusted individuals at stadiums, and Chennai Metro is deploying biometric access across all stations. This meets the level-3 bar (2+ independent sources, 1+ tier A). It is not level 4 because guards still staff venues and handle tailgating, exceptions and monitoring, and there is no employment or market-share data showing significant human reduction.",
+        "zh-TW": "門禁管制的核心任務（驗證身分、准許或拒絕進入）已有商用臉部辨識終端可在無人即時介入下完成：Suprema BioStation 3 透過 Verkada 系統上鎖／開鎖、Alcatraz 在場館為可信人員提供純臉部通行、清奈地鐵在全線車站部署生物辨識門禁，符合升 3 級門檻（≥2 獨立來源、≥1 A 級）。未達 4 級，因為場館仍配置警衛處理尾隨、例外與監控，且無就業或市占數據顯示人力顯著減少。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2025-07-10",
+          "direction": "up",
+          "fingerprint": "73654ccdb8aed5cb1378ba9e6cce4e2c9a6b1602",
+          "publisher": "Suprema (via Security Info Watch)",
+          "summary": {
+            "en": "Suprema's BioStation 3 AI edge device with AI-powered facial authentication now integrates with Verkada Access Control, enabling organizations to use facial authentication to lock and unlock doors via a cloud platform with no on-premise servers.",
+            "zh-TW": "Suprema 的 BioStation 3 AI 邊緣裝置（AI 臉部辨識）已整合進 Verkada 門禁系統，組織可用臉部辨識上鎖／開鎖，採雲端架構、無需本地伺服器。"
+          },
+          "tier": "A",
+          "title": "Suprema announces Verkada integration to enable biometric access control at scale",
+          "type": "company-statement",
+          "url": "https://www.securityinfowatch.com/access-identity/biometrics/press-release/55302430/suprema-suprema-announces-verkada-integration-to-enable-biometric-access-control-at-scale"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2025-09-10",
+          "direction": "up",
+          "fingerprint": "c4408d0b9ee92441c24d7cf5eedc940fc7d52fcf",
+          "publisher": "Biometric Update",
+          "summary": {
+            "en": "Alcatraz AI signed a deal with UK-based Premier Sports Network to provide its facial biometric physical access control to sports and entertainment venues; the platform manages movement across restricted zones, with face-only access for trusted individuals and two-factor authentication for everyone else.",
+            "zh-TW": "Alcatraz AI 與英國 Premier Sports Network 簽約，為運動與娛樂場館提供臉部生物辨識門禁，管理管制區進出；可信人員可僅以臉部通行，其餘人員須雙因素驗證。"
+          },
+          "tier": "B",
+          "title": "Alcatraz AI to offer biometrics for access to sports venues through PSN",
+          "type": "news",
+          "url": "https://www.biometricupdate.com/202509/alcatraz-ai-to-offer-biometrics-for-access-to-sports-venues-through-psn"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2025-10-01",
+          "direction": "up",
+          "fingerprint": "0d25bcc54988b8b51c2b8b2aba6db019b82df430",
+          "publisher": "Biometric Update",
+          "summary": {
+            "en": "Chennai Metro Rail partnered with Suprema and OryggiTech to deploy biometric access control across all metro stations; the same report notes Alcatraz Rock X certification with LenelS2 OnGuard and AI-powered tailgating detection as part of its enterprise access platform.",
+            "zh-TW": "清奈地鐵與 Suprema 及 OryggiTech 合作，在所有地鐵站部署生物辨識門禁；同篇報導另提 Alcatraz Rock X 獲 LenelS2 OnGuard 認證，其企業門禁平台具 AI 尾隨偵測功能。"
+          },
+          "tier": "B",
+          "title": "Biometric access control deals target rail, enterprise and industry deployments",
+          "type": "news",
+          "url": "https://www.biometricupdate.com/202510/biometric-access-control-deals-target-rail-enterprise-and-industry-deployments"
+        }
+      ]
     },
     "security.private-security.cash-in-transit": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Cash-in-Transit in Private Security (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・保全中「運鈔」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assists cash-in-transit planning sub-tasks commercially: Brink's runs a daily route-optimization 'control tower' with Inauro across its global fleet, and the cash logistics industry report confirms AI forecasting and dynamic route planning are in use. But the core task — physically transporting cash under armed guard — remains entirely human; AI only optimizes routes and predicts cash demand, so this is level 1 (assistive).",
+        "zh-TW": "AI 已在運鈔的規劃子任務上商用：Brink's 在全球車隊設有每日路線優化「控制塔」（與 Inauro 合作），產業報告亦確認 AI 需求預測與動態路線規劃正在使用中。但運鈔核心（武裝人員押運現金）仍全由人類執行，AI 只優化路線與預測現金需求，故為 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2025-02-25",
+          "direction": "up",
+          "fingerprint": "3cdd5ea6b88195b4a4772313d008667b069eddbd",
+          "publisher": "Brink's / Inauro (via EINPresswire)",
+          "summary": {
+            "en": "Brink's, the global cash management leader operating in 100+ countries, partnered with Inauro to unify fleet and operational data; Inauro supports Brink's 'control tower' function for daily route optimization, cost reduction and predictive analytics across its deployed technologies.",
+            "zh-TW": "全球現金管理龍頭 Brink's（業務遍及 100 多國）與 Inauro 合作整合車隊與營運數據，Inauro 支援其「控制塔」功能，負責每日路線優化、成本降低與預測分析。"
+          },
+          "tier": "A",
+          "title": "Brink's Inc. and Inauro Partner to Drive Digital Transformation and Operational Excellence",
+          "type": "company-statement",
+          "url": "https://www.einpresswire.com/article-print/788572618/brink-s-inc-and-inauro-partner-to-drive-digital-transformation-and-operational-excellence"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-12-09",
+          "direction": "up",
+          "fingerprint": "d565d2778d65f44f50d6d2c03d31ea28ace079b1",
+          "publisher": "ResearchAndMarkets (via GlobeNewswire)",
+          "summary": {
+            "en": "Cash logistics market report (2026-2032): AI is improving forecasting, route planning, fraud detection, workforce scheduling and cash center automation; providers are moving from fixed-route operations to dynamic, data-led planning supported by telematics and predictive replenishment.",
+            "zh-TW": "現金物流市場報告（2026-2032）：AI 正在改善需求預測、路線規劃、詐欺偵測、人力排班與現金中心自動化；業者正從固定路線轉向以車載資通訊與預測補鈔支援的動態數據導向規劃。"
+          },
+          "tier": "B",
+          "title": "Cash Logistics Market Forecast to Grow from $23.24 Billion",
+          "type": "industry-report",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418662/28124/en/cash-logistics-market-forecast-to-grow-from-23-24-billion-2026-to-35-85-billion-by-2032-profiling-brink-s-loomis-prosegur-cash-gardaworld-cms-info-systems-22-other-key-players.html"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "b2bee397e7e61431d1df2cafca690fdef48a0fbe",
+          "publisher": "CQLsys",
+          "summary": {
+            "en": "Vendor case study: Route Runner uses machine learning to predict ATM cash depletion and AI route optimization for armored carriers, with fleet telemetry and geofenced stop verification. Supplementary evidence only (vendor case study, page undated).",
+            "zh-TW": "廠商案例：Route Runner 以機器學習預測 ATM 現金耗盡時點、為裝甲運鈔車做 AI 路線優化，附車隊遙測與地理圍欄到站驗證。僅作補充證據（廠商案例，頁面未標示日期）。"
+          },
+          "tier": "C",
+          "title": "Route Runner – Smart ATM Cash Management & Route Tracking App | Case Study",
+          "type": "product",
+          "url": "https://www.cqlsys.com/route-runner-app"
+        }
+      ]
     },
     "security.emergency-response.firefighting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Firefighting in Emergency Response (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・緊急應變中「消防救災」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Firefighting robots are commercially deployed and execute core sub-tasks: Unitree's quadruped is field-deployed with a 40 L/min water cannon reaching 60 m, and DEEP Robotics' system performed reconnaissance and environmental detection in a real gas-leak incident and located all trapped personnel in a 2025 drill. Humans remain in the loop — operators drive the robots remotely and make all tactical decisions, and entry rescue is still done by firefighters — so this is level 2 (collaborative), not 3: no autonomous fire attack without human control.",
+        "zh-TW": "消防機器人已商用部署並執行核心子任務：Unitree 四足機器人已在實地使用，水炮每分鐘 40 公升、最遠 60 公尺；DEEP Robotics 系統在真實天然氣洩漏事故中執行環境偵測，2025 年演習中找到全部受困人員。但人類仍在環內——操作員遠端駕駛機器人、所有戰術決策由人做出，入內救人仍由消防員執行——故為 2 級協作，而非 3 級：尚無無人自主滅火。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2025-05-01",
+          "direction": "up",
+          "fingerprint": "c06e23307fbff86f7d2c58b203934e36b190f0fd",
+          "publisher": "Robotics and Automation News",
+          "summary": {
+            "en": "Unitree's quadruped fire rescue robot carries a water cannon delivering up to 40 liters per minute at up to 60 meters, climbs stairs up to 40 cm, and is already being deployed in the field and available for purchase; operators assess the scene remotely via a real-time video command platform.",
+            "zh-TW": "Unitree 四足消防機器人配備水炮（每分鐘 40 公升、最遠 60 公尺）、可爬 40 公分階梯，已在實地部署並可購買；操作員透過即時影像指揮平台遠端評估現場。"
+          },
+          "tier": "B",
+          "title": "Unitree launches firefighting quadruped robot for disaster response",
+          "type": "news",
+          "url": "https://roboticsandautomationnews.com/2025/05/01/unitree-robotics-demonstrates-quadruped-fire-rescue-robots-for-extreme-disaster-response/90182/"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-01-19",
+          "direction": "up",
+          "fingerprint": "d95059d085fee7dbd7902ee9d6e3343d0e0ca6eb",
+          "publisher": "Interesting Engineering",
+          "summary": {
+            "en": "DEEP Robotics' Emergency Firefighting Solution combines quadruped reconnaissance, water gun/cannon suppression and logistics robots; in an Inner Mongolia natural gas leak incident the robots provided initial environmental detection, and in a 2025 joint rescue drill they located all trapped personnel.",
+            "zh-TW": "DEEP Robotics 緊急消防方案結合四足偵察、滅火水槍／水炮與物流機器人；內蒙古天然氣洩漏事故中機器人提供初期環境偵測，2025 年聯合救援演習中找到全部受困人員。"
+          },
+          "tier": "B",
+          "title": "AI robot dogs take over missions too risky for human firefighters",
+          "type": "news",
+          "url": "https://interestingengineering.com/ai-robotics/robot-dogs-support-firefighting-operations"
+        }
+      ]
     },
     "security.emergency-response.search-rescue": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Search & Rescue in Emergency Response (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・緊急應變中「搜救」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Autonomous search drones are commercially deployed and execute the search sub-task: TOPR's DJI Dock 4 launches, searches and relaunches with no handler at the aircraft; Draganfly/ARTEMIS drones are deployed with SAR Sweden for missing-person detection and localization; Forsyth County runs an autonomous dock network for SAR missions. Humans still perform the rescue itself — reaching, extracting and treating victims — so this is level 2 (collaborative), not 3: the 'rescue' half of the core task remains human.",
+        "zh-TW": "自主搜尋無人機已商用部署並執行搜尋子任務：TOPR 的 DJI Dock 4 可無人值守自行起飛搜尋再起飛；Draganfly／ARTEMIS 無人機隨瑞典搜救組織部署，用於失蹤者偵測定位；Forsyth 郡以自主機庫網路執行搜救任務。但實際救援（抵達、搬運、救治傷患）仍全由人類搜救員執行，故為 2 級協作，而非 3 級：核心任務的「救援」一半仍屬人類。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-11-03",
+          "direction": "up",
+          "fingerprint": "abe69e3969a17c2b4254347d8e081c1533fa80d9",
+          "publisher": "Tech Times",
+          "summary": {
+            "en": "Poland's TOPR mountain rescue service deployed DJI Dock 4: the drone launches, searches, lands, swaps batteries and relaunches with no human present at the aircraft, running BVLOS missions via mountaintop relay nodes; TOPR handles about 1,100 rescues a year (1,098 callouts in 2025).",
+            "zh-TW": "波蘭 TOPR 高山搜救隊部署 DJI Dock 4：無人機可自行起飛、搜尋、降落、換電池再起飛，機旁無需任何人員，透過山頂中繼站執行超視距任務；TOPR 每年約處理 1,100 件救援（2025 年 1,098 件）。"
+          },
+          "tier": "B",
+          "title": "DJI Dock 4 Lands in Tatra Mountains: Autonomous Rescue, No Handler Required",
+          "type": "news",
+          "url": "https://www.techtimes.com/articles/330000/20261103/dji-dock-4-lands-tatra-mountains-autonomous-rescue-no-handler-required.htm"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-01-13",
+          "direction": "up",
+          "fingerprint": "22542802a84812420433ae963ef79d8a7c3bf44d",
+          "publisher": "Draganfly (via CSE)",
+          "summary": {
+            "en": "Draganfly deployed drones integrated with Smith Myers ARTEMIS mobile phone detection and location systems for Search and Rescue Sweden, for missing-person recoveries and wilderness rescues; joint flight testing validated end-to-end SAR mission workflows including detection, localization, mapping and ground-team coordination.",
+            "zh-TW": "Draganfly 為瑞典搜救組織部署搭載 Smith Myers ARTEMIS 手機偵測定位系統的無人機，用於失蹤者搜尋與野外救援；聯合飛行測試驗證了偵測、定位、製圖與地面小組協調的完整搜救任務流程。"
+          },
+          "tier": "A",
+          "title": "Draganfly Drones Deployed with Search and Rescue Sweden",
+          "type": "company-statement",
+          "url": "https://webfiles.thecse.com/Draganfly_-_NR_Jan_13_2026.pdf?2_VdWpD4sGkYQfnQgg7iEYTKApKvI4xq"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-11-18",
+          "direction": "up",
+          "fingerprint": "354ac56cf965561f7c26f079f1846a5ea2da1170",
+          "publisher": "Robot Today",
+          "summary": {
+            "en": "Forsyth County Sheriff's Office (North Carolina) established the first US A2Z AirDock network: three automated docking stations and Longtail Patrol drones covering up to 200 square miles for police response, search and rescue and emergency equipment delivery (including lowering AEDs by winch without landing); 500+ miles over 25 flight hours in the first weeks.",
+            "zh-TW": "美國北卡羅來納州 Forsyth 郡警長辦公室建置全美首個 A2Z AirDock 網路：3 座自動機庫與 Longtail 巡邏無人機，覆蓋 200 平方英里，執行警務回應、搜救與緊急裝備投送（可不降落以絞盤放下 AED）；最初數週已飛逾 500 英里、25 飛行小時。"
+          },
+          "tier": "B",
+          "title": "A2Z Drone Delivery Establishes First U.S. AirDock Network for Forsyth County DFR",
+          "type": "news",
+          "url": "https://robottoday.com/industry-briefing/a2z-drone-delivery-establishes-first-u-s-airdock-network-for-forsyth-county-dfr/18773"
+        }
+      ]
     },
     "security.emergency-response.emergency-dispatch": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Emergency Dispatch in Emergency Response (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・緊急應變中「緊急派遣」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI triage assistance is deployed in live 911 operations: Corti's AI has listened to all Seattle Fire Department 911 medical calls since 2023 and prompts dispatchers in real time on diverting low-acuity callers to a nurse line. But the AI only suggests — every dispatch determination is made by a trained human dispatcher, and the department stresses the AI supports rather than replaces clinical judgment — so this is level 1 (assistive).",
+        "zh-TW": "AI 分流輔助已在 911 實務中部署：Corti 的 AI 自 2023 年起監聽西雅圖消防局全部 911 醫療報案電話，即時提示調度員將輕症來電轉接護理專線。但 AI 只提供建議——每通電話的處置決定皆由受訓調度員做出，消防局強調 AI 是支援而非取代臨床判斷——故為 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-09-10",
+          "direction": "up",
+          "fingerprint": "3ec6e6dbb64b11e7df06437738e08472e5923af0",
+          "publisher": "EMS1 (The Seattle Times)",
+          "summary": {
+            "en": "Since 2023, Corti's AI has listened to all Seattle Fire Department 911 medical calls and sent live prompts suggesting dispatchers transfer some patients to a nurse line; the department says the AI supports human dispatchers, dispatchers remain in control, and the University of Washington is evaluating effectiveness.",
+            "zh-TW": "自 2023 年起，Corti 的 AI 監聽西雅圖消防局全部 911 醫療報案電話，即時提示調度員將部分病患轉接護理專線；消防局稱 AI 僅支援調度員、最終決定權仍在調度員，華盛頓大學正在評估成效。"
+          },
+          "tier": "B",
+          "title": "Seattle considers oversight of AMR nurse line, AI-assisted 911 medical triage",
+          "type": "news",
+          "url": "https://www.ems1.com/artificial-intelligence/seattle-officials-question-fd-over-ambulance-contractor-ai-assisted-911-triage"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-06-14",
+          "direction": "up",
+          "fingerprint": "b5ddc5e8c0f7c66c0dfc3a0f2d95471ade4c7117",
+          "publisher": "The Seattle Times (via UW Tech Policy Lab)",
+          "summary": {
+            "en": "Seattle Fire Department has used Denmark-based Corti's AI for more than two years to help triage and divert 911 medical calls: the AI analyzes what patients say and nudges dispatchers with pop-up alerts to route certain callers to a nurse-staffed Texas call center instead of sending ambulances; the dispatcher still has ultimate authority.",
+            "zh-TW": "西雅圖消防局使用丹麥 Corti 的 AI 超過兩年，協助 911 醫療報案分流：AI 分析報案者說話內容，以彈出提示建議調度員將部分來電轉至德州護理專線而非派救護車；最終決定權仍在調度員。"
+          },
+          "tier": "B",
+          "title": "Seattle uses AI to help triage, divert 911 medical calls",
+          "type": "news",
+          "url": "https://techpolicylab.uw.edu/wp-content/uploads/2026/08/Seattle-uses-AI-to-help-triage-divert-911-medical-calls-_-The-Seattle-Times.pdf"
+        }
+      ]
     },
     "security.emergency-response.bomb-disposal": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Bomb Disposal in Emergency Response (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・緊急應變中「排爆」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "EOD robots are standard fielded tools that assist the core task: Fresno's bomb squad uses its robots to assess and render safe hazardous devices from a safe distance (in service about 20 years), and UK MoD trials demonstrated robot-dog defusing and AI threat detection. But every action is directly remote-controlled by a trained human operator — AI autonomy is limited to mapping and threat detection — so this is level 1 (assistive) with low confidence, given thin usage data (small EOD robots used once in Fresno in 2025).",
+        "zh-TW": "拆彈機器人是已配發的標準裝備，可協助核心任務：Fresno 拆彈小組以機器人在安全距離評估並排除危險裝置（服役約 20 年），英國國防部試驗亦展示機器狗拆彈與 AI 威脅偵測。但每個動作皆由受訓人員直接遙控，AI 自主僅限建圖與威脅偵測，故為 1 級輔助；因使用數據單薄（Fresno 小型拆彈機器人 2025 年僅用 1 次），信心低。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-03-26",
+          "direction": "up",
+          "fingerprint": "8dc5239a960145329ed8af038f53a43e51177d43",
+          "publisher": "Fresno Police Department (via Fresno City Council)",
+          "summary": {
+            "en": "Fresno Police Department's 2025 AB 481 military equipment report: EOD responded to 40 calls for service in 2025; the department's large EOD robot (in service about 20 years) is used to assess and render safe hazardous devices from a safe distance, and small EOD robots were used once in 2025.",
+            "zh-TW": "Fresno 警局 2025 年 AB 481 軍事裝備報告：拆彈小組 2025 年出勤 40 件；大型拆彈機器人（服役約 20 年）用於在安全距離評估並排除危險裝置，小型拆彈機器人 2025 年使用 1 次。"
+          },
+          "tier": "A",
+          "title": "2025 Military Equipment Annual Report — Fresno City Council, March 26, 2026",
+          "type": "regulatory",
+          "url": "https://cities-index.com/fresno/2026-03-26-city-council/attachment-2025-military-equipment-annual-report-51851.html"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2025-02-06",
+          "direction": "up",
+          "fingerprint": "ff944a9092e6fc5e7d44aee643bec99b03f48383",
+          "publisher": "Counter Terror Business",
+          "summary": {
+            "en": "UK Ministry of Defence / Dstl trials: robot dogs successfully detected and defused bomb threats, with remote classification via robot sensors, drones with AI autonomous threat and people detection, and robots opening doors and climbing stairs; described as trials to enhance EOD capability, not an operational deployment.",
+            "zh-TW": "英國國防部／Dstl 試驗：機器狗成功偵測並排除炸彈威脅，包括以機器人感測器遠端分類、具 AI 自主威脅與人員偵測的無人機、機器人開門與爬樓梯；報導明言為提升拆彈能力的試驗，非正式部署。"
+          },
+          "tier": "B",
+          "title": "MoD trials bomb disposal robots",
+          "type": "news",
+          "url": "https://counterterrorbusiness.com/news/06022025/mod-trials-bomb-disposal-robots"
+        }
+      ]
     },
     "security.emergency-response.paramedic-care": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Paramedic Care in Emergency Response (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・緊急應變中「緊急救護」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI now assists paramedic cardiac assessment in commercial service: Tanner Health runs FDA-authorized AI ECG interpretation in its 911 ambulances (first commercial US deployment), and Queen of Hearts is being built into corpuls monitors used by emergency professionals in 70+ countries, returning an AI read within seconds at the first ECG. But the AI is explicitly a secondary support to clinical decision-making — all treatment, medication, procedures and transport remain human — so this is level 1 (assistive).",
+        "zh-TW": "AI 已在救護車上商用輔助救護員的心臟評估：Tanner Health 在 911 救護車全面使用 FDA 核准的 AI 心電圖判讀（美國首個商用部署），Queen of Hearts 亦正整合進 70 多國急救人員使用的 corpuls 監護儀，首份心電圖數秒內即有 AI 判讀。但 AI 明確定位為臨床決策的次要支援——所有處置、給藥、程序與送醫仍由人類執行——故為 1 級輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-10-01",
+          "direction": "up",
+          "fingerprint": "2c4de1ab3911b32f4f07012d323386f7dba9eca0",
+          "publisher": "Georgia Association of Community Hospitals (GACH)",
+          "summary": {
+            "en": "Tanner Health deployed Powerful Medical's PMcardio platform across EMS including 911 ambulances — the first commercial US deployment of Queen of Hearts, the newly FDA-authorized AI ECG model; the AI assessment is a secondary support to clinical decision-making, and in a 1,032-patient US study it identified 553 of 601 confirmed STEMIs versus 427 with standard triage.",
+            "zh-TW": "Tanner Health 在 EMS（含 911 救護車）全面部署 Powerful Medical 的 PMcardio 平台，為美國首個 FDA 核准 AI 心電圖模型 Queen of Hearts 的商用部署；AI 評估定位為臨床決策的次要支援；在 1,032 名患者的美國研究中，AI 從首份心電圖辨識出 553／601 例確診 STEMI，標準分流僅 427 例。"
+          },
+          "tier": "B",
+          "title": "Tanner Health First in US to Use PMcardio AI Platform for Heart Attack Care",
+          "type": "news",
+          "url": "https://gach.org/2026/10/01/tanner-health-first-in-us-to-use-pmcardio-ai-platform-for-heart-attack-care/"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-10-01",
+          "direction": "up",
+          "fingerprint": "65d07ca993c52293e7e23d514374d6452d0827da",
+          "publisher": "Powerful Medical",
+          "summary": {
+            "en": "Powerful Medical and corpuls partnered to integrate the Queen of Hearts AI ECG model into corpuls monitor/defibrillator systems used by emergency care professionals in over 70 countries; paramedics recording a 12-lead ECG on a corpuls3 device receive an AI interpretation for STEMI and STEMI-equivalent patterns within seconds.",
+            "zh-TW": "Powerful Medical 與 corpuls 合作，將 Queen of Hearts AI 心電圖模型整合進 corpuls 監護／去顫系統（70 多國急救人員使用）；救護員以 corpuls3 記錄 12 導程心電圖後，數秒內可獲得 AI 判讀（STEMI 與等效心肌梗塞模式）。"
+          },
+          "tier": "A",
+          "title": "Powerful Medical and corpuls Partner on AI ECG",
+          "type": "company-statement",
+          "url": "https://www.powerfulmedical.com/press/powerful-medical-and-corpuls-partner-to-bring-queen-of-hearts-ai-powered-heart-attack-detection-to-prehospital-care/"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "410047913b74ed30b3b045869a6e89ee5ce06264",
+          "publisher": "Yonsei / Global Research Partnerships",
+          "summary": {
+            "en": "A National Fire Agency R&D project led from Yonsei's Severance Hospital built an integrated AI platform for ambulances with ten AI models: voice recognition auto-generates paramedic records, predictive models estimate deterioration risk in transit, severity assessment runs on ambulance CCTV, and treatment guidance plus hospital recommendations are provided; phase 1 prototype testing scored 86/80 satisfaction. Page dated December 2025, no exact date given. Supplementary evidence only (R&D prototype, not yet commercial).",
+            "zh-TW": "韓國消防廳研發計畫（延世 Severance 醫院主導）為救護車打造整合 AI 平台，含 10 個模型：語音自動生成救護紀錄、預測轉送途中惡化風險、以救護車 CCTV 評估嚴重度、提供處置指引與最適醫院建議；第一階段原型測試滿意度 86 分（目標 80 分）。頁面標示 2025 年 12 月，無確切日期。僅作補充證據（研發原型，尚未商用）。"
+          },
+          "tier": "B",
+          "title": "Ten AI models ride along: Severance links ambulances to emergency rooms",
+          "type": "news",
+          "url": "https://www.globalresearchpartnerships.com/research-highlights/yonsei-university/ai-platform-ambulance-er-link/"
+        }
+      ]
     },
     "security.defense-technology.intelligence-analysis": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Intelligence Analysis in Defense Technology (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・國防技術中「情報分析」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Maven Smart System is deployed across US combatant commands and acquired by NATO, fusing satellite imagery, drone video, radar, SIGINT and OSINT; its computer-vision and LLM layers generate intelligence products and cut target-engagement staffing from six human steps to two, with intelligence reports generated entirely through AI systems. Human analysts and commanders still review and approve, and the final decision to act remains human. Public evidence is US-centric and classified performance data is unavailable, so this is collaboration (level 2), not replacement. Military/classified limits: the underlying data, model accuracy and failure modes are not publicly auditable.",
+        "zh-TW": "Maven Smart System 已部署於美軍各戰區司令部並由北約採用，融合衛星影像、無人機影片、雷達、SIGINT 與 OSINT；其電腦視覺與 LLM 層可產出情報產品，目標接戰的人力步驟由六步減為兩步，情報報告可完全由 AI 系統生成。但分析師與指揮官仍須審核批准，最終行動決定仍在人類手中。公開證據以美國為主、機密性能數據無法查核，故為協作（2 級）而非取代。軍事／機密限制：底層數據、模型準確率與失效模式皆無法公開稽核。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "7e3a1247f0892df197585285eacefa56967363ee",
+          "publisher": "Finance Pressa",
+          "summary": {
+            "en": "Maven Smart System is deployed across US armed forces and recently acquired by NATO; it integrates satellite imagery, radar, social media and other sources to identify targets. An official said targeting rose from fewer than 100 to 1,000 targets per day, up to 5,000 with LLMs. The 18th Airborne Corps cut human steps in target engagement from six to two, with intelligence reports generated entirely through AI systems; the legal decision to strike still involves human oversight.",
+            "zh-TW": "Maven Smart System 已部署於美軍各軍種並由北約採用，整合衛星影像、雷達、社群媒體等來源辨識目標；官方稱每日目標數由不到 100 增至 1,000，結合 LLM 可達 5,000。第 18 空降軍目標接戰人力步驟由六步減為兩步，情報報告完全由 AI 系統生成；打擊的法律決定仍有人類監督。"
+          },
+          "tier": "B",
+          "title": "Project Maven interview: a new book about the US's march toward AI weapons",
+          "type": "news",
+          "url": "https://financepressa.com/project-maven-interview-a-new-book-about-the-uss-march-toward-ai-weapons/",
+          "dateNote": "頁面未標示發布日期；內容述及 2026 年美軍伊朗行動與 Manson 新書，推估 2026 年。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "df062e8bf703be6dfc28ce8a543e5ca9a06c9647",
+          "publisher": "Scoutship",
+          "summary": {
+            "en": "ISR and targeting AI is described as the most mature defense AI application: Project Maven expanded from 2017 drone-video analysis to a Pentagon-wide intelligence and targeting platform with contracts exceeding $1 billion, deployed across combatant commands, providing computer-vision analysis of satellite imagery, drone feeds and signals intelligence. It works because human operators verify AI recommendations before engagement.",
+            "zh-TW": "ISR 與目標情報 AI 被評為最成熟的國防 AI 應用：Maven 自 2017 年無人機影片分析擴展為五角大廈級情報與目標平台，合約逾 10 億美元，部署於各戰區司令部，提供衛星影像、無人機畫面與信號情報的電腦視覺分析；其可行前提是人類操作員在接戰前驗證 AI 建議。"
+          },
+          "tier": "B",
+          "title": "AI & ML for Defense: Who Owns the Autonomy Layer?",
+          "type": "industry-report",
+          "url": "https://www.scoutship.io/sectors/ai-autonomy-defense",
+          "dateNote": "頁面未標示發布日期；內容引用 FY2026 預算與 2025–2026 年國防計畫，推估 2026 年。"
+        }
+      ]
     },
     "security.defense-technology.imagery-analysis": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Imagery Analysis in Defense Technology (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・國防技術中「影像判讀（衛星）」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Project Maven's computer vision analyzes drone video and satellite imagery at a scale humans cannot match: before Maven only about 4% of drone footage was being analyzed. AI now detects objects, activities and patterns of life across satellite and UAV imagery, flagging points of interest for analysts who review and approve. This is collaboration (level 2): AI completes most of the screening and detection output, humans deliver the final assessment. It is not level 3 because human verification remains mandatory, accuracy claims are vendor/official assertions without public audit, and the classified scope of deployment is unknown.",
+        "zh-TW": "Maven 的電腦視覺以人力無法企及的規模分析無人機影片與衛星影像：Maven 之前僅約 4% 的無人機畫面曾被分析。AI 現可偵測衛星與無人機影像中的物體、活動與生活模式，標出關注點供分析師審核。屬協作（2 級）：AI 完成大部分篩選與偵測產出，人類交付最終評估。未達 3 級：人類驗證仍為強制要求，準確率為廠商／官方說法、無公開稽核，且機密部署範圍不明。軍事／機密限制：公開來源稀少，細節多屬機密，寧可保守給級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "7e3a1247f0892df197585285eacefa56967363ee",
+          "publisher": "Finance Pressa",
+          "summary": {
+            "en": "Project Maven began in 2017 applying computer vision to drone footage, after only about 4% of data was being analyzed, seeking to replace human observation. It now integrates satellite imagery, radar, social media and other sources; the 18th Airborne Corps used Maven computer vision to locate Russian positions in Ukraine, retraining algorithms on new footage when they struggled with snow conditions.",
+            "zh-TW": "Maven 始於 2017 年將電腦視覺用於無人機畫面，當時僅約 4% 資料曾被分析，目標是取代人力觀測。現整合衛星影像、雷達、社群媒體等來源；第 18 空降軍在烏克蘭以 Maven 電腦視覺定位俄軍陣地，演算法遇雪地失效後以新畫面重新訓練。"
+          },
+          "tier": "B",
+          "title": "Project Maven interview: a new book about the US's march toward AI weapons",
+          "type": "news",
+          "url": "https://financepressa.com/project-maven-interview-a-new-book-about-the-uss-march-toward-ai-weapons/",
+          "dateNote": "頁面未標示發布日期；內容述及 2026 年美軍伊朗行動與 Manson 新書，推估 2026 年。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "df062e8bf703be6dfc28ce8a543e5ca9a06c9647",
+          "publisher": "Scoutship",
+          "summary": {
+            "en": "Maven Smart System deploys across combatant commands, providing computer-vision analysis of satellite imagery, drone feeds and signals intelligence, with contracts exceeding $1 billion. The technology works in permissive environments where connectivity exists and human operators can verify AI recommendations before engaging targets.",
+            "zh-TW": "Maven Smart System 部署於各戰區司令部，提供衛星影像、無人機畫面與信號情報的電腦視覺分析，合約逾 10 億美元。該技術在具備連線、人類操作員可於接戰前驗證 AI 建議的寬容環境中運作。"
+          },
+          "tier": "B",
+          "title": "AI & ML for Defense: Who Owns the Autonomy Layer?",
+          "type": "industry-report",
+          "url": "https://www.scoutship.io/sectors/ai-autonomy-defense",
+          "dateNote": "頁面未標示發布日期；內容引用 FY2026 預算與 2025–2026 年國防計畫，推估 2026 年。"
+        }
+      ]
     },
     "security.defense-technology.reconnaissance-drones": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Reconnaissance Drones in Defense Technology (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・國防技術中「偵察無人機操作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Autonomous reconnaissance flight is fielded, not demo: the US Army selected Kraus Hamdani's K1000ULE (AI autonomous flight beyond line of sight, 24-hour endurance, 1,000-mile range) as a Program of Record for reconnaissance and surveillance, operable by a 3-person team; Shield AI's Hivemind autonomy flies LUCAS reconnaissance drones without GPS or constant operator control and has logged operational hours on V-BAT and Nova 2. AI completes most of the flight and sensing output, with a human operator tasking and monitoring. Not level 3: an operator still monitors and tasks each mission, multi-drone swarming is still in demonstration, and there is no evidence of large-scale replacement of reconnaissance personnel. Military/classified limits apply: combat performance data is not publicly auditable.",
+        "zh-TW": "自主偵察飛行已是現役部署而非展示：美軍將 Kraus Hamdani K1000ULE（AI 自主飛行、超視距、續航 24 小時、航程 1,000 英里）選為 Program of Record 用於偵察監視，3 人小組即可操作；Shield AI Hivemind 可在無 GPS、無持續操作員控制下飛行 LUCAS 偵察無人機，並已在 V-BAT 與 Nova 2 累積作戰時數。AI 完成大部分飛行與感測產出，人類操作員負責任務指派與監控。未達 3 級：每項任務仍有人監控指派，多機群飛仍在驗證階段，且無大規模取代偵察人員的證據。軍事／機密限制：作戰性能數據無法公開稽核。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-11-13",
+          "direction": "up",
+          "fingerprint": "3c89f8baa6ec381fd01659f2829c7cf63d7c1087",
+          "publisher": "Interesting Engineering",
+          "summary": {
+            "en": "The US Army selected Kraus Hamdani Aerospace's K1000ULE unmanned aircraft for a Program of Record, integrating the autonomous drone into reconnaissance and surveillance operations and target acquisition. Onboard AI provides autonomous flight beyond the operator's line of sight; it stays airborne up to 24 hours, covers 1,000 miles, and needs only a 3-person team to operate. The aircraft is on the Defense Innovation Unit's Blue UAS Cleared List after years of exercises and active deployments.",
+            "zh-TW": "美軍將 Kraus Hamdani K1000ULE 無人機選為 Program of Record，納入偵察監視與目標獲取任務。機載 AI 提供超視距自主飛行，續航 24 小時、航程 1,000 英里，僅需 3 人小組操作。該機經多年演習與實地部署後列入國防創新單位 Blue UAS 清單。"
+          },
+          "tier": "B",
+          "title": "US Army fields 1,000-mile electric drones to hunt battlefield targets",
+          "type": "news",
+          "url": "https://interestingengineering.com/military/us-army-fields-1000-mile-electric-drones"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-05-19",
+          "direction": "up",
+          "fingerprint": "dcf4e8da19837769b7aa9058e6904ae5334cdb26",
+          "publisher": "RoboticsIntl",
+          "summary": {
+            "en": "Shield AI will integrate its Hivemind autonomy software onto LUCAS reconnaissance drones used by US forces for tactical surveillance, enabling navigation and coordination where GPS is jammed and operator communications are unreliable, with a multi-drone swarming demonstration planned with no direct human piloting during mission profiles. Hivemind has already logged operational hours on the V-BAT VTOL drone and the Nova 2 quadcopter built for building reconnaissance.",
+            "zh-TW": "Shield AI 將 Hivemind 自主軟體裝上美軍戰術監視用的 LUCAS 偵察無人機，使其在 GPS 遭干擾、操作員通訊不可靠時仍能導航與協同，計畫展示多機群飛且任務期間無人類直接操控。Hivemind 已在 V-BAT 垂直起降無人機與為建築偵察設計的 Nova 2 四軸機累積作戰時數。"
+          },
+          "tier": "B",
+          "title": "Shield AI to Deploy Hivemind Autonomy Software on LUCAS Reconnaissance Drones",
+          "type": "news",
+          "url": "https://www.roboticsintl.com/article/shield-ai-to-deploy-hivemind-autonomy-software-on-lucas-reconnaissance-drones"
+        }
+      ]
     },
     "security.defense-technology.logistics-planning-defense": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Logistics Planning (Defense) in Defense Technology (Security & Emergency Services).",
         "zh-TW": "安全與緊急應變・國防技術中「國防後勤規劃」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI now assists defense logistics planning in live use: Gallatin AI's Navigator was awarded an 18-month III Armored Corps contract to deploy predictive supply algorithms and AI-assisted planning tools in corps exercises and operational planning, and the 1st Armored Division's logistics section uses AI to generate initial drafts of operation orders (cutting preparation by roughly five days) and to optimize vehicle fleets. This is assistance (level 1): humans lead planning, AI drafts and forecasts, and final products still require human refinement. Not level 2: Navigator is still being proven in live exercises over 18 months, COA-GPT is experimental, and AI logistics planning is not yet an industry-common workflow. Military/classified limits: deployment scale and effectiveness data are not public.",
+        "zh-TW": "AI 已在現役國防後勤規劃中提供協助：Gallatin AI 的 Navigator 獲第 3 裝甲軍 18 個月合約，於軍級演習與作戰規劃中部署預測性補給演算法與 AI 輔助規劃工具；第 1 裝甲師後勤部門用 AI 生成作戰命令初稿（準備時間減少約 5 天）並優化車隊。屬輔助（1 級）：人類主導規劃，AI 負責起草與預測，最終產品仍需人類潤飾。未達 2 級：Navigator 仍在 18 個月的實兵演習中驗證，COA-GPT 屬實驗性質，AI 後勤規劃尚未成為業界常見流程。軍事／機密限制：部署規模與成效數據未公開。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-06-12",
+          "direction": "up",
+          "fingerprint": "9d017190a87c28a696fa02601ced8c0f4c93dd9b",
+          "publisher": "Defence Blog",
+          "summary": {
+            "en": "Gallatin AI won an 18-month contract from III Armored Corps to deploy and refine its Navigator AI logistics platform in corps exercises and operational planning. Navigator provides a logistics common operating picture, predictive consumption algorithms across all classes of supply, AI-assisted planning tools for the Military Decision Making Process, and integration with Army simulation platforms; it already runs natively within the Maven Smart System.",
+            "zh-TW": "Gallatin AI 獲第 3 裝甲軍 18 個月合約，於軍級演習與作戰規劃中部署並精進 Navigator AI 後勤平台。Navigator 提供後勤共通作戰圖像、全類別補給預測性消耗演算法、軍事決策程序 AI 輔助規劃工具，並整合陸軍模擬平台；已原生運行於 Maven Smart System 內。"
+          },
+          "tier": "B",
+          "title": "Gallatin AI wins US Army contract for contested logistics software",
+          "type": "news",
+          "url": "https://defence-blog.com/gallatin-ai-wins-us-army-contract-for-contested-logistics-software/"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "34d8096570a1559a71a52a448e0298ef86f3c14e",
+          "publisher": "U.S. Army",
+          "summary": {
+            "en": "The 1st Armored Division's logistics section (G4) uses AI to generate initial drafts of operation orders, reducing preparation time by roughly five days, and its transportation officer used AI to analyze non-tactical vehicle usage and optimize the fleet. The division stresses a human-in-the-loop approach: final products still require human refinement, and AI integration into staff functions is still in its infancy.",
+            "zh-TW": "第 1 裝甲師後勤部門（G4）用 AI 生成作戰命令初稿，準備時間減少約 5 天；運輸官用 AI 分析非戰術車輛使用並優化車隊。該師強調人類在迴圈內：最終產品仍需人類潤飾，且 AI 融入參謀作業仍在起步階段。"
+          },
+          "tier": "A",
+          "title": "1st Armored Division employs AI to sharpen combat edge",
+          "type": "company-statement",
+          "url": "https://www.army.mil/article/291998/1st_armored_division_employs_ai_to_sharpen_combat_edge",
+          "dateNote": "頁面未標示發布日期；內嵌圖片檔名為 2026/04/27，推估 2026 年 4 月。"
+        }
+      ]
     }
   }
 }

@@ -12,21 +12,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Network Planning in Telecom (Telecom & Utilities).",
         "zh-TW": "電信與公用事業・電信中「網路規劃」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Vivo's Fractal AI network-planning system is in production at Telefónica Brazil: engineers state goals and constraints, and Fractal clusters sites, places hubs, sets links and routes fiber, cutting design projects from an average of 60 days to under one week and budget approval time by 60%; Telefónica rates its transmission-network creation and planning processes at TM Forum Level 4 in Spain, Brazil and Germany. McKinsey independently reports operators using AI planning engines achieving 10-20% lower greenfield rollout capex. AI completes most of the design output and humans review and approve, which is level 2. Not level 3: budget approval and final decisions remain human, and Level 4 covers specific processes, not the whole network.",
+        "zh-TW": "Vivo 的 Fractal AI 網路規劃系統已在巴西 Telefónica 投產：工程師設定目標與限制，Fractal 完成站點分群、樞紐設置、鏈路設定與光纖路由，設計專案由平均 60 天縮短至不到一週，預算核准時間減少 60%；Telefónica 在西班牙、巴西、德國將傳輸網路創建與規劃流程評為 TM Forum Level 4。麥肯錫亦獨立指出，採用 AI 規劃引擎的業者新建置 capex 降低 10–20%。AI 完成大部分設計產出、人類審核批准，屬協作（2 級）。未達 3 級：預算核准與最終決定仍在人類手中，Level 4 僅涵蓋特定流程而非整個網路。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-12-08",
+          "direction": "up",
+          "fingerprint": "f480df7d2f3b9c732cdff0be1c5173cb67c96a7d",
+          "publisher": "Enterprise AI Case Studies (case-studies.ai)",
+          "summary": {
+            "en": "Telefónica Brasil (Vivo) uses Fractal, an AI network planning system in production, to design 5G transport network capacity: engineers state goals and constraints, and Fractal clusters sites, places hubs, links sites and routes fiber. Design projects fell from an average of 60 days to less than one week, with a 60% reduction in budget approval time; Fractal reached Level 4 in 2025 and is one of 12 Level 4 use cases Telefónica runs fully operational.",
+            "zh-TW": "巴西 Vivo 使用投產中的 Fractal AI 規劃系統設計 5G 傳輸網路容量：工程師設定目標與限制，Fractal 完成站點分群、樞紐設置、鏈路與光纖路由。設計專案由平均 60 天縮至不到一週，預算核准時間減少 60%；Fractal 於 2025 年達 Level 4，為 Telefónica 全面運作的 12 個 Level 4 用例之一。"
+          },
+          "tier": "B",
+          "title": "Vivo designs 5G transport networks in under a week with AI",
+          "type": "industry-report",
+          "url": "https://case-studies.ai/case-studies/operational-technology/OT-135-transport-network-design-vivo/"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-02-27",
+          "direction": "up",
+          "fingerprint": "ba17358fffa703df10a79444f6a7524ac45af0b1",
+          "publisher": "McKinsey & Company",
+          "summary": {
+            "en": "Network planning is shifting from static engineering thresholds to AI-driven, value-based optimization: machine-learning models and digital twins simulate thousands of rollout and upgrade scenarios before capital is deployed. Operators deploying AI-based planning engines report 10-20% lower greenfield rollout capex, 15-35% lower upgrade capex, and reallocation of 20-30% of annual capex away from low-ROI interventions; budget decisions still need to be explicitly tied to model outputs by human planners.",
+            "zh-TW": "網路規劃正從靜態工程門檻轉向 AI 驅動的價值優化：機器學習模型與數位孿生在資本投入前模擬數千種布建與升級情境。採用 AI 規劃引擎的業者回報新建置 capex 降低 10–20%、升級 capex 降低 15–35%、20–30% 年 capex 由低報酬項目移出；預算決策仍須由人類規劃者明確連結模型產出。"
+          },
+          "tier": "B",
+          "title": "AI-driven telecom networks",
+          "type": "industry-report",
+          "url": "https://www.mckinsey.com.br/industries/technology-media-and-telecommunications/our-insights/issue-brief-ai-driven-telecom-networks"
+        }
+      ]
     },
     "telecom.telecom.tower-climbing-installation": {
       "weight": 1,
@@ -52,61 +94,220 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Fiber Splicing in Telecom (Telecom & Utilities).",
         "zh-TW": "電信與公用事業・電信中「光纖熔接」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Automated fusion splicers are standard commercial tools: the Fujikura 100S (launched January 2026) automates manual adjustments that previously required technician experience, auto-recognizes fiber type, auto-positions fiber, and cuts splice preparation time by up to 30%; Sumitomo's NanoTune AI optimizes arc conditions. This is assistance (level 1): the machine automates the alignment and fusion step, but the technician still strips, cleaves, loads, routes, trays and tests the fiber, and works in varied field conditions. Not level 2: the full splicing job remains human-led; the splicer is a tool for one step, not a system completing most of the job's output.",
+        "zh-TW": "自動熔接機已是標準商用工具：Fujikura 100S（2026 年 1 月上市）自動化過去需技師經驗的手動調整，可自動辨識光纖種類、自動定位光纖，熔接準備時間減少達 30%；住友電工 NanoTune AI 可優化放電條件。屬輔助（1 級）：機器自動化對準與熔接步驟，但技師仍須剝除、切割、裝載、佈線、收容與測試，並應對多變的現地條件。未達 2 級：完整熔接工作仍由人類主導，熔接機只是其中一步驟的工具，而非完成大部分工作產出的系統。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-01-17",
+          "direction": "up",
+          "fingerprint": "d32c75c2b00cf20995ac3ae9f46916cf92b28955",
+          "publisher": "Cabling Installation & Maintenance",
+          "summary": {
+            "en": "AFL launched the Fujikura 100S core-alignment fusion splicer and CT60 cleaver: the tools automate several manual adjustments that traditionally required higher technician experience and precision, reducing splice preparation time by up to 30% while minimizing alignment errors. The 100S includes Splice Coach, a built-in virtual mentor giving real-time feedback during splicing.",
+            "zh-TW": "AFL 推出 Fujikura 100S 纖芯對準熔接機與 CT60 切割刀：自動化多項過去需高階技師經驗與精度的手動調整，熔接準備時間減少達 30%，並降低對準誤差。100S 內建 Splice Coach 虛擬導師，熔接過程中即時回饋。"
+          },
+          "tier": "B",
+          "title": "AFL Introduces Fujikura Fusion Splicer and Fiber Cleaver with Automation Features",
+          "type": "news",
+          "url": "https://www.cablinginstall.com/cable/press-release/55344326/afl-introduces-fujikura-fusion-splicer-and-fiber-cleaver-with-automation-features"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "robot",
+          "date": "2026-09-30",
+          "direction": "up",
+          "fingerprint": "1e9790f90fc32183b5b6157bb4bac76c6f57075d",
+          "publisher": "Lightwave",
+          "summary": {
+            "en": "The Fujikura 100S combines intelligent automation with field usability: it automatically recognizes fiber type and adjusts parameters, automatically ensures optimal fiber positioning (pulling more fiber through or retracting excess), and supports dual-fiber loading, reducing splicing time by up to 30%.",
+            "zh-TW": "Fujikura 100S 結合智慧自動化與現地可用性：自動辨識光纖種類並調整參數、自動確保最佳光纖位置（過短自動送入、過長自動收回），支援雙纖同時裝載，熔接時間減少達 30%。"
+          },
+          "tier": "B",
+          "title": "AFL Fujikura 100S Core Alignment Splicer",
+          "type": "product",
+          "url": "https://www.lightwaveonline.com/broadband/article/55403828/afl-fujikura-100s-core-alignment-splicer"
+        }
+      ]
     },
     "telecom.telecom.network-operations-center": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#14",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Network Operations Center in Telecom (Telecom & Utilities).",
         "zh-TW": "電信與公用事業・電信中「網管中心監控」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI now performs most high-volume NOC work in production: New Zealand operator One NZ has deployed Google Cloud's Core Network VoLTE Agent into operations (real-time monitoring, Gemini-powered root-cause analysis, autonomous recommendations); Telstra demonstrated an autonomous self-healing loop in a live telco cloud environment that detects and resolves outages in minutes; McKinsey reports operators at scale achieving 30-70% fewer troubleshooting tickets and 55-80% lower NOC costs. AI completes most triage, correlation and remediation output for routine incidents, with humans supervising and handling complex cases: level 2. Not level 3: Telstra's self-healing was a proof-of-concept, the One NZ agent covers VoLTE only and recommends rather than executes all actions, and most operators remain below TM Forum Level 4 autonomy.",
+        "zh-TW": "AI 已在現役 NOC 中承擔大部分高頻工作：紐西蘭 One NZ 已將 Google Cloud 核心網路 VoLTE Agent 部署上線（即時監控、Gemini 根因分析、自主提出修正建議）；Telstra 在現役電信雲環境展示自主自癒迴圈，可在數分鐘內偵測並排除故障；麥肯錫指出規模化業者可減少 30–70% 疑難排解工單、NOC 成本降低 55–80%。AI 完成例行事故的大部分分流、關聯與修復產出，人類監督並處理複雜案件，屬協作（2 級）。未達 3 級：Telstra 自癒僅為概念驗證，One NZ 代理僅涵蓋 VoLTE 且以建議為主，大多數業者仍未達 TM Forum Level 4 自治水準。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-03-04",
+          "direction": "up",
+          "fingerprint": "3a52c092b8d5013392870287430321b03aa83530",
+          "publisher": "Google Cloud",
+          "summary": {
+            "en": "New Zealand telecom provider One NZ has deployed the Core Network VoLTE Agent into its operations. The Gemini-powered agent continuously tracks call setup success, MOS and CSCF performance, performs intelligent root-cause analysis by correlating signaling data, and recommends corrective actions such as adjusting call routing or rebalancing load; it fetches correlated IMS signaling instantly for dropped calls, work that previously lived in disconnected systems.",
+            "zh-TW": "紐西蘭電信業者 One NZ 已將核心網路 VoLTE Agent 部署上線。該 Gemini 驅動代理持續追蹤通話建立成功率、MOS 與 CSCF 效能，以信令數據關聯進行智慧根因分析，並自主建議修正措施（如調整路由或重新平衡負載）；斷話發生時可即時取得相關 IMS 信令，而過去這些資料分散在不同系統。"
+          },
+          "tier": "B",
+          "title": "New agents for the Autonomous Network Operations framework",
+          "type": "company-statement",
+          "url": "https://cloud.google.com/blog/topics/telecommunications/new-agents-for-the-autonomous-network-operations-framework"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-04-16",
+          "direction": "up",
+          "fingerprint": "0abcad932c8d8b4332a9b37c6a2caac8487447ee",
+          "publisher": "Red Hat",
+          "summary": {
+            "en": "At MWC 2026 Telstra executed a proof-of-concept in a live telco cloud environment in which an AI agent autonomously detected and resolved an unplanned infrastructure outage by shifting critical network applications to healthy infrastructure in minutes, using Red Hat OpenShift AI and Ansible Automation Platform with policy-as-code guardrails. The article itself notes this was a demonstration, not a production rollout.",
+            "zh-TW": "Telstra 在 MWC 2026 於現役電信雲環境執行概念驗證：AI 代理自主偵測非計畫性基礎設施故障，並在數分鐘內將關鍵網路應用移轉至健康基礎設施，使用 Red Hat OpenShift AI 與 Ansible Automation Platform，並以政策即程式碼把關。文章本身說明此為展示，非正式上線。"
+          },
+          "tier": "B",
+          "title": "The zero touch future: Enabling Telstra's path to a fully autonomous, self-healing network",
+          "type": "company-statement",
+          "url": "https://www.redhat.com/en/blog/zero-touch-future-enabling-telstras-path-fully-autonomous-self-healing-network"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-02-27",
+          "direction": "up",
+          "fingerprint": "ba17358fffa703df10a79444f6a7524ac45af0b1",
+          "publisher": "McKinsey & Company",
+          "summary": {
+            "en": "Issue resolution and self-healing are among the most widespread AI applications in network operations: anomaly detection, smart root-cause co-pilots and dynamic ticket matchmaking are deployed across the issue-management journey. At scale, operators report 30-70% fewer troubleshooting tickets, 55-80% reductions in NOC costs, and 30-40% faster mean time to repair.",
+            "zh-TW": "問題解決與自癒是網路營運中最普及的 AI 應用之一：異常偵測、智慧根因協作工具與動態工單分派已部署於問題管理全程。規模化業者回報疑難排解工單減少 30–70%、NOC 成本降低 55–80%、平均修復時間縮短 30–40%。"
+          },
+          "tier": "B",
+          "title": "AI-driven telecom networks",
+          "type": "industry-report",
+          "url": "https://www.mckinsey.com.br/industries/technology-media-and-telecommunications/our-insights/issue-brief-ai-driven-telecom-networks"
+        }
+      ]
     },
     "telecom.water-utilities.water-network-leak-detection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#15",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Water Network Leak Detection in Water & Utilities (Telecom & Utilities).",
         "zh-TW": "電信與公用事業・水務與公用中「漏水偵測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "This resubmission meets the prior rejection condition: it now rests on multiple independent operators in different regions, none of them DEWA. A US Midwest utility using Oldcastle CivilSense with FIDO Tech AI found a large leak that had evaded traditional methods for two years, saving $213,000/year; Bahamas WSC/MIYA deployed 600 FIDO AI detectors per month and annual leak finds rose from 1,000 to almost 3,000; Thames Water deployed 3,450 Ovarro LeakNavigator sensors across 106 DMAs and identified 1,364 leaks in a year, saving over 12 megalitres/day, and Southern Water found 851 leaks with up to 78% conversion. AI completes most of the detection and localization output; field crews verify, excavate and repair. Level 2. Not level 3: sensor deployment, verification and repair remain human, and false positives require human confirmation.",
+        "zh-TW": "本次重提已滿足先前退回條件：證據來自多個不同業者與地區，且皆非 DEWA。美國中西部水公司以 Oldcastle CivilSense＋FIDO Tech AI 找到傳統方法兩年未尋獲的大漏水，年省 21.3 萬美元；巴哈馬 WSC／MIYA 每月部署 600 個 FIDO AI 偵測器，年尋獲漏水由 1,000 增至近 3,000 處；泰晤士水務於 106 個 DMA 部署 3,450 個 Ovarro LeakNavigator 感測器，一年找出 1,364 處漏水、日省水逾 12 百萬公升，南方水務亦找出 851 處漏水、轉換率達 78%。AI 完成大部分偵測與定位產出，現地人員負責驗證、開挖與修復，屬協作（2 級）。未達 3 級：感測器佈放、驗證與修復仍由人類執行，誤判亦需人類確認。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2025-06-13",
+          "direction": "up",
+          "fingerprint": "5f453bccd0a06bc3ddb5ad7ea8f3175051f9ebde",
+          "publisher": "Oldcastle Infrastructure",
+          "summary": {
+            "en": "A suburban Mid-West US water utility used CivilSense AI leak detection (powered by FIDO Tech) to locate a large leak that had evaded three traditional detection methods for two years. The AI compared acoustic data against a library of over 2.3 million acoustic signatures, confirmed the leak, and correlation pinpointed a circumferential break on a 6-inch main losing nearly 350,000 gallons per day, saving $213,043 a year.",
+            "zh-TW": "美國中西部某郊區水公司使用 CivilSense AI 漏水偵測（FIDO Tech 驅動），找到傳統三種方法兩年未尋獲的大漏水。AI 將聲學數據與逾 230 萬筆聲紋資料庫比對確認漏水，再以相關法精確定位 6 吋幹管的環狀破裂，該漏水每日流失近 35 萬加侖，年省 213,043 美元。"
+          },
+          "tier": "C",
+          "title": "New AI leak detection saves water utility $213,000",
+          "type": "company-statement",
+          "url": "https://oldcastleinfrastructure.com/study/civilsense-new-ai-leak-detection-water-utility/"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "c68e453162d4b53f3f1aff022b74749b14ac1c5b",
+          "publisher": "BahamasLocal.com",
+          "summary": {
+            "en": "The Water & Sewerage Corporation (WSC) and MIYA Bahamas partnership increased annual leak detection from 1,000 to almost 3,000 leaks, and monthly leak repairs rose 40% (3,800 to 5,300). The improvement was assisted by 600 FIDO AI-technology leak detectors deployed per month across New Providence, which alert operators to potential leaks; average water loss fell from up to 6.87 million gallons/day (2012 assessment) to below 4 million gallons/day in 2023.",
+            "zh-TW": "巴哈馬水務公司（WSC）與 MIYA 合作使年尋獲漏水由 1,000 增至近 3,000 處，每月修復漏水增加 40%（3,800 至 5,300 件）。進步得益於每月在新普羅維登斯部署 600 個 FIDO AI 漏水偵測器，可主動提醒操作員；平均水損由 2012 年評估的每日最高 687 萬加侖降至 2023 年的 400 萬加侖以下。"
+          },
+          "tier": "B",
+          "title": "MIYA Bahamas Continuing Leak Detective Success",
+          "type": "news",
+          "url": "https://www.bahamaslocal.com/newsitem/313133/MIYA_Bahamas_Continuing_Leak_Detective_Success.html",
+          "dateNote": "頁面未標示發布日期；內容述及 2023 年成果與 2024 年初數據，推估 2024 年初發布。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2024-05-23",
+          "direction": "up",
+          "fingerprint": "9456437442e1307120ae3804960dddc50aa75759",
+          "publisher": "Pump Industry",
+          "summary": {
+            "en": "Ovarro's LeakNavigator fixed-network leakage service (hydrophone sensors plus cloud software) was trialled by Southern Water and became business-as-usual across 47 DMAs, finding 851 leaks by April 2024 with up to 78% conversion. Thames Water installed 3,450 sensors across 106 DMAs and identified 1,364 leaks between January 2023 and January 2024, saving over 12 megalitres per day after repairs.",
+            "zh-TW": "Ovarro LeakNavigator 固定式漏水服務（水聽器感測器＋雲端軟體）經南方水務試用後成為 47 個 DMA 的常態作業，至 2024 年 4 月找出 851 處漏水、轉換率達 78%。泰晤士水務於 106 個 DMA 安裝 3,450 個感測器，2023 年 1 月至 2024 年 1 月找出 1,364 處漏水，修復後日省水逾 12 百萬公升。"
+          },
+          "tier": "B",
+          "title": "Pinpoint Leak Detection on Plastic Pipes Now Possible",
+          "type": "industry-report",
+          "url": "https://pumpindustry.com/pinpoint-leak-detection-on-plastic-pipes-now-possible-may-23-2024/"
+        }
+      ]
     },
     "telecom.water-utilities.meter-reading": {
       "weight": 1,
@@ -174,41 +375,127 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-11#16",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Utility Billing in Water & Utilities (Telecom & Utilities).",
         "zh-TW": "電信與公用事業・水務與公用中「帳務計費」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AMI smart metering has automated the meter-to-cash core of utility billing in production: Leander, Texas is replacing all meters with AMI (32,000+ meters from January 2026), with usage data transmitted directly to the billing system and manual reads eliminated; Baytown and Shenandoah, Texas signed AMI contracts worth over $5 million integrating AMI with their billing platforms. Meter reading, consumption calculation and invoicing are now mostly completed by systems, with humans handling exceptions, disputes and delinquency: level 2. Not level 3: rates, exception review and collections remain human work. Caveat: this is largely deterministic automation (AMI plus rules-based billing) rather than machine learning, which is why confidence is medium.",
+        "zh-TW": "AMI 智慧水表已將公用事業帳單「抄表到收款」的核心流程自動化並投產：德州 Leander 市自 2026 年 1 月起全面換裝 AMI（32,000+ 隻水表），用水數據直接傳入計費系統、人工抄表取消；德州 Baytown 與 Shenandoah 簽署逾 500 萬美元 AMI 合約並與計費平台整合。抄表、用量計算與開立帳單現多由系統完成，人類處理異常、爭議與催收，屬協作（2 級）。未達 3 級：費率設定、異常審核與催收仍由人類執行。附註：此多為確定性自動化（AMI＋規則式計費）而非機器學習，故信心為中。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "e152818d242be19dcba8c66f5c677855363cafbb",
+          "publisher": "City of Leander, Texas",
+          "summary": {
+            "en": "The City of Leander's AMI project replaces analog water meters with Advanced Metering Infrastructure: water use data is collected and transmitted directly to the city's billing and utility management systems via wireless network, eliminating manual meter reads and enabling near real-time monitoring. The city will install 32,000+ meters over about two years beginning January 2026; billing continues through the existing system fed by AMI data.",
+            "zh-TW": "Leander 市 AMI 計畫以先進計量基礎設施取代類比水表：用水數據經無線網路直接傳入市府計費與公用事業管理系統，取消人工抄表並實現近即時監控。自 2026 年 1 月起約兩年內安裝 32,000+ 隻水表；帳單仍由現行系統開立，但數據源改為 AMI。"
+          },
+          "tier": "A",
+          "title": "City of Leander AMI Frequently Asked Questions",
+          "type": "regulatory",
+          "url": "https://www.leandertx.gov/DocumentCenter/View/5554/AMI-Frequently-Asked-Questions",
+          "dateNote": "頁面未標示發布日期；內容述及 2025 年 4 月開始勘查、2026 年 1 月起安裝 32,000+ 隻水表。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2026-06-23",
+          "direction": "up",
+          "fingerprint": "06c3e59571bd9a3a6524b91ae160e2a611b8a06a",
+          "publisher": "Ameresco, Inc.",
+          "summary": {
+            "en": "Ameresco announced executed AMI contracts worth over $5 million with the Texas cities of Baytown and Shenandoah. The projects deploy solid-state meters and AMI endpoints (1,700+ meters in Shenandoah), integrate AMI with each city's utility billing platform, reduce the need for manual meter reading, and improve billing accuracy through high-resolution consumption data.",
+            "zh-TW": "Ameresco 宣布與德州 Baytown 與 Shenandoah 兩市簽署逾 500 萬美元 AMI 合約。專案部署固態水表與 AMI 端點（Shenandoah 逾 1,700 隻），將 AMI 與各市公用事業計費平台整合，減少人工抄表需求，並以高解析度用量數據提升帳單準確度。"
+          },
+          "tier": "A",
+          "title": "Ameresco to Deliver Smart Water Metering infrastructure to Texas Municipal Utilities to Improve Operational Efficiency and Customer Service",
+          "type": "company-statement",
+          "url": "https://www.ameresco.com/ameresco-to-deliver-smart-water-metering-infrastructure-to-texas-municipal-utilities-to-improve-operational-efficiency-and-customer-service/pr"
+        }
+      ]
     },
     "telecom.water-utilities.field-service-repair": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-11#17",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-11"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Field Service Repair in Water & Utilities (Telecom & Utilities).",
         "zh-TW": "電信與公用事業・水務與公用中「外勤搶修」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assists the dispatch and coordination side of field-service repair in live use: Lithuania's Kretingos vandenys runs an LLM-plus-GIS dispatch system that lets a single dispatcher do in minutes what previously required a whole team (incident registration, impact analysis, customer notifications, regulatory reports); Louisville Water's KloudGin mobile scheduling cut manual data entry by 75% and paperwork by 65%. This is assistance (level 1): AI helps dispatch, scheduling, diagnosis and reporting, but the physical repair work itself remains entirely human. Not level 2: AI does not complete most of the repair job's output.",
+        "zh-TW": "AI 已在現役外勤維修的派工協調面提供協助：立陶宛 Kretingos vandenys 的 LLM＋GIS 派工系統讓單一調度員在數分鐘內完成過去需整個團隊的工作（事故登記、影響分析、客戶通知、監管報告）；Louisville Water 的 KloudGin 行動排程使人工資料輸入減少 75%、紙本作業減少 65%。屬輔助（1 級）：AI 協助派工、排程、診斷與報告，但實體修復工作本身完全由人類執行。未達 2 級：AI 並未完成維修工作的大部分產出。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "cff829ec1c289ddb9ff0f315d70c16053df2b7a5",
+          "publisher": "Esri",
+          "summary": {
+            "en": "UAB Kretingos vandenys (Lithuania) built a chat-based dispatch system combining an LLM with ArcGIS spatial analysis: a dispatcher types an incident and location, the LLM analyzes the query, and the system identifies affected buildings and residents, generates regulator reports, and sends targeted SMS/email notifications. A single dispatcher can now accomplish in minutes what previously required an entire team; annual reports that took two working days are now generated automatically.",
+            "zh-TW": "立陶宛 Kretingos vandenys 建置結合 LLM 與 ArcGIS 空間分析的對話式派工系統：調度員輸入事故與地點，LLM 解析查詢後，系統辨識受影響建物與居民、產生監管報告並發送精準簡訊／電郵通知。單一調度員現可在數分鐘內完成過去需整個團隊的工作；過去需兩個工作天的年報現可自動生成。"
+          },
+          "tier": "B",
+          "title": "Utility Dispatch: AI-Driven Automation and Spatial Intelligence",
+          "type": "industry-report",
+          "url": "https://www.esri.com/en-us/industries/blog/articles/revolutionizing-water-utility-dispatch",
+          "dateNote": "頁面未標示發布日期；內嵌圖片檔名為 2026/04，推估 2026 年 4 月。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "agent": "ai",
+          "date": "2023-09-18",
+          "direction": "up",
+          "fingerprint": "f9bdbd734710cf863dc2aa986949c0b7b465ef8e",
+          "publisher": "WaterWorld",
+          "summary": {
+            "en": "Louisville Water implemented KloudGin's mobile field-service platform with a single scheduling engine integrated with ArcGIS: field crews review, create and complete work orders (including leak investigation and AMI work) from one mobile app. The project delivered a 75% reduction in manual data entry time and a 65% overall reduction in paperwork with digitized forms.",
+            "zh-TW": "Louisville Water 導入 KloudGin 行動外勤平台與整合 ArcGIS 的單一排程引擎：外勤人員以單一行動 App 檢視、建立與完成工單（含漏水調查與 AMI 工作）。專案使人工資料輸入時間減少 75%、紙本作業整體減少 65%。"
+          },
+          "tier": "B",
+          "title": "Louisville Water delivers high-quality service and value with digital transformation",
+          "type": "news",
+          "url": "https://www.waterworld.com/home/article/14298164/esri-louisville-water-delivers-high-quality-service-and-value-with-digital-transformation"
+        }
+      ]
     }
   }
 }
