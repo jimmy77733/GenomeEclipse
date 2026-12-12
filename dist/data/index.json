@@ -1,6 +1,6 @@
 {
   "version": "0.2.7",
-  "generatedAt": "2026-12-11T22:00:00+08:00",
+  "generatedAt": "2026-12-12T21:59:00+08:00",
   "license": "CC BY 4.0",
   "schema": "schema/node-status.schema.json",
   "industries": [
@@ -62,7 +62,7 @@
       "id": "biz",
       "file": "industries/biz.json",
       "nodeCount": 24,
-      "assessed": 7
+      "assessed": 8
     },
     {
       "id": "retail",
@@ -86,7 +86,7 @@
       "id": "sci",
       "file": "industries/sci.json",
       "nodeCount": 16,
-      "assessed": 14
+      "assessed": 15
     },
     {
       "id": "care",

@@ -190,21 +190,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-12",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-12#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-12"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Lab Automation in Life Sciences Research (Scientific Research).",
         "zh-TW": "科學研究・生命科學中「實驗室自動化」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Watchlist recheck: Danaher's Abcam autonomous lab is still expected to operate at scale only in early 2027 with no operating output data, so it alone does not support a rating. But other commercial self-driving labs are deployed: Evonik offers Self Driving Labs as a pharmaceutical process-development service (reported up to 100 autonomous experiments/day versus about 2 manual; an overnight autonomous chromatographic separation), and Telescope installed a second self-driving lab at Pfizer in January 2026. Systems assist substantial experimental subtasks while scientists keep judgement and final decisions: level 1, not yet the common-workflow level 2.",
+        "zh-TW": "watchlist 複查：Danaher 的 Abcam 自主實驗室仍預計 2027 年初才規模運作、無實際產出數據，單靠它不足以評級。但其他商用自駕實驗室已部署：Evonik 將 Self Driving Labs 做為製藥製程開發服務（宣稱最高每日 100 個自主實驗、人工約 2 個；層析分離一夜自主完成），Telescope 亦於 2026 年 1 月在 Pfizer 完成第二套自駕實驗室安裝。系統協助大量實驗子任務，科學家保留判斷與最終決策：1 級，尚未達常見流程的 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-12",
+          "agent": "ai",
+          "date": "2026-11-16",
+          "direction": "up",
+          "fingerprint": "1cb1dd5183ee0e62fde6cc09859f88e7045302ec",
+          "publisher": "Evonik",
+          "summary": {
+            "en": "Evonik describes Self Driving Labs as a process-development service for pharmaceutical customers worldwide; reported cases raised throughput from about two manually controlled experiments to as many as 100 autonomous experiments per day, and a chromatographic separation normally requiring a week of expert work was completed autonomously overnight, with researchers retaining scientific judgement within a predefined safety window.",
+            "zh-TW": "Evonik 將 Self Driving Labs 描述為提供全球製藥客戶的製程開發服務；案例稱實驗量由約每日 2 個手動實驗提升至最高 100 個自主實驗，通常需專家一週的層析分離一夜自主完成，研究人員在預定安全範圍內保留科學判斷。"
+          },
+          "tier": "B",
+          "title": "When the lab drives itself: The story behind Evonik's award-winning platform",
+          "type": "company-statement",
+          "url": "https://www.evonik.com/en/news/news-stories/2026/when-the-lab-drives-itself-the-story-behind-evonik-award-winning-platform.html"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "robot",
+          "date": "2026-02-23",
+          "direction": "up",
+          "fingerprint": "cf02a6461683a8387166cf9bc6701b2bfbb3b73e",
+          "publisher": "Stockwatch / Newsfile (Telescope Innovations release)",
+          "summary": {
+            "en": "Telescope reported completing installation of its second self-driving lab at Pfizer in January 2026 under a multi-year agreement; the platform combines collaborative robotics, real-time analytics and ML-guided experiment selection for 24/7 operation, framed as a transition toward potential full-scale deployment.",
+            "zh-TW": "Telescope 表示已於 2026 年 1 月在 Pfizer 完成第二套自駕實驗室安裝（多年期合約）；系統結合協作機器人、即時分析與機器學習實驗選擇，支援 24/7 運作，公司稱仍是邁向潛在全面部署的階段。"
+          },
+          "tier": "C",
+          "title": "Telescope Innovations Installs Second Self-Driving Lab at Pfizer",
+          "type": "company-statement",
+          "url": "https://www.stockwatch.com/News/Item/Z-C!TELI-3788006/C/TELI?&fmt=orig"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "robot",
+          "date": "2026-10-07",
+          "direction": "context",
+          "fingerprint": "e84ae35ff24dcc8fd1439632636bd40394f97c4c",
+          "publisher": "Danaher Corporation",
+          "summary": {
+            "en": "Danaher announced an Abcam design-make-test-learn autonomous lab for affinity reagents and antibodies, expected to operate at scale in early 2027; claimed up-to-8x speed and up-to-10x annual generation are projections, scientists make key decisions, and no operating output data is provided.",
+            "zh-TW": "Danaher 宣布在 Abcam 建立抗體／親和試劑的 design-make-test-learn 自主實驗室，預計 2027 年初規模運作；最高 8 倍速度、10 倍年產量為預測，科學家負責關鍵決策，公告未提供實際運作數據。"
+          },
+          "tier": "A",
+          "title": "Danaher Accelerates Life Sciences Research with New AI-powered Autonomous Lab",
+          "type": "company-statement",
+          "url": "https://investors.danaher.com/2026-10-07-Danaher-Accelerates-Life-Sciences-Research-with-New-AI-powered-Autonomous-Lab"
+        }
+      ]
     },
     "sci.physical-sciences.materials-discovery": {
       "weight": 1,
@@ -289,7 +347,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-10",
+      "lastReviewed": "2026-12-12",
       "history": [
         {
           "date": "2026-12-10",
@@ -298,6 +356,14 @@
           "proposal": "2026-12-10#17",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-10"
+        },
+        {
+          "date": "2026-12-12",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-12#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-12"
         }
       ],
       "disputes": [],
@@ -309,8 +375,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "AI synthesis planning is a commercial service in pharma and chemicals: Lonza's AI-enabled route scouting service (Reaxys predictive retrosynthesis) has delivered client cases, cutting a seven-step synthesis to four steps, saving 4-6 weeks of lab time and 50% of starting-material cost; Merck KGaA's SYNTHIA retrosynthesis software is a commercial product that automatically generates and compares synthesis routes. AI produces candidate routes and human chemists evaluate and rank them, matching level 2. Confidence is medium because final route selection, experimental validation and regulatory responsibility remain with human chemists, and some figures come from vendor case studies.",
-        "zh-TW": "AI 合成規劃已是製藥與化工的商用服務：Lonza 的 AI 路線探勘服務（結合 Reaxys 預測性逆合成）實際接案，曾將七步合成縮短為四步、節省 4–6 週實驗室時間、起始原料成本降低 50%；Merck KGaA 的 SYNTHIA 逆合成軟體為市售產品，自動生成並比較多條合成路徑。AI 產出候選路徑、人類化學家評估排序，符合 2 級。信心為「中」，因為最終路線選擇、實驗驗證與法規責任仍在人類化學家手上，且部分數據來自廠商案例。"
+        "en": "Evidence refresh (latest dated evidence 2025-05-22, over 18 months old): Lonza's peer-reviewed 2026 case studies show AI route scouting in early-phase API development reducing step count, material use and development time; Merck launched SYNTHIA Agentic AI in its Q3 2026 results, embedding its commercial retrosynthesis product in AI workflows. AI proposes and ranks routes, human chemists decide and validate, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據 2025-05-22，已逾 18 個月）：Lonza 2026 年同儕審查案例顯示 AI 路線探勘用於早期 API 開發，可減少合成步驟、用料與開發時間；Merck 在 2026 年 Q3 財報宣布推出 SYNTHIA Agentic AI，將其商用逆合成產品嵌入 AI 工作流程。AI 提出並排序路線、人類化學家決策與驗證，維持 2 級。"
       },
       "evidence": [
         {
@@ -345,6 +411,38 @@
           "type": "news",
           "url": "https://pharmaceuticalprocessingworld.com/merck-kgaa-qa-solving-pharmas-make-step-with-synthias-ai-synthesis-planning",
           "dateNote": "頁面未標示確切日期；訪談配合 2025 年 4 月 14–15 日 PHARMAP 2025 刊出，檢索於 2026-12-10。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "ai",
+          "date": "2026-09-30",
+          "direction": "up",
+          "fingerprint": "b070c1f9440d87a8d7c0ad6d0334051cd5d6952b",
+          "publisher": "CHIMIA (Swiss Chemical Society)",
+          "summary": {
+            "en": "Lonza process chemists present an integrated framework combining AI-enabled route scouting, high-throughput experimentation and model-based optimization for early-phase API development, with case studies reporting reductions in synthetic step count, material consumption, experimental effort and development time (DOI 10.2533/chimia.2026.576).",
+            "zh-TW": "Lonza 製程化學家發表整合 AI 路線探勘、高通量實驗與模型化最佳化的早期 API 開發框架，案例顯示可減少合成步驟、用料、實驗量與開發時間（DOI 10.2533/chimia.2026.576）。"
+          },
+          "tier": "A",
+          "title": "Fast-Tracking Drug Substance Development with AI, HTE, and Digital Twins",
+          "type": "paper",
+          "url": "https://www.chimia.ch/chimia/article/view/2026_576"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "ai",
+          "date": "2026-11-12",
+          "direction": "up",
+          "fingerprint": "b0fa2d519b56d50f352299c773d86115ade177d7",
+          "publisher": "Merck KGaA",
+          "summary": {
+            "en": "Merck states in its Q3 2026 press release that it launched SYNTHIA Agentic AI, giving scientists natural-language access to retrosynthesis, reagent and safety information within compatible AI environments.",
+            "zh-TW": "Merck 在 2026 年 Q3 新聞稿表示已推出 SYNTHIA Agentic AI，讓科學家能在相容的 AI 環境中以自然語言取得逆合成、試劑與安全資訊。"
+          },
+          "tier": "A",
+          "title": "Merck Delivers Solid Q3 2026 Results and Advances Strategic Priorities Across the Business",
+          "type": "company-statement",
+          "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Press-Release-EN.pdf"
         }
       ]
     },

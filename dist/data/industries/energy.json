@@ -234,7 +234,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-10",
+      "lastReviewed": "2026-12-12",
       "history": [
         {
           "date": "2026-12-10",
@@ -243,6 +243,14 @@
           "proposal": "2026-12-10#4",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-10"
+        },
+        {
+          "date": "2026-12-12",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-12#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-12"
         }
       ],
       "disputes": [],
@@ -252,10 +260,10 @@
       },
       "descriptionStatus": "placeholder",
       "level": 2,
-      "confidence": "high",
+      "confidence": "medium",
       "rationale": {
-        "en": "Wind turbine blade inspection can now be done fully automatically by drones: the 2025 peer-reviewed IEEE TASE paper BladeView, validated in 9,239 field runs, automatically computes turbine parameters, plans flight paths and covers all three blades; the commercial Clobotics IBIS system uses lidar and vision for autonomous flight, cutting inspection time from 6+ hours to 15–25 minutes per turbine, with AI analysing imagery and grading defect severity. AI/drones handle inspection and defect identification while humans review findings and perform repairs — level 2.",
-        "zh-TW": "風機葉片檢查已可由無人機全自動完成：IEEE TASE 2025 年同儕審查論文 BladeView 經 9,239 次實地飛行驗證，可自動計算渦輪參數、規劃路徑並完整覆蓋三片葉片；商用產品 Clobotics IBIS 以光達＋視覺自主飛行，將單台檢查時間由 6 小時以上縮至 15–25 分鐘，並以 AI 分析影像、標記缺陷嚴重度。AI／無人機負責檢查與缺陷辨識，人類覆核並執行維修，故為 2 級。"
+        "en": "Evidence refresh (latest dated evidence was 2024-09-26, over 18 months old): autonomous drone/AI blade inspection is now demonstrated on rotating offshore turbines (RWE/Quali Drone, 2026-01-15) and sold as a commercial service across 18+ countries with over 1 million images processed (Perceptual Robotics, 2026-07-24). AI/drones do most inspection capture and defect classification; human crews still attend, review and repair, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2024-09-26，已逾 18 個月）：自主無人機／AI 葉片檢查已在運轉中的離岸風機上示範（RWE／Quali Drone，2026-01-15），並以商用服務形式在 18 多個國家運作、處理逾 100 萬張影像（Perceptual Robotics，2026-07-24）。AI／無人機完成大部分檢查拍攝與缺陷分類，人類團隊仍到場、覆核並維修，維持 2 級。"
       },
       "evidence": [
         {
@@ -308,6 +316,54 @@
           "type": "company-statement",
           "url": "https://ouster.com/insights/blog/fully-autonomous-turbine-inspection-with-clobotics-and-ouster?cacheBuster=1755021779237",
           "dateNote": "廠商合作部落格，頁面未標示精確日期；URL 快取參數顯示 2025 年 8 月左右發布。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "robot",
+          "date": "2026-01-15",
+          "direction": "up",
+          "fingerprint": "50a421588324795a87924f23f453d0826bb402c8",
+          "publisher": "RWE",
+          "summary": {
+            "en": "RWE says Quali Drone, DTU and partners demonstrated autonomous, contact-free inspection of rotating offshore turbine blades at Rodsand 2 using visual imaging, thermography, computer vision and an AI defect-detection model; the solution was called commercially ready, but routine fleet use was not yet established.",
+            "zh-TW": "RWE 表示 Quali Drone、DTU 與合作夥伴已在 Rodsand 2 示範以自主無人機、熱影像、電腦視覺與 AI 模型在離岸風機運轉時非接觸檢查葉片；方案被稱為已可商用，但尚未證明已成例行艦隊作業。"
+          },
+          "tier": "B",
+          "title": "Danish Drone Breakthrough: First Autonomous Inspection of Operational Offshore Wind Turbines Demonstrated",
+          "type": "company-statement",
+          "url": "https://dk.rwe.com/en/press-and-news/2026-01-15-first-autonomous-inspection-of-operational-offshore-wind-turbines-demonstrated"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "robot",
+          "date": "2026-07-24",
+          "direction": "up",
+          "fingerprint": "d7f21a21c5cac727a7badf40b33e7e74ebe7ca32",
+          "publisher": "DRONELIFE",
+          "summary": {
+            "en": "Perceptual Robotics secured over £4 million in 2026 to expand autonomous drone and AI blade-inspection services across Europe, North America and Latin America; it operates in 18+ countries, has processed over 1 million images, and delivers damage-severity classification and repair-ready reports.",
+            "zh-TW": "Perceptual Robotics 在 2026 年取得超過 400 萬英鎊資金，擴展歐洲、北美與拉丁美洲的自主無人機與 AI 葉片檢查服務；業務涵蓋 18 多個國家、已處理逾 100 萬張影像，並提供損傷嚴重度分類與可供維修決策的報告。"
+          },
+          "tier": "B",
+          "title": "Perceptual Robotics Gets £4 Million For Turbine Inspection Drones",
+          "type": "news",
+          "url": "https://dronelife.com/2026/07/24/perceptual-robotics-gets-4-million-to-scale-turbine-inspection-drones/"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "robot",
+          "date": "2026-10-26",
+          "direction": "up",
+          "fingerprint": "57914e784f5bee5c520afe15c8a935f86604e9d3",
+          "publisher": "RES",
+          "summary": {
+            "en": "RES says Smart Pilot 3 (September 2026) inspects all three blades in about 25 minutes versus 50-70 previously, saving at least 500 operating hours across nearly 1,200 turbines; a single crew can inspect over 10 turbines per day.",
+            "zh-TW": "RES 表示 2026 年 9 月推出的 Smart Pilot 3 可在約 25 分鐘內檢查三支葉片（過去 50-70 分鐘），稱已在近 1,200 台風機上節省至少 500 小時；單一團隊每天可檢查超過 10 台。"
+          },
+          "tier": "C",
+          "title": "RES' Smart Pilot tech now flies on smaller, lower-cost drones",
+          "type": "company-statement",
+          "url": "https://www.res-group.com/resources/news/res-smart-pilot-tech-now-flies-on-smaller-lower-cost-drones/"
         }
       ]
     },
@@ -848,7 +904,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-10",
+      "lastReviewed": "2026-12-12",
       "history": [
         {
           "date": "2026-12-10",
@@ -857,6 +913,14 @@
           "proposal": "2026-12-10#12",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-10"
+        },
+        {
+          "date": "2026-12-12",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-12#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-12"
         }
       ],
       "disputes": [],
@@ -866,10 +930,10 @@
       },
       "descriptionStatus": "placeholder",
       "level": 2,
-      "confidence": "high",
+      "confidence": "medium",
       "rationale": {
-        "en": "Glacier AI-vision sorting robots were installed at Recology's King County MRF in Seattle in April 2025 (four units, two more planned), recognising 30+ material types at up to 45 picks per minute and working alongside human sorters; the robots only handle assigned materials (e.g. HDPE) while the whole plant still relies on conveyors, optical equipment and people, so this is collaboration (level 2). This submission adds the specific Waste Dive URL requested after the 2026-10-15 rejection.",
-        "zh-TW": "Glacier AI 視覺分選機器人已於 2025 年 4 月在 Recology 西雅圖 King County MRF 實裝 4 台（另計劃加 2 台），可辨識 30 多種物料、每分鐘最多 45 次抓取，與人類分選員並肩作業；機器人只負責指定物料（如 HDPE），整廠分選仍靠輸送帶、光學設備與人力，故為協作（2 級）。本次補上 Waste Dive 具體網址，補足 2026-10-15 退回原因。"
+        "en": "Evidence refresh (latest evidence 2025-05-05, over 18 months old): Glacier expanded beyond Seattle to Penn Waste and other US cities, doubling live US units and processing recycling for about 1 in 10 Americans (2025-10-08; Fast Company 2026-03-24 reports six robots in Seattle); EverestLabs made its first international deployment at Veolia's Perth MRF (2025-08-28). Robots sort specified streams alongside humans who run operations, maintenance and quality control, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新證據 2025-05-05，已逾 18 個月）：Glacier 已由西雅圖擴至 Penn Waste 與其他美國城市，美國上線設備翻倍、處理約十分之一美國人口的回收流（2025-10-08；Fast Company 2026-03-24 報導西雅圖已有六台機器人）；EverestLabs 在 Veolia 珀斯回收廠完成首個國際部署（2025-08-28）。機器人分選指定物料流，人類仍負責營運、維修與品管，維持 2 級。"
       },
       "evidence": [
         {
@@ -903,6 +967,54 @@
           "title": "AI robots from startup Glacier are sorting waste in Seattle",
           "type": "news",
           "url": "https://geekwire.com/2025/recycling-gets-smarter-ai-robots-from-amazon-backed-startup-are-sorting-waste-in-seattle"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "robot",
+          "date": "2025-10-08",
+          "direction": "up",
+          "fingerprint": "783227941472e5409b4a970f1c0a11a4a4af0589",
+          "publisher": "Recycling Product News",
+          "summary": {
+            "en": "Glacier deployed AI sorting on the fibre line at Waste Connections' Penn Waste MRF in York County, Pennsylvania, identifying 70+ material types at up to 45 picks per minute; Glacier doubled its live US units over the preceding year, processing streams for 1 in 10 Americans, with installations in Los Angeles, Chicago, Detroit, Phoenix and San Francisco.",
+            "zh-TW": "Glacier 已在賓州 York County 的 Penn Waste 回收廠纖維線部署 AI 分選，可辨識 70 多種材料、最高每分鐘 45 次揀取；其美國上線設備前一年翻倍，處理約十分之一美國人口的回收流，據點含洛杉磯、芝加哥、底特律、鳳凰城與舊金山。"
+          },
+          "tier": "B",
+          "title": "Glacier expands robotic recycling in U.S.",
+          "type": "news",
+          "url": "https://www.recyclingproductnews.com/article/43761/glacier-deploys-ai-sorting-robots-at-penn-waste-mrf"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "robot",
+          "date": "2026-03-24",
+          "direction": "up",
+          "fingerprint": "6d07f38371fff4bdf3662c5a50ac777557cc44b5",
+          "publisher": "Fast Company",
+          "summary": {
+            "en": "Fast Company reports Glacier doubled its US presence over the past year to process recycling for 10% of the population; the Seattle installation has six robots, each sorting up to one million items annually with reported accuracy above 90%.",
+            "zh-TW": "Fast Company 指出 Glacier 過去一年美國部署翻倍，處理約 10% 美國人口的回收流；西雅圖據點有六台機器人，每台每年最多分選一百萬件，報導準確率逾 90%。"
+          },
+          "tier": "B",
+          "title": "The most innovative robotics and engineering companies of 2026",
+          "type": "news",
+          "url": "https://www.fastcompany.com/91497289/robotics-engineering-most-innovative-companies-2026"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "robot",
+          "date": "2025-08-28",
+          "direction": "up",
+          "fingerprint": "316df60cfdc4ec95a9671b171f12a636ad311b0d",
+          "publisher": "Recycling Today",
+          "summary": {
+            "en": "Veolia Australia and New Zealand selected EverestLabs' RecycleOS vision-AI robotic sorting for a Perth MRF, its first international installation; the vendor claims 90% pick success and 2-3x manual sorting speed, with US deployments at Republic Services, Waste Connections and Novelis.",
+            "zh-TW": "Veolia 澳紐選用 EverestLabs 的 RecycleOS 視覺 AI 機器人分選系統部署於珀斯回收廠，為其首個國際據點；廠商宣稱揀取成功率 90%、速度為人工 2-3 倍，美國已有 Republic Services、Waste Connections 與 Novelis 部署。"
+          },
+          "tier": "B",
+          "title": "EverestLabs announces first international deployment",
+          "type": "news",
+          "url": "https://www.recyclingtoday.com/news/everestlabs-announces-veolia-perth-installation/"
         }
       ]
     },

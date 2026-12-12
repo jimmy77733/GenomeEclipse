@@ -336,21 +336,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-12",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-12#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-12"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Phone Support in Customer Service (Business & Marketing).",
         "zh-TW": "商業與行銷・客戶服務中「電話客服」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Watchlist recheck: B-tier evidence now exists beyond vendor case studies. Deutsche Telekom reports its assistant handled about 2.6 million customer service calls in H1 2026 and AI agents handle 40% of US customer contacts; a McKinsey Global Institute case of a utility with 7M+ support calls/year reports agents handling roughly 40% of all calls, over 80% of those resolved without human involvement. For routine phone support AI does most of the output and humans handle complex/escalated cases: level 2. Industry-wide containment is still well below leading operators, so not level 3.",
+        "zh-TW": "watchlist 複查：現已有廠商案例之外的 B 級證據。Deutsche Telekom 表示其助理在 2026 年上半年處理約 260 萬通客服電話、美國 AI 代理處理 40% 客戶聯繫；McKinsey Global Institute 的公用事業案例（年逾 700 萬通支援電話）指出代理處理約 40% 全部來電、其中逾 80% 無需真人即解決。例行電話客服已由 AI 完成大部分產出、真人處理複雜與升級案件：2 級。全產業 containment 仍遠低於領先業者，故未達 3 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-12",
+          "agent": "ai",
+          "date": "2026-10-05",
+          "direction": "up",
+          "fingerprint": "67fc0afce6ec121d4bba56f53a21f9764e28dbff",
+          "publisher": "Deutsche Telekom",
+          "summary": {
+            "en": "Telekom states its Frag Magenta assistant handled approximately 2.6 million customer service calls in H1 2026, US customer service calls dropped 55%, and AI agents now handle 40% of customer contacts; figures are self-reported, not independently audited.",
+            "zh-TW": "Deutsche Telekom 表示其 Frag Magenta 助理在 2026 年上半年處理約 260 萬通客服電話，美國客服來電量下降 55%，AI 代理現處理 40% 的客戶聯繫；為公司自報數字，未經獨立稽核。"
+          },
+          "tier": "B",
+          "title": "Deutsche Telekom boosts growth, efficiency and quality through the use of AI",
+          "type": "company-statement",
+          "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t"
+        },
+        {
+          "accessed": "2026-12-12",
+          "agent": "ai",
+          "date": "2025-11-25",
+          "direction": "up",
+          "fingerprint": "684f0573f7a474161fe07b5d1df065fbd365ef60",
+          "publisher": "McKinsey Global Institute",
+          "summary": {
+            "en": "A large unnamed utility handling over seven million support calls per year deployed agentic conversational AI across its customer base; agents now handle roughly 40% of all calls, resolving more than 80% of those without human involvement, with average cost per call down about 50%. Single unnamed client case, not an industry average.",
+            "zh-TW": "一家每年處理逾 700 萬通支援電話的大型未具名公用事業公司將代理式對話 AI 部署至全體客戶；代理現處理約 40% 全部來電，其中逾 80% 無需真人即解決，平均每通成本下降約 50%。為單一未具名客戶案例，非產業平均。"
+          },
+          "tier": "B",
+          "title": "Agents, robots, and us: Skill partnerships in the age of AI",
+          "type": "industry-report",
+          "url": "https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai"
+        }
+      ]
     },
     "biz.customer-service.live-chat-support": {
       "weight": 1,
