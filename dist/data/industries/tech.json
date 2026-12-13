@@ -168,61 +168,219 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Mobile App Development in Software Development (Technology & IT).",
         "zh-TW": "科技與資訊・軟體開發中「行動 App 開發」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI coding assistants are now standard industry workflow: JetBrains 2025 found 85% of developers regularly use AI and 62% rely on at least one AI coding assistant/agent/editor, while DORA 2025 found 90% use AI at work. For mobile apps, AI can produce most first-draft code (UI, logic, tests) with humans reviewing and fixing platform APIs and release issues, fitting level 2. Mobile-specific adoption surveys are scarce, so confidence is medium.",
+        "zh-TW": "AI 程式助手已是軟體開發的業界常見流程：JetBrains 2025 調查 85% 開發者經常使用 AI、62% 依賴至少一種 AI 程式助手／代理／編輯器，DORA 2025 亦有 90% 受訪者在工作中使用 AI。行動 App 的核心編碼（UI、邏輯、測試草稿）多可由 AI 產出大部分初版，再由人類審核、修正平台 API 與上架問題，符合 2 級。惟行動專屬採用率調查較少，故信心中。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-10-22",
+          "direction": "up",
+          "fingerprint": "e218ad0f50bcbcba6f696864c19898927abf7475",
+          "publisher": "InfoWorld",
+          "summary": {
+            "en": "JetBrains 2025 survey of 24,534 developers in 194 countries: 85% regularly use AI for coding/development, 62% rely on at least one AI coding assistant/agent/editor, only 15% have not adopted.",
+            "zh-TW": "JetBrains 2025 調查 24,534 名開發者（194 國）：85% 經常使用 AI 做編碼與開發，62% 依賴至少一種 AI 程式助手、代理或編輯器，僅 15% 未採用。"
+          },
+          "tier": "B",
+          "title": "85% of developers use AI regularly – JetBrains survey",
+          "type": "industry-report",
+          "url": "https://www.infoworld.com/article/4077352/85-of-developers-use-ai-regularly-jetbrains-survey.html"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "74fecfedfafbec54aaee720883edd81ff0b71c52",
+          "publisher": "DevOps.com",
+          "summary": {
+            "en": "Reports DORA 2025 State of AI-Assisted Software Development: 90% of respondents use AI at work and most say it boosts productivity; no publication date shown on page, so date is null. About a third still distrust AI-generated code.",
+            "zh-TW": "報導 DORA 2025《State of AI-Assisted Software Development》：90% 受訪者工作中使用 AI，多數認為提升生產力；頁面未顯示發布日期，故 date 為 null。約三分之一仍不信任 AI 產生的程式碼。"
+          },
+          "tier": "B",
+          "title": "DORA 2025: Faster, But Are We Any Better?",
+          "type": "industry-report",
+          "url": "https://devops.com/dora-2025-faster-but-are-we-any-better"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-07-29",
+          "direction": "context",
+          "fingerprint": "a916672cb223edaa66b3461efc93b96ba4600384",
+          "publisher": "Stack Overflow",
+          "summary": {
+            "en": "Over 49,000 responses: 84% use or plan to use AI tools (76% in 2024), but 46% distrust output accuracy and 77% say vibe coding is not part of professional work, showing human review remains necessary.",
+            "zh-TW": "49,000+ 份回覆：84% 使用或計畫使用 AI 工具（2024 年 76%），但 46% 不信任輸出準確度，77% 表示 vibe coding 不是專業工作的一部分，顯示人類審核仍必要。"
+          },
+          "tier": "B",
+          "title": "Stack Overflow’s 2025 Developer Survey Reveals Trust in AI at an All Time Low",
+          "type": "industry-report",
+          "url": "https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey"
+        }
+      ]
     },
     "tech.software-development.game-programming": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Game Programming in Software Development (Technology & IT).",
         "zh-TW": "科技與資訊・軟體開發中「遊戲程式」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI use among game developers is widespread but assistive: SlashData Q3 2025 found 76% of professional game developers use AI to assist coding or generate assets, and Google Cloud/Harris Poll (615 developers) found 44% use it for code generation and scripting support. Core gameplay systems, engine integration and performance optimization remain human-led, fitting level 1 rather than 2.",
+        "zh-TW": "遊戲開發者使用 AI 已普遍但以輔助為主：SlashData Q3 2025 調查 76% 專業遊戲開發者用 AI 協助編碼或產生素材，Google Cloud／Harris Poll 615 人中 44% 用於程式碼生成與腳本支援。核心玩法系統、引擎整合與效能最佳化仍由人類主導判斷，AI 協助部分子任務，符合 1 級而非 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-02-25",
+          "direction": "up",
+          "fingerprint": "3c9bd2a3d7ad8c40186e1de0ccdc325c3fcdf414",
+          "publisher": "SlashData",
+          "summary": {
+            "en": "Q3 2025 survey of 2,000+ game developers: 66% use AI to assist coding or generate creative assets, rising to 76% among professionals; 68% agree AI accelerates development.",
+            "zh-TW": "Q3 2025 調查 2,000+ 名遊戲開發者：66% 正使用 AI 協助編碼或產生創意素材，專業開發者達 76%；68% 同意 AI 加速開發流程。"
+          },
+          "tier": "B",
+          "title": "What game developers think about AI",
+          "type": "industry-report",
+          "url": "https://www.slashdata.co/blog/what-game-developers-actually-think-about-ai"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "08b799ebb12b4b2a5495af536ac353e2bb83a766",
+          "publisher": "GamesBeat",
+          "summary": {
+            "en": "Google Cloud/Harris Poll surveyed 615 game developers in June–July 2025: 90% use AI in workflows, but 44% use it for code generation and scripting support; no publication date shown, so date is null.",
+            "zh-TW": "Google Cloud／Harris Poll 2025 年 6–7 月調查 615 名遊戲開發者：90% 已在工作流使用 AI，但用於程式碼生成與腳本支援者為 44%；頁面未顯示發布日期，故 date 為 null。"
+          },
+          "tier": "B",
+          "title": "90% of games devs are using AI in workflows | Google Cloud",
+          "type": "news",
+          "url": "https://gamesbeat.com/90-of-games-devs-are-using-ai-in-workflows-google-cloud/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-01-21",
+          "direction": "context",
+          "fingerprint": "1773441a85c98e5464ee7d3cff0eec3cd5767131",
+          "publisher": "Game Developer (GDC)",
+          "summary": {
+            "en": "GDC 2025 survey of 3,000+: 52% work at companies that implemented generative AI, 36% personally use it, and 30% believe generative AI negatively impacts the industry.",
+            "zh-TW": "GDC 2025 調查 3,000+ 人：52% 任職公司已導入生成式 AI、36% 個人使用，30% 認為生成式 AI 對遊戲產業有負面影響。"
+          },
+          "tier": "B",
+          "title": "GDC 2025 State of the Game Industry: Devs weigh in on layoffs, AI, and more",
+          "type": "industry-report",
+          "url": "https://www.gamedeveloper.com/business/gdc-2025-state-of-the-game-industry-devs-weigh-in-on-layoffs-ai-and-more"
+        }
+      ]
     },
     "tech.software-development.embedded-firmware": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Embedded Firmware in Software Development (Technology & IT).",
         "zh-TW": "科技與資訊・軟體開發中「嵌入式韌體」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI coding assistants are near-universal in embedded teams: Black Duck's 2025 survey of 785 professionals found 89.3% of organizations use them. But firmware involves hardware timing, memory limits and safety standards (e.g. ISO 26262, MISRA), and 21.1% of organizations lack confidence in preventing AI-introduced vulnerabilities, so humans still lead design, verification and safety judgment — level 1.",
+        "zh-TW": "嵌入式團隊使用 AI 程式助手已近乎普遍：Black Duck 2025 調查 785 名專業人士，89.3% 組織已使用 AI 程式助手。但韌體涉及硬體時序、記憶體限制與安全標準（如 ISO 26262、MISRA），21.1% 組織沒信心能防止 AI 引入漏洞，人類仍主導設計、驗證與安全判斷，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-30",
+          "direction": "up",
+          "fingerprint": "62d25d832f2f4fbeeba0004ffa79714c21c54e6d",
+          "publisher": "Cybersecurity Insiders",
+          "summary": {
+            "en": "Reports Black Duck's survey of 785 embedded professionals: 89.3% of companies use AI coding assistants, while 21.1% lack confidence in preventing AI-introduced defects or vulnerabilities.",
+            "zh-TW": "報導 Black Duck 調查 785 名嵌入式專業人士：89.3% 公司已使用 AI 程式助手，21.1% 組織沒信心防止 AI 引入缺陷或漏洞。"
+          },
+          "tier": "B",
+          "title": "AI and Supply Chain Transparency in Software Industry",
+          "type": "news",
+          "url": "https://www.cybersecurity-insiders.com/the-embedded-software-industry-in-2025-navigating-ai-adoption-and-supply-chain-transparency/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-08-26",
+          "direction": "context",
+          "fingerprint": "d2ff215b664c208c17473966a112c6883ce6c0e6",
+          "publisher": "Black Duck",
+          "summary": {
+            "en": "Vendor press release: Censuswide June 2025 survey of 785; 89.3% of organizations use AI coding assistants, 96.1% integrate open-source AI models into products, 21.1% lack confidence in preventing AI security vulnerabilities.",
+            "zh-TW": "廠商新聞稿：Censuswide 2025 年 6 月調查 785 人，89.3% 組織使用 AI 程式助手，96.1% 將開源 AI 模型整合進產品，21.1% 沒信心防止 AI 安全漏洞。"
+          },
+          "tier": "C",
+          "title": "New Black Duck Research Shows AI and Supply Chain Transparency Redefining Embedded Software Landscape",
+          "type": "company-statement",
+          "url": "https://news.blackduck.com/2025-08-26-New-Black-Duck-Research-Shows-AI-and-Supply-Chain-Transparency-Redefining-Embedded-Software-Landscape?asPDF=1"
+        }
+      ]
     },
     "tech.software-development.software-testing-qa": {
       "weight": 1,
@@ -352,201 +510,637 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Technical Documentation in Software Development (Technology & IT).",
         "zh-TW": "科技與資訊・軟體開發中「技術文件撰寫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Technical documentation is among the writing tasks with the highest AI output share: State of Docs 2025 found 60% of companies use generative AI in documentation workflows (31% often), mainly for writing and editing; Cherryleaf 2025 found 55% of technical communicators use AI regularly or semi-regularly for drafting, rephrasing and summarizing. AI producing most first drafts with human review is now common workflow — level 2.",
+        "zh-TW": "技術文件是 AI 產出占比最高的寫作型任務之一：State of Docs 2025 顯示 60% 公司已在文件工作流使用生成式 AI（31% 經常使用），主要用於寫作與編輯；Cherryleaf 2025 亦有 55% 技術傳播者定期或半定期使用 AI 起草、改寫與摘要。AI 產出大部分初稿、人類審核修正已是常見流程，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "90baf4ca26a4ae3c9417550c7106426afb8f0a68",
+          "publisher": "State of Docs",
+          "summary": {
+            "en": "60% of companies use generative AI in documentation workflows at least sometimes, 31% often, 25% not at all; main use is writing/editing and human oversight remains essential. No publication date shown, so date is null.",
+            "zh-TW": "60% 公司已至少有時在文件工作流使用生成式 AI、31% 經常使用、25% 完全不用；主要用途為寫作與編輯，報告強調人類監督仍不可或缺。頁面未顯示發布日期，故 date 為 null。"
+          },
+          "tier": "B",
+          "title": "State of Docs Report 2025 – AI and the future of docs",
+          "type": "industry-report",
+          "url": "https://www.stateofdocs.com/2025/ai-and-the-future-of-documentation"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-05-22",
+          "direction": "up",
+          "fingerprint": "3dd1c9df2565e107735205b1aa1659a1277f925d",
+          "publisher": "Cherryleaf",
+          "summary": {
+            "en": "April 2025 survey of 103 technical communication professionals: 55% use AI regularly or semi-regularly (drafting, rephrasing, summarizing, code examples), 15% avoid it entirely; most see AI as assistant, not replacement.",
+            "zh-TW": "2025 年 4 月調查 103 名技術傳播專業人士：55% 定期或半定期使用 AI（起草、改寫、摘要、程式範例），15% 完全避免；多數認為 AI 是助手而非替代者。"
+          },
+          "tier": "B",
+          "title": "Results from our “Using AI in techcomm” 2025 survey",
+          "type": "industry-report",
+          "url": "https://www.cherryleaf.com/2025/05/results-from-our-using-ai-in-techcomm-2025-survey/"
+        }
+      ]
     },
     "tech.software-development.legacy-code-migration": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Legacy Code Migration in Software Development (Technology & IT).",
         "zh-TW": "科技與資訊・軟體開發中「舊系統程式遷移」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Analysis and conversion in legacy migration are now largely AI-executed: in February 2026 Anthropic said Claude Code automates much COBOL modernization exploration/analysis, compressing timelines from years to quarters, and IBM's watsonx can refactor COBOL into Java; Kyndryl's 2025 survey of 500 leaders found nearly 90% have deployed or plan generative AI on mainframes. AI producing most code-understanding and conversion output with humans making migration decisions and validating fits level 2.",
+        "zh-TW": "舊系統遷移的分析與轉換已大規模由 AI 執行：2026 年 2 月 Anthropic 宣稱 Claude Code 可自動化 COBOL 現代化的大部分探索與分析、把時程從數年縮到數季，IBM 自家 watsonx 亦可把 COBOL 重構為 Java；Kyndryl 2025 調查 500 名領導者，近 90% 已部署或計畫在大型主機部署生成式 AI。AI 完成大部分程式理解與轉換產出、人類做遷移決策與驗證，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-02-23",
+          "direction": "up",
+          "fingerprint": "5c7952f80725cee1472e5f4b17435713621e4056",
+          "publisher": "Morningstar (MarketWatch)",
+          "summary": {
+            "en": "Anthropic said Claude Code automates parts of COBOL modernization, mapping dependencies across thousands of lines, enabling modernization in quarters instead of years; IBM shares fell 13.2% that day. IBM's CEO also said watsonx can refactor COBOL into Java.",
+            "zh-TW": "Anthropic 發文稱 Claude Code 可自動化 COBOL 現代化部分流程、對應數千行程式相依性，團隊可在數季而非數年完成現代化；IBM 股價當日跌 13.2%。IBM 執行長亦稱 watsonx 可把 COBOL 重構為 Java。"
+          },
+          "tier": "B",
+          "title": "IBM's stock heads for worst month in 34 years - and Anthropic is partly to blame",
+          "type": "news",
+          "url": "https://www.morningstar.com/news/marketwatch/20260223444/ibms-stock-heads-for-worst-month-in-34-years-and-anthropic-is-partly-to-blame"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-09",
+          "direction": "up",
+          "fingerprint": "3ff57148a41586a8316e403a94de8fed0abe8770",
+          "publisher": "Technology Magazine",
+          "summary": {
+            "en": "Kyndryl's third annual mainframe modernization survey of 500 business/IT leaders: nearly 90% have implemented or plan generative AI on mainframes, modernization ROI 288%–362%, and 74% still rely on external providers.",
+            "zh-TW": "Kyndryl 第三年大型主機現代化調查 500 名企業與 IT 領導者：近 90% 已實施或計畫在大型主機實施生成式 AI，現代化專案 ROI 288%–362%，74% 仍依賴外部供應商支援。"
+          },
+          "tier": "B",
+          "title": "Kyndryl Study: Mainframe Projects Triple Investment Returns",
+          "type": "news",
+          "url": "https://technologymagazine.com/news/kyndryl-study-mainframe-projects-triple-investment-returns"
+        }
+      ]
     },
     "tech.software-development.software-architecture": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Software Architecture in Software Development (Technology & IT).",
         "zh-TW": "科技與資訊・軟體開發中「軟體架構設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI in software architecture mainly assists peripheral subtasks: IcePanel's 2025 survey found 37% use AI in some workflows and 33% are still exploring, mainly for diagram generation, docs and design validation as a thinking partner; InfoQ 2025 placed AI-assisted development at early majority and agentic AI only at innovator. Core architecture decisions and trade-off judgment remain human-led — level 1.",
+        "zh-TW": "AI 在軟體架構中主要協助周邊子任務：IcePanel 2025 調查顯示 37% 在部分工作流使用 AI、33% 仍在探索，主要用途是產生圖表、撰寫文件與設計驗證（當思考夥伴）；InfoQ 2025 亦把 AI 輔助開發列為 early majority、agentic AI 僅 innovator。核心架構決策與取捨判斷仍由人類主導，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-04-28",
+          "direction": "context",
+          "fingerprint": "ce14472216fca5a483b10be0272c49ce2ee97119",
+          "publisher": "InfoQ",
+          "summary": {
+            "en": "InfoQ editors/experts: AI-assisted development is early majority, agentic AI only innovator (large trust gap); architects must ensure AI tools raise efficiency without lowering quality, and prompt-governance tooling is immature.",
+            "zh-TW": "InfoQ 編輯與專家評估：AI 輔助開發為 early majority、agentic AI 為 innovator（信任缺口大）；架構師需確保 AI 工具提升效率而不降低品質，提示治理工具尚未成熟。"
+          },
+          "tier": "B",
+          "title": "InfoQ Software Architecture and Design Trends Report - 2025",
+          "type": "industry-report",
+          "url": "https://www.infoq.com/articles/architecture-trends-2025/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-01-21",
+          "direction": "up",
+          "fingerprint": "99e2303ecbffb7af702bdeaed213638df9d370d5",
+          "publisher": "IcePanel (Medium)",
+          "summary": {
+            "en": "75 respondents (57% architects): 44% use AI/LLMs for documentation, 37% use AI in some workflows, 33% exploring, 19% not started; main uses are diagram generation, docs and design validation, seen as augmentation not replacement.",
+            "zh-TW": "75 名受訪者（57% 架構師）：44% 使用 AI/LLM 做文件，37% 在部分工作流使用 AI、33% 探索中、19% 未開始；主要用途為圖表生成、文件與設計驗證，受訪者視 AI 為增強而非取代。"
+          },
+          "tier": "C",
+          "title": "State of Software Architecture Report — 2025",
+          "type": "industry-report",
+          "url": "https://icepanel.medium.com/state-of-software-architecture-report-2025-12178cbc5f93"
+        }
+      ]
     },
     "tech.hardware-semiconductors.ic-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of IC Design in Hardware & Semiconductors (Technology & IT).",
         "zh-TW": "科技與資訊・硬體與半導體中「晶片設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI EDA is in production flows: Cadence reported Cerebrus used in well over 1,000 tapeouts by April 2025 and Synopsys DSO.ai in 100 commercial tapeouts. But tools mainly search PPA settings in digital implementation while architecture, RTL intent and signoff remain engineer-led, so level 1 not 2.",
+        "zh-TW": "AI EDA 已進入量產流程：Cadence 稱 Cerebrus 至 2025 年 4 月已用於逾 1,000 次 tapeout，Synopsys DSO.ai 亦有百次級商業 tapeout。但工具主要在數位實作階段搜尋 PPA 參數，架構、RTL 意圖與 signoff 仍由工程師主導，故為 1 級而非 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "4d06498c72e4849a3faf816563c103508726b4fb",
+          "publisher": "Silicon & Systems",
+          "summary": {
+            "en": "Ledger of public records: Cadence said in April 2025 Cerebrus was used in well over 1,000 tapeouts; DSO.ai reached 100 commercial tapeouts by Feb 2023; page shows no publication date.",
+            "zh-TW": "彙整公開紀錄：Cadence 2025 年 4 月稱 Cerebrus 已用於逾 1,000 次 tapeout，DSO.ai 2023 年 2 月達 100 次商業 tapeout；頁面未顯示發布日期。"
+          },
+          "tier": "B",
+          "title": "What Commercial AI EDA Has Actually Put Through Tapeout",
+          "type": "news",
+          "url": "https://www.siliconandsystems.com/en/articles/ai-eda-commercial-tapeouts/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "fingerprint": "6059afde4149e82c006f22b0bbce9d769fc3b750",
+          "publisher": "Chip Dispatch",
+          "summary": {
+            "en": "The three EDA vendors claim 10x-50x RTL gains, but figures are vendor-reported and nothing is generally available yet; page shows no date.",
+            "zh-TW": "三大 EDA 廠 agentic 工具宣稱 10–50 倍 RTL 增益，但數字皆廠商報告且尚無一般可用（GA）版本；頁面未顯示日期。"
+          },
+          "tier": "B",
+          "title": "Cadence, Synopsys, Siemens Race to Level-5 Autonomous Chip Design",
+          "type": "news",
+          "url": "https://chipdispatch.com/articles/cadence-synopsys-siemens-race-to-level-5-autonomous-chip-design-8cb667e8"
+        }
+      ]
     },
     "tech.hardware-semiconductors.pcb-layout": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of PCB Layout in Hardware & Semiconductors (Technology & IT).",
         "zh-TW": "科技與資訊・硬體與半導體中「PCB 佈線」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial tools such as Allegro X AI automate placement, power pours and critical-net routing; Qualcomm reported 60-70% design-time savings on low-to-medium complexity boards. High-complexity boards, critical-trace cleanup and SI judgment remain designer-led, so level 1.",
+        "zh-TW": "Allegro X AI 等商用工具已能自動 placement、電源銅箔與關鍵訊號 routing，Qualcomm 低中複雜度板案例省 60–70% 設計時間。但高複雜度板、關鍵走線清理與訊號完整性判斷仍靠設計師，業界尚未普遍由 AI 完成大部分產出，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-06-18",
+          "direction": "up",
+          "fingerprint": "3e4bd0c611b94bb53528843056a564c941e9fd03",
+          "publisher": "I-Connect007 / Design007 Magazine",
+          "summary": {
+            "en": "Industry media notes Allegro X AI, Zuken AIPR and Siemens Process Prediction bring AI to placement/routing; routing consumes up to 30% of designer time.",
+            "zh-TW": "產業媒體指出 Allegro X AI、Zuken AIPR、Siemens Process Prediction 已將 AI 導入 placement 與 routing，routing 約占設計師 30% 時間。"
+          },
+          "tier": "B",
+          "title": "Beyond Design: The Metamorphosis of the PCB Router",
+          "type": "news",
+          "url": "https://iconnect007.com/article/145769/beyond-design-the-metamorphosis-of-the-pcb-router/145766/design"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-24",
+          "direction": "up",
+          "fingerprint": "530a49305e764763c9993874f08716841613726e",
+          "publisher": "EMA Design Automation",
+          "summary": {
+            "en": "Qualcomm low/medium boards reached ~97-100% layout completion in 4-6 minutes of AI runtime, saving 60-70% design time; critical traces finished manually.",
+            "zh-TW": "Qualcomm 低中複雜度板以 X AI 達 97–100% 佈局完成度、AI 執行 4–6 分鐘，整體省 60–70% 設計時間，關鍵走線仍人工完成。"
+          },
+          "tier": "C",
+          "title": "PCB Design Time Savings with AI: Qualcomm Case Story",
+          "type": "company-statement",
+          "url": "https://www.ema-eda.com/ema-resources/case-study/qualcomm-saves-up-to-60-70-of-vital-design-time-with-allegro-x-ai/"
+        }
+      ]
     },
     "tech.hardware-semiconductors.hardware-verification": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Hardware Verification in Hardware & Semiconductors (Technology & IT).",
         "zh-TW": "科技與資訊・硬體與半導體中「硬體驗證」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Cadence ChipStack and Synopsys verification agents are in early use at Altera, NVIDIA, Qualcomm and AMD, claiming a five-week verification loop cut to under a day. As of mid-2026 they remain early access/evaluation, not GA, with engineers leading plans and signoff, so level 1.",
+        "zh-TW": "Cadence ChipStack、Synopsys 驗證 agent 已在 Altera、NVIDIA、Qualcomm、AMD 等早期用戶試用，宣稱驗證迴圈由五週縮至一天內。但 2026 年中仍屬 early access／評估、未 GA，驗證計畫與簽核判斷仍由工程師主導，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "6059afde4149e82c006f22b0bbce9d769fc3b750",
+          "publisher": "Chip Dispatch",
+          "summary": {
+            "en": "ChipStack in early access since Feb 2026 claims a five-week verification loop cut to under a day (>40x); early users include Altera, NVIDIA, Qualcomm; no date shown.",
+            "zh-TW": "ChipStack 自 2026 年 2 月 early access，宣稱五週驗證迴圈縮至一天內（逾 40 倍），早期用戶含 Altera、NVIDIA、Qualcomm；頁面未顯示日期。"
+          },
+          "tier": "B",
+          "title": "Cadence, Synopsys, Siemens Race to Level-5 Autonomous Chip Design",
+          "type": "news",
+          "url": "https://chipdispatch.com/articles/cadence-synopsys-siemens-race-to-level-5-autonomous-chip-design-8cb667e8"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-07-29",
+          "direction": "up",
+          "fingerprint": "c83d692b2ac59aa726ed63d655762900d19b49c2",
+          "publisher": "Futurum Group",
+          "summary": {
+            "en": "Synopsys verification agent claims up to 50x faster validated RTL and +20% coverage; AMD evaluation showed 25-40% debug cycle reduction.",
+            "zh-TW": "Synopsys 驗證 agent 宣稱至多 50 倍 validated RTL 速度、覆蓋率 +20%，AMD 評估中 debug 週期降 25–40%。"
+          },
+          "tier": "B",
+          "title": "Synopsys, Cadence, and Siemens Take Agentic Chip Design Autonomous at DAC",
+          "type": "industry-report",
+          "url": "https://futurumgroup.com/insights/synopsys-cadence-and-siemens-take-agentic-chip-design-autonomous-at-dac/"
+        }
+      ]
     },
     "tech.hardware-semiconductors.thermal-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Thermal Design in Hardware & Semiconductors (Technology & IT).",
         "zh-TW": "科技與資訊・硬體與半導體中「散熱設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Physics-AI thermal simulation is commercializing: Vinci launched in Dec 2025 claiming deployment at three leading semiconductor manufacturers, and Synopsys claims >100x faster thermal simulation via AI surrogates. Cooling architecture, boundary conditions and test correlation remain engineer-led, so level 1.",
+        "zh-TW": "物理 AI 熱模擬已商用化：Vinci 2025 年 12 月推出平台並稱已部署於 3 家領先半導體廠，Synopsys 以 AI surrogate 宣稱熱模擬快逾 100 倍。但散熱架構選擇、邊界條件與實測校準仍由熱工程師主導，AI 主要加速模擬子任務，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "613168ff6508cb127026af4c550d223af54fba8c",
+          "publisher": "iTechGuides",
+          "summary": {
+            "en": "Vinci emerged Dec 2, 2025 with $46M funding, claiming deployment at three leading semiconductor manufacturers and validation by over half of top-20 firms; no publication date shown.",
+            "zh-TW": "Vinci 2025-12-02 推出物理 AI 熱模擬、募資 4,600 萬美元，稱已部署於 3 家領先半導體廠、逾半數前 20 大廠驗證過；頁面未顯示發布日期。"
+          },
+          "tier": "B",
+          "title": "Vinci Emerges from Stealth: Physics AI for Semiconductor Simulation",
+          "type": "news",
+          "url": "https://www.itechguides.com/vinci-emerges-from-stealth-to-transform-semiconductor-design-and-simulation/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "2af39bd152d7397b6d849fbccb9fe1c208e0ad37",
+          "publisher": "NVIDIA",
+          "summary": {
+            "en": "Synopsys integrates PhysicsNeMo AI surrogates into SeaScape to predict thermal behavior, claiming over 100x faster thermal simulation; no date shown.",
+            "zh-TW": "Synopsys 將 PhysicsNeMo AI surrogate 整合進 SeaScape 預測熱行為，宣稱熱模擬快逾 100 倍；頁面未顯示日期。"
+          },
+          "tier": "C",
+          "title": "Synopsys Accelerates Chip-to-System Engineering",
+          "type": "company-statement",
+          "url": "https://www.nvidia.com/en-eu/case-studies/synopsys/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-07-29",
+          "direction": "context",
+          "fingerprint": "c83d692b2ac59aa726ed63d655762900d19b49c2",
+          "publisher": "Futurum Group",
+          "summary": {
+            "en": "Synopsys introduced an autonomous CAE workflow using Ansys Icepak for GPU cooling simulation setup and processing, a newly announced capability.",
+            "zh-TW": "Synopsys 推出以 Ansys Icepak 自主執行 GPU 散熱模擬設定與前後處理的 CAE workflow，仍屬新發布功能。"
+          },
+          "tier": "B",
+          "title": "Synopsys, Cadence, and Siemens Take Agentic Chip Design Autonomous at DAC",
+          "type": "industry-report",
+          "url": "https://futurumgroup.com/insights/synopsys-cadence-and-siemens-take-agentic-chip-design-autonomous-at-dac/"
+        }
+      ]
     },
     "tech.hardware-semiconductors.semiconductor-process-engineering": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Semiconductor Process Engineering in Hardware & Semiconductors (Technology & IT).",
         "zh-TW": "科技與資訊・硬體與半導體中「半導體製程工程」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "APC, yield prediction and AI scheduling are deployed in advanced fabs; TSMC says APC controls tools and ADC intercepts/classifies defects, and SEMI reports AI scheduling lifting throughput 9%. Process development, recipe design and excursion judgment remain engineer-led, so level 1.",
+        "zh-TW": "APC、良率預測與 AI 排程已在先進廠部署，台積電稱 APC 控制機台、ADC 自動攔截分類缺陷，SEMI 報告 AI 排程使產出 +9%。但製程開發、recipe 設計與異常處置判斷仍由製程工程師主導，AI 為輔助最佳化，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-07-15",
+          "direction": "up",
+          "fingerprint": "8aa3509334b52e8ead942bd28a8b761c2ec77205",
+          "publisher": "TSMC",
+          "summary": {
+            "en": "TSMC says deep learning/image recognition are widely applied in advanced packaging fabs, with APC controlling tools, ADC intercepting/classifying defects, and automated yield prediction.",
+            "zh-TW": "台積電稱深度學習與影像辨識廣泛用於先進封裝廠，APC 控制機台、ADC 自動攔截分類缺陷、自動良率預測與最佳化。"
+          },
+          "tier": "B",
+          "title": "Intelligent Packaging Fab",
+          "type": "company-statement",
+          "url": "https://www.tsmc.com/english/dedicatedFoundry/services/apm_intelligent_packaging_fab"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "f322fba1f1d678ee2c7923684b67a009970a3e37",
+          "publisher": "SEMI / Porsche Consulting",
+          "summary": {
+            "en": "SEMI Smart Manufacturing Report 2024: AI scheduling achieved 9% throughput increase and 15% rise in operator value-added time; exact publication date not shown.",
+            "zh-TW": "SEMI Smart Manufacturing Report 2024 顯示 AI 排程使產出 +9%、操作員增值時間 +15%；白皮書頁面未顯示確切發布日期。"
+          },
+          "tier": "B",
+          "title": "From Hype to Impact: Realizing AI's Potential in Semiconductor Manufacturing",
+          "type": "industry-report",
+          "url": "https://www.criticalmanufacturing.com/wp-content/uploads/2025/11/SEMI_White-paper_From-Hype-to-Impact-Realizing-AI-potential-in-semiconductors-manufacturing.pdf"
+        }
+      ]
     },
     "tech.hardware-semiconductors.wafer-fab-operation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Wafer Fab Operation in Hardware & Semiconductors (Technology & IT).",
         "zh-TW": "科技與資訊・硬體與半導體中「晶圓廠操作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "300mm fab material handling, dispatch and tool control are highly automated: TSMC integrates MES, APC and AMHS, with AI supervising systems that control physical equipment and humans in the loop for exceptions. Automation produces most operational output with human oversight as standard practice, so level 2.",
+        "zh-TW": "300mm 廠的物料搬運、派工與機台控制已高度自動化：台積電以 MES、APC、AMHS 整合智慧自動化，AI 監督控制實體設備的系統，人類以 human-in-the-loop 監督異常。核心操作產出主要由自動化系統完成、人審核修正，為業界常見流程，故 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "robot",
+          "date": "2026-07-15",
+          "direction": "up",
+          "fingerprint": "8aa3509334b52e8ead942bd28a8b761c2ec77205",
+          "publisher": "TSMC",
+          "summary": {
+            "en": "TSMC intelligent automation integrates MES, APC and AMHS; AI/ML with human-in-the-loop supervises systems controlling physical equipment, with real-time dispatch/transfer.",
+            "zh-TW": "台積電智慧自動化整合 MES、APC、AMHS，AI/ML 與 human-in-the-loop 監督控制實體設備的智慧系統，即時派工與傳送指令。"
+          },
+          "tier": "B",
+          "title": "Intelligent Packaging Fab",
+          "type": "company-statement",
+          "url": "https://www.tsmc.com/english/dedicatedFoundry/services/apm_intelligent_packaging_fab"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "robot",
+          "date": "2025-09-12",
+          "direction": "context",
+          "fingerprint": "7f4a433de1ab3942df7b7ed61d55a65f9493e78d",
+          "publisher": "DIGITIMES",
+          "summary": {
+            "en": "At SEMICON Taiwan 2025 experts described a shift toward AI-powered 24/7 lights-out factories, with AI optimizing scheduling and AMHS, an ongoing transition.",
+            "zh-TW": "SEMICON Taiwan 2025 專家稱產業朝 AI 驅動 24/7 無燈工廠演進，AI 已用於排程與 AMHS 最佳化，但屬進行中的轉變。"
+          },
+          "tier": "B",
+          "title": "The 'Lights-Out' Factory: How AI is Revolutionizing Semiconductor Production",
+          "type": "news",
+          "url": "https://www.digitimes.com/news/a20250912PR202/semiconductor-industry-nvidia.html?chid=9"
+        }
+      ]
     },
     "tech.hardware-semiconductors.failure-analysis": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Failure Analysis in Hardware & Semiconductors (Technology & IT).",
         "zh-TW": "科技與資訊・硬體與半導體中「失效分析」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Samsung's Defect Agent was reported in production use in Nov 2026, cutting defect root-cause analysis from hours to minutes and proposing countermeasures; TSMC's ADC also auto-classifies defects. Final judgment remains with engineers and public deployment is limited to leading fabs, so level 1.",
+        "zh-TW": "Samsung Defect Agent 已於 2026 年 11 月報導在產線使用，把數小時的缺陷根因分析縮至數分鐘並提出對策；台積電 ADC 亦自動分類缺陷。但最終判斷與驗證仍由工程師負責，且僅少數領先廠公開部署，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-12-01",
+          "direction": "up",
+          "fingerprint": "12c13ecda49a89132e810714c512bd926d1a3a0e",
+          "publisher": "Enterprise AI Case Studies",
+          "summary": {
+            "en": "Citing The Herald Business (Nov 17, 2026): Defect Agent is in production use and being refined, cutting analysis from several hours to minutes.",
+            "zh-TW": "引述 Herald Business 2026-11-17 報導：Defect Agent 已在產線使用並持續精進，分析由數小時縮至數分鐘。"
+          },
+          "tier": "B",
+          "title": "Samsung's AI Defect Agent traces chip defects in minutes",
+          "type": "news",
+          "url": "https://case-studies.ai/case-studies/production-and-quality/PQ-082-wafer-defect-root-cause-agent-samsung/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-11-16",
+          "direction": "up",
+          "fingerprint": "a80065cebebdbe13f2227bb58af56e1217a9bfa8",
+          "publisher": "Samsung Semiconductor",
+          "summary": {
+            "en": "Samsung says six task agents link anomaly detection, root-cause determination and countermeasures, with engineers validating suspects and making final judgments.",
+            "zh-TW": "Samsung 稱六個 Task Agent 串聯異常偵測、根因判定與對策，工程師專注驗證嫌疑機台與最終判斷。"
+          },
+          "tier": "C",
+          "title": "Defect Agent: Advancing Semiconductor Defect Control through AI",
+          "type": "company-statement",
+          "url": "https://semiconductor.samsung.com/news-events/tech-blog/defect-agent-advancing-semiconductor-defect-control-through-ai"
+        }
+      ]
     },
     "tech.cybersecurity.penetration-testing": {
       "weight": 1,
@@ -630,81 +1224,249 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#14",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of SOC Threat Detection in Cybersecurity (Technology & IT).",
         "zh-TW": "科技與資訊・資訊安全中「SOC 威脅偵測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "A 2026 survey found 40% of security teams use AI daily and 72% of AI users cut investigation time by at least 25%, so commercial AI SOC tools assist triage and investigation. But 57% still require human review of every AI decision before closing an alert and none grant full unsupervised autonomy, so humans lead core judgment: level 1, not 2.",
+        "zh-TW": "2026 年調查顯示 40% 資安團隊每日使用 AI、72% 使用者調查時間至少縮短 25%，商用 AI SOC 工具已協助告警分流與調查。但 57% 仍要求人類審核每項 AI 決策才能結案，且無受訪者給予完全無監督自主權，核心判斷仍由人類主導，故為 1 級而非 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-09-09",
+          "direction": "up",
+          "fingerprint": "41cb7e4e00a4b32aba552a6d6fe527bf526e79b1",
+          "publisher": "Help Net Security",
+          "summary": {
+            "en": "Citing Prophet Security's 2026 survey: 40% of teams use AI daily and 56% are evaluating or piloting; 72% of AI users cut investigation time by at least 25%, but 57% require human review of every AI decision and none grant full autonomy.",
+            "zh-TW": "轉述 Prophet Security 2026 調查：40% 團隊每日用 AI、56% 評估或試點中；72% AI 使用者調查時間至少縮短 25%，但 57% 要求人類審核每項 AI 決策、無人給予完全自主權。"
+          },
+          "tier": "B",
+          "title": "Gartner: 70% of SOCs will pilot AI agents. Only 15% will see results",
+          "type": "news",
+          "url": "https://www.helpnetsecurity.com/2026/09/09/prophet-security-evaluating-ai-soc-agents/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-03",
+          "direction": "context",
+          "fingerprint": "496d15c767af62875008cacc77f78d1a3d322bf4",
+          "publisher": "SANS Institute",
+          "summary": {
+            "en": "SANS 2025 survey: only half of organizations use AI for cybersecurity tasks and 66% report excessive AI false positives; adoption clusters in lower-complexity tasks such as alert enrichment and anomaly detection.",
+            "zh-TW": "SANS 2025 調查：僅半數組織將 AI 用於資安任務，66% 反映 AI 產生過多誤報；採用集中在告警豐富化與異常偵測等低複雜度任務。"
+          },
+          "tier": "B",
+          "title": "SANS 2025 AI Survey: Measuring AI’s Impact on Security Three Years Later",
+          "type": "industry-report",
+          "url": "https://www.Sans.Org/white-papers/sans-2025-ai-survey-measuring-ai-impact-security-three-years-later"
+        }
+      ]
     },
     "tech.cybersecurity.vulnerability-research": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#15",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Vulnerability Research in Cybersecurity (Technology & IT).",
         "zh-TW": "科技與資訊・資訊安全中「漏洞研究」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI materially assists vulnerability discovery: DARPA AIxCC finalists found 54 of 63 synthetic vulnerabilities across 54 million lines of code, patched 43, and found 18 real unknown flaws; Google's Big Sleep found CVE-2025-6965. But these are competition and large-lab deployments, with humans leading validation, disclosure and patch decisions, not yet the common majority workflow: level 1.",
+        "zh-TW": "AI 已能實質協助弱點發現：DARPA AIxCC 決賽系統在 5,400 萬行程式碼中找到 63 個合成弱點中的 54 個、修補 43 個，並發現 18 個真實未知弱點；Google Big Sleep 也找到 CVE-2025-6965。但這些屬競賽與大型實驗室部署，驗證、揭露與修補決策仍由人類主導，尚未成為一般弱點研究的常見多數流程，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "8e546509bd16636bceaf0939fb64d48790597aa5",
+          "publisher": "DARPA",
+          "summary": {
+            "en": "DARPA official results (no publication date shown on page): finalists analyzed over 54 million lines of code, found 54 of 63 synthetic vulnerabilities (86%), patched 43 (68%), found 18 real vulnerabilities with 11 patches, at about $152 per task.",
+            "zh-TW": "DARPA 官方結果（頁面未顯示發布日期）：決賽系統分析逾 5,400 萬行程式碼，找到 63 個合成弱點中 54 個（86%）、修補 43 個（68%），另發現 18 個真實弱點並提供 11 個修補，平均每任務約 152 美元。"
+          },
+          "tier": "A",
+          "title": "AI Cyber Challenge marks pivotal inflection point for cyber defense",
+          "type": "regulatory",
+          "url": "https://www.darpa.mil/news/2025/aixcc-results"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-07-16",
+          "direction": "up",
+          "fingerprint": "41b90cb5ab9dd9c69269e1181bb0db67bafb5a9e",
+          "publisher": "The Hacker News",
+          "summary": {
+            "en": "Google's Big Sleep (DeepMind and Project Zero), combined with threat intelligence, found SQLite CVE-2025-6965 (CVSS 7.2, affecting versions before 3.50.2), which Google said was known only to threat actors.",
+            "zh-TW": "Google Big Sleep（DeepMind 與 Project Zero）結合威脅情報找到 SQLite CVE-2025-6965（CVSS 7.2，影響 3.50.2 以前版本），Google 稱其原僅為威脅行為者所知。"
+          },
+          "tier": "B",
+          "title": "Google AI \"Big Sleep\" Stops Exploitation of Critical SQLite Vulnerability Before Hackers Act",
+          "type": "news",
+          "url": "https://thehackernews.com/2025/07/google-ai-big-sleep-stops-exploitation.html"
+        }
+      ]
     },
     "tech.cybersecurity.security-audit": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#16",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Security Audit in Cybersecurity (Technology & IT).",
         "zh-TW": "科技與資訊・資訊安全中「資安稽核」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI adoption in audit functions rose from 8% to 21% in one year, with teams using generative AI to draft narratives, accelerate control mapping and analyze evidence at scale, and early adopters reporting up to 8,000 audit hours saved annually. But adoption remains a minority, many deployments stall in pilot mode, and audit opinions and risk judgment remain with humans and licensed auditors: level 1.",
+        "zh-TW": "稽核功能 AI 採用率一年內由 8% 升至 21%，團隊用生成式 AI 起草敘述、加速控制對應與大規模分析證據，早期採用者宣稱每年省下多達 8,000 稽核小時。但採用仍屬少數、許多部署停在試點，且稽核意見與風險判斷仍由人類與持牌稽核者負責，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-10-16",
+          "direction": "up",
+          "fingerprint": "ea4361be1f1bba9d84741d03eb54fd1848d1695f",
+          "publisher": "CPA Practice Advisor",
+          "summary": {
+            "en": "Reporting AuditBoard's 2025 Risk Intelligence Report (survey of over 400 global risk leaders, platform covering over half the Fortune 500): audit AI adoption rose 8% to 21%, with early adopters saving up to 8,000 hours annually and 20-40% productivity gains.",
+            "zh-TW": "轉述 AuditBoard 2025 Risk Intelligence Report（逾 400 名全球風險主管調查、平台涵蓋逾半 Fortune 500）：稽核 AI 採用率 8%→21%，早期採用者每年省多達 8,000 小時、生產力提升 20–40%。"
+          },
+          "tier": "B",
+          "title": "AI Adoption in Audit is On the Rise",
+          "type": "news",
+          "url": "https://www.cpapracticeadvisor.com/2025/10/16/ai-adoption-in-audit-is-on-the-rise/171067/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-10-29",
+          "direction": "context",
+          "fingerprint": "ea1874c791005589296c2bd112e2a3c43334497a",
+          "publisher": "Business Wire (Vanta)",
+          "summary": {
+            "en": "Vanta-commissioned Sapio Research survey of 3,500 IT and business leaders: 76% say AI and automation reduce security/compliance burnout, and organizations spend 12 weeks a year on compliance tasks; vendor-released, context only.",
+            "zh-TW": "Vanta 委託 Sapio Research 調查 3,500 名 IT 與業務主管：76% 表示 AI 與自動化降低資安/合規團隊倦怠，組織每年花 12 週處理合規任務；屬廠商發布，僅作脈絡。"
+          },
+          "tier": "C",
+          "title": "Vanta State of Trust 2025: AI Threats Outpace Security Expertise",
+          "type": "company-statement",
+          "url": "https://www.businesswire.com/news/home/20251029144534/en/Vanta-State-of-Trust-2025-AI-Threats-Outpace-Security-Expertise"
+        }
+      ]
     },
     "tech.cybersecurity.incident-response": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#17",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Incident Response in Cybersecurity (Technology & IT).",
         "zh-TW": "科技與資訊・資訊安全中「事件應變」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "SANS 2025 found only 33% of organizations use AI to investigate incidents and 26% to respond, with adoption in support functions such as alert enrichment; IBM/Ponemon's 600-organization study links extensive security AI and automation to $1.9M lower breach costs and an 80-day shorter lifecycle. Commercial tools assist subtasks, but containment and response decisions remain human-led: level 1.",
+        "zh-TW": "SANS 2025 調查顯示僅 33% 組織用 AI 調查事件、26% 用於應變，採用集中在告警豐富化等支援功能；IBM/Ponemon 600 家組織研究顯示廣泛使用資安 AI 與自動化者平均少 190 萬美元外洩成本、生命週期短 80 天。工具已商用協助子任務，但圍堵與應變決策仍由人類主導，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-03",
+          "direction": "up",
+          "fingerprint": "496d15c767af62875008cacc77f78d1a3d322bf4",
+          "publisher": "SANS Institute",
+          "summary": {
+            "en": "Only 33% of organizations use AI to investigate incidents and 26% to respond; 75% expect AI to complement SIEM/SOAR/EDR over the next three years, only 13% expect full replacement.",
+            "zh-TW": "僅 33% 組織用 AI 調查事件、26% 用於應變；75% 預期 AI 未來三年是補充 SIEM/SOAR/EDR，僅 13% 預期完全取代。"
+          },
+          "tier": "B",
+          "title": "SANS 2025 AI Survey: Measuring AI’s Impact on Security Three Years Later",
+          "type": "industry-report",
+          "url": "https://www.Sans.Org/white-papers/sans-2025-ai-survey-measuring-ai-impact-security-three-years-later"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-07-30",
+          "direction": "up",
+          "fingerprint": "613c176bf4535031f122ab5c264f7ba64967d47a",
+          "publisher": "IBM Newsroom",
+          "summary": {
+            "en": "Ponemon Institute study sponsored and analyzed by IBM, covering breaches at 600 organizations globally from March 2024 to February 2025: extensive security AI and automation users saved an average $1.9M and cut breach lifecycle by 80 days; global average cost was $4.44M.",
+            "zh-TW": "Ponemon Institute 執行、IBM 贊助分析，涵蓋 2024-03 至 2025-02 全球 600 家組織外洩事件：廣泛使用資安 AI 與自動化者平均省 190 萬美元成本、外洩生命週期短 80 天；全球平均成本 444 萬美元。"
+          },
+          "tier": "B",
+          "title": "IBM Report: 13% Of Organizations Reported Breaches Of AI Models Or Applications, 97% Of Which Reported Lacking Proper AI Access Controls",
+          "type": "industry-report",
+          "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls?gh_src=my.greenhouse.searchpage%25252F2%25252Fpage%25252F4%25252Fpage%25252F4%25252Fpage%25252F4%25252Fpage%25252F2%25252Fpage%25252F2%25252Fpage%25252F2%25252Fpage%25252F2%25252Fpage%25252F4%25252Fpage%25252F2%25252Fpage%25252F2%25252Fpage%25252F2%25252Fpage%25252F4%25252Fpage%25252F4%25252Fpage%25252F4%25252Fpage%25252F4%25252F&asPDF=1"
+        }
+      ]
     },
     "tech.cybersecurity.cryptography": {
       "weight": 1,
@@ -730,261 +1492,823 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#18",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Phishing Analysis in Cybersecurity (Technology & IT).",
         "zh-TW": "科技與資訊・資訊安全中「釣魚郵件分析」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Phishing detection/prevention and semantic content analysis are mandatory features in Gartner's email security market definition, with tools supporting investigation and automated remediation; Gmail's ML defenses reportedly stop over 99.9% of spam, phishing and malware, nearly 15 billion unwanted emails daily. Classification and blocking of the vast majority is automated, with humans handling exceptions and false-positive appeals, as common industry practice: level 2.",
+        "zh-TW": "釣魚偵測/預防與語意內容分析已是 Gartner 定義的 email security 市場必備功能，工具支援調查與自動修復；Gmail 的 ML 防線據 Google 自述阻擋逾 99.9% 垃圾/釣魚/惡意郵件、每日近 150 億封。絕大多數釣魚郵件的分類與攔截由系統自動完成，人類只處理例外與誤判申訴，為業界常見流程，故 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-07-15",
+          "direction": "up",
+          "fingerprint": "805cb6619503b2662c1b3371d1060db2c259107b",
+          "publisher": "Gartner",
+          "summary": {
+            "en": "Gartner market definition (last updated 2026-07-15): mandatory email security features include spam filtering, attachment inspection and quarantining, URL analysis, phishing detection/prevention and semantic content analysis, with investigation and automated remediation support.",
+            "zh-TW": "Gartner 市場定義（最後更新 2026-07-15）：email security 必備功能含垃圾過濾、附件檢查與隔離、URL 分析、釣魚偵測/預防、語意內容分析，並支援調查與自動修復。"
+          },
+          "tier": "B",
+          "title": "What is Email Security? Market Definition",
+          "type": "industry-report",
+          "url": "https://www.gartner.com/en/insights/gartner-market-overviews/email-security"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "e869eb2592be94cd7d370e500bbac9166b8e0ed9",
+          "publisher": "Leave Me Alone",
+          "summary": {
+            "en": "Summarizing Google's public claims (no publication date shown on page): in May 2026 Google said Gmail stops over 99.9% of spam, phishing and malware, nearly 15 billion unwanted emails daily; RETVec raised spam detection 38% and cut false positives 19.4%. Vendor-reported figures.",
+            "zh-TW": "整理 Google 公開說法（頁面未顯示發布日期）：2026-05 Google 稱 Gmail 防線阻擋逾 99.9% 垃圾/釣魚/惡意郵件、每日近 150 億封；RETVec 使垃圾偵測率提升 38%、誤報率降 19.4%。數字為廠商自報。"
+          },
+          "tier": "C",
+          "title": "AI Spam Filtering: How Gmail's Machine Learning Works and What It Misses",
+          "type": "news",
+          "url": "https://leavemealone.com/blog/ai-spam-filtering/"
+        }
+      ]
     },
     "tech.cloud-infrastructure.cloud-architecture": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#19",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Cloud Architecture in Cloud & Infrastructure (Technology & IT).",
         "zh-TW": "科技與資訊・雲端與基礎設施中「雲端架構」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Pulumi's 2026 survey of 510 platform, DevOps and product engineers found only 4% use no AI, but AI is used most for code review (70%), security scanning (56%) and cost optimization (52%); authoring infrastructure code trails at 29%. While 81% let agents change production, 62% require approval and only 19% allow autonomous changes, so humans still lead architecture decisions: level 1.",
+        "zh-TW": "Pulumi 2026 年調查 510 名平台／DevOps／產品工程師，僅 4% 完全不用 AI，但 AI 最常用於程式審查（70%）、安全掃描（56%）與成本最佳化（52%），撰寫基礎設施程式碼僅 29%、為所有用途最低。81% 允許 agent 變更正式環境，其中 62% 需核准、僅 19% 可自主執行，顯示架構設計與核准仍由人類主導，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "db0c76926035df8bc2e82a7227633f0f6e17f0c0",
+          "publisher": "Pulumi",
+          "summary": {
+            "en": "Survey of 510 engineers: only 4% use no AI, IaC authoring is 29%, and 81% let agents change production but 62% require approval vs 19% autonomous. No publication date shown on page, so date is null.",
+            "zh-TW": "調查 510 名工程師：僅 4% 不用 AI，撰寫 IaC 僅 29%，81% 允許 agent 改正式環境但 62% 需核准、19% 可自主。頁面未標示發布日期，故 date 為 null。"
+          },
+          "tier": "B",
+          "title": "State of Agentic Infrastructure 2026 | Pulumi",
+          "type": "industry-report",
+          "url": "https://www.pulumi.com/state-of-agentic-infrastructure/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-23",
+          "direction": "context",
+          "fingerprint": "31d0c4c89c99b1ea733cc1f8cb16147bb86c4142",
+          "publisher": "Google",
+          "summary": {
+            "en": "DORA 2025 surveyed nearly 5,000 technology professionals: 90% use AI and 65% rely heavily on it, yet 30% trust it little or not at all; Google calls AI a supportive tool, not a substitute for human judgment.",
+            "zh-TW": "DORA 2025 調查近 5,000 名科技專業人員，90% 使用 AI、65% 高度依賴，但 30% 對 AI 幾乎不信任，Google 指 AI 是支援工具而非人類判斷的替代品。"
+          },
+          "tier": "B",
+          "title": "How are developers using AI? Inside Google's 2025 DORA report",
+          "type": "industry-report",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/dora-report-2025/"
+        }
+      ]
     },
     "tech.cloud-infrastructure.network-administration": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#20",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Network Administration in Cloud & Infrastructure (Technology & IT).",
         "zh-TW": "科技與資訊・雲端與基礎設施中「網路管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Gartner's 2025 Market Guide for Network Automation Platforms reports 67% of enterprise network activity remains manual, with most organizations stuck in automation islands. Gartner in 2024 placed intelligent automation in the Trough of Disillusionment, 5-10 years from mainstream adoption, so AI assists sub-tasks while humans lead: level 1.",
+        "zh-TW": "Gartner 2025 年網路自動化平台市場指南指出 67% 企業網路活動仍為手動，多數組織困在「自動化孤島」。Gartner 2024 年亦稱智慧自動化仍處幻滅低谷、需 5–10 年才達主流採用，AI 僅協助分析與部分自動化子任務，核心判斷仍由人類主導，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-04-16",
+          "direction": "context",
+          "fingerprint": "534436a0acb3c1048c50048ce4445ac376e521f5",
+          "publisher": "Itential",
+          "summary": {
+            "en": "Citing Gartner's 2025 Market Guide: 67% of enterprise network activity remains manual and most organizations are stuck in automation islands that cannot scale.",
+            "zh-TW": "引述 Gartner 2025 市場指南：67% 企業網路活動仍為手動，多數組織困在無法擴展的自動化孤島。"
+          },
+          "tier": "B",
+          "title": "What Gartner’s 2025 Market Guide Means for Network Leaders & Why It’s Time to Rethink Your Automation Strategy",
+          "type": "industry-report",
+          "url": "https://www.itential.com/resource/blog/what-gartners-2025-market-guide-means-for-network-leaders-why-its-time-to-rethink-your-automation-strategy/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2024-09-18",
+          "direction": "up",
+          "fingerprint": "eb49ba045de55902a0261d2cb1a9e7d8a3948a19",
+          "publisher": "Gartner",
+          "summary": {
+            "en": "Gartner said under 10% of enterprises automated over half of network activities in mid-2023; intelligent automation was in the Trough of Disillusionment, 5-10 years from mainstream, with 30% by 2026 a forecast.",
+            "zh-TW": "Gartner 稱 2023 年中不到 10% 企業自動化過半網路活動，智慧自動化處幻滅低谷、預估 5–10 年達主流；2026 年 30% 為預測值。"
+          },
+          "tier": "B",
+          "title": "Gartner Says 30% of Enterprises Will Automate More Than Half of Their Network Activities by 2026",
+          "type": "industry-report",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2024-09-18-gartner-says-30-percent-of-enterprises-will-automate-more-than-half-of-their-network-activities-by-2026?utm_source=chatgpt.com"
+        }
+      ]
     },
     "tech.cloud-infrastructure.devops-ci-cd": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#21",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of DevOps / CI-CD in Cloud & Infrastructure (Technology & IT).",
         "zh-TW": "科技與資訊・雲端與基礎設施中「DevOps／CI-CD」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "DORA 2025 (nearly 5,000 respondents) found 90% use AI, 65% rely heavily and over 80% report productivity gains; in Pulumi 2026, 45% say agents handle half or more of infra work, with AI in code review at 70% and incident response at 47%. AI and pipelines produce most output under human approval gates (62%), a common workflow: level 2.",
+        "zh-TW": "DORA 2025 調查近 5,000 人，90% 使用 AI、65% 高度依賴、逾 80% 稱生產力提升；Pulumi 2026 調查中 45% 稱 agent 已處理一半以上基礎設施工作，AI 用於程式審查達 70%、事件回應 47%。產出多由 AI／管線完成、人類以核准閘門審核（62% 需核准）已成常見流程，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-23",
+          "direction": "up",
+          "fingerprint": "31d0c4c89c99b1ea733cc1f8cb16147bb86c4142",
+          "publisher": "Google",
+          "summary": {
+            "en": "Of nearly 5,000 respondents, 90% use AI (up 14 points year on year), 65% rely heavily and over 80% report productivity gains, though delivery instability also rose.",
+            "zh-TW": "近 5,000 名受訪者中 90% 使用 AI（較前一年增 14%）、65% 高度依賴、逾 80% 稱生產力提升，但交付不穩定亦上升。"
+          },
+          "tier": "B",
+          "title": "How are developers using AI? Inside Google's 2025 DORA report",
+          "type": "industry-report",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/dora-report-2025/"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "db0c76926035df8bc2e82a7227633f0f6e17f0c0",
+          "publisher": "Pulumi",
+          "summary": {
+            "en": "Among 510 engineers, 45% say agents handle half or more of infra work; AI is used for code review by 70% and incident response by 47%, with 62% requiring approval for production changes. No date shown.",
+            "zh-TW": "510 名工程師中 45% 稱 agent 處理一半以上基礎設施工作，AI 用於程式審查 70%、事件回應 47%，正式環境變更 62% 需核准。頁面未標示日期。"
+          },
+          "tier": "B",
+          "title": "State of Agentic Infrastructure 2026 | Pulumi",
+          "type": "industry-report",
+          "url": "https://www.pulumi.com/state-of-agentic-infrastructure/"
+        }
+      ]
     },
     "tech.cloud-infrastructure.site-reliability-engineering": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#22",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Site Reliability Engineering in Cloud & Infrastructure (Technology & IT).",
         "zh-TW": "科技與資訊・雲端與基礎設施中「網站可靠性工程 SRE」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Dynatrace's 2026 survey of 919 large-enterprise IT leaders found half of SREs use AI for automated incident response and 58% for model-performance monitoring, but teams deliberately prioritize visibility and human oversight before expanding automation. Catchpoint 2025 found median toil rose from 25% to 30%, so AI has not taken over core reliability judgment: level 1.",
+        "zh-TW": "Dynatrace 2026 年調查 919 名大型企業 IT 主管，半數 SRE 使用 AI 自動化事件回應、58% 用 AI 監控模型表現，但團隊刻意優先可見性與人類監督再擴大自動化。Catchpoint 2025 報告更顯示營運瑣事中位數由 25% 升至 30%，AI 尚未接管核心可靠性判斷，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-08-25",
+          "direction": "up",
+          "fingerprint": "0867d3c227636c9ac5716eb9b8d51e25e37c8cbe",
+          "publisher": "Business Wire (Dynatrace)",
+          "summary": {
+            "en": "Survey of 919 IT leaders at enterprises with $500M+ revenue (Oct 2025-Jan 2026): half of SREs use AI for automated incident response and 58% monitor model performance and accuracy with AI.",
+            "zh-TW": "調查 919 名年營收 5 億美元以上企業 IT 主管（2025 年 10 月至 2026 年 1 月）：半數 SRE 用 AI 自動化事件回應，58% 用 AI 監控模型表現與準確度。"
+          },
+          "tier": "B",
+          "title": "As AI Scales Across Enterprises, Breaking Points Emerge",
+          "type": "industry-report",
+          "url": "https://www.businesswire.com/news/home/20260825738551/en/As-AI-Scales-Across-Enterprises-Breaking-Points-Emerge"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "fingerprint": "fbcc10d079ef515be1ebd09d31dffdd7923bbd37",
+          "publisher": "APMdigest",
+          "summary": {
+            "en": "Citing Catchpoint's 2025 SRE Report: median toil rose from 25% in 2024 to 30%, and 37% took a cautious approach to AI. No publication date shown.",
+            "zh-TW": "引述 Catchpoint 2025 SRE 報告：營運瑣事中位數由 2024 年 25% 升至 30%，37% 受訪者對 AI 採謹慎態度。頁面未標示發布日期。"
+          },
+          "tier": "B",
+          "title": "Maximizing Resilience: Insights from the 2025 SRE Report | APMdigest",
+          "type": "news",
+          "url": "https://www.apmdigest.com/maximizing-resilience-insights-2025-sre-report"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "db0c76926035df8bc2e82a7227633f0f6e17f0c0",
+          "publisher": "Pulumi",
+          "summary": {
+            "en": "Among 510 engineers, 64% use AI for infrastructure monitoring and 45% for auto-remediation, but only 12% run fully autonomous monitoring; most suggest fixes (37%) or remediate with approval (31%). No date shown.",
+            "zh-TW": "510 名工程師中 64% 用 AI 監控基礎設施、45% 自動修復，但僅 12% 完全自主監控，多數為建議修復（37%）或核准後修復（31%）。頁面未標示日期。"
+          },
+          "tier": "B",
+          "title": "State of Agentic Infrastructure 2026 | Pulumi",
+          "type": "industry-report",
+          "url": "https://www.pulumi.com/state-of-agentic-infrastructure/"
+        }
+      ]
     },
     "tech.cloud-infrastructure.data-center-physical-ops": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#23",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Data Center Physical Ops in Cloud & Infrastructure (Technology & IT).",
         "zh-TW": "科技與資訊・雲端與基礎設施中「資料中心實體維運」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is used for sensor analytics and predictive maintenance, and robots are deployed for rack transport, inventory and inspection, with Meta/Microsoft testing arms for transceiver/cabling work. But Uptime's 2025 survey shows only 35% trust AI for equipment control and 14% for configuration changes; physical repair remains technician-led, so level 1.",
+        "zh-TW": "AI 已用於感測分析與預測維護，機器人已部署於機櫃搬運、盤點與巡檢，Meta、Microsoft 測試機械臂換光模組與佈線。但 Uptime 2025 調查顯示僅 35% 業者信任 AI 控制設備、14% 接受組態變更，實體維修仍以技師為主，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "fingerprint": "1971f9dfdeda160bf1e999612e7aeb303639ea35",
+          "publisher": "Uptime Institute",
+          "summary": {
+            "en": "Survey of 800+ operators (Apr-May 2025): most allow AI for sensor analytics/predictive maintenance but not configuration changes, equipment control or staff management; report dated July 2025 only.",
+            "zh-TW": "2025 年 4–5 月逾 800 家業者調查：多數接受 AI 分析感測數據與預測維護，但不接受組態變更、設備控制或人員管理；報告僅標示 2025 年 7 月。"
+          },
+          "tier": "B",
+          "title": "Uptime Institute Global Data Center Survey 2025",
+          "type": "industry-report",
+          "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "8cc58bc3d1441dab0bccc06e51bc9d96fa1b48e1",
+          "publisher": "w.media",
+          "summary": {
+            "en": "Meta has deployed autonomous robots for rack transport, inventory and inspection and tests arms for cabling; Microsoft develops transceiver-replacement robots; no date shown.",
+            "zh-TW": "Meta 已部署自主機器人做機櫃搬運、盤點與巡檢並測試機械臂佈線，Microsoft 研發換光模組機器人；頁面未顯示日期。"
+          },
+          "tier": "B",
+          "title": "Aye robots: The exciting new world of physical AI!",
+          "type": "news",
+          "url": "https://w.media/special-feature-aye-robots-the-exciting-new-world-of-physical-ai/"
+        }
+      ]
     },
     "tech.cloud-infrastructure.database-administration": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#24",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Database Administration in Cloud & Infrastructure (Technology & IT).",
         "zh-TW": "科技與資訊・雲端與基礎設施中「資料庫管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Oracle Autonomous AI Database is commercially deployed and automatically patches, tunes, scales and applies security updates without human intervention; a 2025 IDC customer study found DBA teams 66% more efficient, each managing 8.7 more databases. The U.S. BLS notes cloud lets fewer administrators serve more companies, projecting 0% DBA job growth 2025-35 vs 9% for architects: routine administration is largely system-done with humans designing and supervising, level 2.",
+        "zh-TW": "Oracle Autonomous AI Database 已商用並自動執行修補、調校、擴縮與安全更新、無需人類介入，2025 年 IDC 客戶研究顯示 DBA 團隊效率提升 66%、每位 DBA 可多管理 8.7 個資料庫。美國勞工統計局亦指雲端使更少管理員服務更多公司，DBA 就業 2025–35 年預估成長 0%、架構師成長 9%，例行管理多由系統完成、人類轉向設計與監督，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-06-17",
+          "direction": "up",
+          "fingerprint": "983b7d70710f690f79efa9a088f9cb07cdfc2600",
+          "publisher": "Oracle",
+          "summary": {
+            "en": "Oracle announced Autonomous AI Database Serverless generally available on AWS, automatically patching, tuning and scaling without human intervention; citing 2025 IDC research: DBA efficiency +66%, 8.7 more databases per DBA, unplanned downtime -91%.",
+            "zh-TW": "Oracle 宣布 Autonomous AI Database Serverless 在 AWS 正式可用，自動修補、調校、擴縮無需人類介入；引述 2025 IDC 研究：DBA 效率 +66%、每人多管 8.7 個資料庫、非計畫停機 -91%。"
+          },
+          "tier": "C",
+          "title": "Run a Self-Managed Oracle Database in AWS with Autonomous AI Database Serverless",
+          "type": "company-statement",
+          "url": "https://blogs.oracle.com/cloud-infrastructure/oracle-autonomous-ai-database-serverless"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "fingerprint": "5d41bed95da5fcbe3f52e6eabb32307dfbfd68de",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "summary": {
+            "en": "In 2025 there were about 75,000 DBA jobs and 69,500 architect jobs; BLS projects 0% DBA growth vs 9% for architects in 2025-35, noting cloud lets fewer administrators serve more companies. No publication date shown.",
+            "zh-TW": "2025 年 DBA 約 75,000 個職位、架構師 69,500 個；2025–35 年 DBA 就業預估成長 0%、架構師 9%，BLS 指雲端使更少管理員服務更多公司。頁面未標示發布日期。"
+          },
+          "tier": "A",
+          "title": "Database Administrators and Architects",
+          "type": "labor-data",
+          "url": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm"
+        }
+      ]
     },
     "tech.data-ai.data-analysis": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#25",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Data Analysis in Data & AI (Technology & IT).",
         "zh-TW": "科技與資訊・資料與 AI中「資料分析」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Alteryx's 2025 survey of 1,400 analysts found 97% have adopted AI and 98% save time (8.6 hours per week on average); Gartner's survey of 403 analytics/AI leaders found over half of organizations use AI for automated insights and natural-language queries. Routine analytical output is largely AI-generated with humans reviewing and interpreting strategically: level 2.",
+        "zh-TW": "Alteryx 2025 年調查 1,400 名分析人員，97% 已採用 AI、98% 稱節省時間（平均每週 8.6 小時）；Gartner 調查 403 名分析／AI 主管，逾半組織已用 AI 做自動化洞察與自然語言查詢。例行分析產出多由 AI 生成、人類審核並做策略詮釋已成常見流程，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-02-26",
+          "direction": "up",
+          "fingerprint": "7040688fdf16c4f6b05fca7641ca094d1b6406c0",
+          "publisher": "Alteryx",
+          "summary": {
+            "en": "Survey of 1,400 analysts: 97% adopted AI and 87% analytics automation; 98% save time, averaging 8.6 hours weekly, yet still spend 10-11 hours weekly preparing data.",
+            "zh-TW": "調查 1,400 名分析人員：97% 採用 AI、87% 採用分析自動化，98% 節省時間、平均每週 8.6 小時，但仍每週花 10–11 小時準備資料。"
+          },
+          "tier": "B",
+          "title": "From Behind-the-Scenes to Center Stage: The Evolving Role of Data Analysts",
+          "type": "industry-report",
+          "url": "https://devweb3.alteryx.com/blog/from-behind-the-scenes-to-center-stage-the-evolving-role-of-data-analysts"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-06-18",
+          "direction": "up",
+          "fingerprint": "15d2e485f41919a6eee3ff228eacaf65cb337349",
+          "publisher": "Gartner",
+          "summary": {
+            "en": "Survey of 403 analytics/AI leaders (Oct-Dec 2024): over 50% of organizations use AI tools for automated insights and natural-language queries; the 75% by 2027 figure is a forecast.",
+            "zh-TW": "2024 年 10–12 月調查 403 名分析／AI 主管，逾 50% 組織已用 AI 工具做自動化洞察與自然語言查詢；75%（2027 年）為預測值。"
+          },
+          "tier": "B",
+          "title": "Gartner Predicts 75% of Analytics Content to Use GenAI for Enhanced Contextual Intelligence by 2027",
+          "type": "industry-report",
+          "url": "https://emt.gartnerweb.com/en/newsroom/press-releases/2025-06-18-gartner-predicts-75-percent-of-analytics-content-to-use-genai-for-enhanced-contextual-intelligence-by-2027"
+        }
+      ]
     },
     "tech.data-ai.data-engineering": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#26",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Data Engineering in Data & AI (Technology & IT).",
         "zh-TW": "科技與資訊・資料與 AI中「資料工程」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "dbt Labs' 2025 report found 80% of data practitioners use AI in their workflows, mainly to reduce drudgery and generate repetitive code such as dbt YAML, concluding AI augments rather than replaces data teams. With 56% still citing data quality as a problem, pipeline design, modeling and quality judgment remain human-led: level 1.",
+        "zh-TW": "dbt Labs 2025 年報告顯示 80% 資料從業人員在工作流程中使用 AI，主要用途為減少瑣事與產生重複性程式碼（如 dbt YAML），報告結論為 AI 增強而非取代資料團隊。56% 受訪者仍指資料品質為問題，管線設計、資料建模與品質判斷仍由人類主導，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-05-16",
+          "direction": "up",
+          "fingerprint": "2e0fb64ff395dd2d0a544b7619904835ade023de",
+          "publisher": "dbt Labs",
+          "summary": {
+            "en": "80% of data practitioners use AI, mainly to reduce drudgery and generate repetitive code; 56% cite data quality as a problem, and the report frames AI as augmenting, not replacing, data teams.",
+            "zh-TW": "80% 資料從業人員使用 AI，主要減少瑣事與產生重複程式碼；56% 指資料品質為問題，報告定位 AI 為增強而非取代資料團隊。"
+          },
+          "tier": "B",
+          "title": "The state of analytics engineering in 2025: A summary",
+          "type": "industry-report",
+          "url": "https://www.getdbt.com/blog/state-of-analytics-engineering-2025-summary"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-23",
+          "direction": "context",
+          "fingerprint": "31d0c4c89c99b1ea733cc1f8cb16147bb86c4142",
+          "publisher": "Google",
+          "summary": {
+            "en": "In DORA 2025, 90% of nearly 5,000 respondents use AI, but 30% trust its output little or not at all, indicating engineering output still requires human review.",
+            "zh-TW": "DORA 2025 近 5,000 名受訪者 90% 使用 AI，但 30% 幾乎不信任 AI 產出，顯示工程產出仍需人類審核判斷。"
+          },
+          "tier": "B",
+          "title": "How are developers using AI? Inside Google's 2025 DORA report",
+          "type": "industry-report",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/dora-report-2025/"
+        }
+      ]
     },
     "tech.data-ai.machine-learning-engineering": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#27",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Machine Learning Engineering in Data & AI (Technology & IT).",
         "zh-TW": "科技與資訊・資料與 AI中「機器學習工程」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Stack Overflow's 2025 survey of over 49,000 developers found 84% use or plan to use AI tools, but only 31% use AI agents, 38% do not plan to, and 46% distrust AI output accuracy. AutoML and AI tools assist sub-tasks widely, while model design, deployment and reliability judgment remain human-led: level 1.",
+        "zh-TW": "Stack Overflow 2025 年調查逾 49,000 名開發者，84% 使用或計畫使用 AI 工具，但僅 31% 使用 AI agent、38% 不計畫使用，46% 不信任 AI 產出準確度。AutoML／AI 工具協助子任務已普及，惟模型設計、部署與可靠性判斷仍由人類主導，符合 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-07-29",
+          "direction": "up",
+          "fingerprint": "a916672cb223edaa66b3461efc93b96ba4600384",
+          "publisher": "Stack Overflow",
+          "summary": {
+            "en": "Over 49,000 developers in 177 countries: 84% use or plan to use AI tools, only 31% use AI agents, 46% distrust AI output accuracy, and 64% do not see AI as a job threat.",
+            "zh-TW": "逾 49,000 名、177 國開發者：84% 使用或計畫使用 AI 工具，僅 31% 使用 AI agent，46% 不信任 AI 產出準確度，64% 不認為 AI 威脅其工作。"
+          },
+          "tier": "B",
+          "title": "Stack Overflow’s 2025 Developer Survey Reveals Trust in AI at an All Time Low",
+          "type": "industry-report",
+          "url": "https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-23",
+          "direction": "context",
+          "fingerprint": "31d0c4c89c99b1ea733cc1f8cb16147bb86c4142",
+          "publisher": "Google",
+          "summary": {
+            "en": "In DORA 2025, 90% of nearly 5,000 respondents use AI and 65% rely heavily, but AI adoption correlates with rising delivery instability, so human oversight remains essential.",
+            "zh-TW": "DORA 2025 近 5,000 人中 90% 使用 AI、65% 高度依賴，但 AI 採用與交付不穩定上升相關，人類監督仍不可缺。"
+          },
+          "tier": "B",
+          "title": "How are developers using AI? Inside Google's 2025 DORA report",
+          "type": "industry-report",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/dora-report-2025/"
+        }
+      ]
     },
     "tech.data-ai.data-labeling": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#28",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Data Labeling in Data & AI (Technology & IT).",
         "zh-TW": "科技與資訊・資料與 AI中「資料標註」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Peer-reviewed research showed ChatGPT beat crowd workers on four of five annotation tasks over 2,382 tweets at under $0.003 per annotation, about twenty times cheaper than MTurk. Scale AI cut over 200 staff and 500 global contractors in 2025, indicating shrinking generalist human labeling; automated pre-labeling with human review is now common: level 2 (not 3).",
+        "zh-TW": "同儕審查研究顯示 ChatGPT 在 2,382 則推文的五項標註任務中四項準確度勝過眾包工作者，每筆成本低於 0.003 美元、約為 MTurk 的二十分之一。Scale AI 2025 年裁減逾 200 名員工與 500 名全球承包者，顯示一般性人工標註需求收縮，自動預標註加人類審核已成常見流程，符合 2 級（不提 3 級）。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2023-03-27",
+          "direction": "up",
+          "fingerprint": "e60802a1a9f1fc1c0183e6850d470132bd69f203",
+          "publisher": "arXiv (Gilardi, Alizadeh & Kubli; later PNAS)",
+          "summary": {
+            "en": "On 2,382 tweets, ChatGPT zero-shot accuracy beat crowd workers on four of five tasks, with intercoder agreement above both crowd workers and trained annotators, at under $0.003 per annotation, about 20 times cheaper.",
+            "zh-TW": "2,382 則推文樣本：ChatGPT 零樣本準確度在五項任務中四項勝過眾包工作者，編碼者一致性勝過眾包與受訓標註者，每筆成本低於 0.003 美元、約便宜 20 倍。"
+          },
+          "tier": "B",
+          "title": "ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2303.15056?context=cs"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "bce82f0cb7b8076993220381bad913622db3b2f8",
+          "publisher": "Tom's Hardware",
+          "summary": {
+            "en": "After Meta's $14.3 billion investment, Scale AI laid off over 200 staff (about 900 employees at start of July) and cut 500 global contractors, with the CEO citing overly rapid GenAI capacity expansion. No publication date shown.",
+            "zh-TW": "Meta 投資 143 億美元後，Scale AI 裁減逾 200 名員工（7 月初員工約 900 人）並與 500 名全球承包者解約，執行長稱生成式 AI 產能擴張過快。頁面未標示發布日期。"
+          },
+          "tier": "B",
+          "title": "Scale AI lays off 200 employees, one month after Meta's $14 billion investment — says it scaled up too quickly",
+          "type": "news",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/scale-ai-lays-off-200-employees-one-month-after-metas-usd14-billion-investment-says-it-scaled-up-too-quickly"
+        }
+      ]
     },
     "tech.data-ai.bi-reporting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#29",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of BI Reporting in Data & AI (Technology & IT).",
         "zh-TW": "科技與資訊・資料與 AI中「BI 報表」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Gartner's survey of 403 analytics/AI leaders found over half of organizations use AI for automated insights and natural-language queries, so routine reports and charts are largely AI-generated with humans reviewing semantic layers and metric definitions. Alteryx found 97% of analysts use AI, saving 8.6 hours weekly: level 2.",
+        "zh-TW": "Gartner 調查 403 名分析／AI 主管，逾半組織已用 AI 做自動化洞察與自然語言查詢，例行報表與圖表產出多由 AI 生成、人類審核語意層與指標定義。Alteryx 調查亦顯示 97% 分析人員採用 AI、平均每週省 8.6 小時，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-06-18",
+          "direction": "up",
+          "fingerprint": "15d2e485f41919a6eee3ff228eacaf65cb337349",
+          "publisher": "Gartner",
+          "summary": {
+            "en": "Survey of 403 leaders (Oct-Dec 2024): over 50% of organizations use AI for automated insights and natural-language queries; Gartner also warns of risks from unvalidated autonomous actions.",
+            "zh-TW": "2024 年 10–12 月調查 403 名主管，逾 50% 組織用 AI 做自動化洞察與自然語言查詢；Gartner 同時警告未驗證自主行動的風險。"
+          },
+          "tier": "B",
+          "title": "Gartner Predicts 75% of Analytics Content to Use GenAI for Enhanced Contextual Intelligence by 2027",
+          "type": "industry-report",
+          "url": "https://emt.gartnerweb.com/en/newsroom/press-releases/2025-06-18-gartner-predicts-75-percent-of-analytics-content-to-use-genai-for-enhanced-contextual-intelligence-by-2027"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-02-26",
+          "direction": "up",
+          "fingerprint": "7040688fdf16c4f6b05fca7641ca094d1b6406c0",
+          "publisher": "Alteryx",
+          "summary": {
+            "en": "Among 1,400 analysts, 97% adopted AI and 87% analytics automation; 98% save time, averaging 8.6 hours per week.",
+            "zh-TW": "1,400 名分析人員中 97% 採用 AI、87% 採用分析自動化，98% 節省時間、平均每週 8.6 小時。"
+          },
+          "tier": "B",
+          "title": "From Behind-the-Scenes to Center Stage: The Evolving Role of Data Analysts",
+          "type": "industry-report",
+          "url": "https://devweb3.alteryx.com/blog/from-behind-the-scenes-to-center-stage-the-evolving-role-of-data-analysts"
+        }
+      ]
     },
     "tech.data-ai.prompt-engineering": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#30",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Prompt Engineering in Data & AI (Technology & IT).",
         "zh-TW": "科技與資訊・資料與 AI中「提示工程」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "A 1 December 2026 count of 64,254 postings at 1,027 companies found only 1 titled prompt engineer versus 276 titled AI engineer; prompting has been absorbed into other roles (42 of 135 companies hiring AI engineers require it). As models handle plain instructions, dedicated prompt crafting is largely done by models and general engineers with human output review: level 2.",
+        "zh-TW": "2026 年 12 月 1 日對 1,027 家公司、64,254 個職缺的計數顯示僅 1 個職缺以 prompt engineer 為職稱，相較 AI engineer 有 276 個；提示技能已併入其他職位（135 家招募 AI engineer 的公司中 42 家要求提示技能）。模型理解自然指令能力提升使專職提示撰寫多由模型與一般工程師完成、人類審核輸出，符合 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "93fea74a2dd8124c83431ce0d88fb1c6ea47913d",
+          "publisher": "newroles.ai",
+          "summary": {
+            "en": "Count on 1 December 2026 of 64,254 postings at 1,027 companies: only 1 prompt engineer title vs 276 AI engineer titles; 42 of 135 companies hiring AI engineers require prompting skills. No publication date shown.",
+            "zh-TW": "2026 年 12 月 1 日計數 1,027 家公司 64,254 個職缺，僅 1 個 prompt engineer 職稱、276 個 AI engineer；42/135 家招募 AI engineer 的公司要求提示技能。頁面未標示發布日期。"
+          },
+          "tier": "B",
+          "title": "Is prompt engineering dead? What job postings show (2026)",
+          "type": "labor-data",
+          "url": "https://newroles.ai/blog/is-prompt-engineering-dead"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-07-29",
+          "direction": "context",
+          "fingerprint": "a916672cb223edaa66b3461efc93b96ba4600384",
+          "publisher": "Stack Overflow",
+          "summary": {
+            "en": "Among over 49,000 developers, 84% use or plan to use AI tools and about 77% say vibe coding is not part of their professional workflow, showing prompting is a general skill rather than a dedicated role.",
+            "zh-TW": "逾 49,000 名開發者中 84% 使用或計畫使用 AI 工具、約 77% 稱 vibe coding 非其專業流程，顯示提示使用已普及為一般技能而非專職。"
+          },
+          "tier": "B",
+          "title": "Stack Overflow’s 2025 Developer Survey Reveals Trust in AI at an All Time Low",
+          "type": "industry-report",
+          "url": "https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey"
+        }
+      ]
     },
     "tech.it-support.help-desk-support": {
       "weight": 1,
@@ -1052,61 +2376,203 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#31",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of System Administration in IT Support (Technology & IT).",
         "zh-TW": "科技與資訊・IT 支援中「系統管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AIOps and AI agents are widely piloted: Gartner's 2025 survey found 75% piloting/deploying some AI agents and 60% piloting/scaling embedded agent automation. But only 15% are considering/piloting/deploying fully autonomous agents; detection/RCA assist while change execution needs human approval, so level 1.",
+        "zh-TW": "AIOps 與 AI agent 已普遍試點：Gartner 2025 調查 75% 受訪者已試點/部署某種 AI agent，60% 試點或擴展內嵌 agent 自動化。但僅 15% 考慮/試點/部署全自主 agent，異常偵測與根因分析為輔助、變更執行仍需人核准，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2025-09-30",
+          "direction": "up",
+          "fingerprint": "61847552c06fa0c2f78a4c85a694bde9d54be6b7",
+          "publisher": "Gartner",
+          "summary": {
+            "en": "Survey of 360 IT leaders (May-Jun 2025): 75% piloting/deploying AI agents, but only 15% fully autonomous; 7% strongly agree agents replace workers in 2-4 years.",
+            "zh-TW": "2025 年 5–6 月 360 位 IT 主管調查：75% 已試點/部署 AI agent，但僅 15% 涉及全自主 agent，7% 強烈同意兩至四年內取代員工。"
+          },
+          "tier": "B",
+          "title": "Gartner Survey Finds Just 15% of IT Application Leaders Are Considering, Piloting, or Deploying Fully Autonomous AI Agents",
+          "type": "industry-report",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2025-09-30-gartner-survey-finds-just-15-percent-of-it-application-leaders-are-considering-piloting-or-deploying-fully-autonomous-ai-agents"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "fingerprint": "9a4a94a59af3776f949bef2b8c677d1ddbe1c596",
+          "publisher": "Gartner",
+          "summary": {
+            "en": "Gartner: 60% of organizations piloting/scaling embedded AI agent automation; agents handle simple defined tasks with human-in-the-loop ~95% in 2025; no publication date shown.",
+            "zh-TW": "Gartner 稱 60% 組織已試點或擴展內嵌 AI agent 自動化，現階段 agent 自動化簡單明確任務、人類迴圈比例 2025 年約 95%；頁面未顯示發布日期。"
+          },
+          "tier": "B",
+          "title": "Gartner Reprint",
+          "type": "industry-report",
+          "url": "https://www.gartner.com/doc/reprints?id=1-2MYB8FBO&ct=260305&st=sb"
+        }
+      ]
     },
     "tech.it-support.it-procurement": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-13#32",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of IT Procurement in IT Support (Technology & IT).",
         "zh-TW": "科技與資訊・IT 支援中「IT 採購」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is used for spend analysis, supplier discovery, pricing intelligence and contract review: Economist Impact's 2025 survey found ~40% using agentic AI cross-functionally, with procurement among the most adopted areas. But only ~10% fully integrated and ~20% support fully automated procurement; negotiation and supplier selection remain human-led, so level 1.",
+        "zh-TW": "AI 已用於支出分析、供應商探索、價格情報與合約審閱：Economist Impact 2025 調查約 40% 企業已跨功能使用 agentic AI，採購為採用最廣領域之一。但僅約一成全面整合、僅兩成支持全自動採購，議價與供應商選擇判斷仍由人主導，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "954df98544762445121c97d492a70b6364d746a9",
+          "publisher": "Economist Impact",
+          "summary": {
+            "en": "Survey of 400+ US/Europe executives (Jan-Mar 2025): ~40% use agentic AI cross-functionally, only 1 in 10 fully integrated, 1 in 5 support fully automated procurement; dated 2025 only.",
+            "zh-TW": "2025 年 1–3 月逾 400 位美歐高階主管調查：約 40% 跨功能使用 agentic AI、僅一成全面整合、僅兩成支持全自動採購；報告僅標示 2025 年。"
+          },
+          "tier": "B",
+          "title": "How far will AI agents go? The advance of AI tools and agents into procurement and supply chains",
+          "type": "industry-report",
+          "url": "https://insights.economistenterprise.com/projects/next-gen-supply-chains/images/articles/2025/GEP5-BriefingPaper1_A4_final.pdf"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "8fa56eb237280c62c12c53706050b1ebee1c24fd",
+          "publisher": "Deloitte",
+          "summary": {
+            "en": "Survey of 250+ CPOs across 40 countries: ~20% of budget to procurement technology (nearly 2x 2023); digital masters averaged 2.8x GenAI return; dated 2025 only.",
+            "zh-TW": "逾 250 位、40 國 CPO 調查：採購科技約占預算 20%（近 2023 年兩倍），數位領先者 GenAI 投資報酬平均 2.8 倍；報告僅標示 2025 年。"
+          },
+          "tier": "B",
+          "title": "2025 Global Chief Procurement Officer Survey",
+          "type": "industry-report",
+          "url": "https://www.deloitte.com/content/dam/assets-zone2/ch/en/docs/services/consulting/2025/ch-deloitte-2025-global-cpo-survey_ch.pdf"
+        }
+      ]
     },
     "tech.it-support.device-provisioning": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-13#33",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-13"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Device Provisioning in IT Support (Technology & IT).",
         "zh-TW": "科技與資訊・IT 支援中「設備部署」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Zero-touch provisioning is standard practice: Windows Autopilot, Apple Automated Device Enrollment and Android zero-touch auto-enroll devices at first boot with settings/apps, no IT unboxing. Gartner lists it as a common endpoint-management feature, and a near-10,000-device case cut per-device prep from hours to under an hour, so level 2.",
+        "zh-TW": "零接觸佈建已是業界標準流程：Windows Autopilot、Apple Automated Device Enrollment、Android zero-touch 讓裝置開機即自動註冊、套用設定與 App，IT 無需拆封。Gartner 將其列為端點管理常見功能，近萬台裝置案例每台準備由數小時降至一小時內，故 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-01-05",
+          "direction": "up",
+          "fingerprint": "400af6b6de3875ae787e1717af0c1ac40d7f322f",
+          "publisher": "Gartner",
+          "summary": {
+            "en": "Gartner lists Autopilot, Apple Business Manager and Android zero-touch as common automatic enrollment/provisioning features; qualifying vendors manage at least 5M active endpoints.",
+            "zh-TW": "Gartner 端點管理定義將 Autopilot、Apple Business Manager、Android zero-touch 列為常見自動註冊佈建功能，入選廠商須管理至少 500 萬台活躍端點。"
+          },
+          "tier": "B",
+          "title": "Gartner Reprint",
+          "type": "industry-report",
+          "url": "https://www.gartner.com/doc/reprints?id=1-2MPV3MCG&ct=260113&st=sb"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-11-29",
+          "direction": "up",
+          "fingerprint": "7a4725279ce07d551fed5d3434aec150209fe4aa",
+          "publisher": "io4",
+          "summary": {
+            "en": "Quebec school centre provisioned nearly 10,000 devices via Autopilot, cutting per-device prep from several hours to under an hour and back-to-school prep from ~2 months to ~3 weeks.",
+            "zh-TW": "魁北克學區近 10,000 台裝置以 Autopilot 佈建，每台準備由數小時降至一小時內，開學準備由近兩個月縮至約三週。"
+          },
+          "tier": "C",
+          "title": "SCCM to Intune migration for a school service centre",
+          "type": "company-statement",
+          "url": "https://www.io4.ca/en/case-studies/sccm-to-intune-migration-school-service-centre"
+        },
+        {
+          "accessed": "2026-12-13",
+          "agent": "ai",
+          "date": "2026-12-04",
+          "direction": "context",
+          "fingerprint": "3e8ae3d21c21b3dd3cb6d47373e0dcb14d3543cd",
+          "publisher": "Symaro",
+          "summary": {
+            "en": "All three platforms work alike: at first boot the device auto-enrolls in MDM and receives settings/apps without IT unboxing.",
+            "zh-TW": "三大平台零接觸流程一致：裝置首次開機連網即自動註冊 MDM 並套用設定與 App，IT 無需拆封。"
+          },
+          "tier": "C",
+          "title": "Zero-Touch Enrollment: Apple, Android and Windows",
+          "type": "news",
+          "url": "https://symaro.com/articles/zero-touch-enrollment-explained.html"
+        }
+      ]
     }
   }
 }
