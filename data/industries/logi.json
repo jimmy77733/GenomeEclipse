@@ -186,21 +186,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#36",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Bus Driving in Road Transport (Transportation & Logistics).",
         "zh-TW": "交通與物流・道路運輸中「公車駕駛」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Autonomous buses carry passengers on fixed public routes and are nearing safety-driver removal, but only on specific approved routes, so level 2.",
+        "zh-TW": "固定路線自駕巴士已在公共運輸載客營運且接近移除安全駕駛，但僅限特定路線與監管許可，未普遍取代一般公車駕駛，故協作等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2025-05-27",
+          "direction": "supports",
+          "fingerprint": "8a0e860a96c2f3764153c52b179bb23cc549b505",
+          "publisher": "Computer Weekly",
+          "summary": {
+            "en": "Stavanger's autonomous bus has run in city-centre public transport since May 2022 and was reported at 99% autonomy in 2025, with the safety driver intervening only for unexpected obstacles.",
+            "zh-TW": "挪威斯塔萬格自駕巴士自2022年5月在市中心公共運輸營運，2025年報導自主程度達99%，安全駕駛僅在突發障礙等情況介入。"
+          },
+          "tier": "B",
+          "title": "Norway's autonomous bus moves into the fast lane",
+          "type": "media-report",
+          "url": "https://www.computerweekly.com/news/366624858/Norways-autonomous-bus-moves-into-the-fast-lane"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2026-05-04",
+          "direction": "supports",
+          "fingerprint": "033ac8d2cfa9b17280a37beae1a82b3fb7f85892",
+          "publisher": "electrive",
+          "summary": {
+            "en": "Norway approved Vy/Kolumbus to run the Karsan e-ATAK on regular public routes without an onboard safety driver, up to 40 km/h in mixed traffic including an ~800m tunnel, with one remote operator monitoring multiple vehicles.",
+            "zh-TW": "挪威主管機關批准Vy/Kolumbus在常規公共路線以無車上安全駕駛方式營運Karsan e-ATAK，混合車流最高40km/h並穿越約800公尺隧道，遠端一人可監控多車。"
+          },
+          "tier": "B",
+          "title": "Autonomous bus without safety driver hits road in Norway",
+          "type": "media-report",
+          "url": "https://www.electrive.com/2026/05/04/autonomous-bus-without-safety-driver-hits-road-in-norway/"
+        }
+      ]
     },
     "logi.road-transport.last-mile-delivery": {
       "weight": 1,
@@ -268,101 +310,311 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#37",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Food Delivery Riding in Road Transport (Transportation & Logistics).",
         "zh-TW": "交通與物流・道路運輸中「外送騎手」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Sidewalk delivery robots operate commercially in multiple cities at scale, but only short-range in defined zones with remote supervision, so level 2.",
+        "zh-TW": "人行道外送機器人已在多城市商用並完成大量訂單，但限短距離、低速與特定區域，仍需遠端監督且無法涵蓋一般騎手全域配送，故等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2026-12-02",
+          "direction": "supports",
+          "fingerprint": "e50ead1f02796d3c8d0049deb7aacfd5f7c478fe",
+          "publisher": "Reuters",
+          "summary": {
+            "en": "Serve operates over 2,000 robots in US cities including Los Angeles, Miami and Chicago delivering for Uber Eats, Grubhub and DoorDash; its new AI model cut human interventions by one-third and raised crowded-environment speed over 50%.",
+            "zh-TW": "Serve在洛杉磯、邁阿密、芝加哥等美國城市有逾2,000台機器人，為Uber Eats、Grubhub、DoorDash送餐；新AI模型使人工介入減少三分之一、擁擠環境速度提升逾50%。"
+          },
+          "tier": "B",
+          "title": "Serve Robotics launches AI model for faster robots, fewer human interventions",
+          "type": "media-report",
+          "url": "https://www.reuters.com/technology/serve-robotics-launches-ai-model-faster-robots-fewer-human-interventions-2026-12-02/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "e46487eb6789f7a9f93f2754070bdff3a56d0aa0",
+          "publisher": "ThomasNet",
+          "summary": {
+            "en": "Starship reported over 9 million autonomous deliveries, 2,700+ robots and 150+ locations including 60+ US campuses as of 2025; Serve reported over 100,000 deliveries.",
+            "zh-TW": "Starship截至2025年報導逾900萬次自主配送、逾2,700台機器人、逾150個地點含60多所美國大學校園；Serve逾10萬次配送。"
+          },
+          "tier": "B",
+          "title": "Last-Mile Delivery Robots Move Beyond the Testing Phase to Reach Commercial Scale",
+          "type": "industry-report",
+          "url": "https://www.thomasnet.com/insights/top-delivery-robot-companies/"
+        }
+      ]
     },
     "logi.air-sea.airline-piloting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#38",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Airline Piloting in Air & Sea (Transportation & Logistics).",
         "zh-TW": "交通與物流・航空與航運中「航空機師」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Licensed pilots still fly commercial aircraft; certified autoland is an incapacitation emergency aid and airliner autonomous diversion remains demonstrator testing, so level 1, capped at 2 by licensing.",
+        "zh-TW": "商用客機仍由持照機師駕駛；已認證的自主降落僅為機師失能緊急輔助，大型客機自主改航仍屬示範測試，故等級1且法規上限2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "a737d48c269bb04a3171b6bad77cb5602a5bac3e",
+          "publisher": "AOPA",
+          "summary": {
+            "en": "Garmin Autoland was FAA-certified on the Piper M600/SLS in May 2020 and EASA-certified in April 2021 for pilot-incapacitation landing; Cirrus Vision Jet and Daher TBM 940 carry equivalent systems.",
+            "zh-TW": "Garmin Autoland於2020年5月獲FAA在Piper M600/SLS認證、2021年4月獲EASA認證，專為機師失能時自動選場降落；Cirrus Vision Jet與Daher TBM 940亦搭載同類系統。"
+          },
+          "tier": "B",
+          "title": "Piper M600/SLS: Pilotless precision",
+          "type": "industry-report",
+          "url": "https://www.aopa.org/news-and-media/all-news/2021/december/pilot/piper-m600-sls-pilotless-precision"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2023-01-12",
+          "direction": "counter",
+          "fingerprint": "0126f65c815e79b5e469670fc32a20630514d4bd",
+          "publisher": "Airbus",
+          "summary": {
+            "en": "Airbus DragonFly demonstrated automated emergency diversion, landing and taxi assistance on an A350-1000 test aircraft as a feasibility demonstrator, not a commercial airliner deployment.",
+            "zh-TW": "Airbus DragonFly在A350-1000測試機示範自動緊急改航、自動降落與滑行輔助，屬評估自主飛行可行性的示範計畫，非商用客機部署。"
+          },
+          "tier": "C",
+          "title": "Airbus tests new technologies to enhance pilot assistance",
+          "type": "vendor-release",
+          "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2023-01/EN-PR_DragonFly%20Demonstrator.pdf"
+        }
+      ]
     },
     "logi.air-sea.air-traffic-control": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#39",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Air Traffic Control in Air & Sea (Transportation & Logistics).",
         "zh-TW": "交通與物流・航空與航運中「飛航管制」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is deployed for flow prediction and rerouting recommendations, but controllers retain separation and clearance authority, so level 1, capped at 2 by licensing.",
+        "zh-TW": "AI已部署於流量預測與改航建議，但航管員保留隔離與指令權，AI不直接管制航空器，故等級1且法規上限2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "b1573406b299362645e53a43ded72ded26e0cfa2",
+          "publisher": "FAA",
+          "summary": {
+            "en": "FAA's SMART centralizes over 200 data streams for predictive airspace planning; the FAA states it does not change controllers' role and they retain full authority over separation and safe NAS use.",
+            "zh-TW": "FAA SMART整合逾200個資料流作預測性空域規劃，官方明言不改變航管員角色，航管員保留航空器隔離與空域安全使用的完整權限。"
+          },
+          "tier": "A",
+          "title": "Testimony of Bryan Bedford, FAA Administrator",
+          "type": "official",
+          "url": "https://www.faa.gov/testimony/testimony-bryan-bedford-faa-administrator-hearing-house-committee-transportation"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "59d1968ecf035a8b16a11b60a67ffbf96082feb0",
+          "publisher": "Fast Company",
+          "summary": {
+            "en": "SMART helped reroute 180 flights in initial Washington-area testing, saving an average 10 minutes and 80 gallons per flight, then expanded to all 22 US centers; it only makes recommendations to humans.",
+            "zh-TW": "SMART在華盛頓地區初期測試協助改航180架次，平均每班省10分鐘與80加侖燃油，其後擴大至全美22個航管中心；系統只向人類提出建議。"
+          },
+          "tier": "B",
+          "title": "What to know about the FAA's SMART AI system",
+          "type": "media-report",
+          "url": "https://www.fastcompany.com/91643010/what-faas-smart-ai-system-officials-denying-link-nationwide-ground-stop"
+        }
+      ]
     },
     "logi.air-sea.ship-navigation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#40",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Ship Navigation in Air & Sea (Transportation & Logistics).",
         "zh-TW": "交通與物流・航空與航運中「船舶駕駛」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "A Level 4-equivalent autonomous containership has entered regular commercial service, but within defined waters/procedures and licensed-master responsibility remains, so level 2.",
+        "zh-TW": "Level 4等效自主航行貨櫃船已進入定期商業航線，但限指定水域與程序且船長持照責任未消除，故等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2026-01-30",
+          "direction": "supports",
+          "fingerprint": "05b6cf16e702f44cfe49aacc89b8d35bfc80fd89",
+          "publisher": "The Nippon Foundation",
+          "summary": {
+            "en": "The ~134m, 700-TEU coastal containership GENBU was ClassNK-certified, passed Japan MLIT MASS inspection, and entered regular Kobe-Tokyo commercial service on 30 Jan 2026 with Level 4-equivalent autonomous navigation.",
+            "zh-TW": "約134公尺、700 TEU沿岸貨櫃船GENBU獲ClassNK認證並通過日本國土交通省MASS檢查，2026年1月30日投入神戶至東京定期商業航線，具Level 4等效自主航行功能。"
+          },
+          "tier": "A",
+          "title": "World's 1st Automated Coastal Container Vessel (MASS) Enters Commercial Service",
+          "type": "official-program",
+          "url": "https://en.nippon-foundation.or.jp/news/articles/2026/20260130-110050.html"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2026-12-10",
+          "direction": "supports",
+          "fingerprint": "0b6ad73ca726e6a80cdd1c1f383b751cd0cefbdb",
+          "publisher": "MarineLink",
+          "summary": {
+            "en": "GENBU is 5,689 GT, 696 TEU, 15 knots, sailing Kobe via Osaka, Nagoya, Shimizu and Yokohama to Tokyo; Level 4-equivalent does not mean unmanned in every condition.",
+            "zh-TW": "GENBU為5,689總噸、696 TEU、15節，航行神戶經大阪、名古屋、清水、橫濱至東京；報導亦指出Level 4等效不代表所有狀況皆可無人介入。"
+          },
+          "tier": "B",
+          "title": "Inside GENBU, Japan's Autonomous Commercial Containership",
+          "type": "industry-media",
+          "url": "https://www.marinelink.com/amp/news/inside-genbu-japans-autonomous-commercial-544968"
+        }
+      ]
     },
     "logi.air-sea.port-crane-operation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#41",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Port Crane Operation in Air & Sea (Transportation & Logistics).",
         "zh-TW": "交通與物流・航空與航運中「港口吊車操作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Automated stacking cranes and remotely operated ship-to-shore cranes run routinely at large automated terminals, with humans remote-operating and handling exceptions, so level 2.",
+        "zh-TW": "自動堆疊吊車與遠端操作岸橋已在大型自動化碼頭常態營運，人員轉為遠端操作與例外處理，故等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2024-07-02",
+          "direction": "supports",
+          "fingerprint": "3c9f69063557db48d2089600e673e6fbd6005174",
+          "publisher": "Business Focus Magazine",
+          "summary": {
+            "en": "At APM Maasvlakte II Rotterdam horizontal transport is automated and cranes are remotely operated; of 25 quay cranes only three are directly operated, and expansion cranes are all remote.",
+            "zh-TW": "鹿特丹APM Maasvlakte II水平運輸自動化、吊車遠端操作，25台岸橋僅3台由人直接操作，擴建新增吊車皆為遠端操作。"
+          },
+          "tier": "B",
+          "title": "APM Terminals Maasvlakte II",
+          "type": "industry-media",
+          "url": "https://businessfocusmagazine.com/2024/07/02/in-apm-terminals-maasvlakte-ii-expanding-possibilities/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "1c7bfd6fd17018c2b9929c8fe1151274bfa3cd47",
+          "publisher": "Container Management",
+          "summary": {
+            "en": "Tecon Santos routinely remote-operates 16 electric RTGs and added 2 remote STS cranes, each with 20 cameras plus sensors for positioning, collision avoidance and anti-sway.",
+            "zh-TW": "Tecon Santos 16台電動RTG已常態遠端操作，並新增2台遠端操作STS岸橋，每台20具攝影機與感測器輔助定位、防撞與防搖。"
+          },
+          "tier": "B",
+          "title": "Santos Brasil starts remote STS crane operations at Tecon Santos",
+          "type": "industry-media",
+          "url": "https://container-mag.com/update/santos-brasil-starts-remote-sts-crane-operations-at-tecon-santos"
+        }
+      ]
     },
     "logi.air-sea.drone-delivery": {
       "weight": 1,
@@ -479,21 +731,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#42",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Aircraft Maintenance in Air & Sea (Transportation & Logistics).",
         "zh-TW": "交通與物流・航空與航運中「航空器維修」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Predictive-maintenance AI warns of faults at fleet scale and suggests actions, but physical repair and release sign-off remain with licensed mechanics, so level 1.",
+        "zh-TW": "預測性維修AI已在機隊規模預警故障並建議處置，但實體檢修、放行簽署仍由持照維修人員執行，故等級1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-04-24",
+          "direction": "supports",
+          "fingerprint": "62e2a90b84c831ae0daad5c2859386efd7bb2e51",
+          "publisher": "Military & Aerospace Electronics",
+          "summary": {
+            "en": "LATAM deployed AVIATAR Predictive Health Analytics across 300+ A320, 777 and 787 aircraft, forecasting technical issues from live data with 20% fewer delays and cancellations in first results.",
+            "zh-TW": "LATAM在逾300架A320、777、787部署AVIATAR預測健康分析，監測即時數據預測技術問題，初期結果延誤與取消減少20%。"
+          },
+          "tier": "B",
+          "title": "LATAM selects Lufthansa Technik's AVIATAR for fleet maintenance",
+          "type": "industry-media",
+          "url": "https://www.militaryaerospace.com/commercial-aerospace/article/55285294/latam-selects-lufthansa-techniks-aviatar-for-fleet-maintenance"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-04-08",
+          "direction": "supports",
+          "fingerprint": "e4f4707a6aed99a8dbdb5bb34dc8c86ade8f5009",
+          "publisher": "Lufthansa Technik",
+          "summary": {
+            "en": "The multi-year contract covers 300+ aircraft; Predictive Health Analytics turns data into actionable insights and the electronic technical logbook digitizes cockpit-to-maintenance communication.",
+            "zh-TW": "多年合約涵蓋逾300架飛機，預測健康分析將數據轉為可行動洞察，電子技術日誌數位化駕駛艙至維修通訊。"
+          },
+          "tier": "C",
+          "title": "LATAM opts for Lufthansa Technik's digital platform AVIATAR",
+          "type": "vendor-release",
+          "url": "https://newsroom.lufthansa-technik.com/latam-opts-for-lufthansa-techniks-digital-platform-aviatar/"
+        }
+      ]
     },
     "logi.warehousing.order-picking": {
       "weight": 1,
@@ -595,21 +889,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#43",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Palletizing in Warehousing (Transportation & Logistics).",
         "zh-TW": "交通與物流・倉儲中「堆棧」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI-vision robots depalletize, label and repalletize mixed cases in operating distribution centers, but mixed-case full automation remains limited sites with human exception handling, so level 2.",
+        "zh-TW": "AI視覺機器人已能拆棧、貼標、再堆疊混箱並在配送中心營運，但混箱全自動仍屬少數站點、需人員處理例外，故等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2024-04-02",
+          "direction": "supports",
+          "fingerprint": "16b397ba10788356665c41eaa079878851428d0d",
+          "publisher": "Supply Chain Dive",
+          "summary": {
+            "en": "GXO piloted Dexterity AI robots at a beauty-brand warehouse to depalletize, label and repalletize packages, self-training with each pick.",
+            "zh-TW": "GXO在美妝品牌倉庫試行Dexterity AI機器人拆棧、貼標與再堆疊包裹，機器人以AI/ML在每次抓取中自我訓練改善。"
+          },
+          "tier": "B",
+          "title": "GXO signs on Dexterity, explores AI applications",
+          "type": "industry-media",
+          "url": "https://www.supplychaindive.com/news/gxo-dexterity-ai-machine-learning-warehouse-operations-supply-chain/711923/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "c3b2c6a9ac96a3cd77367b9056dea6c11caa54ba",
+          "publisher": "Mujin",
+          "summary": {
+            "en": "AEON's DC uses six mixed-SKU robotic palletizing cells across 1,000+ SKUs at about 4,000 cases/hour, with the vendor reporting roughly 30 fewer FTE of manual handling.",
+            "zh-TW": "AEON配送中心6個混SKU機器人堆疊單元處理逾1,000 SKU，系統約4,000箱/小時，廠商稱減少約30 FTE人工搬運。"
+          },
+          "tier": "C",
+          "title": "How AEON Automated 1,000+ SKUs with Mujin",
+          "type": "vendor-case",
+          "url": "https://mujin-corp.com/resources/blog/how-aeon-automated-1-000-skus-and-removed-its-sorter-bottleneck-with-mujin"
+        }
+      ]
     },
     "logi.warehousing.inventory-counting": {
       "weight": 1,
@@ -677,21 +1013,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#44",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Warehouse Management in Warehousing (Transportation & Logistics).",
         "zh-TW": "交通與物流・倉儲中「倉儲管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI coordinates million-scale robot fleets, inventory placement and flow, but warehouse managers still own staffing, safety, exceptions and operations decisions, so level 2.",
+        "zh-TW": "AI已協調百萬級機器人車隊、庫存定位與流程，但倉儲經理仍負責人力、安全、例外與營運決策，故等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2025-06-30",
+          "direction": "supports",
+          "fingerprint": "6e8ed9064ca879127f21b6e7594728937d774d7a",
+          "publisher": "Amazon",
+          "summary": {
+            "en": "Amazon deployed its one-millionth robot in Japan across 300+ facilities worldwide; DeepFleet generative AI coordinates robot movement, expected to improve fleet travel efficiency 10%.",
+            "zh-TW": "Amazon第100萬台機器人部署於日本履約中心，全球逾300設施；DeepFleet生成式AI協調機器人移動，預期車隊行駛效率提升10%。"
+          },
+          "tier": "A",
+          "title": "Amazon deploys over 1 million robots and launches new AI foundation model",
+          "type": "official-deployment",
+          "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "897972e5f584bf7e9f0fa688db5baae01e6013b1",
+          "publisher": "iTechGuides",
+          "summary": {
+            "en": "Sequoia combines mobile robots, gantries, arms and human workstations; Amazon says inventory storage is up to 75% faster and processing time up to 25% lower, with people handling exceptions.",
+            "zh-TW": "Sequoia結合移動機器人、龍門、機械臂與人工工作站，Amazon稱入庫速度最高快75%、履約處理時間最高減25%，人員處理例外。"
+          },
+          "tier": "B",
+          "title": "Amazon's Next-Gen Warehouses: The Future of AI and Robotics",
+          "type": "industry-report",
+          "url": "http://itechguides.com/the-future-of-ai-and-robotics-is-being-led-by-amazons-next-gen-warehouses/"
+        }
+      ]
     },
     "logi.warehousing.forklift-operation": {
       "weight": 1,
@@ -759,141 +1137,435 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-14#45",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Route Optimization in Planning (Transportation & Logistics).",
         "zh-TW": "交通與物流・物流規劃中「路線規劃」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Core route sequencing is computed automatically at national fleet scale with real-time rerouting; humans set constraints and handle exceptions, meeting level 3.",
+        "zh-TW": "路線排序核心計算已由商用系統在全國車隊規模自動完成並即時重排，人類主要設約束與處理例外，符合可取代等級3。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "c6235cfb78fc412b2b3122275251ed3fcb85c53c",
+          "publisher": "UPS",
+          "summary": {
+            "en": "UPS completed ORION Phase I US deployment generating over $400M annual cost savings/avoidance; ORION uses advanced algorithms to determine the optimal route for each delivery within service commitments.",
+            "zh-TW": "UPS完成ORION美國第一階段部署，年省逾4億美元成本與避免支出；ORION以進階演算法在服務承諾約束下決定每趟最佳路線。"
+          },
+          "tier": "A",
+          "title": "UPS 2016 Annual Report",
+          "type": "annual-report",
+          "url": "http://investors.ups.com/_assets/_64a60a377ca90ec7cca19689c05c8f1d/ups/db/1175/9916/annual_report/UPS_2016_Annual_Report-processed.pdf"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2026-11-21",
+          "direction": "supports",
+          "fingerprint": "9ffb3f54320f1296fe082302069450b7afa4b320",
+          "publisher": "Daily Mech",
+          "summary": {
+            "en": "ORION calculates daily delivery sequences for 55,000+ US drivers, projected at full deployment to eliminate ~100M miles and 10M gallons annually, worth $300-400M.",
+            "zh-TW": "ORION為逾55,000名美國司機計算每日配送順序，全面部署預估年減約1億英里與1,000萬加侖燃油、省3至4億美元。"
+          },
+          "tier": "B",
+          "title": "The $10 Billion Logistics Dividend: How UPS, FedEx, and Amazon Use AI",
+          "type": "industry-media",
+          "url": "https://dailymech.com/articles/supply-chain-ai-routing-inventory-cost-savings-2026.html"
+        }
+      ]
     },
     "logi.planning.freight-brokerage": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#46",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Freight Brokerage in Planning (Transportation & Logistics).",
         "zh-TW": "交通與物流・物流規劃中「貨運代理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI agents quote, build orders, acquire capacity and book appointments at large-broker scale, but negotiation, relationships and exceptions remain human, so level 2.",
+        "zh-TW": "AI代理已在大型仲介規模自動報價、建單、取得運力與預約，但議價、關係與例外仍需人類，故等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-04-16",
+          "direction": "supports",
+          "fingerprint": "1b2567c585b019488eb0638ff129bbf0d2cff392",
+          "publisher": "C.H. Robinson",
+          "summary": {
+            "en": "Generative AI agents performed over 3M shipping tasks, 1M+ quotes and 1M orders, and are used to acquire trucking capacity and set appointments, across 37M shipments/year.",
+            "zh-TW": "生成式AI代理已執行逾300萬次運輸任務、逾100萬次報價、100萬筆訂單處理，並用於取得卡車運力與設定取送預約，年運量3,700萬票。"
+          },
+          "tier": "A",
+          "title": "At C.H. Robinson, Artificial Intelligence Has Now Performed Over 3 Million Shipping Tasks",
+          "type": "official-deployment",
+          "url": "https://ir.chrobinson.com/news/press-releases/news-details/2025/At-C-H--Robinson-Artificial-Intelligence-Has-Now-Performed-Over-3-Million-Shipping-Tasks/default.aspx"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-04-16",
+          "direction": "supports",
+          "fingerprint": "eae570de83f89770b53f9138035374cc01f1edd8",
+          "publisher": "Trucking Dive",
+          "summary": {
+            "en": "C.H. Robinson AI offers LTL quotes, acquires capacity and sets pickup/delivery appointments; AI LTL quote volume grew 30% monthly after LTL was added.",
+            "zh-TW": "C.H. Robinson AI可提供LTL報價、取得運力並設定取送預約；LTL加入報價代理後AI報價量每月成長30%。"
+          },
+          "tier": "B",
+          "title": "CH Robinson expands AI use for LTL quotes, capacity acquisition",
+          "type": "industry-media",
+          "url": "https://www.TruckingDive.com/news/ch-robinson-ltl-price-quotes-truck-capacity-appointments/745434/"
+        }
+      ]
     },
     "logi.planning.customs-documentation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#47",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Customs Documentation in Planning (Transportation & Logistics).",
         "zh-TW": "交通與物流・物流規劃中「報關文件」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI extracts documents, classifies and audits nearly all entries, but licensed customs brokers retain filing responsibility, so level 2 capped by licensing.",
+        "zh-TW": "AI已自動擷取文件、分類、稽核近乎全部報單，但持照報關士仍負申報責任，故等級2且法規上限2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "12f05b970c43f1701e41e5775369feb02e25fc99",
+          "publisher": "AInvest",
+          "summary": {
+            "en": "A Descartes project with Canadian brokerages Mantoria and W2C used AI to extract bill-of-lading and invoice data, reportedly cutting entry preparation from hours to minutes and processing costs by half.",
+            "zh-TW": "Descartes與加拿大兩家真實報關行Mantoria、W2C的專案以AI擷取提單與商業發票數據，報導稱報單準備由數小時降至數分鐘、處理成本減半。"
+          },
+          "tier": "B",
+          "title": "Descartes Called AI in Customs \"Smoke and Mirrors.\" Now It's Shipping AI.",
+          "type": "media-report",
+          "url": "https://www.ainvest.com/news/descartes-called-ai-customs-smoke-mirrors-shipping-ai-2608/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-10-14",
+          "direction": "supports",
+          "fingerprint": "c2850a098d2b869543bcf339c16d54f3e4529a00",
+          "publisher": "Flexport / Business Wire",
+          "summary": {
+            "en": "Flexport's AI compliance audit reviews nearly 100% of entries in real time as licensed brokers process them, versus an industry norm of 5-10% after the fact.",
+            "zh-TW": "Flexport AI合規稽核在持照報關士處理時即時審查近100%報單，業界常態為事後審查5-10%；另有AI分類與文件工具。"
+          },
+          "tier": "C",
+          "title": "Flexport Launches Customs Technology Suite",
+          "type": "vendor-release",
+          "url": "https://www.businesswire.com/news/home/20251014811735/en/Flexport-Launches-Customs-Technology-Suite-to-Help-Businesses-Manage-Tariffs-and-Reduce-Costs"
+        }
+      ]
     },
     "logi.planning.demand-forecasting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#48",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Demand Forecasting in Planning (Transportation & Logistics).",
         "zh-TW": "交通與物流・物流規劃中「需求預測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "ML generates assortment-wide demand forecasts driving replenishment at large retailers/logistics firms, but planners still adjust promotions, anomalies and strategy, so level 2.",
+        "zh-TW": "機器學習已在大型零售/物流產生全品項需求預測並驅動補貨，但規劃人員仍調整促銷、異常與策略，故等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-08-03",
+          "direction": "supports",
+          "fingerprint": "cbae88777fa76d13bae582428f37b0fb6e866203",
+          "publisher": "Amazon Science / ACM KDD '25",
+          "summary": {
+            "en": "The KDD '25 paper reviews 60 empirical papers and identifies demand sensing, forecasting/planning and real-time forecast adjustment as deployed GenAI uses augmenting planners.",
+            "zh-TW": "KDD 2025論文綜整60篇實證研究，指出需求感知、預測規劃與即時預測調整為零售供應鏈GenAI已落地應用，擴增規劃人員角色。"
+          },
+          "tier": "A",
+          "title": "Beyond Mere Automation: Gen-AI in Supply Chain Operations",
+          "type": "paper",
+          "url": "https://cdn.amazon.science/7f/97/9a71cc754441bdfbf6af8b4ccce8/beyond-mere-automation-a-techno-functional-framework-for-reimagining-gen-ai-in-supply-chain-operations.pdf"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "e3164948dc3c05e9330b122aec78b9b12433d446",
+          "publisher": "case-studies.ai",
+          "summary": {
+            "en": "Walmart has forecast store demand with ML since 2018; 52-week backtests beat legacy by ~300bps (~500bps international), by 2025 using multi-horizon RNNs, with Self-Healing Inventory saving $55M+ by July 2025.",
+            "zh-TW": "Walmart自2018年以ML預測門市需求，52週回測準確率較舊系統高約300基點、國際市場約500基點；2025年採多時距RNN，Self-Healing Inventory至2025年7月省逾5,500萬美元。"
+          },
+          "tier": "C",
+          "title": "Walmart plans inventory with AI forecasts and a digital twin",
+          "type": "case-synthesis",
+          "url": "https://case-studies.ai/case-studies/supply-chain-and-logistics/SC-015-inventory-forecasting-digital-twin-walmart/"
+        }
+      ]
     },
     "logi.vehicle-service.auto-repair": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#49",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Auto Repair in Vehicle Service (Transportation & Logistics).",
         "zh-TW": "交通與物流・車輛維修中「汽車維修」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI diagnostic assistants are commercial for fault-code interpretation and repair-path suggestions, but hands-on repair and safety verification remain with technicians, so level 1.",
+        "zh-TW": "AI診斷助理已商用於故障碼判讀與維修路徑建議，但拆裝維修與安全確認仍由技師執行，故等級1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "fc735872a00beb97ac91962868282dfabbfd48f7",
+          "publisher": "Auto Repair Focus",
+          "summary": {
+            "en": "Bosch's ESI[tronic] AI assistant analyzes fault patterns and OEM documents from fault codes/keywords and suggests repairs, included in Advanced/Master workshop licence packages.",
+            "zh-TW": "Bosch ESI[tronic] AI助理以故障碼或關鍵字分析故障型態、原廠文件並建議維修方案，納入Advanced/Master授權套裝供維修廠使用。"
+          },
+          "tier": "B",
+          "title": "Bosch ESI[tronic] diagnostic software to introduce AI Assistant",
+          "type": "industry-media",
+          "url": "https://autorepairfocus.com/bosch-esitronic-software-ai-assistant/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-04-09",
+          "direction": "supports",
+          "fingerprint": "56c4ba27f47620f3089fd4045b3ba616ef52e23c",
+          "publisher": "Autobody News",
+          "summary": {
+            "en": "Launch Tech diagnostic tools integrate CarTechIQ AI to analyze DTCs, prioritize likely root causes and suggest repairs, available via professional/DIY scan-tool subscriptions.",
+            "zh-TW": "Launch Tech診斷工具整合CarTechIQ AI，分析DTC、排序最可能根因並給維修建議，已在專業與DIY掃描工具訂閱中提供。"
+          },
+          "tier": "B",
+          "title": "Launch Tech USA Pioneers AI-Driven Repair with PredictaFix Integration",
+          "type": "industry-media",
+          "url": "https://www.autobodynews.com/news/launch-tech-usa-pioneers-ai-driven-repair-with-predictafix-integration"
+        }
+      ]
     },
     "logi.vehicle-service.ev-repair": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#50",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of EV Repair in Vehicle Service (Transportation & Logistics).",
         "zh-TW": "交通與物流・車輛維修中「電動車維修」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI diagnostics and OTA data assist battery/electronics fault-finding, but high-voltage repair must be done physically by qualified technicians, so level 1.",
+        "zh-TW": "AI診斷與OTA數據輔助電池/電控故障判斷，但高壓系統維修須合格技師實體執行，故等級1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "61feab054111c0fb8b1985a4d1ef23f9b190befe",
+          "publisher": "Global Market Insights",
+          "summary": {
+            "en": "The report notes Bosch added an AI assistant to ESI[tronic] multibrand diagnostics reading fault data and OEM documents to suggest repair routes, while EV-qualified technician shortage limits high-voltage job capacity.",
+            "zh-TW": "報告指出Bosch在ESI[tronic]多品牌診斷軟體加入AI助理，讀取故障數據與原廠維修文件建議路徑；同時EV合格技師短缺限制可承接高壓工作量。"
+          },
+          "tier": "B",
+          "title": "Electric Vehicle Repair Service Market Size, Forecasts Report 2026-2035",
+          "type": "research-report",
+          "url": "https://www.gminsights.com/industry-analysis/electric-vehicle-repair-service-market"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "93eb33bf99445bc9e28743c81e9acb14977c79a5",
+          "publisher": "Research and Markets",
+          "summary": {
+            "en": "OTA diagnostics flag battery thermal deviations weeks before failure for just-in-time parts and higher first-time fix rates; high-voltage certification takes 6-12 months and supply is short.",
+            "zh-TW": "OTA診斷可在故障前數週標記電池熱管理偏差以即時訂料、提升一次修復率；高壓技師認證訓練需6-12個月且供給不足。"
+          },
+          "tier": "B",
+          "title": "Electric Vehicle Repair Service Market",
+          "type": "research-report",
+          "url": "https://www.researchandmarkets.com/reports/5764755/electric-vehicle-repair-service-market-share?srsltid=AfmBOor1SlUA6XjXLVrv74KLdPeFmH4aBX_qHMG_F1YaXh8q60LbizST"
+        }
+      ]
     },
     "logi.vehicle-service.vehicle-inspection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#51",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Vehicle Inspection in Vehicle Service (Transportation & Logistics).",
         "zh-TW": "交通與物流・車輛維修中「車輛檢驗」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI drive-thru scanning automatically inspects exterior, underbody and tires at hundreds of dealerships/ports and produces reports, with human confirmation and statutory inspection remaining, so level 2.",
+        "zh-TW": "AI drive-thru掃描已在數百經銷商/港口自動完成外觀、底盤、輪胎檢驗並產出報告，人員確認與法定檢驗仍在，故等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2025-08-15",
+          "direction": "supports",
+          "fingerprint": "1931f7177963f61ee7ecac6d25fb7b0334533a81",
+          "publisher": "MOTOR Magazine",
+          "summary": {
+            "en": "UVeye is fully operational at JLR North America's three US seaport facilities scanning arriving vehicles for damage as small as 20mm; systems are installed at hundreds of US dealerships.",
+            "zh-TW": "UVeye在JLR北美3個美國海港設施全面運作，掃描到港車輛辨識小至20mm損傷；系統已裝於美國數百家經銷商。"
+          },
+          "tier": "B",
+          "title": "JLR & UVeye Bring AI Vehicle Inspections to U.S. Seaports",
+          "type": "industry-media",
+          "url": "https://www.motor.com/2025/08/uveye-launches-ai-vehicle-inspections-at-jlr-north-americas-seaport-facilities/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "1f715849fe001e645ce32353872a0df6a3e2def6",
+          "publisher": "PR Newswire",
+          "summary": {
+            "en": "The UVeye-vAuto integration was used by 125 users with 850+ vehicles acquired via automated processes; the system captures exterior, underbody and tire condition in seconds as standardized inspection data.",
+            "zh-TW": "UVeye與vAuto整合已由125名使用者使用、逾850台車以自動流程取得；系統數秒擷取外觀、底盤與輪胎狀況產生標準化檢驗數據。"
+          },
+          "tier": "C",
+          "title": "Cox Automotive's vAuto and UVeye Bring AI-Powered Vehicle Inspections to Market",
+          "type": "vendor-release",
+          "url": "https://www.prnewswire.com/news-releases/cox-automotives-vauto-and-uveye-bring-ai-powered-vehicle-inspections-to-market-302673441.html"
+        }
+      ]
     }
   }
 }

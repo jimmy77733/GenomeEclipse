@@ -12,281 +12,805 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#17",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Architectural Design in Design & Engineering (Construction & Real Estate).",
         "zh-TW": "營建與不動產・設計與工程中「建築設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial Forma/Finch generate massing, layouts and environmental analysis while architects select and revise; licensed sign-off caps at 2.",
+        "zh-TW": "Forma/Finch 已商用於量體、平面生成與日照風噪分析，建築師選案修正，屬協作；須建築師簽證上限2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "bea38fbda52b98819a020ce60db44702177a6994",
+          "publisher": "AEC Magazine",
+          "summary": {
+            "en": "AU 2025 coverage: Forma Building Design/neural CAD autocomplete repetitive design and generate layouts; 80-90% routine-task claim is vendor-stated.",
+            "zh-TW": "AU2025報導Forma Building Design與neural CAD可自動補全重複設計、生成平面，宣稱自動化80-90%例行任務（廠商宣稱）。"
+          },
+          "tier": "B",
+          "title": "Autodesk shows its AI hand",
+          "type": "independent_report",
+          "url": "https://aecmag.com/ai/autodesk-shows-its-ai-hand/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "3072edbd49177a8ed076c42129b44fd0cd4d79f3",
+          "publisher": "Autodesk",
+          "summary": {
+            "en": "Nordic Office of Architecture uses Forma+Finch to generate layouts and Revit-native models in hours, not weeks.",
+            "zh-TW": "Nordic Office of Architecture實際用Forma+Finch由量體生成平面並轉Revit原生模型，稱數小時而非數週。"
+          },
+          "tier": "C",
+          "title": "Finch | Forma | Autodesk",
+          "type": "vendor_case",
+          "url": "https://www.autodesk.com/customer-stories/finch-story"
+        }
+      ]
     },
     "build.design-engineering.structural-calculation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#18",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Structural Calculation in Design & Engineering (Construction & Real Estate).",
         "zh-TW": "營建與不動產・設計與工程中「結構計算」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Genia generates up to five physics-validated structural options; engineers select/verify. Licensed sign-off caps at 2.",
+        "zh-TW": "Genia可由圖面生成至多5個物理驗證結構方案並減材，工程師選案核對，屬協作；須結構技師簽證上限2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "21264671d79f9915ed5a83a939f1537f30afa7a4",
+          "publisher": "VentureBeat",
+          "summary": {
+            "en": "Genia raised $3M, partnered with Suffolk; claims 10x faster validation, five options, up to 20% material reduction.",
+            "zh-TW": "Genia獲300萬美元、與Suffolk合作，宣稱驗證快10倍、輸出5方案、減材最高20%。"
+          },
+          "tier": "B",
+          "title": "Genia Structural CoPilot lands $3 million in funding",
+          "type": "news",
+          "url": "https://venturebeat.com/business/genia-structural-copilot-lands-3-million-in-funding-for-construction-industry-ai-that-instantly-generates-physics-validated-structural-plans"
+        }
+      ]
     },
     "build.design-engineering.bim-modeling": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#19",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of BIM Modeling in Design & Engineering (Construction & Real Estate).",
         "zh-TW": "營建與不動產・設計與工程中「BIM 繪圖」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI layouts transfer as native Revit BIM elements; modelers revise and coordinate, i.e. collaboration.",
+        "zh-TW": "AI生成平面可直接轉Revit原生BIM元件，繪圖員修正協調，屬協作而非全自動建模。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "bea38fbda52b98819a020ce60db44702177a6994",
+          "publisher": "AEC Magazine",
+          "summary": {
+            "en": "Forma neural CAD generates BIM elements (columns, cores, grids) and recomputes structural drawings.",
+            "zh-TW": "Forma neural CAD在BIM工作流生成柱、核心、格線等元件並重算結構圖。"
+          },
+          "tier": "B",
+          "title": "Autodesk shows its AI hand",
+          "type": "independent_report",
+          "url": "https://aecmag.com/ai/autodesk-shows-its-ai-hand/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2026-11-20",
+          "direction": "limits",
+          "fingerprint": "cd98119ead4e1a6c9cd5bca6aa30b44ef726c887",
+          "publisher": "arXiv",
+          "summary": {
+            "en": "128 scenes/1,028 reconstructions: ~96% coverage but 63% mIoU; no agent passed all engineering checks on >38% of scenes.",
+            "zh-TW": "128場景、1028次重建：最佳覆蓋約96%但mIoU僅63%，無agent在逾38%場景通過全部工程檢查。"
+          },
+          "tier": "B",
+          "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2611.28197v1"
+        }
+      ]
     },
     "build.design-engineering.mep-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#20",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of MEP Design in Design & Engineering (Construction & Real Estate).",
         "zh-TW": "營建與不動產・設計與工程中「機電設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Augmenta auto-designs electrical raceway routing on real buildings with engineer review; mechanical/plumbing coverage is weaker, so level 2.",
+        "zh-TW": "Augmenta已在實際建築自動設計電氣管線路由，工程師審核；機械/水管覆蓋較弱故僅2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "87695b53fe06d91479ed3374fe776ccfc536c86e",
+          "publisher": "BIM•STACK",
+          "summary": {
+            "en": "1.1M sq ft data center electrical modeling fell from ~693h to ~82h (8.5x); mechanical/plumbing modules not yet shipping.",
+            "zh-TW": "110萬平方英尺資料中心電氣建模由約693小時降至82小時，快8.5倍；機械/水管模組未上市。"
+          },
+          "tier": "B",
+          "title": "Augmenta — Pricing, Features & Review",
+          "type": "independent_review",
+          "url": "http://bim-stack.com/augmenta"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-08-05",
+          "direction": "supports",
+          "fingerprint": "4fb1b971b7b9bf7986033dfb4bff6dce5c0bc256",
+          "publisher": "Canadian Business Journal",
+          "summary": {
+            "en": "Mt. Hope Elementary: thousands of feet of conduit routed, -15% material waste, -25% design time, >100h saved.",
+            "zh-TW": "Mt. Hope小學數千英尺導管路由：材料浪費-15%、設計時間-25%、省逾100小時。"
+          },
+          "tier": "C",
+          "title": "Mt. Hope Elementary Becomes America's First Building with an AI-Designed Electrical System",
+          "type": "press_release",
+          "url": "https://www.cbj.ca/powered-by-augmenta-mt-hope-elementary-becomes-americas-first-building-with-an-ai-designed-electrical-system/"
+        }
+      ]
     },
     "build.design-engineering.cost-estimation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#21",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Cost Estimation in Design & Engineering (Construction & Real Estate).",
         "zh-TW": "營建與不動產・設計與工程中「工程估價」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI takeoff is in commercial use at large contractors; estimators price and verify, i.e. collaboration.",
+        "zh-TW": "AI數量計算已商用於大型營造商，估算師定價審核，屬協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "e60a30537b76e839333b632bcedddbf3dd7d98b2",
+          "publisher": "G2",
+          "summary": {
+            "en": "Togal trained on 100k+ drawings; Coastal preconstruction +50-65%, $1M saved year one; 30-story tower takeoff in 48h vs ~2 weeks.",
+            "zh-TW": "Togal以10萬+圖面訓練；Coastal預建加速50-65%、首年省100萬美元；30層塔48小時完成數量計算（原約2週）。"
+          },
+          "tier": "C",
+          "title": "Construction Estimating Software",
+          "type": "independent_review",
+          "url": "https://www.g2.com/categories/construction-estimating-software/f/electrical-estimating?filters%5BSpecialty+Trade%5D%5B0%5D=326&order=g2_score"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-09-15",
+          "direction": "supports",
+          "fingerprint": "faf765e5d3f62706e7bfedad043466045b023c01",
+          "publisher": "International Journal of Business and Economics Insights",
+          "summary": {
+            "en": "102 projects: each +10 AI adoption index associated with ~0.9pp lower cost overrun and ~1.2pp lower schedule delay.",
+            "zh-TW": "102個專案：AI採用指數每+10，成本超支約-0.9個百分點、工期延誤約-1.2個百分點。"
+          },
+          "tier": "A",
+          "title": "AI and ML Applications in Construction Project Management",
+          "type": "paper",
+          "url": "https://ijbei-journal.org/index.php/ijbei/article/download/7/7/8"
+        }
+      ]
     },
     "build.design-engineering.land-surveying": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#22",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Land Surveying in Design & Engineering (Construction & Real Estate).",
         "zh-TW": "營建與不動產・設計與工程中「測量」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Drone LiDAR/photogrammetry with automated processing reaches cm-level commercially; surveyors set control and sign off.",
+        "zh-TW": "無人機LiDAR/攝影測量+自動處理已達公分級並商用，測量師布控制點與簽證，屬協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2024-02-13",
+          "direction": "supports",
+          "fingerprint": "04e8b9ba2aa86475dfe12294a0e6f8f58497f264",
+          "publisher": "World Construction Network",
+          "summary": {
+            "en": "Trimble PPK/RTX integrated into DroneDeploy subscription for cm-level automated drone mapping.",
+            "zh-TW": "Trimble PPK/RTX整合DroneDeploy，商用訂閱提供公分級無人機測繪自動工作流。"
+          },
+          "tier": "B",
+          "title": "Trimble partners with DroneDeploy for enhanced drone mapping",
+          "type": "news",
+          "url": "https://www.worldconstructionnetwork.com/news/trimble-partners-dronedeploy/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2025-06-20",
+          "direction": "supports",
+          "fingerprint": "93f43089181e82bc9e259a439c46e388b857f364",
+          "publisher": "USGS",
+          "summary": {
+            "en": "USGS drone LiDAR produced DEM/point clouds; orthomosaic horizontal RMSE 1.35cm, conservative LiDAR horizontal error up to 10cm.",
+            "zh-TW": "USGS以無人機LiDAR產DEM/點雲；正射影像水平RMSE 1.35cm，LiDAR保守水平誤差估計最高10cm。"
+          },
+          "tier": "A",
+          "title": "Topographic data collected during UAS operations at Sesuit Marsh, August 12, 2024",
+          "type": "government_data",
+          "url": "https://cmgds.marine.usgs.gov/catalog/whcmsc/SB_data_release/DR_P1EPMT7Y/2024021FA_Sesuit_Aug2024_Metadata.faq.html"
+        }
+      ]
     },
     "build.site-work.bricklaying": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#23",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Bricklaying in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「砌磚」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "SAM100 lays bricks commercially alongside masons who supply, finish and QC: collaboration.",
+        "zh-TW": "SAM100商用砌磚與泥作工協作，人供料、修整品管，屬協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "6e30e928b6a61fa18495d9b071e37c31586b3910",
+          "publisher": "Applied Sciences (MDPI)",
+          "summary": {
+            "en": "SAM100 lays 2,000-3,000 bricks/day (300-400/h), ~5-6x a mason; humans supply, QC and finish.",
+            "zh-TW": "SAM100每日2000-3000磚、每小時300-400磚，約人工5-6倍；人負責供料、品管、修整。"
+          },
+          "tier": "A",
+          "title": "Implementation of an Industrial Robot in the Automation and Digitalization of Bricklaying: A Case Study",
+          "type": "paper",
+          "url": "https://www.mdpi.com/2076-3417/16/6/2821"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2018-09-05",
+          "direction": "supports",
+          "fingerprint": "a56110ef06d2e6fa1faedc02f0f7f533eeb360d6",
+          "publisher": "Construction Dive",
+          "summary": {
+            "en": "At University of Nevada's $35.5M building SAM100 laid ~60k of 100k bricks, cutting 4-5 months to 2-3.",
+            "zh-TW": "內華達大學3500萬美元建築中SAM100砌約6萬/10萬磚，工期由4-5月縮至2-3月。"
+          },
+          "tier": "B",
+          "title": "Bricklaying robot drastically reducing Nevada project timeline",
+          "type": "news",
+          "url": "https://www.constructiondive.com/news/bricklaying-robot-drastically-reducing-nevada-project-timeline/531537/"
+        }
+      ]
     },
     "build.site-work.drywall-installation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#24",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Drywall Installation in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「輕隔間」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Robots commercially finish/sand drywall, but hanging/fastening boards remains manual, so overall level 1.",
+        "zh-TW": "機器人已商用做批土打磨（完工段），但吊板/鎖板仍人工，故整體僅輔助1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2025-07-16",
+          "direction": "supports",
+          "fingerprint": "9b47001ea0f4774fc293a1092ab7e61c16717f8a",
+          "publisher": "Builder Online",
+          "summary": {
+            "en": "Canvas semi-autonomously muds/sands to Level 5; Okibo EG7 paints/plasters/finishes 1,000 sq ft/h.",
+            "zh-TW": "Canvas半自動批土打磨至Level 5；Okibo EG7全自動油漆/批土/完工，每小時1000平方英尺。"
+          },
+          "tier": "B",
+          "title": "Behind the Gloss: Construction's Dirty Work Is Going Robotic",
+          "type": "news",
+          "url": "https://www.builderonline.com/building/behind-the-gloss-constructions-dirty-work-is-going-robotic/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "fb76e7b126b50e7f91434b521228d90304c59b30",
+          "publisher": "Universal Robots",
+          "summary": {
+            "en": "Canvas cuts finishing schedules up to 60% and labor ~40%, 5-7 days to ~2 days.",
+            "zh-TW": "Canvas完工工期縮短最高60%、人力約-40%，5-7天縮至約2天。"
+          },
+          "tier": "C",
+          "title": "Drywall Finishing Robots Accelerate Construction Schedules",
+          "type": "vendor_case",
+          "url": "https://www.universal-Robots.com/case-stories/canvas/"
+        }
+      ]
     },
     "build.site-work.painting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#25",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Painting in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「油漆」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Okibo AI-guided robots autonomously paint/finish on EU/US sites with human supervision: collaboration.",
+        "zh-TW": "Okibo AI導引機器人已在歐美工地自主噴塗/完工，人監督修補，屬協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2025-04-11",
+          "direction": "supports",
+          "fingerprint": "c1c5c0f036df8f51317b3da929c1ebca686c09d1",
+          "publisher": "The Robot Report",
+          "summary": {
+            "en": "EG7 covered >1M sq ft in Europe and entered major US sites, finishing ~1,000 sq ft/h autonomously.",
+            "zh-TW": "EG7在歐洲已覆蓋逾100萬平方英尺、進美國大型工地，每小時約1000平方英尺自主完工。"
+          },
+          "tier": "B",
+          "title": "Okibo opens New Jersey HQ and launches EG7 robot in U.S. market",
+          "type": "news",
+          "url": "https://www.therobotreport.com/okibo-opens-new-jersey-hq-and-launches-eg7-robot-in-u-s-market/"
+        }
+      ]
     },
     "build.site-work.plumbing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#26",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Plumbing in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「水電配管」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Robots assist MEP drilling and in-pipe inspection/local repair; pipe installation itself remains manual, level 1.",
+        "zh-TW": "機器人僅輔助MEP鑽孔、管內檢測/局部修復，配管安裝本體仍人工，僅1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "2737bbbf50be22a1d3f691ed060cbd1ab47387b3",
+          "publisher": "Building",
+          "summary": {
+            "en": "Hilti Jaibot drills up to 1,000 holes/day in concrete soffits for MEP installations.",
+            "zh-TW": "Hilti Jaibot為MEP安裝在混凝土樓板每日鑽孔最高1000個。"
+          },
+          "tier": "B",
+          "title": "Construction robots on site",
+          "type": "news",
+          "url": "https://www.building.co.uk/features/robots-on-site-has-constructions-automation-revolution-begun/5145266.article"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2026-09-24",
+          "direction": "limits",
+          "fingerprint": "f047c708f2aa51fd6bd250abae531442ba8ed5ed",
+          "publisher": "TechCrunch",
+          "summary": {
+            "en": "Pipefitting bolt robot is still a startup remote-controlled device (4 bolts at once, 2-8in pipe), no scaled deployment shown.",
+            "zh-TW": "管件螺栓機器人仍為新創遙控設備（一次鎖4螺栓、2-8吋管），未見規模部署。"
+          },
+          "tier": "B",
+          "title": "Nexterity wants to automate the hard, dangerous part of pipefitting",
+          "type": "news",
+          "url": "https://techcrunch.com/2026/09/24/nexterity-wants-to-automate-the-hard-dangerous-part-of-pipefitting/"
+        }
+      ]
     },
     "build.site-work.electrical-wiring": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#27",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Electrical Wiring in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「配線」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "On-site wiring remains manual; robots assist drilling and cabinet pre-wiring only, level 1.",
+        "zh-TW": "現場配線本體仍人工，機器人輔助鑽孔/配電盤預製配線，僅1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "2737bbbf50be22a1d3f691ed060cbd1ab47387b3",
+          "publisher": "Building",
+          "summary": {
+            "en": "Jaibot drills up to 1,000 holes/day assisting MEP including electrical installation.",
+            "zh-TW": "Jaibot每日最高1000孔輔助MEP（含電氣）安裝。"
+          },
+          "tier": "B",
+          "title": "Construction robots on site",
+          "type": "news",
+          "url": "https://www.building.co.uk/features/robots-on-site-has-constructions-automation-revolution-begun/5145266.article"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2026-05-08",
+          "direction": "limits",
+          "fingerprint": "2e8567507b3739133b7823dbdd0baa14c96a017f",
+          "publisher": "Machines (MDPI)",
+          "summary": {
+            "en": "Ceiling/cable-rack cable-laying robot is a prototype validated in mock ceiling environments, not commercial.",
+            "zh-TW": "天花/線槽拉線機器人為原型，在模擬天花環境驗證，未商用。"
+          },
+          "tier": "A",
+          "title": "Development of Cable-Laying Robot Based on Reconfigurable Single-Actuator-Wave Units",
+          "type": "paper",
+          "url": "https://mdpi-res.com/d_attachment/machines/machines-14-00521/article_deploy/machines-14-00521.pdf?version=1778237931"
+        }
+      ]
     },
     "build.site-work.work-at-height": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#28",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Work at Height in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「高空作業」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Facade cleaning/inspection robots are deployed hybrid with humans, and work-at-height is far broader than cleaning: level 1.",
+        "zh-TW": "立面清洗/檢測機器人已部署但混合人工，且高空作業範圍遠大於清洗，僅1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "e427a483bc2588ac1da7bd925b7d3e172446ffce",
+          "publisher": "The Robot Report",
+          "summary": {
+            "en": "~100k sq ft/3,000 windows: ~60% robotic cleaning, 40% traditional support, 20,000 images, 40 anomalies flagged.",
+            "zh-TW": "約10萬平方英尺、3000窗面：約60%清洗由機器人、40%傳統支援，拍2萬張影像、標40處異常。"
+          },
+          "tier": "B",
+          "title": "Inside Verobotics' edge AI robotics deployment at NVIDIA's Israel campus",
+          "type": "news",
+          "url": "https://www.therobotreport.com/inside-verobotics-edge-ai-robotics-deployment-at-nvidias-israel-campus/"
+        }
+      ]
     },
     "build.site-work.demolition": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#29",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Demolition in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「拆除」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Demolition robots are widely commercial but fully human remote-controlled with no autonomy/AI judgment: level 1.",
+        "zh-TW": "拆除機器人廣泛商用但全為人工遙控，無自主/AI判斷，僅輔助1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "95857dc957da53df1a3ee97ae929779cefbb051d",
+          "publisher": "Demolition & Recycling International",
+          "summary": {
+            "en": "Brokk/Husqvarna dominate; remote control up to 300m for interior, tunnel and nuclear demolition.",
+            "zh-TW": "Brokk/Husqvarna主導市場，遙控距離最高300公尺，用於室內、隧道、核設施拆除。"
+          },
+          "tier": "B",
+          "title": "How demolition robots improve efficiency and safety in industrial applications",
+          "type": "trade_press",
+          "url": "https://www.demolitionandrecycling.media/premium-content/the-day-of-the-demolition-robot/8131996.article"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "limits",
+          "fingerprint": "852ce8128d98a03e1945d3680e86c239a816f653",
+          "publisher": "The HeavyQuip Magazine",
+          "summary": {
+            "en": "Most demolition robots are not autonomous; operator drives via control box nearby.",
+            "zh-TW": "多數拆除機器人並非自主，操作員在旁以控制盒操作。"
+          },
+          "tier": "B",
+          "title": "Demolition Robots",
+          "type": "trade_press",
+          "url": "https://www.heavyquipmag.com/construction-equipment-encyclopedia/types-of-construction-equipment-machines/demolition-robots/"
+        }
+      ]
     },
     "build.site-work.concrete-pouring": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#30",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Concrete Pouring in Site Work (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地施工中「灌漿」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "3D-printing robots poured walls for a 100-home community, but foundations/slabs remain conventional: overall level 1.",
+        "zh-TW": "3D列印機器人澆置牆體已達百戶社區，但基礎/樓板等傳統澆置仍人工，整體1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2024-08-08",
+          "direction": "supports",
+          "fingerprint": "732beca979982014f49acb1f1f59cecc2484aba5",
+          "publisher": "Inc. (Reuters)",
+          "summary": {
+            "en": "ICON Vulcan printed walls for 100 Wolf Ranch homes, ~3 weeks print each; foundation/roof conventional.",
+            "zh-TW": "ICON Vulcan列印Wolf Ranch 100戶牆體，每戶列印約3週，基礎與屋頂傳統施工。"
+          },
+          "tier": "B",
+          "title": "World's Largest 3D-Printed Neighborhood Nears Completion in Texas",
+          "type": "news",
+          "url": "https://www.inc.com/reuters/worlds-largest-3d-printed-neighborhood-nears-completion-in-texas.html"
+        }
+      ]
     },
     "build.site-work.3d-printed-construction": {
       "weight": 1,
@@ -453,41 +977,109 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#31",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Construction Scheduling in Site Management (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地管理中「施工排程」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Generative scheduling deployed on 35+ major projects simulating millions of sequences; planners choose: collaboration.",
+        "zh-TW": "生成式排程已在35+大型專案部署模擬數百萬序列，排程師選案，屬協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "f196f65475da724e9e1f14b61115f40613080f4f",
+          "publisher": "McKinsey & Company",
+          "summary": {
+            "en": "Cases: port expansion >15% acceleration, $20M labor saving; 1,000+ equipment install schedule accelerated 6 weeks, >$50M impact.",
+            "zh-TW": "案例：港口擴建加速逾15%、省勞力成本2000萬美元；1000+設備安裝排程加速6週、影響逾5000萬美元。"
+          },
+          "tier": "B",
+          "title": "ALICE Technologies & McKinsey",
+          "type": "research_firm",
+          "url": "https://www.mckinsey.com/capabilities/operations/technology-in-operations/alice-technologies"
+        }
+      ]
     },
     "build.site-management.safety-inspection": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#32",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Safety Inspection in Site Management (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地管理中「安全巡檢」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI commercially detects site hazards and tracks resolution; safety staff act: collaboration.",
+        "zh-TW": "AI已商用自動辨識工地危害並追蹤改善，安全人員處置，屬協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-10-28",
+          "direction": "supports",
+          "fingerprint": "638408626de9bd892304557be03d72c9289dda34",
+          "publisher": "DRONELIFE",
+          "summary": {
+            "en": "Safety AI identified >90,000 safety risks on customer projects, with floorplan view and resolution verification.",
+            "zh-TW": "Safety AI已在客戶專案辨識逾9萬項安全風險，含平面圖定位與改善自動驗證。"
+          },
+          "tier": "B",
+          "title": "DroneDeploy Introduces Agentic AI and Robotics Advancements at Horizons 2025",
+          "type": "news",
+          "url": "https://dronelife.com/2025/10/28/dronedeploy-ai-agents-automation-industries/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-01-01",
+          "direction": "supports",
+          "fingerprint": "d20368fa1496794a2e6986d6221ba6ac9e6bf9ca",
+          "publisher": "Journal of Construction Engineering and Management (KAIST record)",
+          "summary": {
+            "en": "Improved YOLOv8 on Jetson Xavier NX: PPE detection mAP50 92.52% at 9.11 FPS.",
+            "zh-TW": "改良YOLOv8於Jetson Xavier NX即時PPE偵測mAP50 92.52%、9.11 FPS。"
+          },
+          "tier": "A",
+          "title": "Enhancing Worker Safety: Real-Time Automated Detection of PPE",
+          "type": "paper",
+          "url": "https://pure.kaist.ac.kr/en/publications/enhancing-worker-safety-real-time-automated-detection-of-personal/"
+        }
+      ]
     },
     "build.site-management.progress-monitoring-drone": {
       "weight": 1,
@@ -555,61 +1147,203 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#33",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Property Showing in Real Estate (Construction & Real Estate).",
         "zh-TW": "營建與不動產・不動產中「房仲帶看」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Self-guided tours (ID check + timed codes) and 3D tours operate at scale without an agent present; negotiation/closing remains human, level 2.",
+        "zh-TW": "自助看房（身分驗證+限時密碼）與3D導覽已規模商用，帶看可無經紀人在場；議價成交仍人工，故2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "a84159313ea69ada6bf70615b95284e923aa68d4",
+          "publisher": "Nolan",
+          "summary": {
+            "en": "Rently claims 20M+ tours and tens of thousands of devices; automated screening, timed-code self-tours, AI leasing follow-up.",
+            "zh-TW": "Rently宣稱完成逾2000萬次導覽、全國部署數萬台設備；流程為自動篩選、限時密碼自助看房、AI租賃客服跟進。"
+          },
+          "tier": "B",
+          "title": "Rently Software: How It Works, Apps, Reviews (2026)",
+          "type": "independent_review",
+          "url": "https://getnolan.ai/resources/rently-software/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2020-02-25",
+          "direction": "supports",
+          "fingerprint": "57db6b1a863ba28f22222dc9a3b5d63fe6e01af4",
+          "publisher": "Matterport",
+          "summary": {
+            "en": "143,575 MLS listings, 3,935 with 3D tours: 4-9% higher price, up to 31% faster close (vendor-published, preliminary).",
+            "zh-TW": "143,575筆MLS、3,935筆有3D導覽：售價高4-9%、成交快最高31%（廠商發布、初步結果）。"
+          },
+          "tier": "C",
+          "title": "With 3D Tours, properties sell up to 31% faster and at a higher price",
+          "type": "vendor_study",
+          "url": "https://matterport.com/blog/3d-tours-properties-sell-31-faster-and-higher-price"
+        }
+      ]
     },
     "build.real-estate.property-valuation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#34",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Property Valuation in Real Estate (Construction & Real Estate).",
         "zh-TW": "營建與不動產・不動產中「不動產估價」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AVMs value at massive scale instantly, but formal valuation requires appraiser judgment: collaboration capped at 2.",
+        "zh-TW": "AVM已大規模即時估價，但正式估價須估價師專業判斷，協作上限2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "1e6c21423382b421e378f12cf0ed3d5517db38f0",
+          "publisher": "The Close",
+          "summary": {
+            "en": "Zestimate (Mar 2025 data): median error 1.94% on-market, 7.06% off-market; 82/100 within 5% of sale price.",
+            "zh-TW": "Zestimate（2025-03數據）上市物件中位誤差1.94%、未上市7.06%；82/100在售價5%內。"
+          },
+          "tier": "B",
+          "title": "Zillow Estimates Guide: What It Is & How Accurate It Is",
+          "type": "independent_review",
+          "url": "https://theclose.com/how-accurate-is-zillow-zestimate/?utm_source=accessible.beehiiv.com&utm_medium=referral&utm_campaign=accessibleai-for-real-estate-newsletter-issue-011"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2026-01-09",
+          "direction": "limits",
+          "fingerprint": "19c7e327d780fa9613141e551d1bda83b03008ec",
+          "publisher": "RICS",
+          "summary": {
+            "en": "RICS Red Book: AVM/AI output counts as a written valuation only with valuer professional judgment applied.",
+            "zh-TW": "RICS紅皮書：AVM/AI輸出須經估價師專業判斷才算書面估價。"
+          },
+          "tier": "A",
+          "title": "AI in art market: implications for appraisers",
+          "type": "professional_standard",
+          "url": "https://ww3.rics.org/uk/en/journals/property-journal/ai-art-valuation-implications-for-valuers.html"
+        }
+      ]
     },
     "build.real-estate.property-management": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#35",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Property Management in Real Estate (Construction & Real Estate).",
         "zh-TW": "營建與不動產・不動產中「物業管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI leasing/maintenance/resident agents are GA to all customers with measured outcomes; physical repairs/decisions remain human.",
+        "zh-TW": "AI客服/租賃/維修分流已對全部客戶開放並有量化成效，現場維修與決策仍人工，屬協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-10-14",
+          "direction": "supports",
+          "fingerprint": "e59f3fdcb2c83e0ca895bc976fb594671174c78c",
+          "publisher": "AppFolio",
+          "summary": {
+            "en": "Realm-X Leasing/Maintenance Performers GA to all customers; users report vacancies filled 5.2 days faster, renewals +20%, 12.5h/week saved (Aug 2025 survey).",
+            "zh-TW": "Realm-X租賃/維修Performer對全部客戶開放；用戶報空屋填補快5.2天、續約率+20%、每週省12.5小時（2025-08調查）。"
+          },
+          "tier": "C",
+          "title": "AppFolio Introduces Real Estate Performance Management",
+          "type": "vendor_release",
+          "url": "https://www.appfolio.com/newsroom/appfolio-introduces-real-estate-performance-management"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "supports",
+          "fingerprint": "8532131cf2a96307ff011ca43bb639c4fa4b7adf",
+          "publisher": "Financial Talk Show",
+          "summary": {
+            "en": "Independent review confirms AppFolio Realm-X from entry plan (50+ units); Entrata 100+ AI agents (500+ units).",
+            "zh-TW": "獨立評比確認AppFolio Realm-X自入門方案提供、50戶起，Entrata有100+ AI agents（500戶起）。"
+          },
+          "tier": "C",
+          "title": "Best Intelligent Property Management Ranked by Cost",
+          "type": "independent_review",
+          "url": "https://www.financialtalkshow.com/blog/best-intelligent-property-management/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-11-27",
+          "direction": "up",
+          "fingerprint": "2cdd238e882d8850a4c810c15f1a50ac486b86c6",
+          "publisher": "The Motley Fool",
+          "summary": {
+            "en": "AppFolio Q3 2025 earnings call: 9.1M units managed across 21,759 customers; Realm-X Performers automate leasing, maintenance and resident communications, fully adopted customers report vacancies filled 5+ days faster, 20% higher renewals, ~10 hours/week saved (company-reported).",
+            "zh-TW": "AppFolio 2025 Q3 法說：平台管理 910 萬戶、21,759 名客戶；Realm-X Performers 自動化租賃、維修與住戶溝通，完全採用客戶稱空置填補快逾 5 天、續約率 +20%、每週省約 10 小時（公司自報成效）。"
+          },
+          "tier": "B",
+          "title": "AppFolio (APPF) Q3 2025 Earnings Call Transcript",
+          "type": "company-statement",
+          "url": "https://www.fool.com/earnings/call-transcripts/2025/11/27/appfolio-appf-q3-2025-earnings-call-transcript/"
+        }
+      ]
     },
     "build.real-estate.listing-copywriting": {
       "weight": 1,

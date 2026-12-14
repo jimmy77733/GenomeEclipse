@@ -12,21 +12,47 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Assembly Line Work in Production (Manufacturing).",
         "zh-TW": "製造業・生產作業中「組裝線作業」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "An AI humanoid robot performed a single loading station on a real automotive line for months alongside workers and existing welding automation, but broad replacement of assembly stations is not yet proven.",
+        "zh-TW": "AI人形機器人已在真實汽車產線長期承擔單一上料工站，與人類及既有焊接自動化協作，但尚未證明可泛化取代多數組裝工站。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2026-06-25",
+          "direction": "up",
+          "fingerprint": "eee0fd77ef7a38f40fd3656968044175244b605e",
+          "publisher": "BMW Group Newsroom",
+          "summary": {
+            "en": "BMW states Figure 02 was deployed for ten months in 2025 in Spartanburg's body shop inserting sheet-metal parts for welding, supporting production of more than 30,000 BMW X3 vehicles under real production conditions, while framing humanoids as a complement to existing automation.",
+            "zh-TW": "BMW官方稱Figure 02於2025年在Spartanburg廠車身車間部署10個月，將鈑金件放入焊接製程，支援生產超過30,000輛BMW X3，並稱人形機器人能在真實生產條件下安全執行精確重複步驟；同時定位為既有自動化的價值補充。"
+          },
+          "tier": "A",
+          "title": "BMW GROUP ADVANCES THE USE OF PHYSICAL AI IN PRODUCTION WITH FIGURE 03 PROJECT IN SPARTANBURG",
+          "type": "official_deployment",
+          "url": "https://newsroom.bmwgroup.com/global/bmw-group-advances-the-use-of-physical-ai-in-production-with-figure-03-project-in-spartanburg"
+        }
+      ]
     },
     "mfg.production.cnc-machining": {
       "weight": 1,
@@ -140,41 +166,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Injection Molding Operation in Production (Manufacturing).",
         "zh-TW": "製造業・生產作業中「射出成型操作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI already analyzes live molding data and writes back optimized settings within validated windows on production lines, sharing process control with operators; mold changes, qualification and exception handling still require humans.",
+        "zh-TW": "AI已在量產線即時分析製程並在驗證參數窗內回寫優化設定，與操作員共同控制品質，達協作水準；但換模、試模資格確認與異常處置仍需人類。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-09-29",
+          "direction": "up",
+          "fingerprint": "49d6bbaf524fe5edf1ad90bdee42190b3e78fcb4",
+          "publisher": "Kunststoffe International (Hanser)",
+          "summary": {
+            "en": "plus10 Hopper analyzes live machine and material data on Zahoransky's 16-cavity syringe molding system, generates up to 60 setting recommendations and writes them back within validated windows in real time; ramp-up fell 20% and early-production scrap fell 10-17% at million-unit annual throughput, with use in several fully automated facilities.",
+            "zh-TW": "plus10 Hopper在Zahoransky 16穴針筒射出系統即時分析機台與原料數據，產生多達60個設定值建議並在驗證窗內即時回寫機台控制；爬坡時間減少20%、早期量產廢品率下降10-17%，年產量達百萬級，且已用於多個全自動生產設施。"
+          },
+          "tier": "B",
+          "title": "AI-assisted shortened series production start-up in medical technology",
+          "type": "trade_journal_case",
+          "url": "https://en.kunststoffe.de/a/specialistarticle/smart-machine-ramp-ups-stable-series-pro-7129063"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-12-08",
+          "direction": "up",
+          "fingerprint": "89b42cd609f94d9c830afb5379ee44dc68e83aa0",
+          "publisher": "Kunststoffe International (Hanser)",
+          "summary": {
+            "en": "Nearly 20,000 Engel machines have assistance systems and about 15,000 are connected; iQ process observer analyzes over 1,000 parameters in real time and recommends actions for the operator to decide, showing scaled AI assistance while the autonomous cell remained a K 2025 demonstration.",
+            "zh-TW": "Engel近20,000台機台配備輔助系統、約15,000台連網；iQ process observer即時分析超過1,000個參數並給行動建議、最終由操作員決定，顯示AI輔助已規模部署，但自主單元仍為K 2025展示。"
+          },
+          "tier": "B",
+          "title": "Review of K 2025 – Part 1: Injection Molding with Artificial Intelligence",
+          "type": "trade_journal_review",
+          "url": "https://en.kunststoffe.de/a/specialistarticle/from-assistance-to-autonomous-process-co-7322820"
+        }
+      ]
     },
     "mfg.production.painting-coating": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Painting & Coating in Production (Manufacturing).",
         "zh-TW": "製造業・生產作業中「噴塗」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Vision-guided robots already perform specific painting/coating operations fully automatically in production paint shops and eliminate masking steps, collaborating with humans who handle preparation, touch-up and QC; general painting is not yet replaceable.",
+        "zh-TW": "視覺引導機器人已在量產塗裝廠全自動完成特定噴塗/印刷塗裝並消除遮蔽工步，與人類負責前處理、修補與品管形成協作；尚非全品類噴塗可取代。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "6b9fd8939f5e71d64e009c6fadc73ef5caaa087e",
+          "publisher": "Robotics 24/7",
+          "summary": {
+            "en": "Reporting notes Mercedes-Benz uses PixelPaint at Sindelfingen on the Maybach SL 680 and ABB discusses expanding to painting 80-90% of the body, while interiors, sharp edges and sag-prone areas still need manual oversight, indicating collaboration rather than full replacement.",
+            "zh-TW": "報導指出Mercedes-Benz已在Sindelfingen使用PixelPaint於Maybach SL 680，ABB正討論擴大至塗裝80-90%車身；內裝與銳角、流掛易發區仍需人工監督，顯示協作而非全面取代。"
+          },
+          "tier": "B",
+          "title": "How sustainability drives ABB's automotive automation technologies",
+          "type": "trade_media",
+          "url": "https://www.robotics247.com/article/how_sustainability_drives_abbs_automotive_automation_technologies"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "47adcbbb41d8042a27a0a2fd3eb3294980d72a36",
+          "publisher": "ABB News Center",
+          "summary": {
+            "en": "ABB states PixelPaint has operated since 2025 at Mercedes-Benz Sindelfingen, with over 1,000 individually controlled nozzles, 3D vision and an IRB 5500 robot in a fully automated process requiring no manual intervention, claiming 100% paint transfer, zero overspray and no masking.",
+            "zh-TW": "ABB稱PixelPaint自2025年在Mercedes-Benz Sindelfingen運作，1,000多個獨立控制噴嘴配3D視覺與IRB 5500機器人，全自動、無需人工介入，宣稱100%塗料上車、零過噴並消除遮蔽與重複進塗裝廠。"
+          },
+          "tier": "C",
+          "title": "ABB’s PixelPaint brings exclusive and sustainable paint finishes to Mercedes-Benz Sindelfingen plant",
+          "type": "vendor_deployment_announcement",
+          "url": "https://new.abb.com/news/detail/125851/cstmr-abbs-pixelpaint-brings-exclusive-and-sustainable-paint-finishes-to-mercedes-benz-sindelfingen-plant"
+        }
+      ]
     },
     "mfg.production.packaging": {
       "weight": 1,
@@ -242,21 +352,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 0,
+          "proposal": "2026-12-14#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Textile Sewing in Production (Manufacturing).",
         "zh-TW": "製造業・生產作業中「成衣車縫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 0,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Robotic sewing has demonstrated handover of over half of jeans-making steps on an existing line with closed-loop vision correction, but fully automated sewing lines remain near-commercial/fundraising stage with no mass-production deployment evidence, so level 0 (human) per SCHEMA demo-only rule, low confidence.",
+        "zh-TW": "機器人縫紉已整合既有產線完成牛仔褲過半工序的示範交接、閉迴路視覺修正可輔助縫製，但全自動縫紉產線仍在接近商用/募資建線階段、無量產客戶部署證據，依 SCHEMA「只有實驗室 demo/示範」評 0 級（人類），信心低。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2026-04-28",
+          "direction": "up",
+          "fingerprint": "8bd6bc1827c7428f7df2994069c4b41b7f0a6f33",
+          "publisher": "ARM Institute",
+          "summary": {
+            "en": "ARM Institute reports Sewbo with Siemens, Levi's and others demonstrated performing half the labor in a pair of jeans, making over 50% of jeans assembly operations addressable, with vision sensors correcting seam paths in real time and hand-off to an existing line; next steps remain planning deployment with a Los Angeles partner factory and fundraising to build the system.",
+            "zh-TW": "ARM Institute報告Sewbo與Siemens、Levi's等演示機器人完成牛仔褲一半勞動、使超過50%牛仔褲組裝工序可自動化，視覺感測即時修正縫路並整合既有產線交接後段；但下一步仍是與Los Angeles夥伴工廠規劃部署並募資建線。"
+          },
+          "tier": "B",
+          "title": "Project Highlight: Advancing Automated Robotic Sewing",
+          "type": "institute_project_report",
+          "url": "https://arminstitute.org/news/project-robotic-sewing/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2025-08-11",
+          "direction": "down",
+          "fingerprint": "ba0320cc53dee2a1669280dec745d29d564531be",
+          "publisher": "Textile World",
+          "summary": {
+            "en": "Softwear Automation announced on August 11, 2025 a $20 million Series B1 led by BESTSELLER, describing its fully automated SEWBOT worklines as rapidly progressing towards commercialization, with no named mass-production customer line.",
+            "zh-TW": "Softwear Automation於2025年8月11日宣布完成2,000萬美元Series B1融資，由BESTSELLER領投，原文稱全自動SEWBOT工作線正快速邁向商用化，未公布已量產部署的客戶產線。"
+          },
+          "tier": "C",
+          "title": "Softwear Automation Secures $20 Million In Series B1 Funding Round Led By Strategic Partnership With BESTSELLER",
+          "type": "press_release_republication",
+          "url": "https://www.textileworld.com/textile-world/knitting-apparel/2025/08/softwear-automation-secures-20-million-in-series-b1-funding-round-led-by-strategic-partnership-with-bestseller/"
+        }
+      ]
     },
     "mfg.quality.visual-inspection": {
       "weight": 1,
@@ -340,201 +492,685 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Metrology in Quality (Manufacturing).",
         "zh-TW": "製造業・品質管理中「量測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI virtual metrology is used in mass production to predict wafer process outcomes for process control, and commercial CMM software can auto-generate ISO/ASME-compliant inspection programs from CAD; humans supervise, calibrate and handle anomalies, supporting collaboration rather than full replacement.",
+        "zh-TW": "AI虛擬量測已在量產中逐片預測晶圓製程結果並供製程控制使用，商用CMM軟體亦可由CAD自動產生符合ISO/ASME的量測程式，人員轉為監督、校準與異常處置，屬協作而非完全取代。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2024-02-29",
+          "direction": "up",
+          "fingerprint": "698e04a1bb88351648ff208d4ebb2d42789cb0c8",
+          "publisher": "Nasdaq",
+          "summary": {
+            "en": "SK hynix adopted Panoptes VM in December 2022 and had virtually measured over 50 million wafers by February 2024, more than one per second, improving process variability by 29%.",
+            "zh-TW": "SK hynix自2022年12月採用Panoptes VM，至2024年2月已虛擬量測逾5,000萬片晶圓，約每秒逾1片，製程變異改善29%。"
+          },
+          "tier": "B",
+          "title": "Gauss Labs and SK hynix Publish the Latest Results on AI-based Semiconductor Metrology Technology at SPIE AL 2024",
+          "type": "deployment",
+          "url": "https://www.nasdaq.com/press-release/gauss-labs-and-sk-hynix-publish-the-latest-results-on-ai-based-semiconductor"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-06-16",
+          "direction": "up",
+          "fingerprint": "90449f6f605d57433e222a8a3fe418461cea66c3",
+          "publisher": "Hexagon",
+          "summary": {
+            "en": "Hexagon launched its Autonomous Metrology Suite in June 2025; Metrology Mentor auto-generates ISO/ASME-compliant programs from CAD, reducing programming from days to hours, with Paragon Medical as an early adopter.",
+            "zh-TW": "Hexagon於2025年6月推出Autonomous Metrology Suite，Metrology Mentor可由CAD自動產生ISO/ASME合規量測程式，程式編寫可由數天縮至數小時，Paragon Medical為早期採用驗證者。"
+          },
+          "tier": "C",
+          "title": "Hexagon unveils Autonomous Metrology Suite to deliver manufacturing quality at speed",
+          "type": "product",
+          "url": "https://hexagon.com/about/news-media/press-releases/2025/hexagon-unveils-autonomous-metrology-suite-to-deliver-manufacturing-quality-at-speed"
+        }
+      ]
     },
     "mfg.quality.statistical-process-control": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Statistical Process Control in Quality (Manufacturing).",
         "zh-TW": "製造業・品質管理中「統計製程管制」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Deployed industrial AI continuously analyzes machine data, process signals and quality measurements to detect deviations and emerging defects and link them causally to process conditions; commercial SPC software also uses AI to suggest best-fit distributions, while humans confirm limits and actions.",
+        "zh-TW": "已部署的工業AI平台持續分析機台、製程訊號與品質量測，偵測偏離與新興缺陷並以因果分析連結製程條件；商用SPC軟體亦以AI建議最佳統計分布，人員負責確認管制限與處置，屬協作。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "5d32ce77792fb45a6c0b3f130db37ddc492d034c",
+          "publisher": "World Economic Forum",
+          "summary": {
+            "en": "The Siemens-EthonAI platform, integrated with Siemens Industrial Edge, continuously analyzes machine data, process signals and quality measurements to detect deviations and emerging defects across 20 factories, with over $10 million in projected savings.",
+            "zh-TW": "Siemens與EthonAI平台整合Siemens Industrial Edge，持續分析機台資料、製程訊號與品質量測以偵測偏離和新興缺陷，已部署於20座工廠，預估節省逾1,000萬美元。"
+          },
+          "tier": "B",
+          "title": "Industrial AI framework for quality control and operational excellence",
+          "type": "deployment",
+          "url": "https://initiatives.weforum.org/minds/case-study-details/industrial-ai-framework-for-quality-control-and-operational-excellence/aJYTG00000015iP4AQ"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2023-10-19",
+          "direction": "up",
+          "fingerprint": "e343da824dfbc94541c0236c48560212ee8f33e7",
+          "publisher": "Siemens",
+          "summary": {
+            "en": "Siemens Opcenter Quality SPC includes an AI application that analyzes all measured values for a characteristic and automatically suggests the best-fitting statistical distribution.",
+            "zh-TW": "Siemens Opcenter Quality的SPC模組加入AI應用，分析某特性的全部量測值並自動建議最佳擬合統計分布，免除人工計算相關係數。"
+          },
+          "tier": "C",
+          "title": "Streamline statistical process control with Opcenter Quality",
+          "type": "product",
+          "url": "https://blogs.sw.siemens.com/opcenter/boost-statistical-process-control/"
+        }
+      ]
     },
     "mfg.quality.supplier-quality-audit": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Supplier Quality Audit in Quality (Manufacturing).",
         "zh-TW": "製造業・品質管理中「供應商品質稽核」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial platforms use AI for supplier risk analytics, quality-data integration and audit workflow support, but on-site auditing, judgment and CAPA closure remain with qualified auditors, supporting only the assistance level.",
+        "zh-TW": "商用平台已用AI做供應商風險分析、品質資料整合與稽核流程支援，但現場稽核、判斷與CAPA結案仍由合格稽核人員執行，僅達輔助等級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2024-09-10",
+          "direction": "up",
+          "fingerprint": "1889a69a4835436d00a8a87cca4d25ebd295e099",
+          "publisher": "TechCrunch",
+          "summary": {
+            "en": "Qualifyze uses a network of 250 auditors covering about 3,000 suppliers for 1,200 customers and raised $54 million in 2024 to expand analytics and AI; reporting notes the model remains people-anchored, with technology managing information and analytics.",
+            "zh-TW": "Qualifyze以250名稽核員網絡檢查約3,000家供應商、服務1,200家客戶，2024年募得5,400萬美元擴充分析與AI；報導明確指出其模式仍以人為核心，科技用於資訊管理與分析。"
+          },
+          "tier": "B",
+          "title": "Qualifyze swallows $54M to improve pharmaceutical supply chains",
+          "type": "media",
+          "url": "https://techcrunch.com/2024/09/10/qualifyze-swallows-54m-to-improve-pharmaceutical-supply-chains/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "77bdf2172003e742083195d9bf1b5fc315e5d398",
+          "publisher": "Supply Chain Digital",
+          "summary": {
+            "en": "Inspectorio's AI platform supports quality, compliance and risk management, managing 4 billion products in 2025 across a customer base with $340 billion in revenue, including a quality-management partnership with Gap Inc.",
+            "zh-TW": "Inspectorio的AI平台用於品質、合規與風險管理，2025年管理40億件產品、客戶總營收達3,400億美元，並與Gap Inc.合作品質管理與供應商協作。"
+          },
+          "tier": "B",
+          "title": "How Inspectorio is Changing Supply Chain Oversight",
+          "type": "media",
+          "url": "https://supplychaindigital.com/news/how-inspectorio-is-changing-supply-chain-oversight"
+        }
+      ]
     },
     "mfg.engineering.mold-die-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-14#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Mold & Die Design in Engineering (Manufacturing).",
         "zh-TW": "製造業・製造工程中「模具設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is commercialized for mold CAD feature recognition and assists knowledge retrieval and design decisions, reducing design time and errors, but parting, cooling, runner, strength and tryout corrections remain engineer-led.",
+        "zh-TW": "AI已商用於模具CAD特徵辨識並輔助知識檢索與設計決策，可縮短設計時間與降低錯誤，但分模、冷卻、流道、強度與試模修正仍由模具工程師主導，屬輔助。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-03-01",
+          "direction": "up",
+          "fingerprint": "926a5c3a2eefb5f538ab49dd34da2367322ab231",
+          "publisher": "PubMed / Scientific Reports",
+          "summary": {
+            "en": "A 2025 paper's BERT and random-forest mold knowledge-graph system reduced design error rate from 0.15 to 0.0975, average task time from 20 to 12 hours, and design cycle from 30 to 22.5 days.",
+            "zh-TW": "2025年論文以BERT與隨機森林建構模具知識圖譜系統，設計錯誤率由0.15降至0.0975，每項設計平均時間由20小時降至12小時，設計週期由30天縮至22.5天。"
+          },
+          "tier": "A",
+          "title": "Constructing a knowledge graph-driven intelligent data-enabled design system for mold using deep semantic understanding and intelligent decision support",
+          "type": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40025083/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-04-01",
+          "direction": "up",
+          "fingerprint": "44cd825af60fb524bd3824a83fa72e34193b282d",
+          "publisher": "Cimatron",
+          "summary": {
+            "en": "Cimatron released CAD-AI in April 2025 to automatically detect and sort mold features such as holes, pockets, slots and fillets, updating machining templates and toolpaths in seconds.",
+            "zh-TW": "Cimatron於2025年4月發布CAD-AI，自動辨識與分類實體模型中的孔、凹槽、槽與圓角等模具特徵，並與自動化加工模板結合在數秒內更新刀路。"
+          },
+          "tier": "C",
+          "title": "New AI-powered feature detection by Cimatron automates CAD/CAM processes",
+          "type": "product",
+          "url": "https://www.cimatron.com/en/news/new-ai-powered-feature-detection-by-cimatron-automates-cad-cam-processes"
+        }
+      ]
     },
     "mfg.engineering.industrial-design": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Industrial Design in Engineering (Manufacturing).",
         "zh-TW": "製造業・製造工程中「工業設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial generative AI is deployed in enterprise industrial-design workflows to turn sketches into photorealistic renders and material/form variants, while designers still own user needs, brand, ergonomics, structure and manufacturability, supporting collaboration rather than replacement.",
+        "zh-TW": "商用生成式AI已進入企業工業設計流程，可由草圖產生寫實渲染、材質與造型變體並加速概念探索；設計師仍負責使用者需求、品牌、人因、結構與可製造性判斷，屬人機協作而非可取代。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "d95743ea81695a465a7fca24e90bc2695e957177",
+          "publisher": "Cambridge University Press / Proceedings of the Design Society",
+          "summary": {
+            "en": "A field case in a European automotive OEM advanced-engineering unit of about 400 people, interviewing 15 design engineers, found GenAI accelerates early ideation and concept visualisation but is limited by IP, data-security, originality and skill-atrophy concerns.",
+            "zh-TW": "歐洲汽車OEM先進工程部門約400人、訪談15名設計工程師的實地個案顯示，GenAI可加速早期發想與概念視覺化，但受智慧財產、資料安全、原創性與技能退化疑慮限制。"
+          },
+          "tier": "A",
+          "title": "How are professional practices adopting generative AI? The case of an engineering design and product development team",
+          "type": "paper",
+          "url": "https://www.cambridge.org/core/journals/proceedings-of-the-design-society/article/how-are-professional-practices-adopting-generative-ai-the-case-of-an-engineering-design-and-product-development-team/F75EAB2130ED28C26B8ED8035F87484C"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "12e3c0d90958c0bbdc865d0216a29266b9f3982b",
+          "publisher": "Vizcom",
+          "summary": {
+            "en": "The vendor case says Kohler deployed Vizcom enterprise-wide by November 2025, reaching 50+ active designers and 86,000 generated assets, with senior designers' rendering/presentation share falling from about one-half to one-fifth of the week.",
+            "zh-TW": "廠商案例稱Kohler於2025年11月企業級部署Vizcom，已有50多名活躍設計師、累計產生86,000項資產，資深設計師用於渲染與簡報的時間占比由約二分之一降至五分之一。"
+          },
+          "tier": "C",
+          "title": "AI assisted design at scale, lessons from Kohler",
+          "type": "vendor_case",
+          "url": "https://vizcom.com/case-studies/kohler"
+        }
+      ]
     },
     "mfg.engineering.process-engineering": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Process Engineering in Engineering (Manufacturing).",
         "zh-TW": "製造業・製造工程中「製程工程」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Reinforcement-learning AI already autonomously controls and optimises a core process unit at a real gas plant and industrial copilots are entering process-engineering workflows, but process design, hazard analysis, safety interlocks, abnormal operations and accountable sign-off remain with engineers, supporting level 2.",
+        "zh-TW": "強化學習AI已在實際氣體廠自主控制與最佳化核心製程單元，工業Copilot亦進入製程產業工程流程；但製程設計、危害分析、安全聯鎖、異常處置與責任簽核仍由工程師負責，故為協作級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-10-29",
+          "direction": "up",
+          "fingerprint": "527bb721bf33ca45bed35974c6c48e661f699fe3",
+          "publisher": "Yokogawa Electric Corporation",
+          "summary": {
+            "en": "Multiple FKDPP reinforcement-learning AI agents were commissioned in three phases at Aramco's Fadhili Gas Plant to autonomously control the core acid-gas-removal process, with initial amine and steam use down 10-15%, power down about 5%, and significantly less manual intervention.",
+            "zh-TW": "多個FKDPP強化學習AI代理已在Aramco Fadhili氣體廠分三階段導入並自主控制酸性氣體移除核心製程，初期胺與蒸汽用量降低10%至15%、電力約降低5%，人工介入顯著減少。"
+          },
+          "tier": "A",
+          "title": "Aramco and Yokogawa Achieve a Major Milestone with Commissioning of Multiple Autonomous Control AI Agents at Major Gas Facility",
+          "type": "official",
+          "url": "https://www.yokogawa.com/mea/news/press-releases/2025/2025-10-29/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-11-06",
+          "direction": "up",
+          "fingerprint": "f0f0beee88db105a734f30622be8dc3113a7f578",
+          "publisher": "Control Global",
+          "summary": {
+            "en": "Trade media reported the same deployment autonomously controlling and optimising acid-gas removal, cutting amine and steam use by 10-15% and power by about 5% while improving process stability.",
+            "zh-TW": "產業媒體報導同一部署已自主控制與最佳化酸性氣體移除作業，胺與蒸汽用量減少10%至15%、電力約減少5%，並改善製程穩定性。"
+          },
+          "tier": "B",
+          "title": "Aramco and Yokogawa partner to deploy autonomous-control and AI agents at Fadhili gas plant",
+          "type": "media",
+          "url": "https://www.controlglobal.com/industry-news/news/55328485/aramco-and-yokogawa-partner-to-deploy-autonomous-control-and-ai-agents-at-fadhili-gas-plant"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-05-12",
+          "direction": "up",
+          "fingerprint": "e5f908f650ffa78885ef7217d1de43b20e1bb010",
+          "publisher": "Siemens AG",
+          "summary": {
+            "en": "Siemens states its Industrial Copilot spans discrete and process industries, the process-industry P&ID digitalisation copilot has been tested by several customers, and the Operations Copilot is available for Insights Hub; the 50% productivity figure is an aim, not a verified result.",
+            "zh-TW": "Siemens官方稱Industrial Copilot涵蓋離散與製程產業，製程產業的P&ID數位化Copilot已由數家客戶測試，Operations Copilot已可供Insights Hub使用；其50%生產力為目標而非已驗證結果。"
+          },
+          "tier": "A",
+          "title": "Siemens introduces AI agents for industrial automation",
+          "type": "official",
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:ce0ea29d-0431-4b8f-96c9-47d986eb4624/HQDIPR202505097159EN.pdf"
+        }
+      ]
     },
     "mfg.engineering.robot-programming": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Robot Programming in Engineering (Manufacturing).",
         "zh-TW": "製造業・製造工程中「機器人程式設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI already auto-generates robot programs from 3D scanning and path planning and generative assistants help write and debug RAPID code, while integration, safety validation, process parameters and go-live approval remain human responsibilities, supporting level 2.",
+        "zh-TW": "商用AI已能以3D掃描與路徑規劃自動產生機器人程式，並以生成式助理協助RAPID程式撰寫與除錯；整合、安全驗證、製程參數與上線核准仍需人類，故為協作級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-07-09",
+          "direction": "up",
+          "fingerprint": "143b13be501f08cac6ef95dfaae9c0a0dd8ccdae",
+          "publisher": "SiliconANGLE",
+          "summary": {
+            "en": "Augmentus auto-generates programs using industrial 3D scanning, AI path planning and adaptive motion control, with software installed at more than 50 production sites across the US, Europe and Asia-Pacific; a high-mix valve powder-coating deployment cut programming cycles from weeks to minutes and robot downtime by 93%.",
+            "zh-TW": "Augmentus以工業3D掃描、AI路徑規劃與適應性運動控制自動產生程式，軟體已安裝於美洲、歐洲與亞太50多個生產據點；高混合閥門粉體塗裝案例將編程週期由數週縮至數分鐘、機器人停機減少93%。"
+          },
+          "tier": "B",
+          "title": "Augmentus lands $11M to scale no-code robot programming",
+          "type": "media",
+          "url": "https://siliconangle.com/2025/07/09/augmentus-lands-11m-scale-no-code-robot-programming/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-09-30",
+          "direction": "context",
+          "fingerprint": "5d2aefdb536bff9232555d1cbd8e275751a7a6d8",
+          "publisher": "Engineering.com",
+          "summary": {
+            "en": "ABB's RobotStudio AI Assistant uses RAG over manuals and the user's active code for step-by-step guidance, but will not program a robot autonomously without user interaction and code suggestions must be reviewed and approved before being applied to a controller.",
+            "zh-TW": "ABB RobotStudio AI Assistant以RAG讀取手冊與使用者現有程式提供逐步指引，但不會在無使用者互動下自主完成編程，程式建議必須經使用者審核核准後才能套用到機器人控制器。"
+          },
+          "tier": "B",
+          "title": "ABB's new RobotStudio AI assistant helps program robots",
+          "type": "media",
+          "url": "https://www.engineering.com/abbs-new-robotstudio-ai-assistant-helps-program-robots/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "67bfbeecf4c8bd9b8d0fd1c3de48570ad6d0b8a6",
+          "publisher": "ABB Robotics",
+          "summary": {
+            "en": "ABB states the RobotStudio AI Assistant is included with the RobotStudio premium subscription and uses an LLM grounded in ABB manuals to provide real-time step-by-step programming guidance for less experienced users and experts.",
+            "zh-TW": "ABB官方稱RobotStudio AI Assistant已包含於RobotStudio Premium訂閱，以LLM與ABB手冊資料庫提供即時逐步編程指引，協助較缺乏經驗者與專家更快完成設定。"
+          },
+          "tier": "A",
+          "title": "ABB Robotics adds generative AI assistant to RobotStudio",
+          "type": "official",
+          "url": "https://new.abb.com/news/detail/129285/prsrl-abb-robotics-adds-generative-ai-assistant-to-robotstudior"
+        }
+      ]
     },
     "mfg.engineering.product-cad-modeling": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Product CAD Modeling in Engineering (Manufacturing).",
         "zh-TW": "製造業・製造工程中「產品 CAD 建模」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Mainstream CAD now commercially ships AI generative design, automated drawings and sketch constraints, with AI proposing editable geometry and optimised options, while engineers still define requirements, tolerances, materials, assemblies and validation, supporting level 2.",
+        "zh-TW": "主流CAD已商用部署AI生成式設計、自動工程圖與草圖約束，AI可提出可編輯幾何與最佳化方案；工程師仍定義需求、公差、材料、裝配與驗證，故為協作級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-06-04",
+          "direction": "up",
+          "fingerprint": "2935075b0e327775ea4abc15a73179583eaad81c",
+          "publisher": "PTC",
+          "summary": {
+            "en": "PTC launched Creo 12 on 4 June 2025 with AI-driven generative design expanded to thermal physics and automatic contact creation in Ansys real-time simulation for faster design iteration and optimisation.",
+            "zh-TW": "PTC於2025年6月4日推出Creo 12，商用版本包含AI驅動生成式設計並新增熱物理，Ansys即時模擬可自動建立接觸，讓團隊更快迭代與最佳化產品設計。"
+          },
+          "tier": "A",
+          "title": "PTC Launches Creo 12 to Accelerate Design Speed, Productivity, and Collaboration",
+          "type": "official",
+          "url": "https://www.ptc.com/en/news/2025/ptc-launches-creo-12"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "fingerprint": "bea38fbda52b98819a020ce60db44702177a6994",
+          "publisher": "AEC Magazine",
+          "summary": {
+            "en": "AEC Magazine reported Autodesk live-demonstrating neural CAD with pre-beta software at AU 2025 and claiming automation of 80-90% of routine design tasks; that vendor claim for unshipped software does not support a replacement level.",
+            "zh-TW": "AEC Magazine報導Autodesk在AU 2025以pre-beta軟體現場展示neural CAD，宣稱可自動化80%至90%例行設計任務；該數字為廠商主張且功能尚未正式交付，不能支持取代級。"
+          },
+          "tier": "B",
+          "title": "Autodesk shows its AI hand",
+          "type": "media",
+          "url": "https://aecmag.com/ai/autodesk-shows-its-ai-hand/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "bec462dd43c0d99e8b4062131ffe5e485f0b813a",
+          "publisher": "Autodesk",
+          "summary": {
+            "en": "Autodesk says Fusion Automated Drawings and Sketch AutoConstrain have applied millions of automated dimensions and constraints since launch, indicating AI modelling assistance is in real commercial workflows.",
+            "zh-TW": "Autodesk稱Fusion的Automated Drawings與Sketch AutoConstrain自推出以來已自動套用數百萬個尺寸與約束，顯示AI建模輔助已進入實際商用工作流程。"
+          },
+          "tier": "C",
+          "title": "The Autodesk AI Revolution: Transforming Manufacturing with Fusion",
+          "type": "vendor",
+          "url": "https://www.autodesk.com/products/fusion-360/blog/ai-autodesk-fusion-manufacturing/"
+        }
+      ]
     },
     "mfg.operations.production-scheduling": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Production Scheduling in Operations (Manufacturing).",
         "zh-TW": "製造業・生產營運中「生產排程」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI/ML is deployed at facility level for production planning and schedule-scenario generation, with planners still validating and approving schedules, supporting collaboration level 2 rather than replaceability.",
+        "zh-TW": "AI/ML已在工廠層級部署於生產規劃與排程情境生成，Deloitte調查顯示29%製造商已在設施或網路層級使用AI/ML，NIST引述調查有40%將生產規劃列為AI應用；但排程仍由規劃人員驗證與核准，屬協作而非可取代。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-05-01",
+          "direction": "up",
+          "fingerprint": "8b3b19eec78816e7e7170db7e556e3a3040a5093",
+          "publisher": "Deloitte",
+          "summary": {
+            "en": "Survey of 600 large-manufacturer executives (Aug-Sep 2024): 29% use AI/ML at facility or network level, 35% rank advanced production scheduling a top-two investment priority, and 46% report difficulty filling planning/scheduling roles.",
+            "zh-TW": "600名大型製造商高階主管調查（2024年8-9月）：29%已在設施或網路層級使用AI/ML，35%將先進生產排程列為未來兩年第一或第二優先投資系統，46%表示規劃與排程職缺難填。"
+          },
+          "tier": "B",
+          "title": "Deloitte Survey: Smart Manufacturing Adoption – Press Release",
+          "type": "survey",
+          "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-2025-smart-manufacturing-survey.html"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "7c7ab359e06fccfdd0efc8427dc293aac936caab",
+          "publisher": "NIST Manufacturing Extension Partnership",
+          "summary": {
+            "en": "NIST MEP cites survey data that 46% of manufacturers use AI tools in operations and 40% identify production planning as an AI role on the factory floor, with production scheduling listed under predictive analytics.",
+            "zh-TW": "NIST MEP引述調查：46%製造商在營運中使用AI工具，40%將生產規劃列為AI在工廠現場的角色，生產排程被列為預測分析應用。"
+          },
+          "tier": "A",
+          "title": "The Rise of Artificial Intelligence (AI) in U.S. Manufacturing",
+          "type": "government-report",
+          "url": "https://www.nist.gov/mep/rise-artificial-intelligence-ai-us-manufacturing-text-only"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "92e39975164b06f8c453bd699e022483f370f3a5",
+          "publisher": "Manufacturing.net",
+          "summary": {
+            "en": "Siemens' Erlangen plant deploys 100+ AI algorithms; a production-planning AI agent auto-generates schedule scenarios with KPI impacts that planners validate in a digital twin before implementation, showing a human-AI collaborative workflow.",
+            "zh-TW": "Siemens Erlangen廠部署100+個AI演算法；生產規劃AI agent自動生成多種排程情境並顯示KPI影響，規劃人員以數位孿生驗證後才實施，顯示人機協作流程。"
+          },
+          "tier": "B",
+          "title": "Siemens Cuts Engineering Effort by 85%, Time-to-Market by 40% at AI Pilot Plant",
+          "type": "news",
+          "url": "https://www.manufacturing.net/home/news/22976730/siemens-expands-ai-at-erlangen-plant"
+        }
+      ]
     },
     "mfg.operations.equipment-maintenance": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#14",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Equipment Maintenance in Operations (Manufacturing).",
         "zh-TW": "製造業・生產營運中「設備維修」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Predictive-maintenance AI is widely deployed for sensor anomaly detection and failure warning, while physical repair, part replacement and safety handling still require human technicians, supporting level 2.",
+        "zh-TW": "預測性維護AI已廣泛部署於感測器異常偵測與故障預警，NIST引述54%製造商將預防/預測維護列為AI角色，論文實測停機下降；但實際維修、換件與安全處置仍需人類技師，故為協作等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "7c7ab359e06fccfdd0efc8427dc293aac936caab",
+          "publisher": "NIST Manufacturing Extension Partnership",
+          "summary": {
+            "en": "NIST MEP cites that 54% of manufacturers identify preventive/predictive maintenance as an AI role on the factory floor and 17% deploy AI in equipment maintenance/installation, using sensor data to predict failures and minimize downtime.",
+            "zh-TW": "NIST MEP引述調查：54%製造商將預防/預測維護列為AI在工廠現場的角色，17%已在設備維護/安裝部署AI，預測維護以感測器資料預測故障以減少停機。"
+          },
+          "tier": "A",
+          "title": "The Rise of Artificial Intelligence (AI) in U.S. Manufacturing",
+          "type": "government-report",
+          "url": "https://www.nist.gov/mep/rise-artificial-intelligence-ai-us-manufacturing-text-only"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2025-10-31",
+          "direction": "up",
+          "fingerprint": "1d97b143791f291ae1a3675fba2e32b9fbb199d0",
+          "publisher": "Journal of Engineering and Basic Sciences (DergiPark)",
+          "summary": {
+            "en": "2025 paper modeling sensor data from CNC machines, conveyors, lathes, boilers and hydraulic presses: XGBoost reached 96.0% accuracy; after implementation downtime fell from 400 to 220 hours/year (-45%), unexpected failures from 30 to 10 (-66%), and maintenance costs fell 40%.",
+            "zh-TW": "2025年論文以CNC、輸送帶、車床、鍋爐、液壓沖床感測資料建模，XGBoost準確率96.0%；導入後停機由每年400小時降至220小時（-45%），意外故障由30次降至10次（-66%），維護成本降40%。"
+          },
+          "tier": "A",
+          "title": "Development of an Intelligent Predictive Maintenance System Using Machine Learning for Industrial Equipment",
+          "type": "paper",
+          "url": "https://dergipark.org.tr/en/download/article-file/4713553"
+        }
+      ]
     },
     "mfg.operations.predictive-maintenance": {
       "weight": 1,
@@ -602,41 +1238,157 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#15",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Inventory Control in Operations (Manufacturing).",
         "zh-TW": "製造業・生產營運中「物料管控」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI drones and autonomous robots commercially perform cycle counting, location verification and discrepancy detection, while exception handling, replenishment and inventory-policy decisions remain human, supporting level 2 for the overall node.",
+        "zh-TW": "AI無人機/自主機器人已商用執行夜間盤點、位置驗證與差異偵測，NIST引述33%製造商在庫存管理部署AI；但異常處置、補貨與庫存政策決策仍由人類負責，故整體節點為協作等級2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "7c7ab359e06fccfdd0efc8427dc293aac936caab",
+          "publisher": "NIST Manufacturing Extension Partnership",
+          "summary": {
+            "en": "NIST MEP cites that 33% of manufacturers deploy AI in inventory management, second only to manufacturing and production (39%) among operations deployment areas.",
+            "zh-TW": "NIST MEP引述調查：33%製造商已在庫存管理部署AI，為僅次於製造與生產（39%）的營運部署領域。"
+          },
+          "tier": "A",
+          "title": "The Rise of Artificial Intelligence (AI) in U.S. Manufacturing",
+          "type": "government-report",
+          "url": "https://www.nist.gov/mep/rise-artificial-intelligence-ai-us-manufacturing-text-only"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": "2025-10-21",
+          "direction": "up",
+          "fingerprint": "25339ab24e1a8c95d61981fb560ae45a0e4a1f70",
+          "publisher": "Thomasnet",
+          "summary": {
+            "en": "LAPP USA deployed Corvus One autonomous AI drones for nightly scanning at its 134,000 sq ft Indiana warehouse, increasing inventory counts from 2 to 26 per year, eliminating overtime/weekend counting, and reducing inventory staff to two associates.",
+            "zh-TW": "LAPP USA在印第安納州134,000平方英尺倉庫部署Corvus One AI自主無人機夜間掃描，盤點由每年2次增至26次，取消加班與週末盤點，庫存人員縮減至2名。"
+          },
+          "tier": "B",
+          "title": "AI Drones Improve Cable Manufacturer’s Inventory Management",
+          "type": "news",
+          "url": "https://www.thomasnet.com/insights/lapp-usa-corvus-one-autonomous-inventory-management-system/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "5f36a098fdfea5053de099e7eca8346838f51bc0",
+          "publisher": "Robotics 24/7",
+          "summary": {
+            "en": "Robotics 24/7 reported (2025-05-29) DCL Logistics saved 16 hours daily and raised inventory accuracy 14% with DexoryView, and Haleon reached 99.8% inventory accuracy and over 95% OTIF with Verity AI drones (2025-01-20).",
+            "zh-TW": "Robotics 24/7報導（2025-05-29）DCL Logistics部署DexoryView後每日節省16小時、庫存準確率提升14%；另Haleon部署Verity AI無人機達99.8%庫存準確率與95%以上OTIF（2025-01-20）。"
+          },
+          "tier": "B",
+          "title": "Inventory News and Resources",
+          "type": "news",
+          "url": "https://www.robotics247.com/topic/tag/Inventory/P40"
+        }
+      ]
     },
     "mfg.operations.factory-safety-supervision": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-14#16",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-14"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Factory Safety Supervision in Operations (Manufacturing).",
         "zh-TW": "製造業・生產營運中「工安監督」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Computer-vision AI is commercially deployed to detect PPE, exclusion-zone and unsafe-behavior violations in real time and alert supervisors, while accountability, intervention and regulatory compliance remain human; licensed/regulatory cap is level 2.",
+        "zh-TW": "電腦視覺AI已商用部署於PPE、危險區與不安全行為即時偵測並警示主管，Voxel已部署於製造/倉儲/港口等高風險場域；但安全責任、現場處置與法規合規仍由人類主管承擔，且持照/法規上限為2。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": "2021-02-11",
+          "direction": "up",
+          "fingerprint": "bf8684ac3349d135ae44241970023a16ccbac4e7",
+          "publisher": "TechCrunch",
+          "summary": {
+            "en": "Intenseye integrates existing network cameras and uses computer vision to detect 30 unsafe behaviors such as missing hard hats in real time with EHS alerts; it was deployed across 30 cities and charged annual per-camera fees.",
+            "zh-TW": "Intenseye整合既有網路攝影機，以電腦視覺即時辨識未戴安全帽等30種不安全行為並發出EHS警示，當時已部署於30個城市，依攝影機數收年費商用。"
+          },
+          "tier": "B",
+          "title": "Intenseye raises $4M to boost workplace safety through computer vision",
+          "type": "news",
+          "url": "https://techcrunch.com/2021/02/11/intenseye-raises-4m-to-boost-workplace-safety-through-computer-vision/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "705c25d531c31ec3fee29e108e5fbcc492e4733e",
+          "publisher": "The AI Journal",
+          "summary": {
+            "en": "Voxel raised $44M Series B in June 2025 ($61M total); its platform uses existing cameras to detect hazards in real time for supervisor action and is deployed at manufacturers/logistics firms including Americold and Berry Global, with vendor-reported 91% recordable-injury reduction and over $2.2M saved at one site over two years.",
+            "zh-TW": "Voxel 2025年6月完成4,400萬美元B輪（累計6,100萬美元），平台接既有攝影機即時偵測危險行為供主管立即處置，已部署於Americold、Berry Global等製造/物流企業；廠商稱一站點可記錄傷害降91%、兩年省逾220萬美元（廠商自報）。"
+          },
+          "tier": "C",
+          "title": "Voxel Raises $44M in Series B Funding to Transform Workplace Safety with its AI-Powered Platform",
+          "type": "news",
+          "url": "https://aijourn.com/voxel-raises-44m-in-series-b-funding-to-transform-workplace-safety-with-its-ai-powered-platform/"
+        },
+        {
+          "accessed": "2026-12-14",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "614cab9509b73f939bf40e280d000f7ed00e7f32",
+          "publisher": "The State of Play",
+          "summary": {
+            "en": "Independent synthesis of 228 evidence items finds large production deployments of PPE/exclusion-zone/unsafe-behavior video analytics, with Voxel at 250+ sites and Carlex Glass raising safety-vest compliance 86% in under three months, while warning outcome evidence is mostly vendor-reported with false alarms and monitoring-regulation risk.",
+            "zh-TW": "獨立彙整228項證據指出PPE/禁區/不安全行為影像分析已有大規模生產部署，Voxel部署逾250站點、Carlex Glass安全背心合規率三個月內提升86%，但同時警告成效證據多為廠商自報、誤報與監控法規未定。"
+          },
+          "tier": "B",
+          "title": "Video analytics — workplace safety monitoring",
+          "type": "independent-review",
+          "url": "https://www.thestateofplay.ai/practice/video-analytics-workplace-safety-monitoring"
+        }
+      ]
     }
   }
 }

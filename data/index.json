@@ -1,6 +1,6 @@
 {
   "version": "0.2.7",
-  "generatedAt": "2026-12-13T21:59:00+08:00",
+  "generatedAt": "2026-12-14T22:01:00+08:00",
   "license": "CC BY 4.0",
   "schema": "schema/node-status.schema.json",
   "industries": [
@@ -14,19 +14,19 @@
       "id": "mfg",
       "file": "industries/mfg.json",
       "nodeCount": 21,
-      "assessed": 5
+      "assessed": 21
     },
     {
       "id": "build",
       "file": "industries/build.json",
       "nodeCount": 25,
-      "assessed": 4
+      "assessed": 23
     },
     {
       "id": "logi",
       "file": "industries/logi.json",
       "nodeCount": 23,
-      "assessed": 7
+      "assessed": 23
     },
     {
       "id": "health",
