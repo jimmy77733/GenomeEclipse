@@ -212,21 +212,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Vocational Training in Teaching (Education).",
         "zh-TW": "教育・教學中「職訓講師」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI tutors and personalised learning paths assist online vocational/skills-training subtasks at scale, and apprentices using generative AI perform far better on practical tasks; however hands-on demonstration, safety supervision, on-site correction and certification assessment remain human-led, with no common workflow where AI produces most of the complete training output for human review, so level 1 rather than 2.",
+        "zh-TW": "商用 AI 家教與個人化學習路徑已大規模輔助線上職業／技能訓練子任務，學徒用生成式 AI 完成實作題的表現也大幅提升；但實作示範、安全督導、現場糾錯與證照評量仍由人類訓練師主導，未見 AI 承擔多數完整訓練輸出並由人類僅審核的普遍工作流，故為 1 級而非 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2026-10-29",
+          "direction": "up",
+          "fingerprint": "66d81798e292a34afd2043020d7c70477c276dae",
+          "publisher": "ifo Institute",
+          "summary": {
+            "en": "Oct 2025-Jan 2026 field experiment with 673 final-year IT apprentices at 12 German vocational schools: with ChatGPT they scored about 70% on university-level tasks vs about 41% without AI, and about 66% vs 22% on final-examination-level tasks; 84% already used AI at vocational school but only 16% learned proper use there.",
+            "zh-TW": "2025 年 10 月至 2026 年 1 月，12 所德國職業學校、673 名末年 IT 學徒隨機分組；用 ChatGPT 者大學程度題得分約 70%，無 AI 者約 41%；職業結訓程度題由約 22% 升至約 66%。84% 已在職校使用 AI，但僅 16% 表示在學校學會正確使用。"
+          },
+          "tier": "B",
+          "title": "IT Apprentices in Germany Can Solve University-Level Problems Using AI",
+          "type": "independent research field experiment",
+          "url": "https://www.ifo.de/en/press-release/2026-10-29/it-apprentices-germany-can-solve-university-level-problems-using-ai?trk=public_post_comment-text"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "4c2bc3cbe23136a7864d76ebc0df68a7bbad8c9c",
+          "publisher": "ACM (Proceedings of the 2025 3rd International Conference on Information Education and Artificial Intelligence)",
+          "summary": {
+            "en": "Hubei Communications Vocational College applied an AI personalised learning-path platform to 1,872 students (2019-2024, about 1.12 million learning records); graduate employment rose from 60.2% to 82.7% in a before-after comparison (p<0.001), an association rather than randomised causation, with curriculum and teaching still institution-led.",
+            "zh-TW": "湖北交通職業技術學院以 AI 個人化學習路徑平台分析 2019-2024 年 1,872 名學生、約 112 萬筆學習紀錄，畢業就業率由 60.2% 升至 82.7%（前後比較，p<0.001）；屬關聯而非隨機因果，且課程與教學仍由學校主導。"
+          },
+          "tier": "B",
+          "title": "Research on Personalized Learning Path Planning in Vocational Education Driven by Artificial Intelligence: Matching Student Skill Profiles with Industry Demand",
+          "type": "conference paper / institutional deployment",
+          "url": "https://dl.acm.org/doi/10.1145/3799457.3799511"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "bc2246f00efde0d80805bfab5c2554ddc2f7b456",
+          "publisher": "Fast Company",
+          "summary": {
+            "en": "Reports Coursera passed 10 million GenAI course enrolments by mid-2025 and its AI tutor Coursera Coach had been used by over 2.6 million people, showing large-scale commercial AI assistance in skills learning positioned as in-course support, not trainer replacement.",
+            "zh-TW": "報導 Coursera 至 2025 年中 GenAI 課程報名逾 1,000 萬，AI 家教 Coursera Coach 已被逾 260 萬人使用，顯示商用 AI 輔助技能學習已大規模部署，但定位為課程內輔助而非取代訓練師。"
+          },
+          "tier": "B",
+          "title": "The most innovative companies in education for 2026",
+          "type": "mainstream media deployment report",
+          "url": "https://www.fastcompany.com/91497186/education-most-innovative-companies-2026"
+        }
+      ]
     },
     "edu.teaching.coding-instruction": {
       "weight": 1,
@@ -324,21 +382,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-15#14",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Exam Item Writing in Assessment (Education).",
         "zh-TW": "教育・評量中「命題」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "A large field study shows iteratively refined LLM item-writing produced multiple-choice items in real college courses with psychometric quality comparable to expert standardised items; in practice AI can draft most items with teachers selecting and revising, a common AI-produces/human-reviews workflow. Not level 3: high-stakes exams still need expert review, and research shows AI-assisted items carry more flaws with teacher automation bias, so delivery without real-time human gatekeeping is not established.",
+        "zh-TW": "大型實地研究顯示迭代式 LLM 命題在真實大學課程中產出的選擇題，心理計量品質與專家標準化試題相當；實務上 AI 已可產出多數初稿、教師篩選修訂，是常見的 AI 主產、人類審核工作流。未達 3 級：高風險考試仍需專家審題，且研究顯示 AI 輔助命題瑕疵增加、教師易自動化偏誤，未能無即時人類把關交付。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-08-09",
+          "direction": "up",
+          "fingerprint": "74f997d8b3a6601ffb0f474909751aa344bbd9a8",
+          "publisher": "Harvard Kennedy School",
+          "summary": {
+            "en": "91 US college classes, nearly 1,700 students (analysis sample 1,686; 71 classes AI-generated exams, 20 benchmark AP Statistics expert items); IRT analysis found AI items comparable in quality to expert standardised items, slightly more discriminating but easier (about 60% vs 39% correct).",
+            "zh-TW": "91 個美國大學班級、近 1,700 名學生（分析樣本 1,686 人，71 班 AI 命題、20 班 AP 統計專家題對照）；IRT 分析顯示 AI 題與專家標準化題品質相當、鑑別度略高但較易（答對率約 60% 對 39%）。"
+          },
+          "tier": "B",
+          "title": "Assessing the Quality of AI-Generated Exams: A Large-Scale Field Study",
+          "type": "independent research field study (arXiv)",
+          "url": "https://www.hks.harvard.edu/publications/assessing-quality-ai-generated-exams-large-scale-field-study"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "ffaee171e88014c9a6d8ae16f70a557dba3b4518",
+          "publisher": "Frontiers in Computer Science",
+          "summary": {
+            "en": "19 teachers, 152 items comparing teacher-only, AI-only and teacher-AI authoring; AI and teacher-AI items had significantly more item-writing flaws than teacher-only (teacher-AI d=1.06), showing teachers accept AI drafts with little critical engagement and structured human review remains necessary.",
+            "zh-TW": "19 名教師、152 題比較教師單獨、AI 單獨、教師+AI 三種命題；AI 與教師+AI 題的命題瑕疵顯著多於教師單獨，教師+AI 增幅 d=1.06，顯示教師易少批判地接受 AI 初稿，支持必須人類結構化審題、不能無把關交付。"
+          },
+          "tier": "A",
+          "title": "AI-assisted MCQ creation increases item-writing flaws through automation bias: evaluation of a workflow of multiple AI agents with teachers",
+          "type": "peer-reviewed study",
+          "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1831250/full"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "555a43820fa5d3840a93a67914414ae1659a7938",
+          "publisher": "Frontiers in Education",
+          "summary": {
+            "en": "42 third-year Operating Systems students across 2024 and 2025 cohorts, 21 human vs 14 expert-validated ChatGPT-4.0 MCQs; difficulty, discrimination and reliability showed no statistically significant differences, supporting usable AI drafts under expert validation.",
+            "zh-TW": "2024 與 2025 兩屆共 42 名大三作業系統課程學生，21 題人類命題對 14 題經專家驗證的 ChatGPT-4.0 命題；難度、鑑別度與信度均無統計顯著差異，支持專家驗證下 AI 初稿可用。"
+          },
+          "tier": "A",
+          "title": "Evaluating the instrumental quality of LLM-generated assessment items",
+          "type": "peer-reviewed study",
+          "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1837523/full"
+        }
+      ]
     },
     "edu.assessment.essay-scoring": {
       "weight": 1,
@@ -612,21 +728,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#15",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Textbook Writing in Curriculum (Education).",
         "zh-TW": "教育・課程中「教科書編寫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Major publishers have embedded generative-AI study tools (Q&A, summaries, practice questions, personalised explanations) into human-authored textbooks at scale, and AI assists drafting/rewriting subtasks; but no B-or-above evidence shows a common workflow where most published textbook content is AI-produced with humans only reviewing, and core writing, subject vetting and copyright responsibility remain author/editor-led, so level 1.",
+        "zh-TW": "大型出版社已把生成式 AI 學習工具嵌入人類編寫的教科書（答疑、摘要、練習題、個人化講解）並大規模部署，AI 也輔助起草與改寫子任務；但未找到 B 級以上證據證明已出版教科書多數內容由 AI 產出、人類僅審核的普遍工作流，核心編寫、學科把關與版權責任仍由作者與編輯主導，故 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2024-07-29",
+          "direction": "up",
+          "fingerprint": "1f4c497f2a2e2ba188a96ff5c2f1458243078da4",
+          "publisher": "Pearson plc",
+          "summary": {
+            "en": "Pearson told investors it was the first major higher-education publisher to integrate generative-AI study tools into its proprietary academic content; 70,000 students were already using AI tools in Mastering/MyLab and Pearson+ eTextbooks, with expansion to about 80 further titles planned and content vetted by subject-matter experts.",
+            "zh-TW": "Pearson 向投資人宣布為首家把生成式 AI 學習工具整合進自有學術內容的主要高等教育出版社；已有 70,000 名學生使用 Mastering/MyLab 與 Pearson+ 電子教科書中的 AI 工具，並計畫再擴至約 80 個書目，內容經學科專家審核。"
+          },
+          "tier": "A",
+          "title": "Pearson leads the AI charge with multiple new innovations to enhance student learning and educator efficiency",
+          "type": "official company deployment announcement",
+          "url": "https://plc.pearson.com/en-GB/news-and-insights/news/pearson-leads-ai-charge-multiple-new-innovations-enhance-student-learning"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2024-06-24",
+          "direction": "up",
+          "fingerprint": "cae01a7a2338a478918a28d33c2abd9d8c0619e4",
+          "publisher": "PR Newswire (Pearson)",
+          "summary": {
+            "en": "Pearson reported 70,000 students at over 1,000 higher-education institutions using its AI study tools with over 2 million interactions for personalised step-by-step guidance, summarisation and concept explanations, expanding to 50 MyLab/Mastering titles for fall 2024; vendor-reported, used only as deployment-scale corroboration.",
+            "zh-TW": "Pearson 稱 70,000 名、逾 1,000 所高等教育機構學生使用其 AI 學習工具，互動逾 200 萬次，提供個人化步驟指導、內容摘要與概念講解；2024 年秋季擴至 50 個 MyLab/Mastering 書目。屬廠商自報，僅作部署規模佐證。"
+          },
+          "tier": "C",
+          "title": "End of Semester AI Report: More college students say AI is helping them get better grades",
+          "type": "vendor press release",
+          "url": "https://www.prnewswire.com/news-releases/end-of-semester-ai-report-more-college-students-say-ai-is-helping-them-get-better-grades-302176795.html"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2026-08-17",
+          "direction": "up",
+          "fingerprint": "80d1cdfd76e0998623d8acb2e12addee4e206cc5",
+          "publisher": "Fast Company",
+          "summary": {
+            "en": "Reports Pearson AI reaching millions of learners; internal studies of nearly 80 million learning interactions from almost 400,000 higher-ed students found AI Study Tool users more likely to read actively, and analysis of over 62,000 students found AI adaptive practice made initial mastery 90% more likely, still as assistance embedded in human-authored materials.",
+            "zh-TW": "報導 Pearson AI 已觸及數百萬學習者，內部研究分析近 8,000 萬次學習互動、近 40 萬名高教學生，AI 學習工具使用者更可能主動閱讀；逾 6.2 萬名學生分析顯示 AI 適性練習使達初始精熟可能性高 90%。仍為嵌入人類教材的輔助工具。"
+          },
+          "tier": "B",
+          "title": "Not every AI-in-education tale is a horror story. How the world's leading education company makes AI that's actually useful for students",
+          "type": "mainstream media report",
+          "url": "https://www.fastcompany.com/91589122/education-most-innovative-companies-2026"
+        }
+      ]
     },
     "edu.care-special-ed.special-education": {
       "weight": 1,
@@ -678,21 +852,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#16",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Early Childhood Education in Care & Special Ed (Education).",
         "zh-TW": "教育・照顧與特教中「幼教保育」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI robots and conversational systems assist sub-activities such as emotion recognition, housework skills and engagement in small trials, with teachers still present leading care, play, social interaction and safety; a systematic review finds mostly small, single-site, short studies and no commercial product carrying core early-childhood education or a common AI-produces-most workflow, so level 1 with low confidence.",
+        "zh-TW": "AI 機器人與對話系統在小規模試驗中輔助幼兒情緒辨識、家務技能、參與等子活動，教師仍在場主導照護、遊戲、社會互動與安全；系統性回顧顯示研究多為小樣本、單點、短期，未見商用產品承擔核心幼兒教育或普遍的 AI 主產工作流，故 1 級、信心低。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "robot",
+          "date": "2024-10-30",
+          "direction": "up",
+          "fingerprint": "568eded63dd7220001fa8e865b23e18adce32044",
+          "publisher": "Children (MDPI, via PubMed Central)",
+          "summary": {
+            "en": "193 preschoolers in metropolitan Taipei (65 experimental, 53 and 75 controls); AI robot-assisted instruction 2 days/week for 3 weeks, about 20-30 minutes per session, improved housework skills slightly more than teacher-led instruction, as an assisted intervention within a teacher-structured setting.",
+            "zh-TW": "台北都會區幼兒園 193 名幼兒（實驗組 65、對照組 53 與 75），AI 機器人輔助教學每週 2 天、連續 3 週、每次約 20-30 分鐘；AI 輔助與教師教學均提升家務技能，AI 組略佳，屬教師架構下的輔助介入。"
+          },
+          "tier": "A",
+          "title": "Can AI Robot Teaching Improve Children's Performance in Housework? A Quasi-Experimental Study",
+          "type": "peer-reviewed quasi-experimental study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11592741/"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "cb8657d951068aedc14fe7ed0b0ede8699962fc5",
+          "publisher": "arXiv (ACM Interaction Design and Children 2025)",
+          "summary": {
+            "en": "Ten-week AI-powered robot intervention with two groups of preschool children; early exposure significantly enhanced emotional recognition and sustained interaction improved collaborative problem-solving and social engagement with high parent/teacher acceptance, but limited sample/setting, a trial rather than large-scale deployment.",
+            "zh-TW": "兩組學齡前兒童為期 10 週的 AI 機器人介入，早期接觸顯著提升情緒辨識，持續互動進一步改善協作解題與社會參與，家長與教師接受度高；樣本與場域有限，屬試驗而非大規模部署。"
+          },
+          "tier": "B",
+          "title": "Supporting Preschool Emotional Development with AI-Powered Robots",
+          "type": "arXiv preprint with evaluation",
+          "url": "https://arxiv.org/html/2505.18661v1"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "5bfedcc53d2f57ce403eebffd95151338f3284fa",
+          "publisher": "Stanford Public Scholarship Collaborative",
+          "summary": {
+            "en": "January 2025 policy brief recommends AI for ages birth-8 be tangible/embodied, adult-mediated and situated in human relationship communities, stressing young children's limited capacity to self-regulate AI interactions and the need for adult curation, supporting human-led care rather than AI replacement.",
+            "zh-TW": "2025 年 1 月政策簡報建議 0-8 歲 AI 使用應為具象化、成人中介、植根人類關係社群，強調幼兒自我調節 AI 互動能力有限、須成人精心挑選與陪同，支持人類主導而非 AI 取代照護者。"
+          },
+          "tier": "B",
+          "title": "Developmental Considerations and Practical Recommendations for Parents and Early Childhood Educators in the Age of AI",
+          "type": "independent policy brief (January 2025)",
+          "url": "https://publicscholarship.stanford.edu/sites/psc/files/uploads/scholarships/Developmental_Considerations_AI_Policy_Brief_FINAL%20FORMATpdf.pdf"
+        }
+      ]
     },
     "edu.care-special-ed.school-counseling": {
       "weight": 1,
@@ -807,21 +1039,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-15#17",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Academic Advising in Admin (Education).",
         "zh-TW": "教育・教務行政中「選課輔導」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Universities have deployed 24/7 AI advising chatbots handling most routine advising volume (admissions, degree requirements, deadlines, resource guidance) at tens of thousands of conversations, saving substantial advisor hours, while humans handle complex judgement, exceptions and relational mentoring: a common AI-produces-routine-output/human-reviews-and-escalates workflow. Not level 3: core academic judgement, crises and individual pathway planning still need humans, and accuracy figures are mostly institution-reported.",
+        "zh-TW": "大學已部署 24/7 AI 諮詢聊天機器人承擔多數例行諮詢量（入學、修課要求、截止日、資源指引），量達數萬次對話、節省大量諮詢師時數，人類處理複雜判斷、例外與關係型輔導，屬 AI 主產例行輸出、人類審核接手的常見工作流。未達 3 級：核心學業判斷、危機與個別路徑規劃仍需人類，且準確率多為機構自報。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2026-05-22",
+          "direction": "up",
+          "fingerprint": "f0d9f063a71d884f84e4676a0281d5075031a7b2",
+          "publisher": "Lone Star College System",
+          "summary": {
+            "en": "Ellis C. chatbot launched in 2025 provides 24/7 admissions and advising help in over 100 languages, supporting over 70,000 conversations at a reported 96% accuracy and saving thousands of advisor hours, featured in the 2026 EDUCAUSE Horizon Report; the college states it complements rather than replaces human relationships, with over 90,000 students per semester.",
+            "zh-TW": "2025 年上線的 Ellis C. 聊天機器人提供 24/7、逾 100 種語言入學與諮詢協助，累計支援逾 70,000 次對話、校方報告準確率 96%，節省數千小時諮詢師時間，並入選 2026 EDUCAUSE Horizon Report；校方明言其為補充而非取代人類關係，每學期學生逾 90,000 人。"
+          },
+          "tier": "A",
+          "title": "Lone Star College System's student advising chatbot recognized nationally for innovation",
+          "type": "official institution deployment report",
+          "url": "https://www.lonestar.edu/news/119214.htm"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-11-11",
+          "direction": "up",
+          "fingerprint": "7d6fe60799d1792d9547e2b695a5e7bce8aa6a02",
+          "publisher": "University of Utah",
+          "summary": {
+            "en": "UGuide AI academic advising recommends majors from an interests/thinking-style/career-goals quiz using real-time course-catalog and career data, linking students to advisors and alumni; piloted with over 700 undeclared-major Quest students.",
+            "zh-TW": "UGuide AI 學業諮詢以興趣／思考風格／生涯目標測驗推薦主修，串接即時課程目錄與生涯資料庫，並連結學生與諮詢師及校友；已在未定主修的 Quest 計畫逾 700 名學生試行。"
+          },
+          "tier": "A",
+          "title": "How AI Is Transforming Student Success at Our University: A Vision",
+          "type": "official institution deployment report",
+          "url": "https://ai.utah.edu/blog/posts/2025/ai-community-of-practice-ai-transforms-student-success.php"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2024-01-11",
+          "direction": "up",
+          "fingerprint": "855f4702597ce9d6d056ff416b0dddeb15713082",
+          "publisher": "Georgia State University",
+          "summary": {
+            "en": "Georgia State's Pounce chatbot interacted 185,000 times with incoming first-years in its first summer, with the university reporting summer melt falling from 19% to 9%, later expanded to about 40,000 students; in 2024 it won a $7.6M US Department of Education grant to study AI classroom chatbots. Note the 19%-to-9% figure is the university's framing, distinct from the randomised trial's 21% relative reduction.",
+            "zh-TW": "喬治亞州立 Pounce 聊天機器人首夏與新生互動 185,000 次，校方稱暑期流失率由 19% 降至 9%，其後擴至約 40,000 名學生；2024 年獲美國教育部 760 萬美元補助研究 AI 課堂聊天機器人。註：19%→9% 為校方口徑，與隨機試驗的 21% 相對降幅不同，引用時應註明。"
+          },
+          "tier": "A",
+          "title": "National Institute for Student Success at Georgia State Awarded $7.6M to Study Benefits of AI-Enhanced Classroom Chatbots",
+          "type": "official institution report",
+          "url": "https://news.gsu.edu/2024/01/11/national-institute-for-student-success-awarded-7-6-million-grant-by-u-s-department-of-education/"
+        }
+      ]
     },
     "edu.admin.school-administration": {
       "weight": 1,

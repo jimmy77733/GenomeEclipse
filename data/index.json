@@ -1,6 +1,6 @@
 {
   "version": "0.2.7",
-  "generatedAt": "2026-12-14T22:01:00+08:00",
+  "generatedAt": "2026-12-15T22:02:00+08:00",
   "license": "CC BY 4.0",
   "schema": "schema/node-status.schema.json",
   "industries": [
@@ -32,25 +32,25 @@
       "id": "health",
       "file": "industries/health.json",
       "nodeCount": 29,
-      "assessed": 25
+      "assessed": 29
     },
     {
       "id": "fin",
       "file": "industries/fin.json",
       "nodeCount": 23,
-      "assessed": 18
+      "assessed": 23
     },
     {
       "id": "law",
       "file": "industries/law.json",
       "nodeCount": 22,
-      "assessed": 19
+      "assessed": 22
     },
     {
       "id": "edu",
       "file": "industries/edu.json",
       "nodeCount": 19,
-      "assessed": 14
+      "assessed": 19
     },
     {
       "id": "creative",

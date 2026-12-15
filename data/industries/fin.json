@@ -122,21 +122,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Financial Statement Preparation in Accounting (Finance & Insurance).",
         "zh-TW": "金融與保險・會計中「財報編製」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI commonly assists reconciliation, variance analysis and close workflows, but statement judgments, estimates and sign-off remain human-led.",
+        "zh-TW": "商用 AI 已普遍協助對帳、差異分析與結帳流程，但報表判斷、估計與簽核仍由人主導，未達 AI 產出大部分成果。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2024-07-17",
+          "direction": "up",
+          "fingerprint": "7887712f41fa38dd8f43f276d3a338a06472af89",
+          "publisher": "KPMG",
+          "summary": {
+            "en": "KPMG's global survey found 72% of companies piloting or selectively using AI in financial reporting, but only 10% had adopted it widely.",
+            "zh-TW": "KPMG 全球調查顯示 72% 企業試行或選擇性使用 AI 於財務報告，但僅 10% 已廣泛採用。"
+          },
+          "tier": "B",
+          "title": "KPMG: 99 percent of organizations expected to adopt AI in financial reporting within the next three years",
+          "type": "independent_research_survey",
+          "url": "https://kpmg.com/my/en/media-press-releases/2024/07/kpmg--99-percent-of-organizations-expected-to-adopt-ai-in-financ.html"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-11-18",
+          "direction": "up",
+          "fingerprint": "02cf1d85ed5b49f4b6c56dcd0306a7ecb7e3695a",
+          "publisher": "Gartner",
+          "summary": {
+            "en": "Gartner surveyed 183 CFOs and senior finance leaders; 59% used AI in finance, led by knowledge management at 49%, AP automation at 37% and error detection at 34%.",
+            "zh-TW": "Gartner 調查 183 位 CFO 與資深財務主管，59% 財務部門使用 AI；常見用途為知識管理 49%、應付帳款自動化 37%、錯誤偵測 34%。"
+          },
+          "tier": "B",
+          "title": "Gartner Survey Shows Finance AI Adoption Remains Steady in 2025",
+          "type": "independent_research_survey",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-11-13",
+          "direction": "up",
+          "fingerprint": "10dec3bcbc298f180766e539ad096b01a54440e9",
+          "publisher": "Sage",
+          "summary": {
+            "en": "Sage Intacct Close Automation became generally available to all US and UK customers, including subledger reconciliation assistance and variance analysis.",
+            "zh-TW": "Sage Intacct Close Automation 已在美國與英國對所有客戶正式提供，含子分類帳對帳助理與差異分析。"
+          },
+          "tier": "C",
+          "title": "Sage Intacct delivers new capabilities",
+          "type": "vendor_product_release",
+          "url": "https://www.sage.com/investors/investor-downloads/press-releases/2025/11/sage-intacct-delivers-new-capabilities/"
+        }
+      ]
     },
     "fin.accounting.auditing": {
       "weight": 1,
@@ -360,21 +418,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-15#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Quantitative Trading in Investment (Finance & Insurance).",
         "zh-TW": "金融與保險・投資中「量化交易」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Systematic and algorithmic models already make and execute trading decisions without real-time human order placement, with near-universal AI use reported, but no employment-displacement data supports level 4.",
+        "zh-TW": "系統化／演算法模型已能在無即時人工下單下完成交易決策與執行，且監管與產業調查顯示 AI 使用近乎普及，但缺乏就業取代數據故未給 4 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-03-12",
+          "direction": "up",
+          "fingerprint": "3a75aed42011aac3473805df5275db87158942a7",
+          "publisher": "IOSCO",
+          "summary": {
+            "en": "Based on member and industry feedback, IOSCO found firms increasingly using AI to support algorithmic trading, investment research and sentiment analysis.",
+            "zh-TW": "IOSCO 依會員與業界回饋指出，業者日益以 AI 支援演算法交易、投資研究與情緒分析等決策。"
+          },
+          "tier": "A",
+          "title": "IOSCO publishes new Consultation Report on Artificial Intelligence in Capital Markets: Use Cases, Risks, and Challenges",
+          "type": "regulator_report",
+          "url": "https://www.iosco.org/news/pdf/IOSCONEWS761.pdf"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-09-16",
+          "direction": "up",
+          "fingerprint": "e06007e0a97d4b84f38397c60e4a24e691c75eb5",
+          "publisher": "AIMA",
+          "summary": {
+            "en": "AIMA surveyed 150 fund managers representing about US$788 billion AUM; 95% used generative AI at work and 58% expected increased use in investment processes.",
+            "zh-TW": "AIMA 調查 150 家管理約 7,880 億美元資產的基金經理，95% 在工作中使用生成式 AI，58% 預期投資流程使用再增加。"
+          },
+          "tier": "B",
+          "title": "Press Release: Front-office Gen AI adoption shifts from 'if' to 'when' for leading fund managers, AIMA research finds",
+          "type": "industry_survey",
+          "url": "https://www.aima.org/article/press-release-front-office-gen-ai-adoption-shifts-from-if-to-when-for-leading-fund-managers-aima-research-finds.html"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "39fe7c2861932d35fd7ec50bb8f8a42298a8b422",
+          "publisher": "Global Banking & Finance Review (Reuters)",
+          "summary": {
+            "en": "Reuters cited Goldman Sachs that systematic stock-trading funds were up over 13% in 2025 as of 3 November, while Marshall Wace managed over US$70 billion.",
+            "zh-TW": "Reuters 引述 Goldman Sachs 指系統化股票交易基金 2025 年迄 11 月 3 日漲逾 13%，Marshall Wace 管理資產逾 700 億美元。"
+          },
+          "tier": "B",
+          "title": "Marshall Wace Hedge Fund Sees Positive Returns in October",
+          "type": "mainstream_media",
+          "url": "https://www.globalbankingandfinance.com/global-hedgefunds-two/"
+        }
+      ]
     },
     "fin.investment.portfolio-management": {
       "weight": 1,
@@ -490,41 +606,157 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-15#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Trade Execution in Investment (Finance & Insurance).",
         "zh-TW": "金融與保險・投資中「交易下單」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Electronic and algorithmic execution is mainstream and commercial APIs can complete RFQ-to-deal with no manual steps, but block and voice trades still need traders, so not level 4.",
+        "zh-TW": "電子與演算法執行已成主流且商用 API 可無人工步驟完成詢價到成交，但大額與語音交易仍由交易員處理，未達大規模全面取代的 4 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "b60cc2ee34766e38d800c831762f549cac076a7d",
+          "publisher": "Crisil Coalition Greenwich",
+          "summary": {
+            "en": "In 2025 electronic trading reached 48% of US investment-grade bonds, 56% of US Treasuries and 63% of EU investment-grade bonds; 56% of US/European equity trading was executed electronically from the buy side.",
+            "zh-TW": "2025 年美國投資級債電子交易占 48%、美國公債 56%、歐洲投資級債 63%；美歐股票買方電子執行占 56%。"
+          },
+          "tier": "B",
+          "title": "Ten years of fixed-income market structure evolution",
+          "type": "independent_research",
+          "url": "https://coalitiongreenwich.crisil.com/en/homepage/what-we-do/latest-thinking/blogs/2025/Ten-years-of-fixed-income-market-structure-evolution.html"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "541eb4f444d33868d0bd27d69f58b44f386c0bb5",
+          "publisher": "Euromoney",
+          "summary": {
+            "en": "Euromoney reported Bloomberg advanced Rule Builder in 2025 across equities, futures, options, fixed income, FX and ETFs, aiming at full automation for appropriate flow with the EMS supervising exceptions.",
+            "zh-TW": "Euromoney 報導 Bloomberg 2025 年以 Rule Builder 擴展多資產自動化，涵蓋股票、期貨、選擇權、固收、FX 與 ETF，目標為合適流量全自動、EMS 只做監督與例外處理。"
+          },
+          "tier": "B",
+          "title": "The world's best workflow automation solution 2026: Bloomberg",
+          "type": "mainstream_media",
+          "url": "https://www.euromoney.com/article/ct0mp6kqi3kkcco4oo8cgkksc/markets/the-worlds-best-workflow-automation-solution-2026-bloomberg/"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "0b65f9091c1f53d9fd7334979c55a0d36bae798b",
+          "publisher": "Webull (PR Newswire / Bloomberg)",
+          "summary": {
+            "en": "Bloomberg's FXGO FX options RFQ API runs the full request-quote-deal workflow programmatically with no manual steps; FX options volumes grew over 58% year-on-year since August 2025.",
+            "zh-TW": "Bloomberg FXGO FX 選擇權 RFQ API 可程式化完成詢價、收報價到成交全流程、無需人工步驟；FX 選擇權量自 2025 年 8 月起年增逾 58%。"
+          },
+          "tier": "C",
+          "title": "Bloomberg Electronic Markets Bring Full Programmatic Execution Support to FX Options Trading",
+          "type": "vendor_product_release",
+          "url": "https://www.webull.com/news/15575669968421888"
+        }
+      ]
     },
     "fin.banking.bank-teller": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-15#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Bank Teller in Banking (Finance & Insurance).",
         "zh-TW": "金融與保險・銀行中「銀行櫃員」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "ATMs, mobile banking and interactive teller machines handle most routine transactions while humans handle exceptions and complex service, a common machine-led workflow.",
+        "zh-TW": "ATM、行動銀行與互動式櫃員機已處理大多數例行交易，人轉向例外與複雜服務，屬 AI／自助系統產出為主、人審核協助的常見流程。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "robot",
+          "date": "2026-08-27",
+          "direction": "up",
+          "fingerprint": "7b403b86455a878435f783c98c528d26eb5844d5",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "summary": {
+            "en": "BLS put US tellers at 339,200 in 2025 falling to 294,500 in 2035 (-13%, -44,700), driven by online banking, video kiosks and enhanced ATMs.",
+            "zh-TW": "BLS 估美國櫃員 2025 年 339,200 人、2035 年降至 294,500 人（-13%、-44,700），主因線上銀行、視訊 kiosk 與強化型 ATM。"
+          },
+          "tier": "A",
+          "title": "Tellers : Occupational Outlook Handbook",
+          "type": "official_statistics",
+          "url": "https://www.bls.gov/OOH/office-and-administrative-support/tellers.htm"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "robot",
+          "date": "2026-01-19",
+          "direction": "up",
+          "fingerprint": "1942eafd2af86e962a7c93b52cf69d00e46a4212",
+          "publisher": "BusinessWest",
+          "summary": {
+            "en": "PeoplesBank has interactive teller machines at every banking center, handling on average about 25% of in-person transactions and 35%-40% at some centers.",
+            "zh-TW": "PeoplesBank 每間分行皆設互動式櫃員機，平均約 25% 親臨交易經 ITM 完成，部分分行達 35%–40%。"
+          },
+          "tier": "B",
+          "title": "BusinessWest January 19, 2026",
+          "type": "mainstream_media",
+          "url": "https://businesswest.com/issues/jan-19-2026/files/basic-html/page25.html"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "robot",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "e82b311ae55ae11f84b99ba9fdb4368cb47d58fd",
+          "publisher": "NCR Atleos",
+          "summary": {
+            "en": "Citing Datos Insights' 2024 report, nearly 40,000 ITMs operate worldwide and can handle 92% of customer transaction types and 98% of branch transaction volume (vendor-relayed).",
+            "zh-TW": "引 Datos Insights 2024 年報告指全球近 40,000 台 ITM 運作中，可處理 92% 客戶交易類型與 98% 分行交易量（廠商轉述）。"
+          },
+          "tier": "C",
+          "title": "U.S. News & World Report: What Is An ITM? Tips and Tricks for Using an Interactive Teller Machine",
+          "type": "vendor_article",
+          "url": "https://www.ncratleos.com/news/u-s-news-world-report-what-is-an-itm-tips-and-tricks-for-using-an-interactive-teller-machine"
+        }
+      ]
     },
     "fin.banking.credit-underwriting": {
       "weight": 1,
@@ -888,21 +1120,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Actuarial Analysis in Insurance (Finance & Insurance).",
         "zh-TW": "金融與保險・保險中「精算」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Machine learning is used in pricing and risk scoring and generative AI assists documents and code, but actuaries still lead model judgment and sign-off with low usage intensity, hence level 1 (signature cap 2).",
+        "zh-TW": "機器學習已用於定價與風險評分、生成式 AI 輔助文件與程式，但精算師仍主導模型判斷與簽核，且使用強度低，故為 1 級（簽核上限 2 級）。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "2ace095bd9f16a24b5528dd7fd65c13828abd241",
+          "publisher": "NAIC",
+          "summary": {
+            "en": "NAIC surveys: 88% of auto (193), 70% of homeowners (194), 58% of life (161) and 92% of health (93) insurers use, plan or explore AI/ML, including pricing risk scoring.",
+            "zh-TW": "NAIC 調查：88% 個人車險（193 家）、70% 屋主險（194 家）、58% 壽險（161 家）、92% 健康險（93 家）使用、計畫或探索 AI/ML，含定價風險評分。"
+          },
+          "tier": "A",
+          "title": "Insurance Topics | Artificial Intelligence",
+          "type": "regulator_survey",
+          "url": "https://content.naic.org/insurance-topics/artificial-intelligence"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "ecae69609629ea2aebce8bf5e16ab6fade35ad54",
+          "publisher": "Society of Actuaries",
+          "summary": {
+            "en": "SOA's summer 2025 member survey assessed generative AI adoption; secondary reporting put use at about 80% of responding actuaries, mostly under five hours per week.",
+            "zh-TW": "SOA 2025 年夏季會員調查評估生成式 AI 採用；次級報導指約八成受訪精算師使用 AI，但多數每週少於 5 小時。"
+          },
+          "tier": "B",
+          "title": "SOA Member AI Survey - Summer 2025",
+          "type": "professional_body_survey",
+          "url": "https://www.soa.org/resources/research-reports/2025/ai-member-survey-summer-2025/"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "1ac0d41502a808baf83d0936cdde21512751d099",
+          "publisher": "The Actuary Magazine (SOA)",
+          "summary": {
+            "en": "Citing SOA's summer 2025 survey, about 80% of actuarial respondents used AI, mostly under five hours per week, indicating assistance rather than core replacement.",
+            "zh-TW": "該文引 SOA 2025 年夏季調查：約 80% 精算受訪者使用 AI，多數每週少於 5 小時，顯示輔助而非取代核心分析。"
+          },
+          "tier": "B",
+          "title": "Artificial Intelligence and the Future of Actuarial Work",
+          "type": "professional_publication",
+          "url": "https://www.theactuarymagazine.org/ai-meets-aw-actuarial-wisdom/"
+        }
+      ]
     },
     "fin.insurance.insurance-sales": {
       "weight": 1,

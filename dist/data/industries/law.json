@@ -166,21 +166,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Court Advocacy in Legal Practice (Law & Public Administration).",
         "zh-TW": "法律與公共行政・法律實務中「律師出庭」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial tools commonly assist with first-draft briefs/memos, argument generation and authority checking (59% of legal professionals used GenAI to draft briefs/memos in a 2025 survey), but oral advocacy, strategy and signature responsibility remain lawyer-led; licensed/signature work caps at level 2, and AI does not yet produce most of the core advocacy output, so level 1 not 2.",
+        "zh-TW": "商用工具已普遍協助書狀/備忘錄初稿、論點生成與權威驗證（2025 調查 59% 法律專業人員用 GenAI 起草 briefs/memos），但庭上口頭辯護、策略與簽署責任仍由持照律師主導，且簽署/持照上限為 2 級；AI 尚未做掉辯護核心產出的大部分，故 1 級而非 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "1055ea6cb18089ae0f6628e35c91d907a436de09",
+          "publisher": "AALS (reporting Thomson Reuters 2025 Generative AI in Professional Services Report)",
+          "summary": {
+            "en": "Thomson Reuters 2025 report (1,702 respondents): 26% of firms/in-house teams use GenAI (up from 14%), 59% of legal professionals use it to draft briefs/memos, 74% for legal research.",
+            "zh-TW": "Thomson Reuters 2025 報告調查 1,702 名專業人員：26% 律所/法務團隊使用 GenAI（前一年 14%），59% 法律專業人員用於起草 briefs/memos，74% 用於法律研究。"
+          },
+          "tier": "B",
+          "title": "Number of legal professionals using Gen AI jumps sharply over past year, study shows",
+          "type": "independent reporting of industry survey",
+          "url": "https://www.aals.org/number-of-legal-professionals-using-generative-artificial-intelligence-rises/"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2026-08-20",
+          "direction": "up",
+          "fingerprint": "df0de74e9eaf494fbe7d024e2372b71c1edf0e30",
+          "publisher": "Thomson Reuters",
+          "summary": {
+            "en": "Westlaw Brief Builder produces first-draft briefs proposing facts, arguments and authority with validation, while explicitly keeping lawyers in control of strategy, legal theory and final decisions.",
+            "zh-TW": "Westlaw Brief Builder 從研究與議題分析產出書狀第一稿、提出事實/論點/權威並驗證，但明言律師掌握策略、法律理論與最終決定。"
+          },
+          "tier": "C",
+          "title": "Thomson Reuters Launches Next Generation of CoCounsel Legal",
+          "type": "vendor press release / product launch",
+          "url": "https://www.thomsonreuters.com/en/press-releases/2026/august/thomson-reuters-launches-next-generation-of-cocounsel-legal-the-ai-ecosystem-built-for-legal-professionals"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "dc9bd55da8273f5c58b9d36fc68a365b611933f6",
+          "publisher": "Stanford RegLab / Journal of Empirical Legal Studies (2025; arXiv May 2024)",
+          "summary": {
+            "en": "Preregistered evaluation found Lexis+ AI and Thomson Reuters tools hallucinated 17%-33% of the time, showing vendor claims are overstated and human verification remains essential.",
+            "zh-TW": "預註冊評測顯示 Lexis+ AI 與 Thomson Reuters 工具幻覺率各為 17%-33%，廠商宣稱被高估，支持人類逐項核實、不可無人監督辯護。"
+          },
+          "tier": "A",
+          "title": "Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools",
+          "type": "peer-reviewed empirical evaluation",
+          "url": "https://reglab.stanford.edu/publications/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools/"
+        }
+      ]
     },
     "law.legal-practice.e-discovery": {
       "weight": 1,
@@ -464,21 +522,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-15#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Trademark Monitoring in Intellectual Property (Law & Public Administration).",
         "zh-TW": "法律與公共行政・智慧財產中「商標監控」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Trademark watching is a mature automated workflow: systems continuously scan new filings across 191-240 registers/jurisdictions, AI-rank similarity and alert, and humans only review hits and decide opposition/enforcement — level 2 (AI does most output, human reviews, common workflow). Not level 3 because final legal judgment/enforcement remains human and expert-reviewed watches remain a mainstream option.",
+        "zh-TW": "商標監測（watch）是成熟的自動化工作流：系統跨 191-240 個註冊局/法域持續掃描新申請、以 AI 相似度排序/警示，人類只審查命中並決定異議/執法，符合「AI 做大部分產出、人類審查、常見工作流」的 2 級；未達 3 級因最終法律判斷與執法仍需人類，且專家審查版仍是主流選項。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2026-12-11",
+          "direction": "up",
+          "fingerprint": "31e1ad31f8757d624b3ce2bb63952e278b917fcc",
+          "publisher": "SerpAstra (independent comparison, last verified 2026-12-11)",
+          "summary": {
+            "en": "Comparison notes Corsearch AI-assisted analyst-reviewed watch, Clarivate CompuMark global watch, Markify automated watch over 190 registers ranked by statistical conflict risk with weekly reports, and Alt Legal covering 180+ jurisdictions used by 2,000+ firms/legal departments.",
+            "zh-TW": "比較指出 Corsearch 提供 AI 輔助＋分析師審查的 watch、Clarivate CompuMark 覆蓋全球 watch、Markify 自動化 watch 覆蓋 190 個註冊局並以統計衝突風險排序、每週報告；Alt Legal 覆蓋 180+ 法域、2,000+ 律所/法務部門使用。"
+          },
+          "tier": "B",
+          "title": "9 Best Trademark Monitoring Services in 2026, Compared",
+          "type": "independent comparison (weak B; largely vendor-sourced specs)",
+          "url": "https://serpastra.com/blog/best-trademark-monitoring-services"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2024-05-20",
+          "direction": "up",
+          "fingerprint": "1695b649eb071d75e307c6ef564e5b1ea76afb3b",
+          "publisher": "Clarivate via PR Newswire",
+          "summary": {
+            "en": "Trademark Watch Analyzer publicly launched, connecting datasets in 258 countries/territories across 191 official registers plus 7M+ trademark litigation cases, with AI querying/linking/mining and automated alerts.",
+            "zh-TW": "Trademark Watch Analyzer 正式公開上市，連結 258 個國家/地區、191 個官方商標註冊局與 700 萬+ 商標訴訟案件，AI 演算法查詢/連結/挖掘並提供自動警示。"
+          },
+          "tier": "C",
+          "title": "Clarivate Launches AI-Enhanced Solution to Accelerate Trademark Watching",
+          "type": "vendor press release",
+          "url": "https://www.prnewswire.co.uk:443/news-releases/clarivate-launches-ai-enhanced-solution-to-accelerate-trademark-watching-302149043.html"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "28b1fe5fa290acd917d2437c5eeddd61eba1b5aa",
+          "publisher": "Corsearch",
+          "summary": {
+            "en": "AI-powered and expert-driven Watch detects potentially infringing marks at application/pre-publication stage across 240 jurisdictions, 190 searchable trademark databases and 1,100+ databases, with analysts averaging 15+ years experience.",
+            "zh-TW": "AI 驅動＋專家驅動 Watch 在申請/公開前階段偵測潛在侵權，監測 240 個法域新註冊商標、190 個可搜商標資料庫、1,100+ 資料庫，分析師平均經驗 15+ 年。"
+          },
+          "tier": "C",
+          "title": "Watch a Trademark - Corsearch",
+          "type": "vendor product page",
+          "url": "https://corsearch.com/trademark-solutions/trademark-watching"
+        }
+      ]
     },
     "law.judiciary.judicial-decision": {
       "weight": 1,
@@ -684,21 +800,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Policy Research in Public Administration (Law & Public Administration).",
         "zh-TW": "法律與公共行政・公共行政中「政策研究」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Governments/think tanks deploy AI for policy-research subtasks: UK Consult analyses consultation responses (F1 0.816; 87,738 responses evaluated) and Nesta Policy Atlas evidence-search pilots (~100 civil servants, 1,000+ searches); but OECD finds AI less prominent in policymaking/evaluation and human review expected, so human-led level 1, not 2.",
+        "zh-TW": "政府/智庫已部署 AI 協助政策研究子任務：英國 Consult 分析諮詢回應（F1 0.816、87,738 份回應評估）、Nesta Policy Atlas 證據搜尋試點（約 100 名公務員、1,000+ 次搜尋）；但 OECD 指出 AI 在政策制定/評估的應用相對較少且需公務員審查，整體仍人類主導，故 1 級而非 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-08-27",
+          "direction": "up",
+          "fingerprint": "eae81503928a0300006208ad7d76eac71ff4ba39",
+          "publisher": "UK Incubator for AI (i.AI) / GOV.UK",
+          "summary": {
+            "en": "Consult generates themes, policy team signs off, AI maps responses to themes; evaluation covered 87,738 consultation-question responses by 125 reviewers, F1 0.816 vs single reviewer (0.710 reviewer-vs-reviewer), reviewers made no changes for 73% of responses.",
+            "zh-TW": "Consult 生成主題、政策團隊簽核、AI 將回應映射至主題；評估涵蓋 87,738 份諮詢問題回應、125 名審查者，F1 0.816（兩名人類審查者互比 0.710），73% 回應審查者未修改 AI 映射。"
+          },
+          "tier": "A",
+          "title": "Consult Evaluation: DWP's Pathways to Work consultation",
+          "type": "official government evaluation report",
+          "url": "https://assets.publishing.service.gov.uk/media/68f63fe01c9076042263f0bd/evaluation-report.pdf"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-09-18",
+          "direction": "up",
+          "fingerprint": "cde1d9fdee25d83b70a0ff3743c6d8e9d6edab82",
+          "publisher": "OECD",
+          "summary": {
+            "en": "OECD analysed 200 AI use cases across 11 core government functions: AI is most prevalent in public service, justice and civic participation, less in policy evaluation, and less prominent in policymaking, with GenAI less common.",
+            "zh-TW": "OECD 分析 11 個政府核心功能、200 個 AI 用例：AI 在公共服務/司法/公民參與最普遍，政策評估等較少，政策制定應用相對不突出，生成式 AI 較不常見。"
+          },
+          "tier": "A",
+          "title": "Governing with Artificial Intelligence - Executive summary",
+          "type": "intergovernmental official report",
+          "url": "https://www.oecd.org/en/publications/governing-with-artificial-intelligence_795de142-en/full-report/executive-summary_d73d7ed7.html"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "b6f8b78db3e8f74309418ce0b2b80d531ff7340f",
+          "publisher": "Nesta",
+          "summary": {
+            "en": "As of September 2026 roughly 100 UK government staff piloted Policy Atlas supporting 1,000+ evidence searches; it searches OpenAlex (400M+ works) and Overton (20M+ policy documents), screens/appraises and returns structured cited output, still experimental/pilot.",
+            "zh-TW": "截至 2026 年 9 月約 100 名英國政府部門人員試用 Policy Atlas、支援 1,000+ 次證據搜尋；工具搜尋 OpenAlex 4 億+ 學術作品與 Overton 2,000 萬+ 政策文件，篩選/評估後回傳結構化附引用結果，仍屬實驗/試點。"
+          },
+          "tier": "C",
+          "title": "Policy Atlas",
+          "type": "developer-reported pilot (independent research organisation, own tool)",
+          "url": "https://www.nesta.org.uk/project/policy-atlas/"
+        }
+      ]
     },
     "law.public-administration.permit-processing": {
       "weight": 1,

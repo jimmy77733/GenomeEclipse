@@ -317,41 +317,157 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Weighing possible causes of a patient's symptoms to reach a diagnosis, e.g. chest pain: heart, lung or stomach?",
         "zh-TW": "綜合症狀推敲可能病因並做出診斷，例如胸痛是心、肺還是胃的問題。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "Commercial differential-diagnosis tools such as the subscription Isabel DDx Companion already assist clinicians in generating candidate lists, but the final diagnosis remains led and signed off by a licensed physician, fitting level 1.",
+        "zh-TW": "商用鑑別診斷工具（如 Isabel DDx Companion 訂閱制）已在臨床工作流中協助醫師產生候選診斷清單，但最終診斷仍由具執照醫師主導與簽核，屬等級 1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-04-09",
+          "direction": "up",
+          "fingerprint": "ab1e61e19c455c02b6e73515622811cd874c77b9",
+          "publisher": "Nature",
+          "summary": {
+            "en": "On 302 challenging real-world cases AMIE alone reached 59.1% top-10 accuracy versus 33.6% for unassisted clinicians (P=0.04); AMIE-assisted clinicians reached 51.7% versus 36.1% unassisted.",
+            "zh-TW": "AMIE 在 302 個挑戰性真實病例中單獨 top-10 準確率 59.1%，高於未輔助醫師的 33.6%（P=0.04）；醫師受 AMIE 輔助時 top-10 為 51.7%，高於無輔助 36.1%。"
+          },
+          "tier": "A",
+          "title": "Towards accurate differential diagnosis with large language models",
+          "type": "peer-reviewed study",
+          "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC12158753/"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "5b9f6b679e49e4539c94a968c6b4eeaed46edf7c",
+          "publisher": "Orphanet Journal of Rare Diseases (Springer Nature)",
+          "summary": {
+            "en": "In a 2025 University Hospital Bonn study of 100 suspected rare-disease patients, Isabel DDx Companion and case conferences generated 727 suggestions, but only 28% of Isabel's top-ten suggestions matched expert conference diagnoses, supporting assistive rather than independent use.",
+            "zh-TW": "2025 年波昂大學醫院 100 名疑似稀有疾病患者研究中，Isabel DDx Companion 與跨科會議共產生 727 個診斷建議，其前十名建議僅 28% 與專家會議診斷吻合，作者結論為可支援但獨立效能有限。"
+          },
+          "tier": "A",
+          "title": "Cracking the code: a head-to-head comparison of expert clinicians and artificial intelligence in diagnosing rare diseases",
+          "type": "peer-reviewed prospective observational study",
+          "url": "https://link.springer.com/content/pdf/10.1186/s13023-025-04112-5.pdf"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-10-22",
+          "direction": "up",
+          "fingerprint": "85cf82ce40a1a08ec1f99736ed220ef3f98fd703",
+          "publisher": "Isabel Healthcare",
+          "summary": {
+            "en": "Isabel DDx Companion is a paid commercial subscription (individual plans US$149/year standard and US$199/year premium, plus institutional plans) that generates a differential list for clinician review and uses ChatGPT to compare 2-5 selected diagnoses.",
+            "zh-TW": "Isabel DDx Companion 為付費訂閱商用產品（個人標準版年費 149 美元、進階版 199 美元，另有機構訂閱），產生鑑別診斷清單供醫師審閱，並以 ChatGPT 提供 2–5 個診斷的比較說明。"
+          },
+          "tier": "C",
+          "title": "Isabel DDx Companion with ChatGPT Integration - to help you diagnose even faster",
+          "type": "vendor product page",
+          "url": "https://info.isabelhealthcare.com/blog/introducing-isabel-ddx-companion-with-llm-for-clinicians"
+        }
+      ]
     },
     "health.diagnostics.triage": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-15#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Sorting patients by urgency on arrival, e.g. deciding who in the ER is seen first.",
         "zh-TW": "依緊急程度為到院病人排序，例如決定急診誰先看。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "AI symptom checking and virtual triage are already a national-scale common workflow (e.g. Australia's Healthdirect at about 2 million uses per year and 84% self-service completion), with AI producing the main triage recommendation subject to nurse review or escalation, fitting level 2 under the licensed-practice cap.",
+        "zh-TW": "AI 症狀檢查與虛擬分診已是全國級常見工作流（如澳洲 Healthdirect 每年約 200 萬次使用、自助完成率 84%），AI 產出主要分診建議並由護理師覆核或升級，屬等級 2 且受醫療執照上限約束。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "8d24eeadcfbd37df22085699353b903ccbe18ed5",
+          "publisher": "Healthdirect Australia",
+          "summary": {
+            "en": "Healthdirect's Symptom Checker is used about 2 million times per year; after the December 2023 Infermedica AI upgrade completion rose from 49% to 84%, following 12 months on the nurse helpline where a registered nurse validated every result, and the most common recommendation was to see a GP (48.5%).",
+            "zh-TW": "Healthdirect 症狀檢查工具每年使用約 200 萬次，2023 年 12 月導入 Infermedica AI 推論引擎後完成率由 49% 升至 84%；導入前曾在護理師專線使用 12 個月、每次結果均由註冊護理師驗證，最常見建議為看 GP（48.5%）。"
+          },
+          "tier": "A",
+          "title": "Healthdirect Symptom Checker Gen2 paves the way to the national virtual front door",
+          "type": "official government-funded service deployment report",
+          "url": "https://about.healthdirect.gov.au/resources/news/healthdirect-symptom-checker-gen2-paves-the-way-to-the-national-virtual-front-door"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-08-15",
+          "direction": "up",
+          "fingerprint": "58e80d425e46daa7a1507f73abdb5e0eb1cf07eb",
+          "publisher": "Journal of Emergency Medicine (via PubMed)",
+          "summary": {
+            "en": "Across 46 emergency cases ChatGPT-4o triage agreed with expert physicians at kappa 0.695, with 100% sensitivity and 97.67% specificity at the most urgent level but only 50% sensitivity at level 4; the authors concluded it cannot yet replace clinicians and suits decision support.",
+            "zh-TW": "46 個急診案例中 ChatGPT-4o 與專家醫師分診一致性 kappa 為 0.695，最高急迫等級敏感度 100%、特異度 97.67%，但第 4 級敏感度僅 50%，作者結論為尚不能取代臨床人員、適合作決策支援。"
+          },
+          "tier": "A",
+          "title": "Evaluating the Accuracy of Artificial Intelligence Chatbots in Triaging Emergency Cases: A Comparative Study with Expert Clinicians",
+          "type": "peer-reviewed observational study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40972466/"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "25459ffe7917c6846645b632d0f61fa0f538851b",
+          "publisher": "Infermedica",
+          "summary": {
+            "en": "The vendor reports its 25 millionth health checkup in 2025 and EU MDR Class IIb certification for its Medical Guidance Platform; its Healthdirect collaboration covers 26 million Australians with a reported 71% rise in self-assessment completion and 46% less overtriage (vendor figures, not independently verified).",
+            "zh-TW": "廠商報告 2025 年累計完成第 2,500 萬次健康檢查，其 Medical Guidance Platform 取得 EU MDR Class IIb 認證；與 Healthdirect 合作涵蓋澳洲 2,600 萬公民，自助評估完成率提升 71%、過度分診減少 46%（廠商數字，未經獨立驗證）。"
+          },
+          "tier": "C",
+          "title": "Infermedica 2025: Product updates and company news",
+          "type": "vendor deployment report",
+          "url": "https://infermedica.com/blog/articles/infermedica-2025-a-year-in-review"
+        }
+      ]
     },
     "health.treatment.general-surgery": {
       "weight": 1,
@@ -1115,21 +1231,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Talk therapy to treat mental health conditions, e.g. CBT sessions for depression.",
         "zh-TW": "以談話治療處理心理疾患，例如針對憂鬱症的認知行為治療。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "Commercial CBT self-help chatbots and generative therapy-chatbot trials show AI can assist psychotherapy subtasks, but no FDA-authorized AI mental-health treatment device exists and licensed therapists still lead routine care, fitting level 1.",
+        "zh-TW": "商用 CBT 自助聊天工具與生成式治療聊天機器人試驗顯示可協助心理治療子任務，但尚無 FDA 核准的心理健康 AI 治療裝置、臨床常規仍由具執照治療師主導，屬等級 1。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-03-27",
+          "direction": "up",
+          "fingerprint": "9be39c0e15acf98560105603e13a1e42e62a551a",
+          "publisher": "NEJM AI",
+          "summary": {
+            "en": "In an RCT of 210 adults, Therabot users' depression symptoms improved by a mean -6.13 points at 4 weeks versus -2.63 for controls (d=0.845), with significant anxiety and eating-disorder improvements, over 6 hours average use, and therapeutic-alliance ratings comparable to human therapists.",
+            "zh-TW": "210 名成人隨機試驗中，Therabot 使用者 4 週憂鬱症狀平均改善 -6.13 分、對照組 -2.63 分（d=0.845），焦慮與飲食疾患症狀亦顯著改善，平均使用逾 6 小時，治療同盟評分與真人治療師相當。"
+          },
+          "tier": "A",
+          "title": "Randomized Trial of a Generative AI Chatbot for Mental Health Treatment",
+          "type": "peer-reviewed randomized controlled trial",
+          "url": "https://doi.org/10.1056%2FAIoa2400802"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "7a3ff35a1f1fd7c2060f4c0fe8e59d93775220f2",
+          "publisher": "Dartmouth",
+          "summary": {
+            "en": "Dartmouth reports average symptom reductions of 51% for depression, 31% for anxiety, and 19% for body-image concerns in the eating-disorder-risk group, while the researchers state no generative AI agent is ready to operate fully autonomously in mental health and clinician oversight is still needed.",
+            "zh-TW": "Dartmouth 報導 Therabot 試驗中憂鬱症狀平均減少 51%、焦慮減少 31%、飲食疾患風險族群身體意象困擾減少 19%，但研究者明言尚無生成式 AI 能在心理健康領域完全自主運作、仍需臨床監督。"
+          },
+          "tier": "B",
+          "title": "First Therapy Chatbot Trial Yields Mental Health Benefits",
+          "type": "university research report",
+          "url": "https://home.dartmouth.edu/news/2025/03/first-therapy-chatbot-trial-yields-mental-health-benefits"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "62f50e485ea05523c6dac9a30b484cd9c161fd41",
+          "publisher": "Psychiatric Times",
+          "summary": {
+            "en": "At the FDA Digital Health Advisory Committee meeting on 6 November 2025, it was noted that over 1,200 AI-enabled medical devices have been FDA-authorized but none for mental health uses, and fewer than 20 non-AI digital mental health devices are authorized.",
+            "zh-TW": "2025 年 11 月 6 日 FDA 數位健康諮詢委員會會議指出，FDA 已核准逾 1,200 個 AI 醫療裝置，但無一核准用於心理健康用途，非 AI 數位心理健康裝置亦少於 20 個。"
+          },
+          "tier": "B",
+          "title": "FDA Committee Meets on Generative AI Digital Mental Health Devices",
+          "type": "mainstream/trade media report of regulator meeting",
+          "url": "https://www.psychiatrictimes.com/view/fda-committee-meets-on-generative-ai-digital-mental-health-devices"
+        }
+      ]
     },
     "health.mental-health.mental-health-screening": {
       "weight": 1,
@@ -1181,21 +1355,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-15#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-15"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Answering urgent calls or chats from people in distress, e.g. suicide-prevention lines.",
         "zh-TW": "接聽或回覆處於危機中的人，例如自殺防治專線。"
       },
       "descriptionStatus": "reviewed",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Insufficient evidence: no verified source reviewed yet.",
-        "zh-TW": "證據不足：尚未查核到可驗證的來源。"
+        "en": "Crisis lines already use ML in live operations to prioritize the queue by risk in the first messages so human counselors respond first, while the crisis counseling itself remains human-led, fitting level 1 rather than autonomous AI answering.",
+        "zh-TW": "危機熱線已在正式營運中使用 ML 依首則訊息風險排序佇列、協助真人諮詢員優先接案，但危機諮詢本身仍由真人主導，屬等級 1 而非 AI 自主接線。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "fingerprint": "5c848854826b612ebea9783413e4d6f0cc67ef94",
+          "publisher": "Project Evident",
+          "summary": {
+            "en": "Crisis Text Line supported over 11 million US conversations from 2019-2024 and over 3,800 daily; its platform uses ML automated triage on keywords and patterns to move high-risk texters to the front of the queue, while explicitly not replacing volunteer crisis responders with chatbots and keeping clinician supervisors able to intervene in real time.",
+            "zh-TW": "Crisis Text Line 2019–2024 年在美國支援逾 1,100 萬次對話、每日逾 3,800 次，其平台以 ML 自動分診依關鍵字與模式將高風險傳訊者排到佇列最前；組織明言不以聊天機器人取代志工危機回應者，臨床督導可即時監看介入。"
+          },
+          "tier": "B",
+          "title": "Sustaining Scaled Impact, AI & Technology at Crisis Text Line",
+          "type": "independent case study",
+          "url": "https://projectevident.org/wp-content/uploads/2025/08/FINAL-Crisis-Text-Line-case.pdf"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-08-27",
+          "direction": "up",
+          "fingerprint": "401358f8b452029f74bd761dae64feebdcc32f65",
+          "publisher": "Scientific Reports (via PubMed Central)",
+          "summary": {
+            "en": "Testing 29 AI mental-health chatbot agents with Columbia-Suicide Severity Rating Scale scenarios, none met the initial criteria for an adequate response, 51.72% met only relaxed marginal criteria and 48.28% were inadequate, with failure to provide emergency contact information a common error.",
+            "zh-TW": "以 Columbia 自殺嚴重度量表情境測試 29 個 AI 心理健康聊天機器人，無一符合適當回應的初始標準，51.72% 僅達放寬後的邊緣標準、48.28% 不合格，常見錯誤為未提供緊急聯絡資訊。"
+          },
+          "tier": "A",
+          "title": "Performance of mental health chatbot agents in detecting and managing suicidal ideation",
+          "type": "peer-reviewed evaluation study",
+          "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC12391427/"
+        },
+        {
+          "accessed": "2026-12-15",
+          "agent": "ai",
+          "date": "2025-09-17",
+          "direction": "up",
+          "fingerprint": "2b3a429a6cb9b380a39fdec2339b0b03b2fa3c77",
+          "publisher": "Indian Health Service (US government)",
+          "summary": {
+            "en": "A US Indian Health Service presentation dated 17 September 2025 describes Crisis Text Line using an ML algorithm on a texter's first few messages to set response priority, with clinical supervisors monitoring each conversation and under 1% requiring emergency services.",
+            "zh-TW": "美國 Indian Health Service 2025 年 9 月 17 日簡報說明 Crisis Text Line 以 ML 演算法分析傳訊者最初幾則訊息決定回應優先順序，臨床督導監看每段對話，不到 1% 對話需啟動緊急服務。"
+          },
+          "tier": "A",
+          "title": "TBHCE Webinar Series: Supporting Students Experiencing Back-to-School Stress: Crisis Text Line's Mental Health Playbooks",
+          "type": "official government presentation",
+          "url": "https://www.ihs.gov/teleeducation/webinars/?file=TBHCE_WS_SupportingStudentsExperiencingBack-to-SchoolStress_CrisisTextLinesMentalHealthPlaybooks.pdf&doaction=download"
+        }
+      ]
     },
     "health.life-sciences.drug-discovery": {
       "weight": 1,
