@@ -7,6 +7,19 @@ function asNode(value: StatusNode | undefined): StatusNode | undefined {
   return value;
 }
 
+/** Calendar date (YYYY-MM-DD) of an ISO timestamp in Asia/Taipei, or '' if invalid. */
+function taipeiDate(iso: string | undefined): string {
+  if (!iso) return '';
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return '';
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Taipei',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(date);
+}
+
 /** Official ratings fetched dynamically from data/industries and taxonomy.json. Never bundles JSON into JS. */
 export async function loadDataset(): Promise<Dataset> {
   const taxRes = await fetch('./taxonomy.json');
@@ -14,6 +27,11 @@ export async function loadDataset(): Promise<Dataset> {
     throw new Error(`Failed to load taxonomy.json: ${taxRes.status}`);
   }
   const taxonomy = (await taxRes.json()) as TaxonomyFile;
+
+  // Daily data pushes refresh data/index.json `generatedAt` but not the
+  // per-industry `updated` fields, so the HUD "Updated" date reads from here.
+  const indexRes = await fetch('./data/index.json').catch(() => null);
+  const index = indexRes?.ok ? ((await indexRes.json()) as { generatedAt?: string }) : null;
 
   const industryFiles = await Promise.all(
     taxonomy.industries.map(async (industry) => {
@@ -72,9 +90,10 @@ export async function loadDataset(): Promise<Dataset> {
     };
   });
 
-  const updated = industries.reduce((latest, industry) => {
+  const industryUpdated = industries.reduce((latest, industry) => {
     return industry.updated > latest ? industry.updated : latest;
   }, '');
+  const updated = taipeiDate(index?.generatedAt) || industryUpdated;
 
   return { updated, leaves, industries };
 }
