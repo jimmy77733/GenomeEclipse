@@ -200,61 +200,235 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#41",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Pest & Disease Detection in Crops (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・作物中「病蟲害偵測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial photo-diagnosis and in-field vision systems produce the detection/diagnosis output at scale, while farmers/agronomists confirm treatment; not autonomous across all pests/crops.",
+        "zh-TW": "商用拍照診斷與田間視覺系統已大規模產出偵測／診斷結果，農民或農藝師仍確認處置；尚未跨所有病蟲害與作物全自動。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://d3.harvard.edu/platform-digit/submission/plantix-bringing-crop-science-machine-learning-to-millions/",
+          "title": "Plantix: Bringing Crop Science Machine Learning to Millions",
+          "publisher": "Harvard Digital Innovation",
+          "date": "2022",
+          "accessed": "2026-12-16",
+          "type": "case-study",
+          "tier": "B",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Plantix had 30 million images, an estimated 10 million annual users, tracked about 500 crop diseases in 18 languages by 2022, with company-estimated >90% correct identification.",
+            "zh-TW": "Plantix 有 3,000 萬張影像、估計每年 1,000 萬用戶，2022 年追蹤約 500 種作物病害、18 種語言，公司估計正確辨識率逾 90%。"
+          },
+          "fingerprint": "6bf3990d792c186a443fa120896bb812d1482044"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.peat.GartenBank.preview&hl=en",
+          "title": "Plantix Preview - Apps on Google Play",
+          "publisher": "Google Play / PEAT",
+          "date": "2026-12-01",
+          "accessed": "2026-12-16",
+          "type": "product-page",
+          "tier": "C",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Listing says 30 major crops, 400+ plant damages in preview (780+ in main listing), 18-19 languages and >10 million downloads, diagnosis within seconds from a photo.",
+            "zh-TW": "上架頁稱涵蓋 30 種主要作物、預覽版 400+ 種損害（主版 780+）、18-19 種語言、下載逾 1,000 萬次，拍照數秒內診斷。"
+          },
+          "fingerprint": "199bec3e29e19ccbc5dc2fa1e0c3d57c67f578e1"
+        },
+        {
+          "url": "https://par.nsf.gov/servlets/purl/10637349",
+          "title": "iCrop+: An Edge-boosted Crop Disease Detection System via TinyML and LoRa Communication",
+          "publisher": "NSF / IEEE PerCom Workshops",
+          "date": "2025",
+          "accessed": "2026-12-16",
+          "type": "peer-reviewed-demo",
+          "tier": "A",
+          "direction": "counterpoint",
+          "agent": "ai",
+          "summary": {
+            "en": "Demo system reported 90% classification accuracy and up to 60% less data transmission, showing field systems still at prototype/demo stage in this study.",
+            "zh-TW": "示範系統分類準確率 90%、資料傳輸最多減少 60%，顯示此研究仍屬原型／示範階段。"
+          },
+          "fingerprint": "7a688689d97505052ad4d97f716bfeecbbfc5441"
+        }
+      ]
     },
     "agri.crops.irrigation-management": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#42",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Irrigation Management in Crops (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・作物中「灌溉管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Connected controllers with sensors, weather and crop-stage algorithms routinely generate and execute irrigation/fertigation schedules; growers set goals/constraints and supervise. Much is rule-based automation rather than learning AI, so not level 3.",
+        "zh-TW": "連網控制器結合感測、天氣與作物階段演算法，已例行產出並執行灌溉／施肥排程；農民設定目標與限制並監督。多屬規則式自動化而非學習型 AI，故不評 3。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "http://www.netafim.com/contentassets/80aaff1ae10742b5a1b12aa1c4face9d/growsphere-flex-press-release_aug-2026.pdf?v=4a2f13",
+          "title": "Orbia Netafim Launches GrowSphere FLEX",
+          "publisher": "Netafim / Orbia",
+          "date": "2026-08-13",
+          "accessed": "2026-12-16",
+          "type": "company-announcement",
+          "tier": "C",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "GrowSphere footprint cited as thousands of users across more than 100,000 hectares in dozens of countries; FLEX remotely manages irrigation/fertigation with sensors, alerts and Crop Advisor recommendations.",
+            "zh-TW": "GrowSphere 稱有數千用戶、逾 100,000 公頃、數十國；FLEX 以感測、警示與 Crop Advisor 建議遠端管理灌溉／施肥。"
+          },
+          "fingerprint": "8d233f7f4728d1f31cc6a265a19dde52689d12b1"
+        },
+        {
+          "url": "https://www.newaginternational.com/irrigation/netafim-launches-growsphere-flex-to-expand-digital-irrigation-access/?utm_source=rss&utm_medium=rss&utm_campaign=netafim-launches-growsphere-flex-to-expand-digital-irrigation-access",
+          "title": "Netafim launches GrowSphere FLEX to expand digital irrigation access",
+          "publisher": "New AG International",
+          "date": "2026-08-25",
+          "accessed": "2026-12-16",
+          "type": "trade-media",
+          "tier": "B",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Independent trade report: automated water/nutrient management, sensor reports/alerts, Crop Advisor by growth stage, after a year-long beta in multiple regions/climates.",
+            "zh-TW": "獨立產業媒體報導：自動水肥管理、感測報告／警示、依生長階段的 Crop Advisor，並經多地區氣候一年 beta。"
+          },
+          "fingerprint": "0b72b2189b7940051350116350407e0de70911a1"
+        },
+        {
+          "url": "https://telemetryinsights.com/products/water-buddi",
+          "title": "Water Buddi, AI Smart Irrigation Platform",
+          "publisher": "Telemetry Insights",
+          "date": "2026",
+          "accessed": "2026-12-16",
+          "type": "product-page",
+          "tier": "C",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Vendor claims cloud AI makes every irrigation decision automatically, 20-40% typical water savings vs schedule-based, ML model added after 90 days of sensor history.",
+            "zh-TW": "廠商稱雲端 AI 自動做每個灌溉決策、較排程灌溉典型節水 20-40%，感測歷史 90 天後加入 ML 模型。"
+          },
+          "fingerprint": "ebaf15439a1a1e759daffde81dda1d68efe1239e"
+        }
+      ]
     },
     "agri.crops.crop-yield-forecasting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#43",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Crop Yield Forecasting in Crops (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・作物中「產量預測」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Satellite/weather ML services routinely produce county/field yield forecasts used by agronomists, traders and farmers who review them; extreme seasons and regional transfer still degrade accuracy.",
+        "zh-TW": "衛星／天氣 ML 服務已例行產出郡／田區產量預測，供農藝師、交易者與農民審核使用；極端季節與跨區移轉仍降低準確率。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=435448",
+          "title": "National scale mapping of U.S. corn yield using landsat phenology and machine learning",
+          "publisher": "USDA ARS",
+          "date": "2026-09-03",
+          "accessed": "2026-12-16",
+          "type": "government-research",
+          "tier": "A",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Landsat + yield data from 62 corn fields across eight states (2007-2019) predicted yield at 30x30 m, improving prior satellite approaches by about 16%, aligning with USDA county surveys.",
+            "zh-TW": "Landsat 加 8 州 62 塊玉米田（2007-2019）產量資料，以 30x30 公尺預測，較先前衛星方法改善約 16%，郡級與 USDA 調查接近。"
+          },
+          "fingerprint": "3a69ea1441abb120e1a486157504fe670d47d1c4"
+        },
+        {
+          "url": "https://www.planet.com/pulse/corncaster-how-planets-yield-forecasting-solution-is-helping-agriculturists-and-economists-get-ahead-of-this-years-harvest/",
+          "title": "CornCaster: Planet Yield Forecasting Solution",
+          "publisher": "Planet",
+          "date": "2022",
+          "accessed": "2026-12-16",
+          "type": "company-report",
+          "tier": "C",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Planet forecast 177.6 bu/acre corn and 51.1 bu/acre soybeans for 2022 vs USDA September 172.5 and 50.5, using >1,000 county models and daily forecasts.",
+            "zh-TW": "Planet 預測 2022 玉米 177.6 bu/acre、大豆 51.1，USDA 9 月為 172.5 與 50.5；使用逾 1,000 個郡模型、每日預測。"
+          },
+          "fingerprint": "647665eecaa7f8f8ed84d5d5e8b058f302405616"
+        },
+        {
+          "url": "https://farmonaut.com/precision-farming/ai-crop-yield-prediction-optimization-7-ways-2026",
+          "title": "AI Crop Yield Prediction: Accuracy vs USDA Forecasts",
+          "publisher": "Farmonaut",
+          "date": "2026",
+          "accessed": "2026-12-16",
+          "type": "secondary-review",
+          "tier": "B",
+          "direction": "counterpoint",
+          "agent": "ai",
+          "summary": {
+            "en": "Review cites USDA October corn forecast 20-year RMSE 2.0%, satellite county model R2 0.78/RMSE 18.2 bu/acre, deep learning hybrid RMSE about 11% of average.",
+            "zh-TW": "綜述引 USDA 10 月玉米預測 20 年 RMSE 2.0%，衛星郡模型 R2 0.78／RMSE 18.2 bu/acre，深度學習雜交種 RMSE 約平均值 11%。"
+          },
+          "fingerprint": "b7c22f772e1b1ff26acf8ca0d47e9bb74fa57534"
+        }
+      ]
     },
     "agri.crops.produce-grading": {
       "weight": 1,
@@ -323,21 +497,79 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#44",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Animal Husbandry in Livestock (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・畜牧中「畜牧照護」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial sensors/AI assist monitoring sub-tasks (heat, lameness, health alerts) especially in dairy, but feeding, handling, breeding decisions, treatment and daily care remain human-led across species.",
+        "zh-TW": "商用感測／AI 協助監測子任務（發情、跛行、健康警示），尤以乳牛為主，但餵養、 handling、配種決策、治療與日常照護跨物種仍由人主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.thestateofplay.ai/practice/livestock-monitoring-and-welfare-assessment",
+          "title": "Livestock monitoring & welfare assessment",
+          "publisher": "The State of Play",
+          "date": "2026",
+          "accessed": "2026-12-16",
+          "type": "evidence-synthesis",
+          "tier": "B",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Synthesis of 212 evidence items: dairy tooling commercially deployed, sensor data flagged lameness 12-16 days before farmers, Korea 8,674 smart-livestock farms by 2024 (27.9%, dairy 47.5%); evidence thins beyond dairy.",
+            "zh-TW": "212 項證據綜述：乳牛工具已商用部署，感測比農民早 12-16 天標記跛行，韓國 2024 年 8,674 家智慧畜牧場（27.9%，乳牛 47.5%）；乳牛以外證據較薄。"
+          },
+          "fingerprint": "56d61289585319273901b49ff21acafe41ddd923"
+        },
+        {
+          "url": "https://www.merck-animal-health-usa.com/producers/cattle/cattle-insights/dairy/estrus-synchronization-plus-cow-monitoring-technology/",
+          "title": "Moving repro efficiency forward",
+          "publisher": "Merck Animal Health",
+          "date": "2025",
+          "accessed": "2026-12-16",
+          "type": "company-case",
+          "tier": "C",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "1,500-head Iowa dairy using SenseHub tags improved heat detection rate 10% and pregnancy rate 5%; staff check daily breeding list on phone.",
+            "zh-TW": "愛荷華 1,500 頭乳牛場用 SenseHub 標籤，發情偵測率提升 10%、懷孕率提升 5%；人員每日以手機查看配種清單。"
+          },
+          "fingerprint": "a3c373039f44e53beac8217a8ed1ac166bea4c66"
+        },
+        {
+          "url": "https://www.mdpi.com/2076-3417/16/3/1463",
+          "title": "Real-Time Oestrus Detection in Free Stall Barns",
+          "publisher": "Applied Sciences (MDPI)",
+          "date": "2026-01-31",
+          "accessed": "2026-12-16",
+          "type": "peer-reviewed",
+          "tier": "A",
+          "direction": "counterpoint",
+          "agent": "ai",
+          "summary": {
+            "en": "On-farm validation 2021-2023, 22 confirmed oestrus events, detection 72.7% certain and 86.4% including probable, on about 50 lactating Holsteins.",
+            "zh-TW": "2021-2023 牧場驗證，22 次確認發情，確定偵測率 72.7%、含 probable 86.4%，約 50 頭泌乳荷蘭牛。"
+          },
+          "fingerprint": "e5d84c3c03e6ab32f61c554728021974e1dc60f8"
+        }
+      ]
     },
     "agri.livestock.milking": {
       "weight": 1,
@@ -469,41 +701,157 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#45",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Feed Formulation in Livestock (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・畜牧中「飼料配方」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Least-cost formulation software routinely produces the ration for nutritionist review in feed mills; core solver is decades-old linear programming, with newer AI mainly explaining/reviewing, so level 2 reflects software-assisted workflow not autonomous AI nutritionist.",
+        "zh-TW": "最低成本配方軟體已例行在飼料廠產出配方供營養師審核；核心求解器是數十年線性規劃，新 AI 主要解釋／審查，故 2 級指軟體輔助流程，非自主 AI 營養師。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.researchgate.net/publication/275027876_Current_Concepts_of_Feed_Formulation_for_Livestock_using_Mathematical_Modeling",
+          "title": "Current Concepts of Feed Formulation for Livestock using Mathematical Modeling",
+          "publisher": "Animal Nutrition and Feed Technology",
+          "date": "2014",
+          "accessed": "2026-12-16",
+          "type": "peer-reviewed-review",
+          "tier": "A",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Review: linear programming used effectively for least-cost ration for many years; LP in feed mixing came into use in the 1960s, Waugh attempted feed-mixing in 1951.",
+            "zh-TW": "綜述：線性規劃多年有效用於最低成本配方；LP 於 1960 年代進入飼料混合，Waugh 1951 年已嘗試飼料混合問題。"
+          },
+          "fingerprint": "9f692168407b9de70c16f0af5e7d0179dc1468af"
+        },
+        {
+          "url": "https://www.dietforge.ai/",
+          "title": "Feed Formulation Software for Nutritionists | DietForge",
+          "publisher": "DietForge",
+          "date": "2026",
+          "accessed": "2026-12-16",
+          "type": "product-page",
+          "tier": "C",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Cloud software for nutritionists/feed mills: least-cost optimization, AI-assisted review, Pro $299/month; vendor states it does not replace nutritional expertise.",
+            "zh-TW": "供營養師／飼料廠的雲端軟體：最低成本最佳化、AI 輔助審查，Pro 每月 299 美元；廠商明言不取代營養專業。"
+          },
+          "fingerprint": "7043025e1842e628d00e3ca36a1b6cef4cb751c2"
+        },
+        {
+          "url": "https://feedoptix.com/",
+          "title": "FeedOptix — Least-Cost Feed Formulation for Poultry & Livestock",
+          "publisher": "FeedOptix",
+          "date": "2026",
+          "accessed": "2026-12-16",
+          "type": "product-page",
+          "tier": "C",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "True linear-programming optimizer returns least-cost blend in seconds; AI explains solves, 10 free AI calls and 50/month on Pro, with warning to verify with qualified nutritionist.",
+            "zh-TW": "真線性規劃最佳化器數秒回傳最低成本配方；AI 解釋求解，免費 10 次 AI、Pro 每月 50 次，並警告需合格營養師驗證。"
+          },
+          "fingerprint": "30d10a438586a407f5122d392c7f16a216b37130"
+        }
+      ]
     },
     "agri.fisheries.fishing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#46",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Fishing in Fisheries (Agriculture, Forestry & Fishing).",
         "zh-TW": "農林漁牧・漁業中「漁撈」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI sonar/fish-finding assists locating and alerting, and autonomous scout vessels are emerging, but setting/hauling gear, catch decisions and vessel operation remain human-led; no evidence of autonomous commercial catching at scale.",
+        "zh-TW": "AI 聲納／找魚協助定位與警示，自主偵察船剛出現，但下網／起網、漁獲決策與船舶操作仍由人主導；無大規模自主商用捕撈證據。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.viam.com/press-releases/kongsberg-launches-sonar-ai",
+          "title": "KONGSBERG launches Sonar AI, a virtual sonar operator powered by Viam",
+          "publisher": "Viam / Kongsberg",
+          "date": "2026-03-24",
+          "accessed": "2026-12-16",
+          "type": "company-announcement",
+          "tier": "C",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Sonar AI watches sonar continuously, detects fish in real time and alerts crew with marker/audio; introductory offer for first 50 boats, partnership began 2025 on Simrad SY50.",
+            "zh-TW": "Sonar AI 持續監看聲納、即時偵測魚並以標記／音訊警示船員；首 50 艘船導入優惠，合作 2025 年自 Simrad SY50 開始。"
+          },
+          "fingerprint": "cdeb2233dd4c2035779bbe85104dcd238d5b1bb8"
+        },
+        {
+          "url": "https://www.worldfishing.net/news/fishing-technology/kongsberg-expands-ai-sonar-partnership/",
+          "title": "Kongsberg expands AI sonar partnership",
+          "publisher": "World Fishing",
+          "date": "2026",
+          "accessed": "2026-12-16",
+          "type": "trade-media",
+          "tier": "B",
+          "direction": "supports",
+          "agent": "ai",
+          "summary": {
+            "en": "Trade report: virtual operator automatically interprets sonar and highlights targets in real time as decision support, reducing constant manual observation.",
+            "zh-TW": "產業媒體：虛擬操作員自動解讀聲納、即時標示目標作決策支援，減少持續人工監看。"
+          },
+          "fingerprint": "68d6ae18642c19ba8d0f30a2519a4ad04831956c"
+        },
+        {
+          "url": "https://yangtzeer.com/news/research/autonomous-vessel-help-fishing/",
+          "title": "China unveils autonomous AI vessel to help fishing fleets locate fish",
+          "publisher": "Yangtze River / Caixin Global",
+          "date": "2026-12-02",
+          "accessed": "2026-12-16",
+          "type": "news",
+          "tier": "B",
+          "direction": "counterpoint",
+          "agent": "robot",
+          "summary": {
+            "en": "5.7 m unmanned vessel, up to 48 hours, 25 knots, Beaufort Force 4, scouts ahead and recommends routes/trawling positions; fishing vessels then deploy nets.",
+            "zh-TW": "5.7 公尺無人船、續航達 48 小時、25 節、蒲福風力 4 級，在前方偵察並建議航線／拖網位置；漁船再下網。"
+          },
+          "fingerprint": "5f20242571f6ba7d082d34eb967359baa28e3bad"
+        }
+      ]
     },
     "agri.fisheries.aquaculture": {
       "weight": 1,

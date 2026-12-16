@@ -12,41 +12,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Market Research in Marketing (Business & Marketing).",
         "zh-TW": "商業與行銷・行銷中「市場調查」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI is routinely used for survey design, synthetic respondents and analysis, with humans validating findings; synthetic data is a screening layer, not a full replacement for human panels.",
+        "zh-TW": "AI 已常態用於問卷設計、合成受訪者與分析，人類負責驗證；合成資料是篩選層，尚不能完全取代真人樣本。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://martech.zone/market-research-trends/",
+          "title": "AI Market Research: Synthetic Data, Research Agents, and Platforms",
+          "publisher": "MarTech Zone",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "industry-report-summary",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Qualtrics 2026 report (Q3 2025 survey of 3,000+ researchers): 53% use AI regularly, nearly nine in ten have experimented; 41% use synthetic data to supplement or replace human respondents.",
+            "zh-TW": "Qualtrics 2026 報告（2025 Q3 調查 3,000+ 研究人員）：53% 經常使用 AI、近九成曾試用；41% 使用合成資料補充或取代真人受訪者。"
+          },
+          "fingerprint": "c6880edd447fc28df89d4d55d26cea6acc0eb44d"
+        },
+        {
+          "url": "https://developmentcorporate.com/saas/synthetic-responses-market-research-2025/",
+          "title": "Synthetic Responses in Market Research: Promise vs. Reality in 2025",
+          "publisher": "Development Corporate",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "analysis",
+          "tier": "C",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Citing Qualtrics 2025: 73% of researchers had used synthetic responses at least once and 39% as a complete replacement for human responses, while noting AI lacks lived experience.",
+            "zh-TW": "引 Qualtrics 2025：73% 研究人員曾用合成回覆、39% 曾完全取代真人回覆，但指出 AI 缺乏真實生活經驗。"
+          },
+          "fingerprint": "3f697d97918322299d850eb4359a80ae6f5e5a8f"
+        }
+      ]
     },
     "biz.marketing.social-media-management": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#12",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Social Media Management in Marketing (Business & Marketing).",
         "zh-TW": "商業與行銷・行銷中「社群經營」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI drafts most captions, ideas and adaptations in common workflows, but humans review, schedule and handle engagement; fully automated posting remains a minority.",
+        "zh-TW": "AI 在常見流程中產出大部分文案、點子與改寫，人類負責審核、排程與互動；全自動發文仍屬少數。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://metricool.com/press-release-state-of-ai-social-media-report/",
+          "title": "Metricool Releases 2025 State of AI in Social Media Study",
+          "publisher": "Metricool",
+          "date": "2025-08-20",
+          "accessed": "2026-12-16",
+          "type": "vendor-survey",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "96% of social media professionals use AI tools, 72.5% daily; 72% write posts/captions with AI, 66% say at least half their content involves AI, only 17% use AI to respond to comments/messages.",
+            "zh-TW": "96% 社群專業人員使用 AI 工具、72.5% 每日使用；72% 用 AI 寫貼文文案、66% 表示至少一半內容涉及 AI，僅 17% 用 AI 回覆留言訊息。"
+          },
+          "fingerprint": "668347ee4dfbeca5dca57263763ada657fe45592"
+        },
+        {
+          "url": "https://www.emarketer.com/content/despite-daily-ai-use-most-social-teams-spend-little-dont-measure-results",
+          "title": "Despite daily AI use, most social teams spend little and don't measure results",
+          "publisher": "eMarketer",
+          "date": "2025-09-01",
+          "accessed": "2026-12-16",
+          "type": "media-report",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Reports Metricool data: 73% use AI daily and two-thirds create at least half their content with it, but only 20% automate repetitive tasks and 18% respond to comments with AI.",
+            "zh-TW": "報導 Metricool 數據：73% 每日用 AI、三分之二至少一半內容由 AI 參與，但僅 20% 自動化重複任務、18% 用 AI 回覆留言。"
+          },
+          "fingerprint": "70f627560b7d08510efe8cc413a9188303e765a7"
+        }
+      ]
     },
     "biz.marketing.ad-buying": {
       "weight": 1,
@@ -114,101 +198,311 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#13",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of SEO in Marketing (Business & Marketing).",
         "zh-TW": "商業與行銷・行銷中「SEO」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI automates routine keyword grouping, audits, outlines and drafts and is used by most SEO professionals, while strategy, fact-checking and final editing remain human.",
+        "zh-TW": "AI 自動化例行關鍵字分群、稽核、大綱與初稿，多數 SEO 從業者已使用；策略、查證與最終編輯仍由人負責。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://learn.g2.com/ai-in-seo",
+          "title": "The Role of AI in SEO: Smarter Search, Faster Results",
+          "publisher": "G2",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "industry-analysis",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Over 86% of SEO professionals use AI; 66.85% of SEO managers say automating routine SEO work is AI's biggest win; 62% use AI for data analysis.",
+            "zh-TW": "逾 86% SEO 專業人員使用 AI；66.85% SEO 主管認為自動化例行 SEO 工作是 AI 最大價值，62% 用於數據分析。"
+          },
+          "fingerprint": "38d49002f7970aadf5ca1cf5c3269b8603a8454b"
+        },
+        {
+          "url": "https://www.frac.tl/ai-vs-seo-how-generative-search-is-reshaping-discovery-content-strategy-and-consumer-trust-in-2025/",
+          "title": "Study: How AI Impacts Brand Discovery & Consumer Trust",
+          "publisher": "Fractl / Search Engine Land",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "survey",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "2025 survey of 800+ marketers and 2,000 consumers: 83% of marketer teams use AI tools, but only 4% say AI powers most or all content work and 47% struggle to integrate it into workflows.",
+            "zh-TW": "2025 調查 800+ 行銷人員與 2,000 消費者：83% 團隊使用 AI 工具，但僅 4% 表示 AI 承擔大部分或全部內容，47% 難以整合進流程。"
+          },
+          "fingerprint": "6560839d814adfab3d340db506fb812267bca5f2"
+        }
+      ]
     },
     "biz.marketing.email-marketing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#14",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Email Marketing in Marketing (Business & Marketing).",
         "zh-TW": "商業與行銷・行銷中「電子郵件行銷」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Generative AI writes copy and optimizes send time/segmentation in mainstream email programs, and automated flows send unattended, but campaign strategy and approval remain human. Traditional rule-based automation predates AI and should not be counted as AI replacement.",
+        "zh-TW": "生成式 AI 已在主流 email 計畫中寫文案、優化寄送時間與分眾，自動化流程可無人寄送，但活動策略與核准仍由人負責。傳統規則式自動化早於 AI，不應計為 AI 取代。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://martech.org/ai-is-making-a-major-impact-of-email-marketing-teams-report-finds/",
+          "title": "AI is making a major impact of email marketing teams, report finds",
+          "publisher": "MarTech",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "media-report",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Litmus 2025 State of Email (692 marketers): 49% use generative AI for static copy creation; AI image generation use rose 340% year over year.",
+            "zh-TW": "Litmus 2025 State of Email（692 名行銷人員）：49% 用生成式 AI 寫靜態文案，AI 圖像生成使用量年增 340%。"
+          },
+          "fingerprint": "4a5aabfedc15ef422d98a64d8104109f16dfb9ea"
+        },
+        {
+          "url": "https://stealthagents.com/research/ai-marketing-automation-statistics-2026",
+          "title": "AI marketing automation statistics 2026",
+          "publisher": "Stealth Agents",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "statistics-compilation",
+          "tier": "C",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Compiles Salesforce/HubSpot 2025 data: 67% of marketing teams automate email nurture sequences with AI; automated sequences show 70.5% higher open rates than broadcast emails (GetResponse 2025).",
+            "zh-TW": "彙整 Salesforce/HubSpot 2025：67% 行銷團隊以 AI 自動化 email 培育序列；自動化序列開信率比廣播信高 70.5%（GetResponse 2025）。"
+          },
+          "fingerprint": "e6b4766834fbc4918448cbcca492edc29c10d7e0"
+        }
+      ]
     },
     "biz.marketing.brand-strategy": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#15",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Brand Strategy in Marketing (Business & Marketing).",
         "zh-TW": "商業與行銷・行銷中「品牌策略」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assists insight gathering, creative variation and personalization, but brand positioning and strategy decisions remain human-led; few firms have scaled AI across end-to-end marketing workflows.",
+        "zh-TW": "AI 協助洞察蒐集、創意變化與個人化，但品牌定位與策略決策仍由人主導；少有企業將 AI 擴展至端到端行銷流程。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.mckinsey.com/it/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+          "title": "AI and consumer shopping. Are CMOs ready?",
+          "publisher": "McKinsey",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "consulting-research",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "McKinsey: less than 10% of companies surveyed have scaled AI across an end-to-end marketing workflow with real impact, despite AI-first capabilities emerging.",
+            "zh-TW": "McKinsey：受訪企業中不到 10% 已將 AI 擴展至端到端行銷流程並產生實質影響。"
+          },
+          "fingerprint": "381f3e528e0eb4647e9fbc16ddfbfbdacbdc61ea"
+        },
+        {
+          "url": "https://thinkmoto.de/en/cmo-ai-branding-research-2026/",
+          "title": "What CMOs Really Think About AI in Branding — The 2026 Research",
+          "publisher": "ThinkMoto",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "analysis",
+          "tier": "C",
+          "direction": "down",
+          "agent": "ai",
+          "summary": {
+            "en": "Summarizes McKinsey State of Marketing Europe 2026 (500 marketing leaders): brand building ranks first for 2026 priorities, generative AI 17th; 94% of European marketing organisations have made little progress in genAI maturity.",
+            "zh-TW": "摘要 McKinsey 歐洲行銷報告（500 名行銷主管）：品牌建設為 2026 首要優先、生成式 AI 排第 17；94% 歐洲行銷組織生成式 AI 成熟度進展有限。"
+          },
+          "fingerprint": "a0366aaf8850dfd90baa3f2aa3f9f4bc8cc6b505"
+        }
+      ]
     },
     "biz.marketing.influencer-marketing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#16",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Influencer Marketing in Marketing (Business & Marketing).",
         "zh-TW": "商業與行銷・行銷中「網紅行銷」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI/virtual influencers are commercially deployed and AI assists creator discovery and content, but adoption is early and trust concerns keep human creators and managers central.",
+        "zh-TW": "AI／虛擬網紅已有商用部署，AI 協助創作者搜尋與內容，但採用仍早期，信任疑慮使真人創作者與經紀管理仍居核心。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.grandviewresearch.com/industry-analysis/virtual-influencer-market-report",
+          "title": "Virtual Influencer Market Size And Share Report, 2026-2033",
+          "publisher": "Grand View Research",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "market-report",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Global virtual influencer market valued at USD 11.2 billion in 2025, North America 44.6% share; human avatars 69.0% of market.",
+            "zh-TW": "全球虛擬網紅市場 2025 年估值 112 億美元，北美占 44.6%，真人型虛擬人物占 69.0%。"
+          },
+          "fingerprint": "50a9849704d1b669bdb1c63a24be665d64ce2f02"
+        },
+        {
+          "url": "https://statpit.com/ai-influencer-agencies-industry-statistics/",
+          "title": "Ai Influencer Agencies Industry Statistics",
+          "publisher": "Statpit",
+          "date": "2026-12-01",
+          "accessed": "2026-12-16",
+          "type": "statistics-compilation",
+          "tier": "C",
+          "direction": "down",
+          "agent": "ai",
+          "summary": {
+            "en": "Cites World Federation of Advertisers 2025: only 15% of members had tested AI influencers and 96% cited consumer trust/acceptance concerns; 60% had no plans to test.",
+            "zh-TW": "引世界廣告主聯合會 2025：僅 15% 會員測試過 AI 網紅，96% 擔心消費者信任與接受度，60% 無測試計畫。"
+          },
+          "fingerprint": "c4f5895ec254dbbff37c1963ca050d9d2b460c41"
+        }
+      ]
     },
     "biz.sales.business-development": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#17",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Business Development in Sales (Business & Marketing).",
         "zh-TW": "商業與行銷・業務中「業務開發」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI SDR agents research accounts, personalize outreach and book meetings in common use, but autonomous outbound has quality, deliverability and backlash limits; humans handle discovery and relationships.",
+        "zh-TW": "商用 AI SDR 代理已常態研究帳戶、個人化開發信並預約會議，但全自主外展有品質、送達率與反彈限制；探索對話與關係經營仍靠人。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.gartner.com/en/documents/7230330",
+          "title": "Microsoft Sales Development Agents Demand CSOs Reevaluate AI Strategy With Caution",
+          "publisher": "Gartner",
+          "date": "2025-12-01",
+          "accessed": "2026-12-16",
+          "type": "analyst-report",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Microsoft's prebuilt Sales Development Agent in Microsoft 365 Copilot, available December 2025, automates repetitive SDR tasks such as lead qualification and account research.",
+            "zh-TW": "Microsoft 365 Copilot 內建 Sales Development Agent 於 2025 年 12 月推出，自動化線索資格審查與帳戶研究等 SDR 重複任務。"
+          },
+          "fingerprint": "419db4878dbbcef751f75f383a43bde7aa5f3cfb"
+        },
+        {
+          "url": "https://fintekcafe.com/ai-sales-agents-sdr-explained/",
+          "title": "AI Sales Agents and AI SDRs: What They Actually Deliver",
+          "publisher": "FinTek Cafe",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "analysis",
+          "tier": "C",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Notes Gartner Nov 2025 prediction that AI agents will outnumber human sellers ten to one by 2028 yet fewer than 40% of sellers will say agents improved productivity; autonomous outbound evidence is mostly vendor-sourced.",
+            "zh-TW": "引 Gartner 2025 年 11 月預測：2028 年 AI 代理將達業務人數十倍，但不到 40% 業務會認為生產力提升；全自主外展證據多來自廠商。"
+          },
+          "fingerprint": "f97f74c25f5db0d1cb7bbad70e27f921f904da55"
+        }
+      ]
     },
     "biz.sales.lead-generation": {
       "weight": 1,
@@ -276,61 +570,187 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#18",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Negotiation in Sales (Business & Marketing).",
         "zh-TW": "商業與行銷・業務中「談判」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "LLM negotiation agents are demonstrated in large research competitions and simulations and can assist preparation, but no evidence of routine commercial deployment for real business negotiations; models show anchoring and strategy flaws.",
+        "zh-TW": "LLM 談判代理已在大型研究競賽與模擬中展示，可協助準備，但無證據顯示已常態商用於真實商業談判；模型有錨定與策略缺陷。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.06416v2",
+          "title": "Advancing AI Negotiations: New Theory and Evidence from a Large-Scale Autonomous Negotiations Competition",
+          "publisher": "arXiv",
+          "date": "2025-03-09",
+          "accessed": "2026-12-16",
+          "type": "preprint",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "International AI Negotiation Competition facilitated over 180,000 negotiations between AI agents; warmth was associated with superior outcomes, dominance with impasses.",
+            "zh-TW": "國際 AI 談判競賽進行逾 18 萬場 AI 代理間談判；溫暖特質與較佳結果相關，強勢則與僵局相關。"
+          },
+          "fingerprint": "2cc5dd94d0c177fe8e834d358666470481c9cc49"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2512.13063",
+          "title": "LLM Rationalis? Measuring Bargaining Capabilities of AI Negotiators",
+          "publisher": "arXiv",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "preprint",
+          "tier": "B",
+          "direction": "down",
+          "agent": "ai",
+          "summary": {
+            "en": "Comparison of humans vs four LLMs: LLMs systematically anchor at extremes of the agreement zone, show limited strategy diversity and occasional deceptive tactics; ability did not improve with better models.",
+            "zh-TW": "人類與四個 LLM 比較：LLM 系統性錨定協議區間極端、策略多樣性有限且偶有欺騙手法，模型變強談判能力未隨之提升。"
+          },
+          "fingerprint": "123b04fecb5c62298e444ff64a854f028dbbbda6"
+        }
+      ]
     },
     "biz.sales.sales-proposal-writing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#19",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Sales Proposal Writing in Sales (Business & Marketing).",
         "zh-TW": "商業與行銷・業務中「提案撰寫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI drafts RFP/proposal answers from governed content libraries in most proposal teams, with humans reviewing, tailoring strategy and approving submissions.",
+        "zh-TW": "AI 已在多數提案團隊中依受控內容庫起草 RFP／提案回覆，人類負責審核、調整策略與核准送出。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://loopio.com/blog/loopio-releases-sixth-annual-rfp-response-trends-and-benchmarks-report/",
+          "title": "Loopio Releases 6th Annual RFP Trends & Benchmarks Report",
+          "publisher": "Loopio / APMP",
+          "date": "2025-02-05",
+          "accessed": "2026-12-16",
+          "type": "industry-survey",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Survey of 1,500+ companies with APMP: 68% of teams use AI (doubling prior year), 70% of those at least weekly; 65% use RFP response software.",
+            "zh-TW": "與 APMP 調查 1,500+ 家企業：68% 團隊使用 AI（較前年倍增），其中 70% 至少每週使用；65% 使用 RFP 回覆軟體。"
+          },
+          "fingerprint": "1698d428271ec02337aa26995fdca2d40bdd519b"
+        },
+        {
+          "url": "https://www.revspire.io/resources/blogs/best-rfp-software",
+          "title": "Best RFP Software 2026: 10 RFP Response Tools Compared",
+          "publisher": "RevSpire",
+          "date": "2026-11-11",
+          "accessed": "2026-12-16",
+          "type": "independent-comparison",
+          "tier": "C",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Loopio 2026 report (1,533 respondents): 79% used AI in RFP workflows in prior 12 months, teams average 166 RFPs/year at 33 hours each, 39% win rate; notes vendor-run survey caveat.",
+            "zh-TW": "Loopio 2026 報告（1,533 名受訪者）：79% 過去 12 個月在 RFP 流程用 AI，平均每年 166 件、每件 33 小時，勝率 39%；並註明廠商調查之限制。"
+          },
+          "fingerprint": "2b060dacf0589fe76c4b3f9fb2bf2ab09771ab06"
+        }
+      ]
     },
     "biz.sales.telemarketing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#20",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Telemarketing in Sales (Business & Marketing).",
         "zh-TW": "商業與行銷・業務中「電話行銷」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI voice agents can place outbound sales calls autonomously, but prior-express-written-consent rules, do-not-call limits and unknown acceptance quality keep deployment narrow; humans own lists, compliance and closing. Rated conservatively at 1 given thin independent deployment evidence.",
+        "zh-TW": "商用 AI 語音代理可自主撥打外銷電話，但事先書面同意、拒接名單限制與未知接受品質使部署範圍狹窄；名單、合規與成交仍靠人。因獨立部署證據薄，保守給 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.txt",
+          "title": "Implications of Artificial Intelligence Technologies on Protecting Consumers from Unwanted Robocalls and Robotexts (Declaratory Ruling)",
+          "publisher": "FCC",
+          "date": "2024-02-08",
+          "accessed": "2026-12-16",
+          "type": "regulation",
+          "tier": "A",
+          "direction": "down",
+          "agent": "ai",
+          "summary": {
+            "en": "FCC confirms TCPA artificial-voice restrictions encompass AI-generated voices; such calls require prior express consent, and telemarketing calls require prior express written consent.",
+            "zh-TW": "FCC 確認 TCPA 人工語音限制涵蓋 AI 生成語音，此類電話需事先明確同意，電話行銷更需事先書面同意。"
+          },
+          "fingerprint": "3473646ba7b057e1f06af0296c4caf1eff6f8499"
+        },
+        {
+          "url": "https://altaitools.com/top/best-ai-voice-agents-for-outbound-calls-compared/",
+          "title": "8 Best AI Voice Agents for Outbound Calls Compared in 2026",
+          "publisher": "AltAI Tools",
+          "date": "2026-12-14",
+          "accessed": "2026-12-16",
+          "type": "independent-comparison",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Compares commercial outbound voice agents (Bland, Retell, Vapi etc.) with per-minute pricing e.g. Bland $0.14/min capped at 100 calls/day on Start, Retell $0.07-$0.31/min with batch dialing.",
+            "zh-TW": "比較商用外撥語音代理（Bland、Retell、Vapi 等）計價，如 Bland Start 每分鐘 0.14 美元、每日上限 100 通，Retell 每分鐘 0.07-0.31 美元並支援批次撥號。"
+          },
+          "fingerprint": "b02d019af6043087945b70f6e886fcee59d97ff7"
+        }
+      ]
     },
     "biz.customer-service.phone-support": {
       "weight": 1,
@@ -460,61 +880,187 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-16#21",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Complaint Handling in Customer Service (Business & Marketing).",
         "zh-TW": "商業與行銷・客戶服務中「客訴處理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI assistants resolve most routine complaints/refunds/disputes without immediate human involvement at large scale (Klarna), while complex or emotional cases escalate to humans; quality trade-offs prevent level 4.",
+        "zh-TW": "商用 AI 助理已大規模無人即時介入處理多數例行客訴／退款／爭議（Klarna），複雜或情緒性案件轉真人；品質取捨使未達 4 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.klarna.com/international/press/ensure-ai-benefits-everyone",
+          "title": "Ensure AI Benefits Everyone",
+          "publisher": "Klarna",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "company-announcement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Klarna states its OpenAI-powered AI Assistant in customer service reduced wait times and improved accuracy, with users informed and able to choose a human representative.",
+            "zh-TW": "Klarna 表示其 OpenAI 客服 AI 助理縮短等待時間並提升準確度，用戶會被告知並可選擇真人客服。"
+          },
+          "fingerprint": "15ad824d29eb00dfbe24a936bfae087d8e0c97dd"
+        },
+        {
+          "url": "https://www.resolutionindex.com/blog/klarna-ai-customer-service-case-study",
+          "title": "Klarna AI Customer Service Case Study (2024–2026)",
+          "publisher": "Resolution Index",
+          "date": "2026-11-20",
+          "accessed": "2026-12-16",
+          "type": "case-study",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Rebuilt from SEC filings: AI handled 66% of chats in 12 months to Mar 2025, 69% to Jun 2025 (25.3M conversations), equivalent to over 700-853 full-time agents; CEO said cost-led service produced lower quality in May 2025.",
+            "zh-TW": "依 SEC 申報重建：AI 處理截至 2025 年 3 月 12 個月 66% 對話、至 6 月 69%（2,530 萬次對話），相當逾 700-853 名全職客服；執行長 2025 年 5 月承認成本導向導致品質下降。"
+          },
+          "fingerprint": "1eab63e1648812493d6300f473a2ff0ab72ea13f"
+        }
+      ]
     },
     "biz.management-ops.project-management": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#22",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Project Management in Management & Ops (Business & Marketing).",
         "zh-TW": "商業與行銷・管理與營運中「專案管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI copilots assist scheduling, risk flags, status reporting and meeting summaries for most project professionals, but accountability, stakeholder management and decisions remain human; extensive use is still a minority.",
+        "zh-TW": "AI 副駕駛協助多數專案人員排程、風險提示、狀態報告與會議摘要，但責任歸屬、利害關係人管理與決策仍由人負責；深度使用者仍屬少數。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://pmairevolution.com/reports/2025_AIPM_Research.pdf",
+          "title": "Second Global Survey on AI in Project Management",
+          "publisher": "Nieto-Rodriguez & Vargas",
+          "date": "2025-09-01",
+          "accessed": "2026-12-16",
+          "type": "survey-report",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Survey of 870 professionals across 97 countries: two-thirds use AI tools for project management (up from 41% in 2023), but only 12% report extensive daily use; top gains scheduling/resource allocation 72%, risk management 64%.",
+            "zh-TW": "調查 97 國 870 名專業人員：三分之二使用 AI 專案管理工具（2023 年為 41%），但僅 12% 深度日常使用；最大改善為排程資源配置 72%、風險管理 64%。"
+          },
+          "fingerprint": "ac5b4860f8c8e8fd0054af26cf0b99c62f553a07"
+        },
+        {
+          "url": "https://cxotoday.com/media-coverage/leading-project-professionals-16x-likelier-to-achieve-advanced-productivity-gains-with-genai-pmi-report-reveals/",
+          "title": "Leading Project Professionals 16x Likelier to Achieve Advanced Productivity Gains with GenAI, PMI Report Reveals",
+          "publisher": "CXO Today",
+          "date": "2025-04-29",
+          "accessed": "2026-12-16",
+          "type": "media-report",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "PMI survey of 2,000 project professionals in 12 countries: 27% report GenAI already impacts over half their work; heavy users are 16x likelier to achieve advanced productivity gains.",
+            "zh-TW": "PMI 調查 12 國 2,000 名專案人員：27% 表示生成式 AI 已影響逾半工作；重度使用者達成進階生產力提升的可能性高 16 倍。"
+          },
+          "fingerprint": "24ac0c75f3d43aa344ee2faf6d43fc8fd063ec84"
+        }
+      ]
     },
     "biz.management-ops.strategy-consulting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#23",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Strategy Consulting in Management & Ops (Business & Marketing).",
         "zh-TW": "商業與行銷・管理與營運中「策略顧問」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Consultants widely use internal AI for research, synthesis and slide drafting, compressing junior analyst work, but client strategy judgment, recommendations and accountability remain partner/human-led.",
+        "zh-TW": "顧問普遍使用內部 AI 做研究、綜整與簡報起草，壓縮初級分析師工作，但客戶策略判斷、建議與責任仍由合夥人／人類主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.jkmperu.com/consulting-ai-mckinsey-bcg-deloitte-pwc-kpmg-chatbots-ai-tools-2025-4",
+          "title": "How AI Is Transforming Consulting at McKinsey, BCG, and Deloitte",
+          "publisher": "Business Insider (轉載於 jkmperu.com)",
+          "date": "2025-04-27",
+          "accessed": "2026-12-16",
+          "type": "media-report",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "McKinsey's Lilli chatbot is used by over 70% of its 45,000 employees for research, summarizing, data analysis and brainstorming; BCG's 33,000 employees built over 18,000 custom GPTs.",
+            "zh-TW": "McKinsey 的 Lilli 聊天機器人由逾 70% 的 45,000 名員工用於研究、摘要、數據分析與腦力激盪；BCG 33,000 名員工已建立逾 18,000 個自訂 GPT。"
+          },
+          "fingerprint": "23b55e9602630095f5bf99e69d21885baf20e6fa"
+        },
+        {
+          "url": "https://sundlo.com/best-ai-consulting-firms/",
+          "title": "Best AI consulting firms 2026: 10 compared",
+          "publisher": "Sundlo",
+          "date": "2026-10-22",
+          "accessed": "2026-12-16",
+          "type": "independent-comparison",
+          "tier": "C",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Notes McKinsey runs about 25,000 AI agents alongside roughly 40,000 people (Jan 2026 CEO statement) and BCG AI/tech services over 40% of $14.4B 2025 revenue, indicating AI augments rather than replaces consulting staff.",
+            "zh-TW": "指出 McKinsey 約有 25,000 個 AI 代理與約 40,000 名員工並行（2026 年 1 月執行長說法），BCG AI／科技服務占 2025 年 144 億美元營收逾 40%，顯示 AI 是輔助而非取代顧問人力。"
+          },
+          "fingerprint": "d16ae5b203eaac57edceb322b15258e0153f7421"
+        }
+      ]
     },
     "biz.management-ops.executive-assistant": {
       "weight": 1,
@@ -584,41 +1130,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-16#24",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Meeting Notes in Management & Ops (Business & Marketing).",
         "zh-TW": "商業與行銷・管理與營運中「會議記錄」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI notetakers autonomously join/record meetings, transcribe, summarize and extract action items at very large scale without immediate human involvement; humans only correct exceptions. No employment-displacement data for level 4.",
+        "zh-TW": "商用 AI 會議助理已大規模自主加入／錄製會議、逐字稿、摘要並擷取待辦事項，無需即時人類介入；人類僅修正例外。無就業取代數據，未達 4 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://fireflies.ai/blog/fireflies-1-billion-valuation",
+          "title": "Fireflies Reaches $1 Billion Valuation, Partners With Perplexity",
+          "publisher": "Fireflies.ai",
+          "date": "2025-06-12",
+          "accessed": "2026-12-16",
+          "type": "company-announcement",
+          "tier": "A",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Fireflies serves 20+ million people across 500,000+ organizations, processed over 2 billion meeting minutes, with users at 75% of Fortune 500 companies.",
+            "zh-TW": "Fireflies 服務逾 2,000 萬人、50 萬個組織，已處理逾 20 億分鐘會議，75% 財富 500 強企業有其用戶。"
+          },
+          "fingerprint": "979c1f68a0f0da45af8a8af3b6fb9bb31b461ed8"
+        },
+        {
+          "url": "https://statlyst.com/best/best-ai-meeting-assistants",
+          "title": "10 Best AI Meeting Assistants of 2026",
+          "publisher": "Statlyst",
+          "date": "2026-11-25",
+          "accessed": "2026-12-16",
+          "type": "independent-comparison",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Traces adoption figures: Otter.ai claims 40 million users including employees at over 86% of Fortune 500 (Oct 2026), Fireflies 20 million people (2025); notes figures are reach, not monthly active use.",
+            "zh-TW": "追溯採用數據：Otter.ai 宣稱 4,000 萬用戶、含逾 86% 財富 500 強員工（2026 年 10 月），Fireflies 2,000 萬人（2025）；並註明為觸及數非月活。"
+          },
+          "fingerprint": "cc429f20439255fce128da49569132c2dbb6de49"
+        }
+      ]
     },
     "biz.management-ops.procurement": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#25",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Procurement in Management & Ops (Business & Marketing).",
         "zh-TW": "商業與行銷・管理與營運中「採購」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assists supplier discovery, spend/contract analysis and sourcing for about half of procurement chiefs, but large-scale deployment is rare and supplier selection, negotiation and risk decisions remain human. Traditional S2P digitization is not AI.",
+        "zh-TW": "AI 協助約半數採購主管做供應商搜尋、支出／合約分析與尋源，但大規模部署罕見，供應商選擇、談判與風險決策仍由人負責。傳統 S2P 數位化不等於 AI。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.ivalua.com/press-releases/ai-and-data-take-center-stage-in-latest-state-of-source-to-pay-digitization-report/",
+          "title": "AI and Data Take Center Stage in Latest State of Source-to-Pay Digitization Report",
+          "publisher": "Ivalua / Ardent Partners",
+          "date": "2025-08-21",
+          "accessed": "2026-12-16",
+          "type": "industry-survey",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "Survey of 358 procurement executives: nearly half of CPOs use AI in some form; about one in three apply AI to supplier discovery, spend analysis, contract analysis or sourcing.",
+            "zh-TW": "調查 358 名採購主管：近半數 CPO 以某種形式使用 AI，約三分之一將 AI 用於供應商搜尋、支出分析、合約分析或尋源。"
+          },
+          "fingerprint": "0e78e1eb930546a8f95e0811688c1321f6874402"
+        },
+        {
+          "url": "https://www.zycus.com/blog/procurement-technology/procurement-technology-trends-hackett-group-insights",
+          "title": "Procurement Technology Trends: Hackett Group 2025 Insights",
+          "publisher": "Zycus (引 Hackett Group)",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "vendor-analysis",
+          "tier": "C",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "Hackett 2025 study: generative AI adoption in procurement 53% but only 4% large-scale and 49% pilot; spend analytics adoption 95% reflects traditional tooling.",
+            "zh-TW": "Hackett 2025 研究：採購生成式 AI 採用率 53%，但僅 4% 大規模、49% 試點；支出分析 95% 採用屬傳統工具。"
+          },
+          "fingerprint": "72c73142f3ca4508d031dc96e1faae3e4afc5ff3"
+        }
+      ]
     },
     "biz.human-resources.recruiting": {
       "weight": 1,
@@ -810,21 +1440,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#26",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of HR Administration in Human Resources (Business & Marketing).",
         "zh-TW": "商業與行銷・人力資源中「人事行政」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI supports routine HR transactions, policy Q&A chatbots and document drafting, but adoption in HR functions is under half of organizations and exceptions, employee relations and compliance remain human. Traditional HRIS self-service is not AI.",
+        "zh-TW": "AI 支援例行人事交易、政策問答聊天機器人與文件起草，但 HR 功能 AI 採用率不到半數組織，例外處理、員工關係與合規仍靠人。傳統 HRIS 自助服務不等於 AI。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "url": "https://www.shrm.org/media-only/state-of-ai-in-hr-full-report",
+          "title": "The State of AI in HR 2026 Report",
+          "publisher": "SHRM",
+          "date": null,
+          "accessed": "2026-12-16",
+          "type": "industry-survey",
+          "tier": "B",
+          "direction": "up",
+          "agent": "ai",
+          "summary": {
+            "en": "SHRM surveyed 1,908 HR professionals in Dec 2025: 39% have AI adopted in HR functions; use is most common in recruiting (27%), HR technology (21%), learning (17%), concentrated in transactional tasks like resume parsing and scheduling.",
+            "zh-TW": "SHRM 2025 年 12 月調查 1,908 名 HR 專業人員：39% 已在 HR 功能採用 AI，最常見於招募（27%）、HR 科技（21%）、學習發展（17%），集中於履歷解析與排程等交易型任務。"
+          },
+          "fingerprint": "bf8e78d132541981d61789fb15ca4ca068f7f553"
+        },
+        {
+          "url": "https://www.sHRm.org/executive-network/insights/how-chros-view-ai-2025",
+          "title": "How CHROs View AI in 2025",
+          "publisher": "SHRM",
+          "date": "2025-03-19",
+          "accessed": "2026-12-16",
+          "type": "industry-survey",
+          "tier": "B",
+          "direction": "context",
+          "agent": "ai",
+          "summary": {
+            "en": "83% of CHROs anticipated AI playing a larger role in managing HR tasks/processes in 2025 and 87% expected productivity gains from automating manual tasks, indicating expectation rather than completed replacement.",
+            "zh-TW": "83% CHRO 預期 2025 年 AI 在 HR 任務／流程扮演更大角色，87% 預期自動化手工作業帶來生產力提升，屬預期而非已完成取代。"
+          },
+          "fingerprint": "5fbab9d015e06bed4cf91a29873d88997be62bff"
+        }
+      ]
     }
   }
 }

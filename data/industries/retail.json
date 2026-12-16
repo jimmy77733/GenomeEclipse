@@ -82,41 +82,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#27",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Shelf Stocking in Retail (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・零售中「理貨」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Shelf-scanning robots are commercially deployed at scale and generate restock tasks, but associates still physically restock; autonomous physical stocking remains pilots/demonstrations.",
+        "zh-TW": "貨架掃描機器人已商用部署並產生補貨任務，但實際搬運上架仍由店員完成；自主實體補貨仍屬試點／示範，故1級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2026-11-11",
+          "direction": "limits",
+          "publisher": "Grocery Store Robots",
+          "summary": {
+            "en": "Kroger had 500 Tally robots by August 2026; Tally scans for out-of-stocks and sends tasks, but associates restock and fix prices.",
+            "zh-TW": "Kroger 2026年8月已有500台Tally；它掃描缺貨並派任務，但補貨與改價仍由店員做。"
+          },
+          "tier": "B",
+          "title": "The Kroger robot (Tally): what it does and doesn't do",
+          "type": "independent_report",
+          "url": "https://grocerystorerobots.org/store-robots/tally-kroger",
+          "fingerprint": "c185752dab88761d4343d999612357be2c009fa4"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-11-08",
+          "direction": "supports",
+          "publisher": "KDDI Tech Note",
+          "summary": {
+            "en": "KDDI and Lawson began a demonstration at one store on 2025-11-08 combining out-of-stock detection and restocking robots, aiming at future full automation.",
+            "zh-TW": "KDDI與Lawson於2025-11-08在一家店示範缺貨偵測與補貨機器人，目標是未來全自動，尚未商用普及。"
+          },
+          "tier": "B",
+          "title": "Streamlining Store Operations with AI x Robotics: Out-of-Stock Detection Edition",
+          "type": "company_announcement",
+          "url": "https://tech-note.kddi.com/n/nbd3ad9b1f41c?hl=en&gs=658645b6c071",
+          "fingerprint": "ced5ce61d06f9980a2aa679ce9206b59f791fe52"
+        }
+      ]
     },
     "retail.retail.in-store-sales": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#28",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of In-store Sales in Retail (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・零售中「門市銷售」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assistants now produce most product/project guidance in large chains, with associates reviewing and closing the sale in person.",
+        "zh-TW": "大型連鎖店內AI已產出大部分商品／專案建議，店員審核並完成面對面銷售，故2級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-05-05",
+          "direction": "supports",
+          "publisher": "Retail IT Insights / PR Newswire",
+          "summary": {
+            "en": "Lowe's launched Mylow Companion to all associates across more than 1,700 stores, providing product details, project advice and inventory information.",
+            "zh-TW": "Lowe's將Mylow Companion推至1,700多家店全體店員，提供商品細節、專案建議與庫存資訊。"
+          },
+          "tier": "A",
+          "title": "Lowe's Deploys First At-Scale AI Assistant For Retail Associates",
+          "type": "company_announcement",
+          "url": "https://www.retailitinsights.com/doc/lowe-s-deploys-first-at-scale-ai-assistant-for-retail-associates-0001",
+          "fingerprint": "37ac0e5ca1a83e6f36ffcb46da2469c6c931c308"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2026-09-24",
+          "direction": "supports",
+          "publisher": "Endear Blog",
+          "summary": {
+            "en": "Home Depot Magic Apron is live in all 2,000-plus US stores handling millions of questions monthly; Walmart reported over 900,000 weekly associate AI users and over 3 million daily queries in June 2025.",
+            "zh-TW": "Home Depot Magic Apron在全美2,000多家店上線、每月處理數百萬問題；Walmart 2025年6月回報每週逾90萬店員使用AI、每日逾300萬次查詢。"
+          },
+          "tier": "C",
+          "title": "How Large Retailers Use AI in Retail",
+          "type": "industry_report",
+          "url": "https://endearhq.com/blog/how-large-retailers-use-ai-in-retail",
+          "fingerprint": "f34cd294456f93ac281d49bf4e165332d1e5044f"
+        }
+      ]
     },
     "retail.retail.store-inventory": {
       "weight": 1,
@@ -184,21 +268,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#29",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Visual Merchandising in Retail (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・零售中「商品陳列」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI generates store-specific planograms at chain scale; humans approve and physically execute displays.",
+        "zh-TW": "商用AI已在連鎖規模產生各店專屬陳列圖，人類核准並實際佈置，故2級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2026-12-06",
+          "direction": "supports",
+          "publisher": "Case Studies AI",
+          "summary": {
+            "en": "By May 2025 Save A Lot AI space planning covered 750+ locations, 4,400+ users and 5,000+ store-tailored planograms.",
+            "zh-TW": "截至2025年5月，Save A Lot的AI空間規劃涵蓋750多個據點、4,400多名使用者與5,000多份各店專屬陳列圖。"
+          },
+          "tier": "B",
+          "title": "Save A Lot rolls out AI space planning to 750+ stores",
+          "type": "case_study",
+          "url": "https://case-studies.ai/case-studies/supply-chain-and-logistics/SC-108-store-space-planning-save-a-lot/",
+          "fingerprint": "78ed553b68b969b382237c15ca88f944fb937484"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-01-10",
+          "direction": "supports",
+          "publisher": "Business Wire",
+          "summary": {
+            "en": "Realgram AI auto-generates store-specific planograms in one click using real-time inventory, in minutes per location.",
+            "zh-TW": "Realgram AI以即時庫存一鍵自動產生各店專屬陳列圖，每店只需數分鐘。"
+          },
+          "tier": "C",
+          "title": "Optimum Retailing Launches Realgram AI at NRF 2025",
+          "type": "company_announcement",
+          "url": "https://www.businesswire.com/news/home/20250110302191/en/Optimum-Retailing-Launches-Realgram-AI-at-NRF-2025-Revolutionizing-Visual-Merchandising-with-Industrys-First-AI-Driven-Store-Specific-Planogram-Tool",
+          "fingerprint": "14a082b61c0d85fbfb081543d01f7f75d00fe3af"
+        }
+      ]
     },
     "retail.food-beverage.order-taking": {
       "weight": 1,
@@ -409,61 +535,219 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#30",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Fine Dining Chef in Food & Beverage (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・餐飲中「主廚料理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Kitchen robots assist narrow prep/cooking subtasks mainly in QSR; fine-dining menu creation, tasting and plating judgment remain human-led.",
+        "zh-TW": "廚房機器人主要在速食業協助窄幅備料／烹調子任務；高級餐廳菜單創作、試味與擺盤判斷仍由人類主導，故1級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2026-11-20",
+          "direction": "limits",
+          "publisher": "Servospace",
+          "summary": {
+            "en": "Filing-confirmed US chain kitchen robots are counted in dozens: Sweetgreen Infinite Kitchen in 36 of 290 restaurants and Miso Flippy 10 units deployed on 2026-03-31.",
+            "zh-TW": "財報可確認的美國連鎖廚房機器人僅數十台：Sweetgreen Infinite Kitchen在290家店中36家，Miso Flippy於2026-03-31部署10台。"
+          },
+          "tier": "B",
+          "title": "Restaurant kitchen robots: what filings confirm",
+          "type": "independent_report",
+          "url": "https://servospace.io/guides/restaurant-kitchen-robot-customer-evidence",
+          "fingerprint": "90401f557a76fde9a030d342ee8fd44927d0b62b"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-03-06",
+          "direction": "supports",
+          "publisher": "KUKA",
+          "summary": {
+            "en": "SELF robot restaurant at Barcelona airport manages up to six orders simultaneously, freeing staff for customer service and personalization.",
+            "zh-TW": "巴塞隆納機場SELF機器人餐廳可同時處理最多6筆訂單，讓員工專注客服與個人化，非高級餐廳主廚替代。"
+          },
+          "tier": "C",
+          "title": "KUKA and Areas are driving the catering revolution forward",
+          "type": "company_announcement",
+          "url": "https://www.Kuka.com/en-in/company/press/news/2025/03/kuka-areas-roboterrestaurant-barcelona",
+          "fingerprint": "5409155c973aa6f2f6aced2d2a547ed2d80111c3"
+        }
+      ]
     },
     "retail.food-beverage.bartending": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-16#31",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Bartending in Food & Beverage (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・餐飲中「調酒」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial robotic bartenders prepare and serve cocktails unattended in cruise, stadium and airport venues at acceptable quality, without large-scale replacement of bars.",
+        "zh-TW": "商用調酒機器人已在郵輪、球場、機場無人即時介入調製並出酒，品質可接受但未大規模取代酒吧，故3級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2026-07-29",
+          "direction": "supports",
+          "publisher": "Food On Demand",
+          "summary": {
+            "en": "Makr Shakr Toni has served more than 4.5 million drinks since launching commercially in 2017; Richtech ADAM at Globe Life Field generated over $32,000 in its first 30 days.",
+            "zh-TW": "Makr Shakr Toni自2017年商用以來已供應逾450萬杯；Richtech ADAM在Globe Life Field首30天營收逾32,000美元。"
+          },
+          "tier": "B",
+          "title": "Beverage Robots Pour Into Stadiums, Airports and Venues",
+          "type": "trade_media",
+          "url": "https://foodondemand.com/07292026/beverage-robots-pour-into-stadiums-airports-and-venues/",
+          "fingerprint": "46e21b164b701b1ba85e53aa397e9de01c0ba624"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2019-11-01",
+          "direction": "supports",
+          "publisher": "KUKA",
+          "summary": {
+            "en": "Toni fully automatic bar uses two robotic arms and roughly 150 bottles; guests order via app and are notified when drinks are ready.",
+            "zh-TW": "Toni全自動吧台以雙機械臂與約150瓶酒運作，客人用App點酒、完成後收到通知領取。"
+          },
+          "tier": "C",
+          "title": "A KUKA robot works as a bartender in Milan",
+          "type": "product_page",
+          "url": "https://www.kuka.com/en-hu/industries/loesungsdatenbank/2019/11/makr-shakr-robot-bartender",
+          "fingerprint": "5f5d8524096b3cf7db94730d0e01141cc08a5afb"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-10-29",
+          "direction": "supports",
+          "publisher": "OysterLink",
+          "summary": {
+            "en": "Royal Caribbean Bionic Bar operates on nine ships; Makr Shakr Veloce can make up to 250 drinks per hour.",
+            "zh-TW": "皇家加勒比Bionic Bar在9艘郵輪營運；Makr Shakr Veloce每小時最多可做250杯。"
+          },
+          "tier": "B",
+          "title": "How Robotics Are Used in Bartending",
+          "type": "industry_report",
+          "url": "https://oysterlink.com/spotlight/how-robotics-are-used-in-bartending/",
+          "fingerprint": "db9c84a27d2377ce9b3791db7acab24cdb90b206"
+        }
+      ]
     },
     "retail.food-beverage.barista": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-16#32",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Barista in Food & Beverage (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・餐飲中「咖啡師」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Robotic baristas commercially prepare espresso drinks including latte art unattended at dozens of sites, but have not replaced cafe baristas at scale.",
+        "zh-TW": "機器人咖啡師已在數十個據點無人即時介入製作含拉花的義式咖啡，但未大規模取代咖啡館咖啡師，故3級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-05-20",
+          "direction": "supports",
+          "publisher": "Nation's Restaurant News",
+          "summary": {
+            "en": "Artly robot barista makes lattes in under three minutes and Americanos in just over a minute, replicating a champion barista via motion capture, with no human barista needed at tested sites.",
+            "zh-TW": "Artly機器人咖啡師以動作捕捉複製冠軍咖啡師，拿鐵不到3分鐘、美式略逾1分鐘，測試據點不需人類咖啡師。"
+          },
+          "tier": "B",
+          "title": "Automated beverage solutions emerge as top labor relief trend for restaurants",
+          "type": "trade_media",
+          "url": "https://www.nrn.com/restaurant-technology/automated-beverage-solutions-emerge-as-top-labor-relief-trend-for-restaurants",
+          "fingerprint": "46bf8892de2103f6805c0f75342450b2bc96f2bd"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2026-09-09",
+          "direction": "supports",
+          "publisher": "Autodesk",
+          "summary": {
+            "en": "Artly generated $7M+ revenue across 40+ real-world deployments with customers such as NVIDIA, Microsoft and MUJI.",
+            "zh-TW": "Artly在40多個真實部署據點創造逾700萬美元營收，客戶含NVIDIA、Microsoft與MUJI。"
+          },
+          "tier": "B",
+          "title": "Artly Brews Physical AI Design for the Barista Bot with Autodesk Fusion",
+          "type": "company_case_study",
+          "url": "https://www.autodesk.com/products/fusion-360/blog/artly-barista-bot/",
+          "fingerprint": "585018a4d02bf61631f1767b6b816c9801f63101"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-05-17",
+          "direction": "supports",
+          "publisher": "ADVFN / PR Newswire",
+          "summary": {
+            "en": "Barista Bot had served nearly 1 million cups and was in 15 cafe locations across the US in May 2025, crafting 28 hot and iced beverages.",
+            "zh-TW": "2025年5月Barista Bot已供應近100萬杯、在美國15個咖啡據點營運，可做28種冷熱飲品。"
+          },
+          "tier": "C",
+          "title": "Artly debuts mini Barista Bot at National Restaurant Association 2025 show",
+          "type": "company_announcement",
+          "url": "https://uk.advfn.com/stock-market/share-news/Artly-debuts-mini-Barista-Bot-at-National-Restaura/96084237",
+          "fingerprint": "d63df239d41a8e44816facba60ac40bed2edf86b"
+        }
+      ]
     },
     "retail.food-beverage.dishwashing": {
       "weight": 1,
@@ -717,161 +1001,513 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#33",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Concierge in Hospitality (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・旅宿中「禮賓服務」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI concierge messaging handles most routine guest inquiries and recommendations commercially; staff handle exceptions and in-person service.",
+        "zh-TW": "AI禮賓訊息已商用處理多數例行住客詢問與推薦，員工處理例外與面對面服務，故2級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2026-05-05",
+          "direction": "supports",
+          "publisher": "Hospitality Net",
+          "summary": {
+            "en": "Analysis of 1,712 conversations across 89 hotels found dining, general information, room service, waitlist and checkout made up 76.4% of guest inquiries, targeted by AI Concierge instant replies.",
+            "zh-TW": "89家飯店1,712段對話分析顯示，餐飲、一般資訊、客房服務、候位與退房占住客詢問76.4%，為AI禮賓即時回覆目標。"
+          },
+          "tier": "B",
+          "title": "STAY launches AI Concierge",
+          "type": "trade_media",
+          "url": "https://www.hospitalitynet.org/news/4132103/stay-launches-ai-concierge-real-time-guest-assistance-that-turns-conversations-into-revenue",
+          "fingerprint": "733307101b05975252646a67957e087b831417a5"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-06-16",
+          "direction": "supports",
+          "publisher": "Aven Hospitality",
+          "summary": {
+            "en": "SynXis Concierge.AI provides instant responses across website, email, social and voice, including local recommendations and booking support.",
+            "zh-TW": "SynXis Concierge.AI跨網站、電郵、社群與語音即時回覆，含在地推薦與訂房支援。"
+          },
+          "tier": "C",
+          "title": "Concierge.AI Boosts Direct Bookings",
+          "type": "company_announcement",
+          "url": "https://www.avenhospitality.com//insights/synxis-concierge-ai-supercharges-direct-bookings-and-guest-engagement-with-generative-ai",
+          "fingerprint": "c7c16d2bf4ed02bbfd90929f67af1817253ce91e"
+        }
+      ]
     },
     "retail.hospitality.tour-guiding": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#34",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Tour Guiding in Hospitality (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・旅宿中「導遊」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI audio guides commercially deliver personalized narration and Q&A for self-guided visits; human guides still lead groups, safety and storytelling.",
+        "zh-TW": "AI語音導覽已商用提供個人化解說與問答供自助參觀；團體帶領、安全與敘事仍由人類導遊負責，故2級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2026-03-18",
+          "direction": "supports",
+          "publisher": "Musa Guide",
+          "summary": {
+            "en": "Museo Miraflores (120,000 annual visitors) deployed Musa as paid permanent AI guide in 2025 with roughly 5x uptake vs handhelds and average sessions over 40 minutes; SAAM saw 35,000 unique users in three months.",
+            "zh-TW": "年訪客12萬的Museo Miraflores於2025年部署付費常設AI導覽，使用率約為手持機5倍、平均逾40分鐘；SAAM三個月有35,000名使用者。"
+          },
+          "tier": "C",
+          "title": "AI Audio Guide Case Studies: Inside the Museo Miraflores Deployment",
+          "type": "vendor_case_study",
+          "url": "https://www.musa.guide/en/resources/ai-audio-guide-case-studies",
+          "fingerprint": "bf183e1a65252ab7fffdeff8a9fbb53b9e934062"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2023-09-20",
+          "direction": "supports",
+          "publisher": "Smithsonian American Art Museum",
+          "summary": {
+            "en": "SAAM with Smartify lets visitors create personalized self-guided tours by interests and time, in English, Spanish, ASL and Descriptive Audio.",
+            "zh-TW": "SAAM與Smartify讓訪客依興趣與時間建立個人化自助導覽，提供英文、西班牙文、ASL與描述音訊。"
+          },
+          "tier": "A",
+          "title": "Experience the Museum Your Way With New Audio Tours",
+          "type": "official_announcement",
+          "url": "https://americanart.si.edu/blog/audio-tours",
+          "fingerprint": "5d9177fe2bbab9e45ada46eb4417732332474916"
+        }
+      ]
     },
     "retail.hospitality.travel-planning": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#35",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Travel Planning in Hospitality (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・旅宿中「行程規劃」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI trip planners commercially draft itineraries and bookable options at platform scale; travelers review, pay and handle exceptions.",
+        "zh-TW": "AI旅遊規劃已在平台規模商用產出行程草案與可訂選項，旅客審核、付款並處理例外，故2級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2024-10-30",
+          "direction": "supports",
+          "publisher": "Nasdaq / PR Newswire",
+          "summary": {
+            "en": "Booking.com AI Trip Planner expanded beyond the US to UK, Australia, New Zealand and Singapore, with Smart Filter and Property Q&A live in five markets; 41% of travelers were interested in AI-curated itineraries.",
+            "zh-TW": "Booking.com AI Trip Planner自美國擴至英國、澳洲、紐西蘭與新加坡，Smart Filter與Property Q&A在五個市場上線；41%旅客有興趣使用AI策劃行程。"
+          },
+          "tier": "A",
+          "title": "Booking.com Enhances Travel Planning with New AI-Powered Features",
+          "type": "company_announcement",
+          "url": "https://www.nasdaq.com/press-release/bookingcom-enhances-travel-planning-new-ai-powered-features-easier-smarter-decisions",
+          "fingerprint": "605fc53680fc6753e8900da8b62c3f17c7e1b1f2"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2026-09-02",
+          "direction": "limits",
+          "publisher": "Travel Market News",
+          "summary": {
+            "en": "Tools are good at drafting itineraries and conversational search but unreliable at final booking and live accuracy; Klook found 91% of 11,000 surveyed travelers lean on AI planning tools.",
+            "zh-TW": "工具擅長行程草案與對話搜尋，但最終訂購與即時正確性不可靠；Klook調查11,000名旅客中91%依賴AI規劃工具。"
+          },
+          "tier": "B",
+          "title": "AI Trip Planning 2026: What Works, What Fails, Best Tools",
+          "type": "industry_report",
+          "url": "https://travelmarketnews.com/ai-trip-planning-tools-2026",
+          "fingerprint": "7ec9b89506b11d87d75e33f8f6db2d80745dd8dc"
+        }
+      ]
     },
     "retail.personal-services.hairdressing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 0,
+          "proposal": "2026-12-16#36",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Hairdressing in Personal Services (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・個人服務中「美髮」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 0,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "No commercially deployed robot hairdresser; systems are DIY prototypes or research, core cutting/styling remains manual.",
+        "zh-TW": "無商用部署的機器人美髮師，僅DIY原型或研究，核心剪髮造型仍全手工，故0級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-09-18",
+          "direction": "limits",
+          "publisher": "Automation (peer-reviewed)",
+          "summary": {
+            "en": "2025 perspective paper states haircutting robots remain largely unexplored apart from prior work, a few patents and online demonstration videos, proposing supervised autonomy for future commercialization.",
+            "zh-TW": "2025年同儕審查展望論文指剪髮機器人除先前研究、少數專利與線上示範影片外大致未探索，監督式自主僅為未來商用路徑。"
+          },
+          "tier": "A",
+          "title": "Haircutting Robots: From Theory to Practice",
+          "type": "peer_reviewed",
+          "url": "https://oulurepo.oulu.fi/bitstream/handle/10024/58656/nbnfioulu-202510036180.pdf?sequence=1",
+          "fingerprint": "a276c19f289c0e92d51746a23c6eeddd2517f4ba"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-09-17",
+          "direction": "limits",
+          "publisher": "Byron Knoll",
+          "summary": {
+            "en": "DIY robot barber built for $587.13 total, 15-minute haircut with preset path and no sensor feedback, used only by its builder since February 2025.",
+            "zh-TW": "DIY剪髮機器人總成本587.13美元、剪髮約15分鐘、預設路徑無感測回饋，自2025年2月僅製作者本人使用。"
+          },
+          "tier": "C",
+          "title": "Robot Barber",
+          "type": "blog",
+          "url": "https://www.byronknoll.com/robot-barber.html",
+          "fingerprint": "cf5050271151de8a352d0af61725fb0074eb49cc"
+        }
+      ]
     },
     "retail.personal-services.nail-care": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#37",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Nail Care in Personal Services (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・個人服務中「美甲」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Robotic manicure machines exist commercially at a handful of sites but require licensed technicians on site; core salon nail care remains human.",
+        "zh-TW": "機器人美甲機已在少數據點商用，但需持照美甲師在場；沙龍核心美甲仍由人類完成，故1級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-10-10",
+          "direction": "limits",
+          "publisher": "IDNails Beauty",
+          "summary": {
+            "en": "Clockwork shut down all 22 machines in February 2025 after painting over 500,000 nails; 10Beauty planned 30 locations by summer 2026 with deals for 850 machines.",
+            "zh-TW": "Clockwork於2025年2月關閉全部22台機器，此前塗逾50萬片指甲；10Beauty計畫2026年夏達30個據點、簽約850台。"
+          },
+          "tier": "B",
+          "title": "Robot Manicure 2025: Review of 10Beauty, Clockwork, Nimble Technology",
+          "type": "industry_report",
+          "url": "https://idnails.beauty/en/blog-en/robot-manicure",
+          "fingerprint": "9c4daf7d5cc4a5966d5a8b0e643ca9aac2d6c4b9"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2026-08-19",
+          "direction": "limits",
+          "publisher": "The Stable Job",
+          "summary": {
+            "en": "As of August 2026, 10Beauty machines at Ulta Beauty and Nordstrom still require a licensed cosmetology or nail technician on-site for every appointment.",
+            "zh-TW": "截至2026年8月，10Beauty在Ulta Beauty與Nordstrom的機器每次預約仍需持照美容／美甲師在場。"
+          },
+          "tier": "B",
+          "title": "Manicurist and Pedicurist",
+          "type": "independent_report",
+          "url": "https://www.thestablejob.com/jobs/manicurist-pedicurist",
+          "fingerprint": "48b79b4a0c5bcf44dac08109ae8bdc99d3f6d19a"
+        }
+      ]
     },
     "retail.personal-services.massage": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 3,
+          "proposal": "2026-12-16#38",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Massage in Personal Services (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・個人服務中「按摩」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 3,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Aescape robotic massage commercially delivers full 30/60-minute sessions unattended across 60+ gym/spa sites, without large-scale therapist replacement.",
+        "zh-TW": "Aescape機器人按摩已在60多個健身／水療據點無人即時介入完成30／60分鐘完整療程，但未大規模取代按摩師，故3級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-12-02",
+          "direction": "supports",
+          "publisher": "Massage Envy",
+          "summary": {
+            "en": "Massage Envy franchised locations began offering self-guided Aescape 30- or 60-minute sessions in November 2025, with more anticipated in 2026.",
+            "zh-TW": "Massage Envy加盟店自2025年11月起提供自助式Aescape 30或60分鐘療程，2026年預計更多據點。"
+          },
+          "tier": "A",
+          "title": "Massage Envy Introduces Aescape Robotic Massage at Select Franchised Locations",
+          "type": "company_announcement",
+          "url": "https://www.massageenvy.com/about-us/newsroom/press-releases/massage-envy-introduces-aescape-robotic-massage-at-select-franchised-locations",
+          "fingerprint": "1b7008c2d13b6fa5cd33acf7a0ca56d55a89595a"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-06-01",
+          "direction": "supports",
+          "publisher": "Spa Business",
+          "summary": {
+            "en": "Aescape clients include 60 Equinox fitness clubs, Ritz-Carlton Bacara and Four Seasons Orlando/Baltimore; system is entirely autonomous with staff call button.",
+            "zh-TW": "Aescape客戶含60家Equinox健身俱樂部、Ritz-Carlton Bacara與四季酒店奧蘭多／巴爾的摩；系統全自主、附員工呼叫鈕。"
+          },
+          "tier": "B",
+          "title": "Industry insight - AI and robot massage",
+          "type": "trade_media",
+          "url": "https://www.spabusiness.com/spa-business-magazine/Industry-insight-AI-and-robot-massage/37939",
+          "fingerprint": "89938c22e8741dda05897aaead9ab5d043a2538e"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-03-01",
+          "direction": "supports",
+          "publisher": "AlleyWatch",
+          "summary": {
+            "en": "Aescape raised $83M (total $128M) and expanded from New York pilot to 60 Equinox locations nationwide.",
+            "zh-TW": "Aescape募資8,300萬美元（累計1.28億），自紐約試點擴至全美60個Equinox據點。"
+          },
+          "tier": "B",
+          "title": "Aescape Secures $83M to Scale AI-Powered Robotic Massage Technology",
+          "type": "trade_media",
+          "url": "https://www.alleywatch.com/2025/03/aescape-robotic-massage-wellness-ai-eric-litman/",
+          "fingerprint": "91eb98de1025fba9b17366e0cefc6107eee45143"
+        }
+      ]
     },
     "retail.personal-services.fitness-coaching": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#39",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Fitness Coaching in Personal Services (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・個人服務中「健身教練」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI coaching apps commercially generate and adapt most workout programming; human coaches provide form correction, accountability and premium judgment.",
+        "zh-TW": "AI教練App已商用產生並調整大部分訓練課表；人類教練負責動作矯正、督促與高階判斷，故2級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2026-06-18",
+          "direction": "limits",
+          "publisher": "Athletech News",
+          "summary": {
+            "en": "Future scrapped its free AI beta and doubled down on human coaches; only 10% of consumers globally prefer AI workout guidance over a human coach (Les Mills 2026, 10,000+ surveyed).",
+            "zh-TW": "Future取消免費AI beta、加倍投入人類教練；全球僅10%消費者偏好AI訓練指導勝過人類教練（Les Mills 2026，調查逾10,000人）。"
+          },
+          "tier": "B",
+          "title": "Future Pulls the Plug on AI Personal Training, Commits to Human Coaches",
+          "type": "trade_media",
+          "url": "https://athletechnews.com/future-pulls-the-plug-on-ai-personal-training-commits-to-human-coaches/",
+          "fingerprint": "19f9e6e403bcd8154d9fcdc5dd53119e0c89c28f"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2026-10-14",
+          "direction": "supports",
+          "publisher": "Akta",
+          "summary": {
+            "en": "Future serves more than 100,000 members with over 8.2 million completed workouts, combining AI-driven adaptive programming with optional human coaching.",
+            "zh-TW": "Future服務逾10萬名會員、完成逾820萬次訓練，結合AI自適應課表與可選人類教練。"
+          },
+          "tier": "C",
+          "title": "Future company profile",
+          "type": "company_profile",
+          "url": "https://akta.pro/company-profiles/00032tg/future",
+          "fingerprint": "b8774a944d11bb0e1523d52a4999292081e45f17"
+        }
+      ]
     },
     "retail.personal-services.laundry-dry-cleaning": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#40",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Laundry & Dry Cleaning in Personal Services (Retail & Hospitality).",
         "zh-TW": "零售與餐旅・個人服務中「洗衣」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI folding robots commercially assist one subtask at early sites; sorting, stain treatment, pressing and customer service remain human, and washers/dryers are traditional automation.",
+        "zh-TW": "AI摺衣機器人在早期據點商用協助單一子任務；分類、去漬、熨燙與客服仍由人類負責，洗衣烘衣機屬傳統自動化，故1級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2026-10-14",
+          "direction": "supports",
+          "publisher": "American Laundry News",
+          "summary": {
+            "en": "DYNA 2.1 launched September 2026 claiming to load washers/dryers, fold and shelve towels for a full commercial laundry shift, deploying in hotels, laundromats and restaurants.",
+            "zh-TW": "DYNA 2.1於2026年9月推出，宣稱可裝載洗衣烘衣、摺疊上架毛巾完成整班商用洗衣，正部署於飯店、洗衣店與餐廳。"
+          },
+          "tier": "B",
+          "title": "Semi-humanoid Robot Can Complete Commercial Laundry Shift",
+          "type": "trade_media",
+          "url": "https://americanlaundrynews.com/articles/semi-humanoid-robot-can-complete-commercial-laundry-shift",
+          "fingerprint": "8fac761ad30b9efcbc9e7eba0c036e6ad9ad1400"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "robot",
+          "date": "2025-10-01",
+          "direction": "supports",
+          "publisher": "DYNA Robotics",
+          "summary": {
+            "en": "Monster Laundry robot folded over 200,000 garments from ten clients in three months at 99% quality acceptance, raising commercial capacity 25%.",
+            "zh-TW": "Monster Laundry機器人三個月摺逾20萬件、來自10家客戶衣物，品質接受率99%，商用產能提升25%。"
+          },
+          "tier": "C",
+          "title": "Customer Testimonial: Monster Laundry",
+          "type": "vendor_case_study",
+          "url": "https://www.dyna.co/news/monster-laundry",
+          "fingerprint": "83e9809837d1b849f12e99507abfced2d66f2329"
+        }
+      ]
     }
   }
 }

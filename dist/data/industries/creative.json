@@ -74,81 +74,281 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of News Writing in Writing (Creative & Media).",
         "zh-TW": "創意與媒體・文字中「新聞寫作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Templated automated reporting from structured data is a mature production workflow (AP earnings/sports), and AI drafting assistance is present in newsrooms, but general news writing remains human-led with editorial review.",
+        "zh-TW": "結構化數據的模板化自動報導已是成熟生產流程（AP 財報／體育），新聞室也有 AI 起草協助，但一般新聞寫作仍以人類主導、編輯審核為主。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "AI Wiki",
+          "summary": {
+            "en": "AP Wordsmith raised earnings stories from a few hundred to roughly 3,700 per quarter, about twelvefold, freeing an estimated 20% of journalist time on earnings coverage.",
+            "zh-TW": "AP Wordsmith 使財報稿由每季數百篇增至約3,700篇、約12倍，估計釋出記者約20%財報報導時間。"
+          },
+          "tier": "C",
+          "title": "AI in journalism",
+          "type": "secondary-summary",
+          "url": "https://aiwiki.ai/wiki/news",
+          "fingerprint": "c6bfcf71d51e1dab948cee24d93f48da4e0c5970"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-12-09",
+          "direction": "context",
+          "publisher": "Digital Content Next",
+          "summary": {
+            "en": "Reuters Institute study of 1,004 UK journalists: 56% use AI at least weekly; 22% use it for story research at least monthly and 10% generate first drafts with AI.",
+            "zh-TW": "路透研究所1,004名英國記者調查：56%至少每週用AI；22%至少每月用於故事研究，10%用AI產生初稿。"
+          },
+          "tier": "B",
+          "title": "What journalists really think about AI us in newsrooms",
+          "type": "survey-report",
+          "url": "https://digitalcontentnext.org/blog/2025/12/09/what-journalists-really-think-about-ai-us-in-newsrooms/",
+          "fingerprint": "d9a3c8cd722a1fc1354ad9c11c0fc6210f21c3ee"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "publisher": "Reuters Institute for the Study of Journalism",
+          "summary": {
+            "en": "56% of UK journalist respondents use AI professionally at least once a week; 62% see AI as a big threat to journalism and 15% as a big opportunity.",
+            "zh-TW": "56%英國記者受訪者至少每週在工作中使用AI；62%視AI為新聞業重大威脅，15%視為重大機會。"
+          },
+          "tier": "B",
+          "title": "How 2025 shaped journalism: Insights from the Reuters Institute's work",
+          "type": "research-institute-report",
+          "url": "https://reutersinstitute.politics.ox.ac.uk/news/how-2025-shaped-journalism-insights-reuters-institutes-work",
+          "fingerprint": "9098fd374f69463f68ddc22ea4c9fcfc32175240"
+        }
+      ]
     },
     "creative.writing.investigative-journalism": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Investigative Journalism in Writing (Creative & Media).",
         "zh-TW": "創意與媒體・文字中「調查報導」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "high",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI/NLP tools assist document search and entity extraction at scale, but hypothesis, source work, verification and publication judgment remain human-led.",
+        "zh-TW": "AI／NLP工具協助大規模文件搜尋與實體萃取，但假設、消息來源、查證與刊登判斷仍由人類主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "ICIJ",
+          "summary": {
+            "en": "ICIJ Datashare downloaded more than 20,000 times in four years; NLP extracts named entities from millions of documents and was essential to Pandora Papers analysis.",
+            "zh-TW": "ICIJ Datashare四年下載逾20,000次；NLP從數百萬文件萃取命名實體，為潘朵拉文件分析所必需。"
+          },
+          "tier": "B",
+          "title": "‘We wouldn't have been able to do Pandora Papers without it’: The powerful platform behind ICIJ's biggest investigations",
+          "type": "primary-organization-report",
+          "url": "https://www.icij.org/investigations/pandora-papers/we-wouldnt-have-been-able-to-do-pandora-papers-without-it-the-powerful-platform-behind-icijs-biggest-investigations/",
+          "fingerprint": "3597ecba3940d23aa8549ff9ffddd2c96bbdf1b0"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2020-04-08",
+          "direction": "up",
+          "publisher": "LSE Polis",
+          "summary": {
+            "en": "ICIJ used machine learning to identify loan agreements in 13.4 million Paradise Papers records and potentially misclassified deaths in Implant Files reports.",
+            "zh-TW": "ICIJ用機器學習在天堂文件1,340萬筆紀錄中辨識貸款協議，並在植入物檔案中找可能誤分類的死亡案例。"
+          },
+          "tier": "B",
+          "title": "The impact of AI and collaboration on investigative journalism",
+          "type": "interview",
+          "url": "https://blogs.lse.ac.uk/polis/2020/04/08/the-impact-of-ai-and-collaboration-on-investigative-journalism/",
+          "fingerprint": "14ab7bba58c204cb90fa2f5e7f1fc70bc84f5235"
+        }
+      ]
     },
     "creative.writing.fiction-writing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Fiction Writing in Writing (Creative & Media).",
         "zh-TW": "創意與媒體・文字中「小說創作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial fiction-drafting tools exist, but published novelists mostly use AI for non-creative tasks or not at all; human authorship dominates publishable fiction.",
+        "zh-TW": "已有商用小說起草工具，但已出版小說家多半只用AI做非創作任務或完全不用；可出版小說仍以人類創作為主。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "publisher": "University of Cambridge",
+          "summary": {
+            "en": "Survey of 258 published UK novelists and 74 industry insiders: 33% of novelists use AI in their process, mainly for non-creative tasks such as information search; 39% report income already hit.",
+            "zh-TW": "調查258名英國已出版小說家與74名業界人士：33%小說家在流程中使用AI，主要為資訊搜尋等非創作任務；39%表示收入已受影響。"
+          },
+          "tier": "B",
+          "title": "Half of UK novelists believe AI is likely to replace their work entirely",
+          "type": "university-survey",
+          "url": "https://www.cam.ac.uk/stories/generative-ai-novelists",
+          "fingerprint": "975013bb6ad55d4afaa289d9ea7aa3a6304c2f1d"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-11-20",
+          "direction": "down",
+          "publisher": "CRASSH, University of Cambridge",
+          "summary": {
+            "en": "67% of novelists said they never use AI; 33% use it, most commonly for non-creative tasks such as information search.",
+            "zh-TW": "67%小說家表示從不使用AI；33%使用者最常見用途為資訊搜尋等非創作任務。"
+          },
+          "tier": "B",
+          "title": "Impact of Generative AI on the Novel",
+          "type": "research-report-summary",
+          "url": "https://www.crassh.cam.ac.uk/blog/impact-of-generative-ai-on-the-novel/",
+          "fingerprint": "d5e882073b31af53bb5329fcaae89ca24a3d0986"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "Litmus",
+          "summary": {
+            "en": "Sudowrite Muse model launched 2025-03-01, Muse 1.5 on 2025-06-03 claimed 40% longer scenes; plans from $10/month billed annually.",
+            "zh-TW": "Sudowrite Muse模型2025-03-01推出，Muse 1.5於2025-06-03宣稱場景長40%；年繳方案每月10美元起。"
+          },
+          "tier": "C",
+          "title": "Sudowrite Review (2026): Pricing, Features & Verdict",
+          "type": "independent-review",
+          "url": "https://litmustools.com/review/sudowrite/",
+          "fingerprint": "76a81a263fa92ad9c80d09d84e07ddb074eabb0e"
+        }
+      ]
     },
     "creative.writing.screenwriting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Screenwriting in Writing (Creative & Media).",
         "zh-TW": "創意與媒體・文字中「劇本」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Screenwriters use AI for structure, ideas and dialogue assistance, but guild rules treat AI as a supporting tool and human writers retain credit and judgment.",
+        "zh-TW": "編劇用AI協助結構、構思與對白，但工會規則將AI定位為輔助工具，人類編劇保留署名與判斷。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-04-26",
+          "direction": "up",
+          "publisher": "arXiv / CHI 2025",
+          "summary": {
+            "en": "Interviews with 23 screenwriters: 78% integrated AI into workflows, mainly story structure/plot, screenplay text, idea generation and dialogue; WGA agreement defines AI as supporting tool, not replacement, with no AI credit.",
+            "zh-TW": "訪談23名編劇：78%將AI納入流程，主要用於故事結構／情節、劇本文本、構思與對白；WGA協議將AI定義為輔助工具而非替代，且AI不得署名。"
+          },
+          "tier": "B",
+          "title": "Understanding Screenwriters' Practices, Attitudes, and Future Expectations in Human-AI Co-Creation",
+          "type": "peer-reviewed-conference-paper",
+          "url": "https://arxiv.org/html/2502.16153v1",
+          "fingerprint": "40e79204a83a02005ed10d9e865b93e64dc48910"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "shoopp.store",
+          "summary": {
+            "en": "Final Draft 13 is described as first version shipping AI features (Beat Board, Script Summarizer, Dialogue Tuner), priced $249.99.",
+            "zh-TW": "Final Draft 13被描述為首個內建AI功能版本（Beat Board、Script Summarizer、Dialogue Tuner），售價249.99美元。"
+          },
+          "tier": "C",
+          "title": "Best AI Screenwriting Tools in 2026: Final Draft vs Fade In vs WriterDuet",
+          "type": "review",
+          "url": "https://shoopp.store/posts/best-ai-screenwriting-tools-2026/",
+          "fingerprint": "1ca8211b2e24063c8bca58e351bdd410e227a12a"
+        }
+      ]
     },
     "creative.writing.editing-proofreading": {
       "weight": 1,
@@ -899,21 +1099,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of 2D Animation in Video & Animation (Creative & Media).",
         "zh-TW": "創意與媒體・影音與動畫中「2D 動畫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assists backgrounds and is planned/tested for in-betweening and coloring, but major studios state it is not yet in core production; key animation and direction remain human.",
+        "zh-TW": "AI協助背景，並規劃／測試用於中割與上色，但主要工作室表示尚未進入核心製作；原畫與演出仍由人類主導。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "Animation Magazine",
+          "summary": {
+            "en": "Toei FY2024-25 briefing proposed AI for storyboarding, coloring/color spec, in-betweening (auto-correct lines, generate in-betweens) and backgrounds from photos, via Preferred Networks investment.",
+            "zh-TW": "東映2024-25財年簡報提出AI用於分鏡、上色／色指定、中割（自動修正線稿、生成中間幀）與照片生成背景，透過投資Preferred Networks。"
+          },
+          "tier": "B",
+          "title": "Toei Invests in AI Tech Co. for Animation Production Venture",
+          "type": "trade-media",
+          "url": "https://www.animationmagazine.net/2025/05/toei-invests-in-ai-tech-co-for-animation-production-venture/",
+          "fingerprint": "df14c313ae1d1483ee91e86bf4e7d1243b5c22a6"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "down",
+          "publisher": "Screen Rant",
+          "summary": {
+            "en": "After backlash Toei clarified none of its productions are currently using the planned AI technology; remaining background example is Scenify released in 2021.",
+            "zh-TW": "反彈後東映澄清目前沒有任何作品使用規劃中的AI技術；保留的背景範例是2021年推出的Scenify。"
+          },
+          "tier": "B",
+          "title": "After Drawing Ire With New AI Plans, Toei Animation Is Breaking Its Silence On the Controversy",
+          "type": "media-report",
+          "url": "https://screenrant.com/toei-animation-ai-anime-backlash-response-future-plans/",
+          "fingerprint": "9c3100c4fa7d9e3b9c4505c3f22b9da28ed471da"
+        }
+      ]
     },
     "creative.video-animation.3d-modeling": {
       "weight": 1,
@@ -1027,61 +1269,187 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Stock Footage Production in Video & Animation (Creative & Media).",
         "zh-TW": "創意與媒體・影音與動畫中「素材影片製作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial text-to-video generators can produce complete short stock-style clips that humans select/edit, and Adobe Stock accepts labelled AI video; however major libraries ban contributor AI uploads.",
+        "zh-TW": "商用文字轉影片可產出完整短素材片段供人類挑選編輯，Adobe Stock接受標示的AI影片；但主要圖庫禁止投稿者上傳AI內容。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2026-06-11",
+          "direction": "up",
+          "publisher": "Adobe",
+          "summary": {
+            "en": "Adobe Stock accepts generative AI video if marked 'Created using generative AI', with same technical/legal requirements including model/property releases as traditional video.",
+            "zh-TW": "Adobe Stock接受生成式AI影片，須標示「Created using generative AI」，並符合與傳統影片相同的技術／法律要求，包括肖像／財產授權。"
+          },
+          "tier": "A",
+          "title": "Adobe Stock AI video submission guidelines",
+          "type": "official-guidelines",
+          "url": "https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/generative-ai-video-submission-guidelines.html",
+          "fingerprint": "6dd44f46281213f4f44e282077dcc0b733343f8b"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "down",
+          "publisher": "rastock.ai",
+          "summary": {
+            "en": "Adobe Stock, Magnific and Vecteezy accept labelled AI uploads; Shutterstock, Getty Images, iStock, Alamy and Depositphotos do not accept them from contributors.",
+            "zh-TW": "Adobe Stock、Magnific、Vecteezy接受標示的AI上傳；Shutterstock、Getty Images、iStock、Alamy、Depositphotos不接受投稿者AI內容。"
+          },
+          "tier": "C",
+          "title": "Which Stock Agencies Accept AI-Generated Content?",
+          "type": "policy-comparison",
+          "url": "https://rastock.ai/blog/which-stock-agencies-accept-ai-generated-content",
+          "fingerprint": "609e01a67d4cb1ced3b6825723697b4017645081"
+        }
+      ]
     },
     "creative.video-animation.directing": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Directing in Video & Animation (Creative & Media).",
         "zh-TW": "創意與媒體・影音與動畫中「導演」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI assists previs/VFX execution under a human director's creative decisions; no evidence of autonomous directing of narrative productions at commercial scale.",
+        "zh-TW": "AI在人類導演創意決策下協助預覽／VFX執行；無證據顯示AI能自主執導敘事作品達商用規模。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-07-18",
+          "direction": "up",
+          "publisher": "TechCrunch",
+          "summary": {
+            "en": "Netflix first GenAI final footage in El Eternauta building-collapse scene, finished 10x faster than traditional VFX, via internal Eyeline group with producers.",
+            "zh-TW": "Netflix首個生成式AI最終畫面出現在《El Eternauta》建築倒塌場景，製作速度為傳統VFX的10倍，由內部Eyeline與製作團隊完成。"
+          },
+          "tier": "B",
+          "title": "Netflix starts using GenAI in its shows and films",
+          "type": "media-report",
+          "url": "https://techcrunch.com/2025/07/18/netflix-starts-using-genai-in-its-shows-and-films/",
+          "fingerprint": "92b774ee07e48512f0e04d6589f0674f361bf106"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-07-18",
+          "direction": "context",
+          "publisher": "Korea JoongAng Daily / Reuters",
+          "summary": {
+            "en": "Creative team partnered with Eyeline Studios to make building-collapse scene with AI because VFX would have exceeded budget; sequence completed 10 times faster.",
+            "zh-TW": "創作團隊與Eyeline Studios合作以AI製作建築倒塌場景，因傳統VFX超出預算；該段完成速度快10倍。"
+          },
+          "tier": "B",
+          "title": "Netflix says it used generative AI in Argentine TV series",
+          "type": "wire-report",
+          "url": "https://www.koreajoongangdaily.com/world/netflix-says-used-generative-ai-in-argentine-tv-series/12111129",
+          "fingerprint": "ace57bbebe841ee650090cfea29dadcfca058945"
+        }
+      ]
     },
     "creative.video-animation.acting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-16#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Acting in Video & Animation (Creative & Media).",
         "zh-TW": "創意與媒體・影音與動畫中「演員」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Synthetic performers and digital replicas exist commercially as assisted/regulated tools, but mainstream acting remains human and union contracts require notice/bargaining and consent.",
+        "zh-TW": "合成表演者與數位複製已以受規範的輔助工具形式商用，但主流表演仍為人類，工會合約要求通知／協商與同意。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-09-30",
+          "direction": "down",
+          "publisher": "SAG-AFTRA",
+          "summary": {
+            "en": "SAG-AFTRA opposed replacement by synthetics regarding Tilly Norwood and reminded signatory producers contractual obligations require notice and bargaining whenever a synthetic performer is used.",
+            "zh-TW": "SAG-AFTRA就Tilly Norwood反對合成表演者取代人類，並提醒簽約製作方使用合成表演者時依合約須通知並協商。"
+          },
+          "tier": "A",
+          "title": "SAG-AFTRA Statement on Synthetic Performer",
+          "type": "official-statement",
+          "url": "https://www.sagaftra.org/sag-aftra-statement-synthetic-performer",
+          "fingerprint": "7eebfe7d039112e49b94f7a208f0888fa759ba26"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "the-ai-future.com",
+          "summary": {
+            "en": "Tilly Norwood debuted at Zurich Summit September 2025; reports found no confirmed talent agency deal, release date or named studio distributor for announced feature Misaligned.",
+            "zh-TW": "Tilly Norwood於2025年9月蘇黎世高峰會亮相；報導未確認經紀合約、宣布長片《Misaligned》上映日或發行商。"
+          },
+          "tier": "C",
+          "title": "AI actress in 2026: Tilly Norwood, Hollywood's pushback and the rules on AI-generated actors",
+          "type": "explainer",
+          "url": "https://the-ai-future.com/tools/ai-actress",
+          "fingerprint": "968a542120e0799b70e6f32bfd3d10aaffe0800a"
+        }
+      ]
     },
     "creative.audio-music.voice-acting": {
       "weight": 1,
@@ -1211,21 +1579,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Music Arrangement in Audio & Music (Creative & Media).",
         "zh-TW": "創意與媒體・聲音與音樂中「編曲」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial generators produce complete arranged tracks (melody, harmony, arrangement, vocals) that humans prompt/select/edit, with large upload volumes; listening share and royalty legitimacy remain low/contested, so not level 3-4.",
+        "zh-TW": "商用生成器可產出完整編曲曲目（旋律、和聲、編曲、人聲）供人類提示／挑選／編輯，上傳量大；但聆聽占比與版稅正當性仍低且有爭議，故未達3-4級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "The New Yorker",
+          "summary": {
+            "en": "Suno/Udio/ElevenLabs can compose, orchestrate, arrange and sing from prompts in seconds; Deezer-commissioned 2025 study of 9,000 people in 8 countries found 97% could not tell AI from human song; Suno says 2M subscribers, 100M lifetime users, 7M songs/day.",
+            "zh-TW": "Suno／Udio／ElevenLabs可在數秒內依提示作曲、配器、編曲並演唱；Deezer委託2025年8國9,000人研究發現97%無法分辨AI與人類歌曲；Suno稱200萬訂閱、累計1億用戶、每日700萬首。"
+          },
+          "tier": "B",
+          "title": "The Music Industry Is Getting an A.I. Remix",
+          "type": "magazine-report",
+          "url": "https://www.newyorker.com/magazine/2026/12/21/the-music-industry-is-getting-an-ai-remix",
+          "fingerprint": "a935994e1a0767a42f7ac25c85d68dafa48a9f32"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": "2025-11-12",
+          "direction": "context",
+          "publisher": "Music Business Worldwide",
+          "summary": {
+            "en": "Fully AI-generated music was 34% of tracks delivered to Deezer daily, over 50,000/day in Nov 2025, but only about 0.5% of streams; up to 70% of plays detected as fraudulent.",
+            "zh-TW": "2025年11月全AI生成音樂占Deezer每日交付曲目34%、逾50,000首／日，但僅約0.5%串流；高達70%播放被偵測為詐欺。"
+          },
+          "tier": "B",
+          "title": "50,000 AI tracks flood Deezer daily",
+          "type": "trade-media",
+          "url": "https://www.musicbusinessworldwide.com/wp-json/wp/v2/posts/244643",
+          "fingerprint": "e8b96b112d8b76cd95e194773560e56d6faee6fb"
+        }
+      ]
     },
     "creative.audio-music.mixing-mastering": {
       "weight": 1,
@@ -1519,21 +1929,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-16",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-16#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-16"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Presentation Design in Product Design (Creative & Media).",
         "zh-TW": "創意與媒體・產品設計中「簡報設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI presentation tools generate complete structured decks with layout/design that users edit and export; this is a common workflow, while high-stakes brand/accuracy review remains human.",
+        "zh-TW": "商用AI簡報工具可生成含版面設計的完整簡報供使用者編輯匯出，已是常見流程；高風險品牌／正確性審核仍由人類負責。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "Rework Resources",
+          "summary": {
+            "en": "Gamma reached roughly $100M ARR by Nov 2025 serving about 70M users, raised $68M Series B at $2.1B valuation; generates outline, copy, layout and images from a prompt, exports to PowerPoint/PDF.",
+            "zh-TW": "Gamma至2025年11月約達1億美元ARR、約7,000萬用戶，以21億美元估值募資6,800萬美元B輪；可由提示生成大綱、文案、版面與圖片，匯出PowerPoint／PDF。"
+          },
+          "tier": "B",
+          "title": "What is Gamma AI?",
+          "type": "industry-profile",
+          "url": "https://resources.rework.com/libraries/ai-terms/what-is-gamma-ai",
+          "fingerprint": "8036fd2f0b1c39750ece03385ca1f252014b1eaa"
+        },
+        {
+          "accessed": "2026-12-16",
+          "agent": "ai",
+          "date": null,
+          "direction": "up",
+          "publisher": "Gamma",
+          "summary": {
+            "en": "Gamma generates complete presentations and exports to PowerPoint; Microsoft Copilot is native AI inside PowerPoint for Microsoft 365 subscribers.",
+            "zh-TW": "Gamma生成完整簡報並匯出PowerPoint；Microsoft Copilot為Microsoft 365訂閱者在PowerPoint內的原生AI。"
+          },
+          "tier": "C",
+          "title": "Best AI tool for PowerPoint",
+          "type": "vendor-page",
+          "url": "https://gamma.app/explore/content/guides/best-ai-tool-for-powerpoint",
+          "fingerprint": "b356ec2f490607abba48cd634d6826b744db5fff"
+        }
+      ]
     }
   }
 }
