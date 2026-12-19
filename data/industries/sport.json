@@ -432,41 +432,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-19",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-18#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-18"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Dance in Performing Arts (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・表演藝術中「舞蹈」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI choreography tools are in professional use and publicly available, extending dancers' movement phrases, while live performance remains embodied by human dancers; assistive level 1.",
+        "zh-TW": "AI 編舞工具已進入專業舞團流程並公開可用，能延伸舞者動作短語，現場演出仍由人類舞者身體完成；屬輔助的 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2025-10-30",
+          "direction": "up",
+          "publisher": "Google",
+          "summary": {
+            "en": "Wayne McGregor has used AISOMA, built with Google Arts & Culture Lab and trained on nearly 4 million poses from his 25-year archive, since 2019; a public online version launched in 2025 extends users' short dances into new choreographic phrases, described as a creative catalyst, not the final work.",
+            "zh-TW": "Wayne McGregor 自 2019 年使用與 Google Arts & Culture Lab 開發的 AISOMA（以其 25 年檔案近 400 萬個姿勢訓練），2025 年公開線上版可將使用者短舞延伸為新編舞短語，定位為創作催化劑而非最終成果。"
+          },
+          "tier": "A",
+          "title": "From dance archive to creative catalyst with Google AI",
+          "type": "company-statement",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/from-dance-archive-to-creative-catalyst-with-google-ai/",
+          "fingerprint": "db2c41dffa4f545401ac91433a033d8a64ba8dfa"
+        },
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2026-01-15",
+          "direction": "context",
+          "publisher": "Horizon Magazine (European Commission)",
+          "summary": {
+            "en": "A September 2025 Porto live performance had human dancers with motion sensors while AI drove lighting and sound for 300+ in-person and 200 VR viewers; researchers call stage AI early-stage and augmenting, not replacing, live performance.",
+            "zh-TW": "2025 年 9 月 Porto 現場演出由穿戴動作感測器的人類舞者演出、AI 即時驅動燈光與聲音，現場觀眾 300 多人、VR 200 人；研究者稱舞台 AI 仍屬早期、定位增強而非取代現場表演。"
+          },
+          "tier": "A",
+          "title": "On with the show: AI and virtual reality step in to transform live performance",
+          "type": "news",
+          "url": "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/show-ai-and-virtual-reality-step-transform-live-performance",
+          "fingerprint": "5b75ba66304b950b9c1b8e504f6aa412fc6d8428"
+        }
+      ]
     },
     "sport.performing-arts.stage-acting": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-19",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-18#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-18"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Stage Acting in Performing Arts (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・表演藝術中「劇場演出」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "low",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Real productions have used AI for live script/lyric generation and text-to-speech subtasks while actors lead the live performance; assistive level 1, with thin commercial-scale evidence.",
+        "zh-TW": "真實製作已用 AI 協助即時劇本／歌詞生成與文字轉語音等子任務，演員仍主導現場表演；屬輔助的 1 級，但商用規模證據薄弱。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2025-01-15",
+          "direction": "up",
+          "publisher": "Stanford News",
+          "summary": {
+            "en": "Stanford's Michael Rau used an LLM in live performance to generate scripts from audience suggestions and feed lines to actors via text-to-speech earpieces, with AI projection and pose analysis; he stresses humans remain the focus with human-in-the-loop.",
+            "zh-TW": "Stanford 的 Michael Rau 在現場演出用 LLM 依觀眾建議即時生成劇本，再以文字轉語音經耳機送台詞給演員，並有 AI 投影與姿勢分析；他強調人類仍是焦點、保留 human-in-the-loop。"
+          },
+          "tier": "B",
+          "title": "AI brings new potential to the art of theater",
+          "type": "news",
+          "url": "https://news.stanford.edu/stories/2025/01/ai-brings-new-potential-to-the-art-of-theater",
+          "fingerprint": "f4eb919affc0df4598e1fc6c0dd1fbc54c9285f1"
+        },
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2024-05-25",
+          "direction": "up",
+          "publisher": "Fast Company",
+          "summary": {
+            "en": "New York stage productions have used ChatGPT-generated projected text, live AI-written musical scripts and lyrics performed improvisationally by actors, and text-to-speech narration; live theatre still depends on human bodies and emotion.",
+            "zh-TW": "紐約舞台製作已用 ChatGPT 生成投影文本、AI 現場寫音樂劇劇本與歌詞再由演員即興演出、文字轉語音旁白；現場劇場仍依賴真人身體與情感。"
+          },
+          "tier": "B",
+          "title": "Could generative AI change how we experience Broadway theater?",
+          "type": "news",
+          "url": "https://www.fastcompany.com/91056007/generative-ai-theater-broadway-actors-artificial-intelligence",
+          "fingerprint": "0c9027c66f9c1ebf4427a1ac49a297b00e2ecb89"
+        }
+      ]
     },
     "sport.performing-arts.stand-up-comedy": {
       "weight": 1,
@@ -782,21 +866,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-19",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-18#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-18"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Esports Competing in Gaming & Streaming (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・遊戲與直播中「電競選手」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI assists esports training, aim practice and pre-match analysis at professional level, while match play, judgement and teamwork remain human; assistive level 1.",
+        "zh-TW": "商用 AI 已協助職業電競的訓練、瞄準練習與賽前分析，比賽操作、臨場判斷與團隊配合仍由人類選手完成；屬輔助的 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2025-05-27",
+          "direction": "up",
+          "publisher": "SAP News Center",
+          "summary": {
+            "en": "Team Liquid uses SAP Joule Agents over 1.6 TB of data covering 10 million matches to query player performance, opponent tendencies and tactical comparisons, turning hours of manual work into instant results in real match preparation.",
+            "zh-TW": "Team Liquid 以 SAP Joule Agents 查詢逾 1.6 TB、涵蓋 1,000 萬場比賽的資料，取得選手表現、對手傾向與戰術比較，原本數小時人工作業可即時取得，已用於實際備賽。"
+          },
+          "tier": "A",
+          "title": "Team Liquid Unlocking the Next Level with AI Agents",
+          "type": "company-statement",
+          "url": "https://news.sap.com/2025/05/team-liquid-unlocking-next-level-ai-agents/",
+          "fingerprint": "391f4e955fe778c0d22b976e7c3ff5a6ec870ddb"
+        },
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2025-11-05",
+          "direction": "up",
+          "publisher": "PlayStation LifeStyle",
+          "summary": {
+            "en": "Aimlabs, an AI aim-training tool with over 40 million players worldwide and paid tiers for competitive players, is commercially available on major platforms, supporting AI in the training subtask.",
+            "zh-TW": "AI 瞄準訓練工具 Aimlabs 全球玩家逾 4,000 萬、有面向競技玩家的付費版本，已在主要平台商用上架，支持 AI 進入訓練子任務。"
+          },
+          "tier": "B",
+          "title": "PS5 Gets Popular Free Game After Xbox, Easy Trophies Included",
+          "type": "news",
+          "url": "https://www.playstationlifestyle.net/2025/11/05/aimlabs-free-ps5-game-easy-trophies",
+          "fingerprint": "a710a39757536dba98ba2af03c3d88846f1f2d4b"
+        }
+      ]
     },
     "sport.fine-arts-crafts.painting-fine-art": {
       "weight": 1,
@@ -926,41 +1052,125 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-19",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-18#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-18"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Handicrafts in Fine Arts & Crafts (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・藝術與工藝中「手工藝」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Generative AI assists pattern/product design and selling subtasks for artisans, while hand-making, material judgement and quality remain human; assistive level 1.",
+        "zh-TW": "生成式 AI 已協助工匠的圖案／產品設計與銷售子任務，手工製作、材料判斷與品質仍由工匠主導；屬輔助的 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2026-08-18",
+          "direction": "up",
+          "publisher": "MDPI Sustainability",
+          "summary": {
+            "en": "Peer-reviewed study combining a 33-paper review (2022-2025) and 13 Romanian artisans: AI design tools cut design time 30-70% in the literature and users self-reported 15-40% productivity gains, in a human-AI collaboration pattern, not autonomous replacement.",
+            "zh-TW": "同儕審查研究結合 2022–2025 年 33 篇文獻回顧與 13 位羅馬尼亞工匠調查：文獻中 AI 設計工具減少 30–70% 設計時間，使用者自報生產力提升 15–40%，模式為人機協作而非自主取代。"
+          },
+          "tier": "A",
+          "title": "The Hybrid Artisan: Integrating AI-Powered Design Tools with Traditional Craftsmanship for Sustainable Creative Entrepreneurship",
+          "type": "paper",
+          "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-18-08456/article_deploy/sustainability-18-08456.pdf?version=1787046974",
+          "fingerprint": "28a8c01fe1d4eee71e99be51eae4bb037c11e228"
+        },
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2025-09-05",
+          "direction": "up",
+          "publisher": "Digital Commerce 360",
+          "summary": {
+            "en": "Etsy launched optional AI writing assistance and bulk listing title/attribute suggestions for sellers, stating the tools support rather than replace sellers, bringing AI into craft commercialisation subtasks.",
+            "zh-TW": "Etsy 向賣家推出可選用的 AI 寫作助手與批量商品標題／屬性建議，並表示工具是支援而非取代賣家，AI 已進入手工藝商品化子任務。"
+          },
+          "tier": "B",
+          "title": "Etsy adds new AI tools for sellers on its marketplace",
+          "type": "news",
+          "url": "https://www.digitalcommerce360.com/2025/09/05/etsy-adds-new-ai-tools-sellers-marketplace/",
+          "fingerprint": "d66233a221aca8d2c072362605430af1ffc2ce60"
+        }
+      ]
     },
     "sport.fine-arts-crafts.art-curation": {
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-19",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-18#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-18"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Art Curation in Fine Arts & Crafts (Sports, Arts & Entertainment).",
         "zh-TW": "運動、藝術與娛樂・藝術與工藝中「策展」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial generative AI assists curators' theme, selection, spatial-design and research subtasks, and museums use AI for collection-record linking with expert review, while curators lead; assistive level 1.",
+        "zh-TW": "商用生成式 AI 已協助策展的主題、選件、空間設計與研究子任務，博物館亦以 AI 連結藏品紀錄並由專家複核，策展人仍主導；屬輔助的 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2025-12-18",
+          "direction": "up",
+          "publisher": "ACM Digital Library",
+          "summary": {
+            "en": "Peer-reviewed study interviewing 13 curators who used GenAI and tracking 3 online-exhibition productions: commercial tools (GPT-4, Midjourney, Stable Diffusion, Runway) support theme choice, spatial design, research, work selection and element creation, without changing curation's seven main stages.",
+            "zh-TW": "同儕審查研究訪談 13 位曾用 GenAI 的策展人並追蹤 3 位線上展覽製作：商用工具（GPT-4、Midjourney、Stable Diffusion、Runway）支援主題選擇、空間設計、研究、選件與元素製作，未改變策展七個主要階段。"
+          },
+          "tier": "A",
+          "title": "Pick the Right Thing: GenAI-Supported Design and Production Workflows of Curators",
+          "type": "paper",
+          "url": "https://dl.acm.org/doi/10.1145/3769534.3769605",
+          "fingerprint": "b32a91156a5a5f0a3d75cce07405fb5c6f6c5ea7"
+        },
+        {
+          "accessed": "2026-12-18",
+          "agent": "ai",
+          "date": "2026-10-03",
+          "direction": "up",
+          "publisher": "Associated Press",
+          "summary": {
+            "en": "The Smithsonian's Revolution Crossroads project uses AI since spring 2026 to link collection records across institutions, identifying about 10,000 objects from 1770-1810, with trained historians still reviewing results for context machines miss.",
+            "zh-TW": "Smithsonian 的 Revolution Crossroads 專案自 2026 年春季以 AI 連結跨機構藏品紀錄，已辨識約 10,000 件 1770–1810 年物件，受訓歷史學者仍複核機器無法掌握的脈絡。"
+          },
+          "tier": "B",
+          "title": "How the Smithsonian is using AI to connect artifacts from the American Revolution",
+          "type": "news",
+          "url": "https://www.2822news.com/news/national/ap-how-the-smithsonian-is-using-ai-to-connect-artifacts-from-the-american-revolution/amp/",
+          "fingerprint": "5ef4431a80594eec28dd18ed783de8af4aa17961"
+        }
+      ]
     }
   }
 }

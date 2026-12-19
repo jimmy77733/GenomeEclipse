@@ -74,21 +74,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-19",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-18#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-18"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Tower Climbing & Installation in Telecom (Telecom & Utilities).",
         "zh-TW": "電信與公用事業・電信中「基地台架設」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Drones and AI are commercially deployed for site survey, digital twins and inspection subtasks, while certified climbers still physically install antennas and cables; assistive level 1.",
+        "zh-TW": "無人機與 AI 已商用部署於站點勘查、數位孿生與檢查子任務，實際攀塔安裝天線／線纜仍由認證人員執行；屬輔助的 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-18",
+          "agent": "robot",
+          "date": "2023-03-22",
+          "direction": "up",
+          "publisher": "Ericsson",
+          "summary": {
+            "en": "Ericsson's Intelligent Site Engineering digitised over 20,000 sites in 10+ countries: drones image a typical tower in about 30 minutes and AI rebuilds a 3D digital twin, cutting site survey from about 4 hours to about 1 hour for one engineer, reducing survey climbs.",
+            "zh-TW": "Ericsson Intelligent Site Engineering 已在十多個國家數位化逾 20,000 個站點：無人機約 30 分鐘拍完整座典型電信塔、AI 重建 3D 數位孿生，站點勘查由約 4 小時縮短為 1 名工程師約 1 小時，減少勘查攀塔。"
+          },
+          "tier": "A",
+          "title": "Afraid of heights? Drones to the rescue!",
+          "type": "company-statement",
+          "url": "https://www.ericsson.com/en/blog/2020/3/intelligent-site-engineering",
+          "fingerprint": "b0f7399ceed29d14ac4815c8265b62d2ad1eab0e"
+        },
+        {
+          "accessed": "2026-12-18",
+          "agent": "robot",
+          "date": "2025-07-01",
+          "direction": "down",
+          "publisher": "The Brattle Group (for NATE)",
+          "summary": {
+            "en": "Industry report: certified tower climbers and technicians still physically install, inspect, maintain and repair antennas, coaxial cable, grounding and other tower equipment, climbing with heavy tools and materials; no commercial robot has taken over core installation.",
+            "zh-TW": "產業報告：認證攀塔人員與技術人員仍實體安裝、檢查、維護與修理天線、同軸電纜、接地等塔上設備，攜重型工具材料攀爬；無商用機器人接手核心安裝。"
+          },
+          "tier": "B",
+          "title": "Market Failure in the Wireless Communications Infrastructure Service Industry",
+          "type": "industry-report",
+          "url": "https://natehome.com/wp-content/uploads/2025/07/NATE-Brattle-Report-2025-eFile-1.pdf",
+          "fingerprint": "6297578b86927032e89ca852ba031c6e84c34ac5"
+        }
+      ]
     },
     "telecom.telecom.fiber-splicing": {
       "weight": 1,

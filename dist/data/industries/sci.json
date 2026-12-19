@@ -170,21 +170,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-19",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-17#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-17"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Wet-lab Experiments in Life Sciences Research (Scientific Research).",
         "zh-TW": "科學研究・生命科學中「濕實驗操作」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial cloud labs and self-driving laboratories now execute substantial wet-lab bench steps robotically while scientists design experiments and retain judgement; this is assistive level 1, not yet the common-workflow level 2, consistent with lab-automation at level 1.",
+        "zh-TW": "商用雲端實驗室與自駕實驗室已能以機器人執行大量濕實驗操作步驟，科學家負責設計與判斷；屬輔助的 1 級，尚未達常見流程的 2 級，與實驗室自動化現行 1 級一致。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-17",
+          "agent": "robot",
+          "date": "2025-07-16",
+          "direction": "up",
+          "publisher": "Royal Society Open Science",
+          "summary": {
+            "en": "Peer-reviewed review: the most capable self-driving labs automate nearly the entire scientific method; cloud labs offer subscription remote access, with Emerald Cloud Lab citing 46,620 vs 8,880 analytical samples per year.",
+            "zh-TW": "同儕審查綜述：最先進自駕實驗室可自動化近乎整個科學方法，雲端實驗室提供訂閱式遠端實驗能力，Emerald Cloud Lab 比較例為每年 46,620 對傳統實驗室 8,880 個分析樣本。"
+          },
+          "tier": "A",
+          "title": "Autonomous ‘self-driving’ laboratories: a review of technology and policy implications",
+          "type": "paper",
+          "url": "https://royalsocietypublishing.org/rsos/article/12/7/250646/235354/Autonomous-self-driving-laboratories-a-review-of",
+          "fingerprint": "410806450bb0edc4fe3d0123fcedbfb9b744c941"
+        },
+        {
+          "accessed": "2026-12-17",
+          "agent": "robot",
+          "date": "2024-03-19",
+          "direction": "up",
+          "publisher": "Fast Company",
+          "summary": {
+            "en": "Emerald Cloud Lab's Austin facility holds some 230 robotic and highly automated machines handling drugs, chemicals and biological materials, can run 500 experiments simultaneously at full capacity, and works with seven of the top 10 pharmaceutical companies.",
+            "zh-TW": "Emerald Cloud Lab Austin 設施約 230 台機器人與高度自動化機器處理藥物、化學品與生物材料，滿載可同時跑 500 個實驗，服務十大藥廠中七家。"
+          },
+          "tier": "B",
+          "title": "Why Emerald Cloud Lab is one of the most innovative biotech companies of 2024",
+          "type": "news",
+          "url": "https://www.fastcompany.com/91035186/emerald-cloud-lab-most-innovative-companies-2024",
+          "fingerprint": "ed82bc3cf4fe3a7faf87301aa656a84f04c994bc"
+        }
+      ]
     },
     "sci.life-sciences-research.lab-automation": {
       "weight": 1,

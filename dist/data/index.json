@@ -1,6 +1,6 @@
 {
   "version": "0.2.7",
-  "generatedAt": "2026-12-16T22:02:00+08:00",
+  "generatedAt": "2026-12-19T22:03:32+08:00",
   "license": "CC BY 4.0",
   "schema": "schema/node-status.schema.json",
   "industries": [
@@ -86,13 +86,13 @@
       "id": "sci",
       "file": "industries/sci.json",
       "nodeCount": 16,
-      "assessed": 15
+      "assessed": 16
     },
     {
       "id": "care",
       "file": "industries/care.json",
       "nodeCount": 14,
-      "assessed": 13
+      "assessed": 14
     },
     {
       "id": "security",
@@ -104,13 +104,13 @@
       "id": "sport",
       "file": "industries/sport.json",
       "nodeCount": 18,
-      "assessed": 13
+      "assessed": 18
     },
     {
       "id": "telecom",
       "file": "industries/telecom.json",
       "nodeCount": 8,
-      "assessed": 7
+      "assessed": 8
     }
   ]
 }

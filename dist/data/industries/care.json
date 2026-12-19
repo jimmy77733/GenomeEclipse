@@ -555,21 +555,95 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-19",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-17#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-17"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Childcare / Nanny in Companionship (Care & Social Services).",
         "zh-TW": "照護與社會服務・陪伴中「育兒保母」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "AI tools assist childcare subtasks (records, communication, monitoring and structured activities) while licensed human caregivers retain all physical care and safety supervision; assistive level 1 in a sensitive care domain.",
+        "zh-TW": "AI 工具協助托育子任務（紀錄、溝通、監看與結構化活動），持照人類照顧者仍負責全部身體照護與安全監督；屬輔助 1 級，且為照護敏感領域。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-17",
+          "agent": "ai",
+          "date": "2026-03-04",
+          "direction": "up",
+          "publisher": "Procare Solutions",
+          "summary": {
+            "en": "Survey of nearly 5,000 early-childhood professionals and usage data from nearly 40,000 centers: 78% use childcare management software and 39% use AI tools, up 77% year over year. Vendor-published survey, tier B with interest noted.",
+            "zh-TW": "近 5,000 名幼教專業人員調查與近 40,000 家中心使用數據：78% 使用托育管理軟體，39% 使用 AI 工具（較前年增 77%）。廠商發布調查，列 B 級並註明利益關係。"
+          },
+          "tier": "B",
+          "title": "Procare Solutions Releases 2026 Child Care Business Trends Report",
+          "type": "industry-report",
+          "url": "https://www.procaresoftware.com/about-us/press-room/procare-solutions-releases-2026-child-care-business-trends-report/",
+          "fingerprint": "e33bb4f0c7fae418364ceb286190e9878efa7cc8"
+        },
+        {
+          "accessed": "2026-12-17",
+          "agent": "robot",
+          "date": null,
+          "direction": "context",
+          "publisher": "Frontiers in Robotics and AI",
+          "summary": {
+            "en": "Meta-analysis of 146 studies: social robots as co-teaching assistants show a strong effect (d=0.88), while replacing the teacher shows no benefit (d=-0.06), supporting assistance, not replacement.",
+            "zh-TW": "146 項研究後設分析：社交機器人作共同教學助理效果強（d=0.88），取代教師則無益處（d=-0.06），支持輔助而非取代。"
+          },
+          "tier": "A",
+          "title": "Social robots: a meta-analysis of learning outcomes",
+          "type": "paper",
+          "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1735198/full",
+          "fingerprint": "c2e0c4344afbe1f54d6124d189e0ae1b274e6839"
+        },
+        {
+          "accessed": "2026-12-17",
+          "agent": "ai",
+          "date": null,
+          "direction": "down",
+          "publisher": "ChildCare.gov (U.S. HHS)",
+          "summary": {
+            "en": "Licensed childcare must ensure enough adults are present to safely supervise children, with staff background checks and CPR/first-aid/safe-sleep training; regulation requires human caregivers.",
+            "zh-TW": "持照托育須確保足夠成人現場安全監督兒童，員工須背景查核與 CPR／急救／安全睡眠訓練，法規要求人類照顧者。"
+          },
+          "tier": "A",
+          "title": "What Is Child Care Licensing?",
+          "type": "regulatory",
+          "url": "https://www.childcare.gov/consumer-education/regulated-child-care/child-care-licensing",
+          "fingerprint": "f37d8e5521f239d4619616d3611119ebc1743df8"
+        },
+        {
+          "accessed": "2026-12-17",
+          "agent": "ai",
+          "date": null,
+          "direction": "context",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "summary": {
+            "en": "Core childcare duties are supervising safety, meals, hygiene, diaper changes and activities; about 1.01 million jobs in 2025 show core care remains human.",
+            "zh-TW": "托育工作核心為監督兒童安全、備餐、衛生、換尿布與活動安排；2025 年約 101 萬個工作，顯示核心照護仍由人類承擔。"
+          },
+          "tier": "A",
+          "title": "Childcare Workers",
+          "type": "labor-data",
+          "url": "https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm",
+          "fingerprint": "de8f5da654de82333e6cc2f779c7808d251cc481"
+        }
+      ]
     },
     "care.companionship.companionship-conversation": {
       "weight": 1,
