@@ -1,6 +1,6 @@
 {
   "version": "0.2.7",
-  "generatedAt": "2026-12-19T22:03:32+08:00",
+  "generatedAt": "2026-12-20T22:00:18+08:00",
   "license": "CC BY 4.0",
   "schema": "schema/node-status.schema.json",
   "industries": [
@@ -20,7 +20,7 @@
       "id": "build",
       "file": "industries/build.json",
       "nodeCount": 25,
-      "assessed": 23
+      "assessed": 25
     },
     {
       "id": "logi",

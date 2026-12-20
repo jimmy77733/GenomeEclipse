@@ -957,21 +957,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-20",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-20#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-20"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Site Supervision in Site Management (Construction & Real Estate).",
         "zh-TW": "營建與不動產・工地管理中「工地監造」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI progress-tracking (360 capture + verified analytics) is deployed across contractor portfolios and assists supervision subtasks such as work-in-place validation, schedule-risk and coordination, while the site supervisor still leads quality, safety and all judgement on site; assistive level 1.",
+        "zh-TW": "商用 AI 進度追蹤（360 度擷取＋驗證分析）已部署於營造商專案組合，協助工地監造的完成量驗證、進度風險與工種協調等子任務，工地監造人員仍主導品質、安全與全部現場判斷；屬輔助的 1 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-20",
+          "agent": "ai",
+          "date": "2025-10-31",
+          "direction": "up",
+          "publisher": "Construction Dive",
+          "summary": {
+            "en": "OpenSpace Progress Tracking uses AI and visual scans to assess job headway, pairing 360-degree capture with verified progress analytics to validate work-in-place for billing, identify schedule risks and aid inter-trade coordination; Cleveland Construction deployed it across its portfolio after strong customer adoption.",
+            "zh-TW": "OpenSpace Progress Tracking 以 AI 與視覺掃描評估工程進度，結合 360 度擷取與驗證過的進度分析，可驗證計價完成量、辨識進度風險並協助工種協調；Cleveland Construction 在客戶採用強勁後已部署至其全部專案組合。"
+          },
+          "tier": "B",
+          "title": "Amid M&A uptick, OpenSpace acquires progress tracking firm",
+          "type": "news",
+          "url": "https://www.constructiondive.com/news/openspace-acquires-disperse-contech-merger/804410/",
+          "fingerprint": "45f2155fd891f62a98c760f763faca11f77d0f54"
+        },
+        {
+          "accessed": "2026-12-20",
+          "agent": "ai",
+          "date": "2025-09-16",
+          "direction": "context",
+          "publisher": "RICS",
+          "summary": {
+            "en": "RICS AI in Construction 2025 report (2,200+ professionals): 45% of organisations report no AI use and only about 1% have scaled AI across projects, showing supervision remains human-led and adoption is not yet routine collaboration.",
+            "zh-TW": "RICS《AI in Construction 2025》報告（逾 2,200 位專業人士）：45% 組織未使用 AI、僅約 1% 已跨專案規模化，顯示監造仍由人類主導，尚未成為常規協作。"
+          },
+          "tier": "B",
+          "title": "Optimism high for AI in construction but skills shortages and integration challenges adoption",
+          "type": "industry-report",
+          "url": "https://www.rics.org/news-insights/optimism-high-for-ai-in-construction-but-skills-shortages-and-integration-challenges-adoption",
+          "fingerprint": "b8ce7465f38bd94b3fc0a55a8f0cebf50cb7b1bc"
+        }
+      ]
     },
     "build.site-management.construction-scheduling": {
       "weight": 1,
@@ -1411,21 +1453,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-20",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "from": null,
+          "to": 2,
+          "proposal": "2026-12-20#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-20"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Lease Administration in Real Estate (Construction & Real Estate).",
         "zh-TW": "營建與不動產・不動產中「租約管理」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 2,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Commercial AI lease abstraction is embedded in major lease-administration platforms: AI extracts rent schedules, escalations and critical clauses, humans review and approve, and data flows into the lease record/ledger; AI produces most output with human review, level 2.",
+        "zh-TW": "商用 AI 租約摘要已嵌入主流租約管理平台：AI 擷取租金表、調漲與關鍵條款，人類審核批准後資料直接寫入租約紀錄／帳本；AI 完成大部分產出、人類審核，屬協作的 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-20",
+          "agent": "ai",
+          "date": "2026-03-25",
+          "direction": "up",
+          "publisher": "Yardi",
+          "summary": {
+            "en": "Yardi Smart Lease, embedded in Voyager, uses OCR and AI to extract spaces, rent schedules, escalations, percentage rent and critical clauses, gives each term a confidence score, requires human review and approval, then populates the lease record and ledger; abstraction drops from hours to minutes.",
+            "zh-TW": "Yardi Smart Lease 嵌入 Voyager，以 OCR 與 AI 擷取面積、租金表、調漲、百分比租金與關鍵條款，每項附信心分數、須人類審核批准，再寫入租約紀錄與帳本；摘要作業由數小時縮短至數分鐘。"
+          },
+          "tier": "A",
+          "title": "Smart Lease: A new era for lease abstraction",
+          "type": "company-statement",
+          "url": "https://www.yardi.com/blog/ai-lease-abstraction-software/",
+          "fingerprint": "3680f0aff282b27920f42b2dc496056b97d11cd7"
+        },
+        {
+          "accessed": "2026-12-20",
+          "agent": "ai",
+          "date": "2026-11-19",
+          "direction": "up",
+          "publisher": "MRI Software",
+          "summary": {
+            "en": "MRI ProLease Enterprise combines AI-powered extraction with human review, capturing 800+ data points per lease at 98%+ extraction accuracy with human review, and was named a Leader in the IDC MarketScape Worldwide AI-Enabled Lease Administration Applications 2026 assessment.",
+            "zh-TW": "MRI ProLease Enterprise 結合 AI 擷取與人類審核，每份租約擷取逾 800 個資料點、人類審核下準確率逾 98%，並獲 IDC MarketScape 2026 全球 AI 租約管理應用評估 Leader。"
+          },
+          "tier": "A",
+          "title": "IDC MarketScape Leader: Lease Administration",
+          "type": "company-statement",
+          "url": "https://www.mrisoftware.com/sg/blog/what-mris-idc-leadership-position-says-about-where-lease-administration-is-heading/",
+          "fingerprint": "37e26b99dc191449930fc96568f175fd88760679"
+        }
+      ]
     }
   }
 }
