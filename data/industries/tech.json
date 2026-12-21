@@ -1472,21 +1472,111 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-21",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-21#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-21"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Cryptography in Cybersecurity (Technology & IT).",
         "zh-TW": "科技與資訊・資訊安全中「密碼學」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Deployed/commercial AI now assists core cryptography work in at least three sub-areas: (a) implementation verification — Amazon reports LLMs proving all 11 compiled binaries of the production ML-KEM/ML-DSA libraries and writing faster proved assembly (releases shipped), and Google DeepMind reports AI agents writing ~4.0M lines of machine-checked Lean proofs for libsignal with no author writing proof code; (b) PQC migration — IBM's generally-available Bob/Z Understand workflow inventories crypto calls and the AI assistant plans, writes and checks replacement code under developer review; (c) cryptanalysis — an agentic workflow found/verified/disclosed 110 of 191 first-week NGCC findings, and Anthropic/OpenAI say unreleased models separately found mathematical weaknesses in deployed internet cryptography. That is clearly assistive level 1. It is not level 2 for the occupation as a whole: new-primitive/protocol design and standardisation remain human-led, the strongest cryptanalysis used unreleased/restricted models with safeguards against helping new attacks, target-algorithm choice in migration stays with the human, and verification still depends on human-vetted specifications (DeepMind: ~20 person-weeks directing agents and reviewing specs; Amazon: generalisation beyond crypto libraries unclear).",
+        "zh-TW": "已部署／商用 AI 已在至少三個核心子領域協助密碼學工作：(a) 實作驗證——Amazon 報告 LLM 證明生產級 ML-KEM／ML-DSA 函式庫全部 11 個編譯 binary，並寫出更快且附證明之 assembly（已隨版本發布）；Google DeepMind 報告 AI agent 為 libsignal 寫出約 400 萬行機器檢查 Lean 證明，作者無人親寫證明程式。(b) PQC 遷移——IBM 已正式上市（GA）的 Bob／Z Understand 流程盤點密碼呼叫，AI 助手在開發者審查下規劃、撰寫並檢查替換程式。(c) 密碼分析——agentic 流程發現／驗證／揭露 NGCC 首週 191 項發現中的 110 項；Anthropic／OpenAI 稱未發布模型各自找到已部署網際網路密碼學的數學弱點。此已明確達輔助的 1 級。但就整個職業而言未達 2 級：新原語／協定設計與標準化仍由人類主導、最強密碼分析使用未發布且受限制的模型並設防護阻止協助新攻擊、遷移的目標演算法仍由人類決定、驗證仍依賴人類審核的規格（DeepMind 約 20 人週指導 agent 與審規格；Amazon 亦稱超出密碼函式庫的泛化未明）。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-21",
+          "agent": "ai",
+          "date": "2026-12-16",
+          "direction": "up",
+          "publisher": "Amazon Science",
+          "summary": {
+            "en": "Amazon: Claude Opus 5.5, with minimal human guidance, formalised specs in hours and proved each of 11 compiled mlkem-native/mldsa-native binaries in 1-3 days (hand proofs previously took over a year for mlkem-native); LLM-written ML-KEM assembly is 1.2-1.6x faster, fully proved, and Arm/AVX-512 completions shipped in mlkem-native v2.1/mldsa-native v2.1. Amazon cautions generalisation beyond cryptographic libraries is not yet clear.",
+            "zh-TW": "Amazon：Claude Opus 5.5 在最少人類指導下數小時完成規格形式化、1–3 天證明 mlkem-native／mldsa-native 全部 11 個編譯 binary（mlkem-native 手寫證明先前逾一年）；LLM 寫的 ML-KEM assembly 快 1.2–1.6 倍且完整證明，Arm／AVX-512 補齊已隨 mlkem-native v2.1／mldsa-native v2.1 發布。Amazon 提醒超出密碼函式庫的泛化尚不明。"
+          },
+          "tier": "A",
+          "title": "Trusting the bytes: Automated formal verification at the machine code level",
+          "type": "company-statement",
+          "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+          "fingerprint": "16d2a3d85861891d860dc957ccea76256c88a8a9"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "ai",
+          "date": "2026-12-16",
+          "direction": "up",
+          "publisher": "Google DeepMind",
+          "summary": {
+            "en": "AlphaProof Code: humans and AI agents collaborate on Lean specifications, autonomous agents write machine-checked proofs; applied to compiled libsignal (widely deployed Signal protocol), ~4.0M lines of Lean proofs on ~15,000 lines of human-vetted Signal specs; ~20 person-weeks of human effort directing agents/reviewing specs, no author wrote proof code; bottleneck has shifted from proofs to specifications.",
+            "zh-TW": "AlphaProof Code：人類與 AI agent 協作寫 Lean 規格、自主 agent 寫機器檢查證明；套用於已廣泛部署 Signal 協定的 libsignal 編譯碼，約 400 萬行 Lean 證明、約 15,000 行人類審核 Signal 規格；人類投入約 20 人週指導 agent／審規格，無作者親寫證明程式；瓶頸已由證明轉移至規格。"
+          },
+          "tier": "B",
+          "title": "Formally Verifying Signal’s Security at the Machine-Code Level",
+          "type": "paper",
+          "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_6_1.pdf",
+          "fingerprint": "250f197f1c06c0b4a1dc46c5769d3c1c1a83d9bf"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "ai",
+          "date": "2026-12-15",
+          "direction": "up",
+          "publisher": "IBM Community",
+          "summary": {
+            "en": "IBM Bob Premium Package for Z: Z Understand QSC feature (release 3.1.10, GA 2026-11-05) inventories COBOL crypto calls/algorithms; Bob AI assistant helps plan, write and check replacement code (impact analysis, implementation planning, refactor, generate service program, validate) with a developer reviewing/approving every change. Limits: COBOL only for inventory, product ships no mapping to quantum-safe replacements — target algorithm choice is the customer's.",
+            "zh-TW": "IBM Bob Premium Package for Z：Z Understand QSC 功能（3.1.10 版、2026-11-05 GA）盤點 COBOL 密碼呼叫／演算法；Bob AI 助手協助規劃、撰寫與檢查替換程式（影響分析、實作規劃、重構、產生服務程式、驗證），開發者審查／核准每項變更。限制：盤點僅 COBOL、產品不附量子安全替換對照——目標演算法由客戶決定。"
+          },
+          "tier": "C",
+          "title": "Finding and fixing quantum-vulnerable cryptography in your mainframe applications",
+          "type": "company-statement",
+          "url": "https://community.ibm.com/community/user/blogs/jean-yves-rigolet1/2026/12/15/pqc-with-bobppz",
+          "fingerprint": "9ad3c4e4f0e137adcb8a9b97a3abb6638108c982"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "ai",
+          "date": "2026-12-13",
+          "direction": "up",
+          "publisher": "arXiv",
+          "summary": {
+            "en": "Single-author preprint (Saarinen, Tampere University): of 119 first-round NGCC candidates published 2026-09-20, 191 active findings (78 Critical) were published in 7 days; author's agentic workflow discovered, verified and disclosed 110 (47 Critical), including by week's end reproduced design-level key recovery; outside researchers, some AI-assisted, found the rest. Candidates are unstandardised first-round submissions, not deployed algorithms.",
+            "zh-TW": "單作者預印本（Saarinen，Tampere University）：2026-09-20 公布的 119 個 NGCC 首輪候選，7 天內發表 191 項有效發現（78 項 Critical）；作者的 agentic 流程發現、驗證並揭露 110 項（47 項 Critical），週末前已含可重現的設計層金鑰回復；其餘由外部研究者（部分 AI 輔助）發現。候選為未標準化的首輪投稿，非已部署演算法。"
+          },
+          "tier": "B",
+          "title": "Chinese NGCC Algorithms: The First Week of AI Cryptanalysis",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2612.20473",
+          "fingerprint": "c370cf4592dd6ac4943e7439e24a22f95d90edea"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "ai",
+          "date": "2026-12-05",
+          "direction": "context",
+          "publisher": "Anthropic",
+          "summary": {
+            "en": "Anthropic/OpenAI: researchers testing unreleased models separately found weaknesses in the underlying mathematics of some internet cryptography (not NIST PQC standards, not an immediate threat); methods/timelines unpublished, access restricted, safeguards being increased to prevent commercial/internal models helping develop new attacks on widely used cryptography; both labs accelerating own PQC migration to H1 2027. Shows frontier cryptanalysis capability but deliberately not commercially deployed for this use.",
+            "zh-TW": "Anthropic／OpenAI：研究者在測試未發布模型時各自找到部分網際網路密碼學底層數學弱點（不影響 NIST PQC 標準、非立即威脅）；方法／時程未公開、存取受限，並加強防護阻止商用／內部模型協助開發對廣泛使用密碼學的新攻擊；兩家實驗室將自身 PQC 遷移提前至 2027 上半年。顯示前沿密碼分析能力，但刻意不作商用部署。"
+          },
+          "tier": "A",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "type": "company-statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "fingerprint": "cf520d8e4c1379545c2fdb08bda308fab34694b7"
+        }
+      ]
     },
     "tech.cybersecurity.phishing-analysis": {
       "weight": 1,

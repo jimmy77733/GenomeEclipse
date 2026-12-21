@@ -352,7 +352,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2026-12-21",
       "history": [
         {
           "date": "2026-12-14",
@@ -361,6 +361,14 @@
           "proposal": "2026-12-14#4",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2026-12-21",
+          "from": 0,
+          "to": 1,
+          "proposal": "2026-12-21#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-21"
         }
       ],
       "disputes": [],
@@ -369,11 +377,11 @@
         "zh-TW": "製造業・生產作業中「成衣車縫」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": 0,
-      "confidence": "low",
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Robotic sewing has demonstrated handover of over half of jeans-making steps on an existing line with closed-loop vision correction, but fully automated sewing lines remain near-commercial/fundraising stage with no mass-production deployment evidence, so level 0 (human) per SCHEMA demo-only rule, low confidence.",
-        "zh-TW": "機器人縫紉已整合既有產線完成牛仔褲過半工序的示範交接、閉迴路視覺修正可輔助縫製，但全自動縫紉產線仍在接近商用/募資建線階段、無量產客戶部署證據，依 SCHEMA「只有實驗室 demo/示範」評 0 級（人類），信心低。"
+        "en": "On 2026-12-16 CreateMe began selling its first zero-stitch T-shirt ($75, men's XS-XXL) made at its Newark, California factory by robotic bonding (Pixel digital adhesive + MeRA robotic assembly) instead of sewing; The Robot Report independently confirmed on 2026-12-17 that the shirts are available now, while noting 3D finishing (necklines, sleeves) still requires human intervention. This is the first verifiable commercial product substituting robotic joining for the sewing task, crossing the level-1 threshold (>=1 B-tier or better evidence); a single basic style, undisclosed volume, remaining human finishing, and bonding-as-substitute rather than robotic sewing itself keep it below level 2.",
+        "zh-TW": "2026-12-16 CreateMe 首次開賣以機器人接合（Pixel 數位黏合＋MeRA 機器人組裝）取代縫紉的零縫線 T 恤，$75、男款 XS–XXL、於加州 Newark 工廠生產；The Robot Report 12-17 獨立報導確認已上市，同時指出 3D 收尾（領口、袖子）仍需人工介入。這是首個可驗證的商業化產品把縫紉任務以機器人接合替代，跨過 1 級門檻（≥1 個 B 級以上證據）；但僅單一基本款、產量未公開、仍需人工收尾、且是黏合替代而非機器人縫紉本身，不足以到 2 級。"
       },
       "evidence": [
         {
@@ -407,6 +415,54 @@
           "title": "Softwear Automation Secures $20 Million In Series B1 Funding Round Led By Strategic Partnership With BESTSELLER",
           "type": "press_release_republication",
           "url": "https://www.textileworld.com/textile-world/knitting-apparel/2025/08/softwear-automation-secures-20-million-in-series-b1-funding-round-led-by-strategic-partnership-with-bestseller/"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "robot",
+          "date": "2026-12-17",
+          "direction": "up",
+          "publisher": "The Robot Report",
+          "summary": {
+            "en": "Independent trade press reports CreateMe's first robot-made T-shirts are available now; the 2D stage handles side/shoulder seams, 3D finishing cells handle necklines/sleeves and still require some human intervention, with full automation planned in coming years; tooling is CAD-controlled enabling smaller lots.",
+            "zh-TW": "獨立產業媒體報導 CreateMe 首批機器人製作 T 恤已上市；2D 平面段做側縫與肩縫，3D 收尾模組處理領口與袖子且目前仍需人工介入，公司計畫未來數年完全自動化；工具由 CAD 檔案數位控制、可小批量生產。"
+          },
+          "tier": "B",
+          "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+          "type": "news",
+          "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+          "fingerprint": "d8d994b87d49932a7ec3c39bbb91434405e43b20"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "robot",
+          "date": "2026-12-16",
+          "direction": "up",
+          "publisher": "PR Newswire (CreateMe Technologies)",
+          "summary": {
+            "en": "Company launch of first direct-to-consumer zero-stitch T-shirt: black men's XS-XXL, $75, made on its own production line at the Newark factory; Pixel prints ~1mm adhesive dots per seam pattern, MeRA bonds flat panels then remaining seams on 3D forms; company says a sample survived 50 wash/dry cycles (independent labs, report unpublished); women's sizes/new styles planned 2027.",
+            "zh-TW": "公司宣布首件直售消費者零縫線 T 恤上市：黑色男款 XS–XXL、$75、於 Newark 工廠以自建產線生產；Pixel 以約 1mm 黏合點列印每道縫線圖案，MeRA 先接合平面布片再以 3D 模具接合其餘縫線；公司稱樣品經 50 次洗烘縫線仍完整（獨立實驗室測試、報告未公開），女款與新款式預計 2027 年推出。"
+          },
+          "tier": "C",
+          "title": "CreateMe Launches a Digitally Bonded, Zero-Stitch T-Shirt Made in the USA",
+          "type": "company-statement",
+          "url": "https://www.prnewswire.com/news-releases/createme-launches-a-digitally-bonded-zero-stitch-t-shirt-made-in-the-usa-302968785.html",
+          "fingerprint": "49408c7a392f40b6fdd59fe4a23c9302cc587cd6"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "robot",
+          "date": "2026-12-17",
+          "direction": "context",
+          "publisher": "ITRC (it-rc.org)",
+          "summary": {
+            "en": "Independent analysis: sewing remains largely in human hands, commercial deployment is measured in tens of machines and pilot lines concentrated in the simplest garments/seams, and no company has fully cleared the step from supervised pilot to reliable multi-shift production; CreateMe speed figures are vendor claims not independently verified. Supports level 1 only, not higher.",
+            "zh-TW": "獨立分析指出縫紉仍以人力為主、商業部署僅數十台機器與試點線、集中於最簡單的服裝與縫線，尚無公司完全跨過從監督試點到可靠多班生產的一步；CreateMe 速度等數字為廠商宣稱、未經獨立驗證。支持僅升 1 級而非更高。"
+          },
+          "tier": "B",
+          "title": "The Future of Apparel Manufacturing: Can Automation, Robotics and AI Reshape Global Competition, and Africa's Place in It?",
+          "type": "industry-report",
+          "url": "https://it-rc.org/2026/12/17/the-future-of-apparel-manufacturing-can-automation-robotics-and-ai-reshape-global-competition-and-africas-place-in-it/",
+          "fingerprint": "9d6301d4d553e9a59de4b304cb435b8518ba65eb"
         }
       ]
     },

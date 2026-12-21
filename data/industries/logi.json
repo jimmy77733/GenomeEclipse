@@ -90,7 +90,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-20",
+      "lastReviewed": "2026-12-21",
       "history": [
         {
           "date": "2026-10-20",
@@ -99,6 +99,14 @@
           "proposal": "2026-10-17#1",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-10-20T10:07:31+08:00"
+        },
+        {
+          "date": "2026-12-21",
+          "from": 2,
+          "to": 3,
+          "proposal": "2026-12-21#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-21"
         }
       ],
       "disputes": [],
@@ -107,11 +115,11 @@
         "zh-TW": "交通與物流・道路運輸中「長途貨運」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": 2,
+      "level": 3,
       "confidence": "medium",
       "rationale": {
-        "en": "The core task of long-haul trucking (highway line-haul driving) is now performed commercially with no human in the cab, but at very small scale — level 3 (replaceable, not yet replaced at scale). Aurora's 2026-07-29 SEC 8-K shareholder letter: its new International LT fleet launched with no person behind the wheel, ~440,000 driverless miles through June with zero Aurora-attributed collisions, lanes incl. Dallas–Houston and the ~1,000-mile Fort Worth–Phoenix route beyond hours-of-service limits, fully allocated to exit 2026 with 200 driverless trucks. Independently, Bot Auto ran a paid 230-mile Houston–Dallas load on 2026-04-29 with no safety driver, observer, or remote operator (Axios). FMCSA's 2026-10-09 Federal Register notice granted Aurora and other Level 4 ADS truck carriers a 5-year warning-beacon exemption; Reuters (2026-10-07) reports Aurora has ~20 self-driving trucks in on-road operations. U.S. Sun Belt only (regional note per SCHEMA).",
-        "zh-TW": "長途貨運的核心任務（高速公路幹線駕駛）已有商用產品在無人即時介入下完成，但規模仍極小，符合 3 級「可取代、尚未大規模替換」。Aurora（NASDAQ: AUR）2026-07-29 SEC 8-K 股東信：新一代 International LT 車隊已『駕駛座無人』上路，截至 6 月底累計近 44 萬英里無人駕駛里程、零 Aurora 肇責碰撞，路線含 Dallas–Houston、Fort Worth–Phoenix（約 1,000 英里，超過人類工時上限），已滿檔預計年底 200 台；另有 Bot Auto 2026-04-29 完成休士頓—達拉斯 230 英里付費貨運，車內無安全員、無觀察員、無遠端操作（Axios 報導，獨立事件）。FMCSA 2026-10-09 聯邦公報給予 Aurora 與其他 L4 自動駕駛卡車業者 5 年警示燈豁免，Reuters 2026-10-07 報導 Aurora 約 20 台自駕卡車上路營運。僅限美國德州／亞利桑那等陽光帶路線，依 SCHEMA 地區規則註明。"
+        "en": "On 2026-12-14 Kodiak announced daily driverless long-haul service for IKEA between Dallas and Houston with no human in the cab (first run Dec 5); TechCrunch independently confirmed one truck now, five planned by year-end, alongside Aurora's existing Texas commercial driverless freight. A second operator completing the core driving task on public highways without in-cab real-time human intervention meets level 3, with an SEC filing (A), independent media (B) and a verifiable commercial service. Confidence medium: scale is still tiny and limited to one Texas corridor. Existing node evidence already includes Aurora's SEC filing (A) and Reuters (B).",
+        "zh-TW": "2026-12-14 Kodiak 宣布為 IKEA 在 Dallas–Houston 每日以駕駛艙無人的方式營運長途貨運（首趟 12-05），TechCrunch 獨立報導確認目前 1 台車、計畫年底 5 台，且 Aurora 已在 Texas 商業無人貨運。此為第二家業者在公開高速公路完成核心駕駛任務、無車上即時人類介入，符合 3 級；證據含 SEC 申報（A）與獨立媒體（B）及可驗證商用服務。信心中：規模仍極小、僅 Texas 單一走廊。節點既有證據已含 Aurora SEC 申報（A）與 Reuters（B）。"
       },
       "evidence": [
         {
@@ -179,6 +187,38 @@
             "en": "Reuters: USDOT approves 5-year beacon exemption; Aurora has around 20 self-driving trucks in on-road operations."
           },
           "fingerprint": "feda89f5a056fd7b6e436e9ec7923f1a1c2aba4f"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "ai",
+          "date": "2026-12-14",
+          "direction": "up",
+          "publisher": "Kodiak AI",
+          "summary": {
+            "en": "Kodiak announced IKEA as its first driverless long-haul customer, running daily Dallas-Houston with no human in the cab; first run 2026-12-05, after nearly 1,400 loads and over 800,000 supervised miles on the lane. Company statement, tier C.",
+            "zh-TW": "Kodiak 宣布 IKEA 為首位無人長途客戶，Dallas–Houston 每日營運且駕駛艙無人；首趟 2026-12-05。過去四年同路線近 1,400 趟、逾 800,000 英里（有安全駕駛）。公司自述，列 C 級。"
+          },
+          "tier": "C",
+          "title": "Kodiak Launches Daily Driverless Highway Service",
+          "type": "company-announcement",
+          "url": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea",
+          "fingerprint": "25d42357b8cea154cbb1fef2080f0d55653db6c0"
+        },
+        {
+          "accessed": "2026-12-21",
+          "agent": "ai",
+          "date": "2026-12-14",
+          "direction": "up",
+          "publisher": "TechCrunch",
+          "summary": {
+            "en": "TechCrunch independently reported one Kodiak driverless truck now hauling IKEA freight daily on I-45 Dallas-Houston without a safety operator, five highway driverless trucks planned by end-2026, and Aurora likewise running Texas commercial freight without a safety driver in the cab.",
+            "zh-TW": "TechCrunch 獨立報導：目前 1 台 Kodiak 無人卡車每日在 I-45 Dallas–Houston 為 IKEA 載貨、無安全駕駛，計畫 2026 年底達 5 台高速公路無人車；並指出 Aurora 亦在 Texas 無安全駕駛營運商業貨運。"
+          },
+          "tier": "B",
+          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+          "type": "news",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "fingerprint": "7d17fb698a0a273f443425405d2ff7007ce7bb2f"
         }
       ]
     },
