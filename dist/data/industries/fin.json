@@ -824,7 +824,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-08",
+      "lastReviewed": "2026-12-22",
       "history": [
         {
           "date": "2026-12-08",
@@ -833,6 +833,14 @@
           "proposal": "2026-12-08#20",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-08"
+        },
+        {
+          "date": "2026-12-22",
+          "from": 1,
+          "to": 2,
+          "proposal": "2026-12-22#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-22"
         }
       ],
       "disputes": [],
@@ -841,11 +849,11 @@
         "zh-TW": "金融與保險・銀行中「放款作業」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": 1,
+      "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "AI agents now run commercial loan processing at a real bank: Customers Bank's multi-agent system cut selected commercial-loan closings from 30–60 days to 7 days in a Q2 2026 pilot and scaled in October 2026, with humans approving every memo. AI prepares and processes; humans approve — level 1.",
-        "zh-TW": "AI 代理已在真實銀行執行商業貸款處理：Customers Bank 的多代理系統於 2026 年第二季試點將部分商業貸款結案從 30–60 天縮短至 7 天，並於 2026 年 10 月擴大實施，每份授信備忘錄皆由人類核准。AI 準備與處理、人力核准，符合 1 級。"
+        "en": "Loan processing has moved from assistive (1) to collaborative (2): at Woori Bank, a major Korean lender, AI agents now take the lead in 23 of 37 redesigned corporate-lending steps — borrower identification, financial/transaction analysis, loan-proposal preparation, credit-assessment drafting and post-loan monitoring — executing tasks inside 20+ connected banking systems, while employees keep customer consultations, confirm customer-affecting tasks and make final lending decisions. That is AI producing most of the process output with humans reviewing/deciding, the level-2 pattern, corroborated by two independent B-tier reports and consistent with the node's existing Customers Bank evidence (multi-agent commercial-loan closing, humans approving every memo). It is not level 3: final decisions and customer impact stay with staff, and the strongest case is one bank's corporate-lending line.",
+        "zh-TW": "放款作業已由輔助（1 級）進到協作（2 級）：韓國主要銀行 Woori Bank 重設計企業貸款 37 步，AI agents 主導其中 23 步——尋找借款人、分析財務與交易、準備貸款提案、起草信用評估、貸後監控——並在串接的 20+ 銀行系統內實際執行任務；員工保留客戶諮詢、確認影響客戶的任務與最終貸款決策。這正是「AI 完成大部分產出、人類審核決策」的 2 級型態，有兩家獨立 B 級媒體報導，且與節點既有 Customers Bank 證據（多代理商業貸款結案、人類核准每份備忘錄）一致。不升 3 級：最終決策與客戶影響仍在員工，最強案例為單一銀行企業貸款線。"
       },
       "evidence": [
         {
@@ -863,6 +871,54 @@
           "title": "PA-013: Commercial Loan Closing Agents — Customers Bank",
           "type": "report",
           "url": "https://case-studies.ai/case-studies/process-automation/PA-013-commercial-loan-closing-agents-customers-bank/"
+        },
+        {
+          "accessed": "2026-12-22",
+          "agent": "ai",
+          "date": "2026-12-21",
+          "direction": "up",
+          "publisher": "The Korea Times",
+          "summary": {
+            "en": "Woori Bank redesigned 37 corporate-lending steps so AI agents take the lead in 23, identifying prospective borrowers, analysing financial conditions and transaction histories, preparing loan proposals and assisting credit reviews and post-loan monitoring; agents carry out designated tasks in internal systems rather than only providing information. Expected (not yet measured) cycle time falls from 10 to 6 business days.",
+            "zh-TW": "Woori Bank 重設計企業貸款 37 步，AI agents 主導其中 23 步：尋找潛在借款人、分析財務與交易紀錄、準備貸款提案、協助信用審查與貸後監控；agents 在內部系統實際執行任務而非僅提供資訊。週期 10→6 個工作天為預期值、尚未量測。"
+          },
+          "tier": "B",
+          "title": "Woori Bank deploys AI agents across core banking operations",
+          "type": "news",
+          "url": "https://www.koreatimes.co.kr/business/banking-finance/20261221/woori-bank-deploys-ai-agents-across-core-banking-operations",
+          "fingerprint": "d98ae86c1da1761b0c372546a20c0e83400dfb16"
+        },
+        {
+          "accessed": "2026-12-22",
+          "agent": "ai",
+          "date": "2026-12-21",
+          "direction": "up",
+          "publisher": "The Korea Herald",
+          "summary": {
+            "en": "AI agents perform or support work across 23 of 37 corporate-lending stages, analysing financial data, helping draft credit assessments and monitoring loans, connected to 20+ banking systems and 360+ functions. Employees remain responsible for customer consultations and final lending decisions, and staff must confirm any customer-affecting task before it proceeds.",
+            "zh-TW": "AI agents 在企業貸款 37 階段中 23 個執行或支援工作，分析財務資料、協助起草信用評估、監控貸款，串接 20+ 銀行系統、360+ 功能。員工仍負責客戶諮詢與最終貸款決策，影響客戶的任務須員工先確認。"
+          },
+          "tier": "B",
+          "title": "Woori to factor AI use into executive performance reviews",
+          "type": "news",
+          "url": "https://m.koreaherald.com/article/10976375",
+          "fingerprint": "e4ae4d34f86583da4fefd7807601723e644ea662"
+        },
+        {
+          "accessed": "2026-12-22",
+          "agent": "ai",
+          "date": "2026-12-21",
+          "direction": "up",
+          "publisher": "Business Wire",
+          "summary": {
+            "en": "Community Bank, N.A. will introduce AI agents into commercial-loan applications for missing-document detection and flagging items needing extra review; credit decisions remain with bank loan officers. Company release, supporting context only.",
+            "zh-TW": "Community Bank, N.A. 將在商業貸款申請導入 AI agents 處理缺件辨識、標記需額外審查項目；信用決策仍由核貸人員負責。公司新聞稿，僅作旁證。"
+          },
+          "tier": "C",
+          "title": "Taktile Enhances Business Lending Experience Through Partnership With Community Bank, N.A., a Top US Bank",
+          "type": "company-statement",
+          "url": "https://www.businesswire.com/news/home/20261221098464/en/Taktile-Enhances-Business-Lending-Experience-Through-Partnership-With-Community-Bank-N.A.-a-Top-US-Bank",
+          "fingerprint": "3e285e701a95a8ed5146f63bf86ec0f7f05b44ad"
         }
       ]
     },
