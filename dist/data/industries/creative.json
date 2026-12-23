@@ -1765,21 +1765,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-23",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-23#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-23"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of Sound Effects Design in Audio & Music (Creative & Media).",
         "zh-TW": "創意與媒體・聲音與音樂中「音效設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "Sound-effects design is assistive (1): multiple commercial generators are generally available — Adobe Firefly Generate Sound Effects (GA Aug 2026) and ElevenLabs SFX v3 / Mirelo SFX 2.0 (independent Dec 2026 comparison) create usable effects and synced foley from prompts or video. Designers still choose, layer, time and mix, and no adoption/share-of-output data shows AI producing most output as the common workflow, so not level 2.",
+        "zh-TW": "音效設計屬輔助（1 級）：多個商用生成器已正式上市——Adobe Firefly Generate Sound Effects（2026 年 8 月 GA）與 ElevenLabs SFX v3／Mirelo SFX 2.0（2026 年 12 月獨立比較）可依提示或影片生成可用音效與同步 Foley。設計師仍負責挑選、疊層、對時與混音，且無採用率／產出占比證明 AI 已完成大部分產出成為常見流程，故不評 2 級。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-23",
+          "agent": "ai",
+          "date": "2026-12-15",
+          "direction": "up",
+          "publisher": "CreativeIndex",
+          "summary": {
+            "en": "Independent December 2026 comparison of five commercial/open sound-effect generators: ElevenLabs SFX v3 makes 0.1-30s effects from text with commercial use on paid plans; Mirelo SFX 2.0 generates synced foley/ambience for videos up to 10 minutes and plugs into Premiere Pro/DaVinci Resolve; Stable Audio 3 Small SFX is open-weight with commercial use under $1M revenue.",
+            "zh-TW": "2026 年 12 月獨立比較 5 個商用／開放音效生成器：ElevenLabs SFX v3 以文字生成 0.1–30 秒音效、付費方案可商用；Mirelo SFX 2.0 為最長 10 分鐘影片生成同步 Foley 與環境音並整合 Premiere Pro／DaVinci Resolve；Stable Audio 3 Small SFX 開放權重、年收 100 萬美元以下可商用。"
+          },
+          "tier": "B",
+          "title": "Best AI Sound Effects Generators (2026)",
+          "type": "industry-report",
+          "url": "https://creativeindex.ai/guides/best-ai-sound-effects-generators/",
+          "fingerprint": "c9aba0383cc0a2bfcb89a22e4a0daec1aab332e5"
+        },
+        {
+          "accessed": "2026-12-23",
+          "agent": "ai",
+          "date": "2026-08-20",
+          "direction": "up",
+          "publisher": "SiliconANGLE",
+          "summary": {
+            "en": "Adobe made Firefly Generate Sound Effects generally available; it creates custom effects from a prompt following the timing and energy of the content, positioned as production-quality and commercially safe.",
+            "zh-TW": "Adobe Firefly Generate Sound Effects 已正式上市，依提示生成符合內容時機與能量的客製音效，定位為製作級、商用安全。"
+          },
+          "tier": "B",
+          "title": "Adobe expands generative AI audio with Firefly music, speech and sound effects",
+          "type": "news",
+          "url": "https://siliconangle.com/2026/08/20/adobe-expands-generative-ai-audio-with-firefly-music-speech-and-sound-effects/",
+          "fingerprint": "f0e6cbb951ea9d806193c51227f26aaf106e8690"
+        }
+      ]
     },
     "creative.product-design.ui-design": {
       "weight": 1,
@@ -1847,21 +1889,63 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-10",
-      "history": [],
+      "lastReviewed": "2026-12-23",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "from": null,
+          "to": 1,
+          "proposal": "2026-12-23#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-23"
+        }
+      ],
       "disputes": [],
       "description": {
         "en": "Core work of UX Research in Product Design (Creative & Media).",
         "zh-TW": "創意與媒體・產品設計中「UX 研究」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": null,
-      "confidence": null,
+      "level": 1,
+      "confidence": "medium",
       "rationale": {
-        "en": "Not yet assessed.",
-        "zh-TW": "尚未評估。"
+        "en": "UX research is assistive (1): AI synthetic users and LLM gut-checks are in real research workflows for concept pre-checks and rehearsal (Thumbtack 12-week pilot, Dec 2026), but they miss lived-experience findings, over-flag minor issues and cannot experience multi-step flows; researchers keep recruitment, judgment and synthesis. Validity is contested, so this is a special item.",
+        "zh-TW": "UX 研究屬輔助（1 級）：AI 合成使用者與 LLM 初步檢查已進入真實研究流程做概念預檢與演練（Thumbtack 2026 年 12 月 12 週試點），但會漏掉生活經驗發現、過度標記 minor 問題、無法體驗多步驟流程；招募、判斷與綜整仍由研究員主導。效度有爭議，故列特別項目。"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "accessed": "2026-12-23",
+          "agent": "ai",
+          "date": "2026-12-17",
+          "direction": "up",
+          "publisher": "Thumbtack Design",
+          "summary": {
+            "en": "Thumbtack senior UX researchers' 12-week pilot: synthetic users caught 91% of issues in concept tests but 64% in usability tests, over-flagged minor issues, missed lived-experience problems; team paused the dedicated system and kept a lighter AI gut-check as a first read before research, not a replacement.",
+            "zh-TW": "Thumbtack 資深 UX 研究員 12 週試點：合成使用者概念測試抓到 91% 問題、可用性測試僅 64%，且過度標記 minor 問題、漏掉生活經驗問題；團隊暫停專用系統，只保留輕量 AI 初步檢查，定位為研究前初讀、非取代。"
+          },
+          "tier": "B",
+          "title": "What synthetic users can't tell us",
+          "type": "industry-report",
+          "url": "https://medium.com/thumbtack-design/what-synthetic-users-cant-tell-us-ab86ecf8fdd9",
+          "fingerprint": "f48e5def182b390bb437a3e7800f3d5c87fe4759"
+        },
+        {
+          "accessed": "2026-12-23",
+          "agent": "ai",
+          "date": "2026-12-14",
+          "direction": "up",
+          "publisher": "Jakob Nielsen (UX Tigers)",
+          "summary": {
+            "en": "Jakob Nielsen: simulated users make poor research participants but fine sparring partners; use them to sharpen skills, never to predict real human behavior.",
+            "zh-TW": "Jakob Nielsen：模擬使用者是差的研究參與者、好的練習夥伴；可用來磨練技能，絕不能用來預測真人行為。"
+          },
+          "tier": "B",
+          "title": "UX Roundup: AI Simulating Users as Practice",
+          "type": "industry-report",
+          "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261214",
+          "fingerprint": "f4190d08132d0be10b9bec971626bbcb4bec222c"
+        }
+      ]
     },
     "creative.product-design.web-design": {
       "weight": 1,
