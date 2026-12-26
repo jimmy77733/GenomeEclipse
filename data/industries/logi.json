@@ -1239,7 +1239,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2026-12-26",
       "history": [
         {
           "date": "2026-12-14",
@@ -1248,6 +1248,15 @@
           "proposal": "2026-12-14#46",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2026-12-26",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-26#2",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
         }
       ],
       "disputes": [],
@@ -1257,10 +1266,10 @@
       },
       "descriptionStatus": "placeholder",
       "level": 2,
-      "confidence": "high",
+      "confidence": "medium",
       "rationale": {
-        "en": "AI agents quote, build orders, acquire capacity and book appointments at large-broker scale, but negotiation, relationships and exceptions remain human, so level 2.",
-        "zh-TW": "AI代理已在大型仲介規模自動報價、建單、取得運力與預約，但議價、關係與例外仍需人類，故等級2。"
+        "en": "Evidence refresh (latest dated evidence was 2025-04-16, over 18 months old): C.H. Robinson reported on 2026-10-26 that its AI agents had determined and delivered over 80,000 ocean/air price quotes for over 3,600 customers (minutes instead of 1-3 days) and had begun managing thousands of weekly ocean booking requests, explicitly without sacrificing human oversight. AI does most quoting/booking output; humans retain oversight, relationships and exceptions, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-04-16，已逾 18 個月）：C.H. Robinson 2026-10-26 表示其 AI 代理已為 3,600 多家客戶判定並交付逾 80,000 份海運／空運報價（由 1–3 天縮短至數分鐘），並開始處理每週數千件海運訂艙請求，且明言不犧牲人類監督。AI 完成大部分報價／訂艙產出，人類保留監督、關係與例外處理，維持 2 級。"
       },
       "evidence": [
         {
@@ -1294,6 +1303,22 @@
           "title": "CH Robinson expands AI use for LTL quotes, capacity acquisition",
           "type": "industry-media",
           "url": "https://www.TruckingDive.com/news/ch-robinson-ltl-price-quotes-truck-capacity-appointments/745434/"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "ai",
+          "date": "2026-10-26",
+          "direction": "up",
+          "publisher": "C.H. Robinson",
+          "summary": {
+            "en": "Company press release: AI agents delivered 80,000+ ocean/air price quotes for 3,600+ customers in 2-3 minutes versus 1-3 days manually, manage thousands of weekly ocean booking requests, and assist customs documentation, without sacrificing human oversight.",
+            "zh-TW": "公司新聞稿：AI 代理已交付逾 80,000 份海運／空運報價給 3,600 多家客戶，耗時 2–3 分鐘（人工需 1–3 天），處理每週數千件海運訂艙並協助報關文件，且不犧牲人類監督。"
+          },
+          "tier": "A",
+          "title": "C.H. Robinson debuts AI agents for ocean, air and customs",
+          "type": "company-statement",
+          "url": "https://chrobinson.com/en-us/about-us/newsroom/press-releases/2026/lean-ai-freight-forwarding-agents",
+          "fingerprint": "9c7e93f54b167f28a854cf8e385f1341792b92ae"
         }
       ]
     },

@@ -2032,7 +2032,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-13",
+      "lastReviewed": "2026-12-26",
       "history": [
         {
           "date": "2026-12-13",
@@ -2041,6 +2041,15 @@
           "proposal": "2026-12-13#25",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-13"
+        },
+        {
+          "date": "2026-12-26",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-26#5",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
         }
       ],
       "disputes": [],
@@ -2052,8 +2061,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Alteryx's 2025 survey of 1,400 analysts found 97% have adopted AI and 98% save time (8.6 hours per week on average); Gartner's survey of 403 analytics/AI leaders found over half of organizations use AI for automated insights and natural-language queries. Routine analytical output is largely AI-generated with humans reviewing and interpreting strategically: level 2.",
-        "zh-TW": "Alteryx 2025 年調查 1,400 名分析人員，97% 已採用 AI、98% 稱節省時間（平均每週 8.6 小時）；Gartner 調查 403 名分析／AI 主管，逾半組織已用 AI 做自動化洞察與自然語言查詢。例行分析產出多由 AI 生成、人類審核並做策略詮釋已成常見流程，符合 2 級。"
+        "en": "Evidence refresh (latest dated evidence was 2025-06-18, over 18 months old): Alteryx's 2026 survey found 96% of data analysts actively use AI and 85% say business-critical decisions are influenced by AI-generated insights, while only a minority trust fully autonomous AI and analysts spend nearly four hours weekly checking output (2026-05-20). Routine analytical output is largely AI-generated with humans reviewing and interpreting, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-06-18，已逾 18 個月）：Alteryx 2026 年調查顯示 96% 資料分析人員積極使用 AI、85% 表示重大商業決策受 AI 生成洞察影響，但信任完全自主 AI 者仍屬少數，分析人員每週花近四小時檢查產出（2026-05-20）。例行分析產出多由 AI 生成，人類審核與詮釋，維持 2 級。"
       },
       "evidence": [
         {
@@ -2087,6 +2096,38 @@
           "title": "Gartner Predicts 75% of Analytics Content to Use GenAI for Enhanced Contextual Intelligence by 2027",
           "type": "industry-report",
           "url": "https://emt.gartnerweb.com/en/newsroom/press-releases/2025-06-18-gartner-predicts-75-percent-of-analytics-content-to-use-genai-for-enhanced-contextual-intelligence-by-2027"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "ai",
+          "date": "2026-05-20",
+          "direction": "up",
+          "publisher": "Alteryx",
+          "summary": {
+            "en": "Alteryx 2026 survey (700 analysts, 700 IT leaders, April 2026): 96% of analysts actively use AI; 59% expect to use AI agents to generate insights within a year; human oversight remains critical and analysts spend nearly four hours weekly validating/correcting AI outputs.",
+            "zh-TW": "Alteryx 2026 年調查（2026 年 4 月，700 名分析人員、700 名 IT 主管）：96% 分析人員積極使用 AI；59% 預期一年內用 AI 代理生成洞察；人類監督仍關鍵，每週花近四小時驗證修正 AI 產出。"
+          },
+          "tier": "B",
+          "title": "65% of Analysts Say AI Works Best When the Logic is Managed at the Business Level, Alteryx Research Finds",
+          "type": "industry-report",
+          "url": "https://devweb4.alteryx.com/about-us/newsroom/press-release/65-of-analysts-say-ai-works-best-when-the-logic-is-managed-at-the-business-level-alteryx-research-finds",
+          "fingerprint": "b3bb0945327163d349b9a1e513cdca71a26f35b1"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "ai",
+          "date": "2026-06-17",
+          "direction": "up",
+          "publisher": "Promethium (citing Gartner)",
+          "summary": {
+            "en": "Vendor analysis of Gartner's 2026 CDAO survey: even the most adopted analytics AI use cases are fully integrated/optimized in only about 8-12% of companies, and AI-generated insights still need oversight mechanisms.",
+            "zh-TW": "廠商分析 Gartner 2026 年 CDAO 調查：即使採用率最高的分析 AI 用例，也僅約 8–12% 公司完全整合最佳化，AI 生成洞察仍需監督機制。"
+          },
+          "tier": "C",
+          "title": "What the 2026 Gartner CDAO Survey Really Tells Us About the Value of Agentic Analytics",
+          "type": "industry-report",
+          "url": "https://promethium.ai/what-the-2026-gartner-cdao-survey-really-tells-us-about-the-value-of-agentic-analytics",
+          "fingerprint": "0609b9e5fbab78bbc2b11829223977364d53915b"
         }
       ]
     },
@@ -2280,7 +2321,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-13",
+      "lastReviewed": "2026-12-26",
       "history": [
         {
           "date": "2026-12-13",
@@ -2289,6 +2330,15 @@
           "proposal": "2026-12-13#29",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-13"
+        },
+        {
+          "date": "2026-12-26",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-26#4",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
         }
       ],
       "disputes": [],
@@ -2300,8 +2350,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Gartner's survey of 403 analytics/AI leaders found over half of organizations use AI for automated insights and natural-language queries, so routine reports and charts are largely AI-generated with humans reviewing semantic layers and metric definitions. Alteryx found 97% of analysts use AI, saving 8.6 hours weekly: level 2.",
-        "zh-TW": "Gartner 調查 403 名分析／AI 主管，逾半組織已用 AI 做自動化洞察與自然語言查詢，例行報表與圖表產出多由 AI 生成、人類審核語意層與指標定義。Alteryx 調查亦顯示 97% 分析人員採用 AI、平均每週省 8.6 小時，符合 2 級。"
+        "en": "Evidence refresh (latest dated evidence was 2025-06-18, over 18 months old): Alteryx's 2026 survey (700 analysts + 700 IT leaders, April 2026) found 96% of analysts actively use AI, 59% already use it to draft communications and 54% to manage workflows, while analysts spend nearly four hours weekly validating/correcting AI output (2026-05-20). Routine BI/report output is largely AI-generated with humans governing definitions and reviewing, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-06-18，已逾 18 個月）：Alteryx 2026 年調查（2026 年 4 月，700 名分析人員＋700 名 IT 主管）顯示 96% 分析人員積極使用 AI、59% 已用 AI 起草溝通內容、54% 管理工作流程，同時每週花近四小時驗證／修正 AI 產出（2026-05-20）。例行 BI／報表產出多由 AI 生成，人類治理指標定義並審核，維持 2 級。"
       },
       "evidence": [
         {
@@ -2335,6 +2385,38 @@
           "title": "From Behind-the-Scenes to Center Stage: The Evolving Role of Data Analysts",
           "type": "industry-report",
           "url": "https://devweb3.alteryx.com/blog/from-behind-the-scenes-to-center-stage-the-evolving-role-of-data-analysts"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "ai",
+          "date": "2026-05-20",
+          "direction": "up",
+          "publisher": "Alteryx",
+          "summary": {
+            "en": "Alteryx 2026 survey of 700 data analysts and 700 IT leaders: 96% of analysts actively use AI tools, 59% use AI to draft communications, 54% to manage workflows; analysts spend nearly four hours per week validating and correcting AI-generated outputs, and human oversight remains critical.",
+            "zh-TW": "Alteryx 2026 年調查 700 名資料分析人員與 700 名 IT 主管：96% 分析人員積極使用 AI 工具、59% 用 AI 起草溝通、54% 管理工作流程；每週花近四小時驗證修正 AI 產出，人類監督仍關鍵。"
+          },
+          "tier": "B",
+          "title": "65% of Analysts Say AI Works Best When the Logic is Managed at the Business Level, Alteryx Research Finds",
+          "type": "industry-report",
+          "url": "https://devweb4.alteryx.com/about-us/newsroom/press-release/65-of-analysts-say-ai-works-best-when-the-logic-is-managed-at-the-business-level-alteryx-research-finds",
+          "fingerprint": "b3bb0945327163d349b9a1e513cdca71a26f35b1"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "ai",
+          "date": "2026-12-14",
+          "direction": "up",
+          "publisher": "Dremio (citing Gartner)",
+          "summary": {
+            "en": "Vendor summary of Gartner's February 2026 Market Guide for Agentic Analytics (~37 vendors): organizations are moving from exploratory use of AI agents for analytics to early-scale deployment but struggle with ROI, trust, governance and cost control.",
+            "zh-TW": "廠商彙整 Gartner 2026 年 2 月 Agentic Analytics 市場指南（約 37 家廠商）：組織正由探索性使用分析 AI 代理走向早期規模部署，但仍受 ROI、信任、治理與成本控管所困。"
+          },
+          "tier": "C",
+          "title": "2026 Gartner Market Guide for Agentic Analytics",
+          "type": "industry-report",
+          "url": "https://dremio.com/blog/dremio-named-a-representative-vendor-in-the-2026-gartner-market-guide",
+          "fingerprint": "859000e650c088b69ecbe607685b0243a2fa18d4"
         }
       ]
     },

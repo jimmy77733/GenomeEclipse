@@ -306,7 +306,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2026-12-26",
       "history": [
         {
           "date": "2026-12-14",
@@ -315,6 +315,15 @@
           "proposal": "2026-12-14#22",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2026-12-26",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-26#6",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
         }
       ],
       "disputes": [],
@@ -326,8 +335,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Drone LiDAR/photogrammetry with automated processing reaches cm-level commercially; surveyors set control and sign off.",
-        "zh-TW": "無人機LiDAR/攝影測量+自動處理已達公分級並商用，測量師布控制點與簽證，屬協作。"
+        "en": "Evidence refresh (latest dated evidence was 2025-06-20, over 18 months old): commercial drone survey workflows now automate GNSS correction to under 3 cm horizontal / 6 cm vertical accuracy without base stations, with surveyors using ground points only as checkpoints (2026-09-25), and SLAM LiDAR scanners feed directly into Trimble survey software at 5-10 mm global accuracy (DroneDJ, 2026-09-16). Automated capture/processing does most output; licensed surveyors validate and sign off, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-06-20，已逾 18 個月）：商用無人機測量流程現可自動 GNSS 修正至水平誤差小於 3 公分、垂直小於 6 公分且不需基站，測量師僅以地面點作檢核（2026-09-25）；SLAM LiDAR 掃描亦可直接匯入 Trimble 測量軟體，全域精度 5–10 毫米（DroneDJ，2026-09-16）。自動擷取／處理完成大部分產出，有照測量師驗證簽證，維持 2 級。"
       },
       "evidence": [
         {
@@ -361,6 +370,38 @@
           "title": "Topographic data collected during UAS operations at Sesuit Marsh, August 12, 2024",
           "type": "government_data",
           "url": "https://cmgds.marine.usgs.gov/catalog/whcmsc/SB_data_release/DR_P1EPMT7Y/2024021FA_Sesuit_Aug2024_Metadata.faq.html"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "robot",
+          "date": "2026-09-16",
+          "direction": "up",
+          "publisher": "DroneDJ",
+          "summary": {
+            "en": "DroneDJ reports Emesent GX1/Hovermap SLAM scanners feed georeferenced point clouds directly into Trimble Connect/Business Center; GX1 claims 5-10 mm global accuracy with SLAM and 15 mm with RTK/PPK, demonstrated at Intergeo 2026.",
+            "zh-TW": "DroneDJ 報導 Emesent GX1／Hovermap SLAM 掃描器可將地理參考點雲直接匯入 Trimble Connect／Business Center；GX1 宣稱 SLAM 全域精度 5–10 毫米、RTK／PPK 15 毫米，於 Intergeo 2026 展示。"
+          },
+          "tier": "B",
+          "title": "Drone-based LiDAR data gets a new path into Trimble software",
+          "type": "news",
+          "url": "https://dronedj.com/2026/09/16/emesent-trimble-lidar-drone-data",
+          "fingerprint": "634840c88ef704c5f2c82f7c797768d0dd1be4ef"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "robot",
+          "date": "2026-09-25",
+          "direction": "up",
+          "publisher": "Construction Dive (Wingtra release)",
+          "summary": {
+            "en": "Wingtra release: Network Corrections (Trimble Applanix POSPac PP-RTX) automates GNSS processing without physical base stations to under 3 cm horizontal and under 6 cm vertical absolute accuracy; surveyors run ground targets only as checkpoints.",
+            "zh-TW": "Wingtra 新聞稿：Network Corrections（Trimble Applanix POSPac PP-RTX）免實體基站自動處理 GNSS，絕對精度水平小於 3 公分、垂直小於 6 公分；測量師僅以地面標靶作檢核點。"
+          },
+          "tier": "C",
+          "title": "Survey drone tech easier to adopt with base-free, Trimble-powered workflow",
+          "type": "company-statement",
+          "url": "https://constructiondive.com/press-release/20260925-survey-drone-tech-easier-to-adopt-with-base-free-trimble-powered-workflow",
+          "fingerprint": "8ba90c80103aa9987e846965b47a7ca2833611b1"
         }
       ]
     },
@@ -492,7 +533,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2026-12-26",
       "history": [
         {
           "date": "2026-12-14",
@@ -501,6 +542,15 @@
           "proposal": "2026-12-14#25",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2026-12-26",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-26#1",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
         }
       ],
       "disputes": [],
@@ -512,8 +562,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Okibo AI-guided robots autonomously paint/finish on EU/US sites with human supervision: collaboration.",
-        "zh-TW": "Okibo AI導引機器人已在歐美工地自主噴塗/完工，人監督修補，屬協作。"
+        "en": "Evidence refresh (latest dated evidence was 2025-04-11, over 18 months old): a major US specialty contractor expanded its Okibo robot fleet nationally in 2026 after a year of pilots (Walls & Ceilings, 2026-03-31), and Pace Robotics reported commercial deployment of its autonomous putty/sanding/primer/painting robot on live Indian sites since December 2025 with repeat orders (2026-09-21, company release). Robots do most large-surface coating; painters supervise, mix material, move units and finish details, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-04-11，已逾 18 個月）：美國大型專門承包商在一年試點後於 2026 年全國擴大 Okibo 機器人機隊（Walls & Ceilings，2026-03-31）；Pace Robotics 亦稱其自主批土／打磨／底漆／噴塗機器人自 2025 年 12 月起在印度工地商用部署並有複購（2026-09-21，公司新聞稿）。機器人完成大部分大面積塗裝，油漆工監督、調料、移機與收尾，維持 2 級。"
       },
       "evidence": [
         {
@@ -531,6 +581,38 @@
           "title": "Okibo opens New Jersey HQ and launches EG7 robot in U.S. market",
           "type": "news",
           "url": "https://www.therobotreport.com/okibo-opens-new-jersey-hq-and-launches-eg7-robot-in-u-s-market/"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "robot",
+          "date": "2026-03-31",
+          "direction": "up",
+          "publisher": "Walls & Ceilings",
+          "summary": {
+            "en": "Performance Contracting Inc. signed a strategic national partnership ordering more Okibo EG7/EG7+ autonomous robots after a year of pilots; robots handle large-scale finishing/sanding while skilled tradespeople focus on quality.",
+            "zh-TW": "Performance Contracting Inc. 在一年試點後簽署全國策略合作、增購 Okibo EG7／EG7+ 自主機器人；機器人處理大面積完工／打磨，熟練工專注品質。"
+          },
+          "tier": "B",
+          "title": "Okibo and PCI Scale Construction Tech with New Robot Fleet",
+          "type": "news",
+          "url": "https://wconline.com/articles/98198-okibo-and-pci-scale-construction-tech-with-new-robot-fleet",
+          "fingerprint": "2af8470a8d51c20ac84f095bcea0ea5f1d02147e"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "robot",
+          "date": "2026-09-21",
+          "direction": "up",
+          "publisher": "The Hindu BusinessLine (PR Newswire release)",
+          "summary": {
+            "en": "Pace Robotics says Centa Painter (putty, sanding, primer, painting) began commercial deployment in December 2025, is in sustained live-site operation, secured a Rs 5 crore order book within six months including repeat purchases, and is operated/supervised by painters.",
+            "zh-TW": "Pace Robotics 稱 Centa Painter（批土、打磨、底漆、噴塗）2025 年 12 月開始商用部署、持續在工地運作，六個月內訂單達 5,000 萬盧比含複購，由油漆工操作監督。"
+          },
+          "tier": "C",
+          "title": "Construction Robotics Gains Commercial Momentum in India as Pace Robotics Scales Deployment",
+          "type": "company-statement",
+          "url": "https://thehindubusinessline.com/brandhub/pr-release/construction-robotics-gains-commercial-momentum-in-india-as-pace-robotics-scales-deployment/article71490971.ece",
+          "fingerprint": "87ec9c1c0e189659fa6c3f954db46da19c2a0be0"
         }
       ]
     },

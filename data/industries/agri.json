@@ -138,7 +138,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-09",
+      "lastReviewed": "2026-12-26",
       "history": [
         {
           "date": "2026-12-09",
@@ -147,6 +147,15 @@
           "proposal": "2026-12-09#33",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-09"
+        },
+        {
+          "date": "2026-12-26",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-26#7",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
         }
       ],
       "disputes": [],
@@ -156,10 +165,10 @@
       },
       "descriptionStatus": "placeholder",
       "level": 2,
-      "confidence": "high",
+      "confidence": "medium",
       "rationale": {
-        "en": "Peer-reviewed Cornell/Rutgers trials (Pest Management Science, 2025) found Carbon Robotics laser weeding as effective as common herbicides on East Coast peas, beets and spinach, cutting weed biomass by 97% with <1% crop stunting. About 100 laser weeders sold, in use on 100+ growers across North America, Europe and Australia, including three onion farms in New York. The AI completes most of the weeding output; a human still drives the tractor and handles edge cases.",
-        "zh-TW": "康乃爾／羅格斯同儕審查試驗（Pest Management Science，2025）證實 Carbon Robotics 雷射除草在美東豌豆、甜菜、菠菜田的效果等同常用除草劑，雜草生物量減少 97%、作物抑制低於 1%。已售出約 100 台，於北美、歐洲、澳洲 100 多位種植者處使用，含紐約 3 座洋蔥農場。AI 完成大部分除草產出，人類仍駕駛拖拉機並處理邊緣案例。"
+        "en": "Evidence refresh (latest dated evidence was 2025-06-25, over 18 months old): a Scottish carrot grower upgraded to Carbon Robotics LaserWeeder G2 in 2026 and ran 24-hour, three-shift laser weeding under exceptional 2026 weed pressure, cutting hand-weeding staff to a squad of 17 (Profi, 2026-12-21). AI laser weeding does most in-row output; operators drive, tune plant profiles and hand-weed larger weeds, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-06-25，已逾 18 個月）：蘇格蘭胡蘿蔔種植者 2026 年升級 Carbon Robotics LaserWeeder G2，在 2026 年異常高雜草壓力下以 24 小時三班制雷射除草，人工除草人力降至 17 人小隊（Profi，2026-12-21）。AI 雷射除草完成大部分行內產出，操作員駕駛、調整植物模型並人工處理較大雜草，維持 2 級。"
       },
       "evidence": [
         {
@@ -193,6 +202,38 @@
           "title": "Lasers match common herbicides at zapping East Coast weeds",
           "type": "news",
           "url": "https://news.cornell.edu/stories/2025/06/lasers-match-common-herbicides-zapping-east-coast-weeds"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "robot",
+          "date": "2026-12-21",
+          "direction": "up",
+          "publisher": "Profi",
+          "summary": {
+            "en": "Trade magazine field report: a north-east Scotland carrot grower (first UK LaserWeeder user in 2024) upgraded to the G2 in 2026; under doubled 2026 weed pressure (500 weeds/sqm) it ran 24-hour three-shift laser weeding, with hand-weeding staff reduced to 17; operators still add plant-profile data and hand-weed larger weeds.",
+            "zh-TW": "農業機械雜誌田間報導：蘇格蘭東北部胡蘿蔔種植者（2024 年英國首位 LaserWeeder 使用者）2026 年升級 G2；在 2026 年雜草壓力倍增（500 株／平方公尺）下以 24 小時三班制雷射除草，人工除草降至 17 人；操作員仍需補植物模型資料並人工處理較大雜草。"
+          },
+          "tier": "B",
+          "title": "New tech for weed control: Doubling up on weed control",
+          "type": "news",
+          "url": "https://profi.co.uk/test-centre/new-tech-for-weed-control-doubling-up-on-weed-control",
+          "fingerprint": "6e11c2e1c1c11fb0cb15ee19e2dccbdc45fd515f"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "robot",
+          "date": "2026-09-04",
+          "direction": "up",
+          "publisher": "RoboticsBiz",
+          "summary": {
+            "en": "RoboticsBiz reports LaserWeeder G2 operating across hundreds of farms in 15 countries, with growers reporting weeding labour cut by more than half, while edge cases are still routed to human review.",
+            "zh-TW": "RoboticsBiz 報導 LaserWeeder G2 已在 15 國數百座農場運作，種植者稱除草人力減少逾半，邊緣案例仍交人類審核。"
+          },
+          "tier": "C",
+          "title": "Top 8 robots moving weeding and crop-scouting from pilot to full-scale in 2026",
+          "type": "news",
+          "url": "https://roboticsbiz.com/top-8-robots-moving-weeding-and-crop-scouting-from-pilot-to-full-scale-in-2026",
+          "fingerprint": "28a904427e8e4535fb401baca085d296cdb710b9"
         }
       ]
     },

@@ -548,7 +548,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2026-12-26",
       "history": [
         {
           "date": "2026-12-14",
@@ -557,6 +557,15 @@
           "proposal": "2026-12-14#5",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2026-12-26",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-26#3",
+          "approvedBy": null,
+          "approvedAt": null,
+          "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
         }
       ],
       "disputes": [],
@@ -568,8 +577,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "AI virtual metrology is used in mass production to predict wafer process outcomes for process control, and commercial CMM software can auto-generate ISO/ASME-compliant inspection programs from CAD; humans supervise, calibrate and handle anomalies, supporting collaboration rather than full replacement.",
-        "zh-TW": "AI虛擬量測已在量產中逐片預測晶圓製程結果並供製程控制使用，商用CMM軟體亦可由CAD自動產生符合ISO/ASME的量測程式，人員轉為監督、校準與異常處置，屬協作而非完全取代。"
+        "en": "Evidence refresh (latest dated evidence was 2025-06-16, over 18 months old): Hexagon launched METRICAL automated queuing/loading for continuous multi-shift CMM inspection with minimal human oversight (2026-08-27), and its next-generation OPTIV S optical CMM with AI-assisted measurement entered commercial availability in September 2026 (Machinery Market, 2026-09-04). Machines do most measurement execution; humans set up, calibrate and handle anomalies, so level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-06-16，已逾 18 個月）：Hexagon 推出 METRICAL 自動排隊／上下料系統，使 CMM 可跨班連續量測、僅需最少人力監督（2026-08-27）；其新一代 OPTIV S 光學 CMM 含 AI 輔助量測，2026 年 9 月開始商用供貨（Machinery Market，2026-09-04）。機器完成大部分量測執行，人員負責設定、校準與異常處置，維持 2 級。"
       },
       "evidence": [
         {
@@ -603,6 +612,38 @@
           "title": "Hexagon unveils Autonomous Metrology Suite to deliver manufacturing quality at speed",
           "type": "product",
           "url": "https://hexagon.com/about/news-media/press-releases/2025/hexagon-unveils-autonomous-metrology-suite-to-deliver-manufacturing-quality-at-speed"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "robot",
+          "date": "2026-08-27",
+          "direction": "up",
+          "publisher": "Hexagon",
+          "summary": {
+            "en": "Hexagon announced METRICAL automated queuing, loading and unloading enabling autonomous CMM inspection across multiple shifts with minimal human oversight, for new and installed CMMs.",
+            "zh-TW": "Hexagon 宣布 METRICAL 自動排隊、上下料系統，可在最少人力監督下讓新舊 CMM 跨班自主量測。"
+          },
+          "tier": "C",
+          "title": "Hexagon launches METRICAL for fully autonomous inspection",
+          "type": "company-statement",
+          "url": "https://hexagon.com/about/news-media/media-alerts/2026/hexagon-launches-metrical-for-fully-autonomous-inspection",
+          "fingerprint": "063a1b7260ea184afd9c5cff735a44a4a6cdc745"
+        },
+        {
+          "accessed": "2026-12-26",
+          "agent": "ai",
+          "date": "2026-09-04",
+          "direction": "up",
+          "publisher": "Machinery Market",
+          "summary": {
+            "en": "Trade press reports Hexagon's OPTIV S optical CMM combines vision/tactile measurement with AI-assisted edge detection and related software, commercially available from 14 September 2026; some AI features roll out through 2027.",
+            "zh-TW": "產業媒體報導 Hexagon OPTIV S 光學 CMM 結合視覺／接觸量測與 AI 輔助邊緣偵測等軟體，2026-09-14 起商用供貨；部分 AI 功能至 2027 年陸續推出。"
+          },
+          "tier": "B",
+          "title": "Hexagon launches new OPTIV optical CMM at IMTS",
+          "type": "news",
+          "url": "https://machinery-market.co.uk/news/43355",
+          "fingerprint": "9d0eb97c15270f10cf37df00a014e9ec8a990325"
         }
       ]
     },
