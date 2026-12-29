@@ -620,7 +620,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-08",
+      "lastReviewed": "2026-12-29",
       "history": [
         {
           "date": "2026-12-08",
@@ -629,6 +629,14 @@
           "proposal": "2026-12-08#52",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-08"
+        },
+        {
+          "date": "2026-12-29",
+          "from": 1,
+          "to": 2,
+          "proposal": "2026-12-29#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-29"
         }
       ],
       "disputes": [],
@@ -637,11 +645,11 @@
         "zh-TW": "教育・課程中「課程設計」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": 1,
+      "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "AI lesson planning is in wide use with measured time savings: MagicSchool passed 6 million educator sign-ups and 10,000+ partner schools, weekly AI users save 5.9 hours a week (RAND/Gallup), and an EEF randomized trial (December 2024) cut preparation from 81.5 to 56.2 minutes a week (-31%) with no quality drop. AI drafts plans; teachers adapt and teach — level 1.",
-        "zh-TW": "AI 教案設計已廣泛使用且有實測的時間節省：MagicSchool 教育者註冊超過 600 萬、合作學校 10,000 多所，每週使用 AI 的老師節省 5.9 小時（RAND／Gallup），EEF 隨機試驗（2024 年 12 月）將備課時間從每週 81.5 分鐘降至 56.2 分鐘（-31%）且品質無下降。AI 起草教案、老師調整與授課，符合 1 級。"
+        "en": "Teacher-facing AI lesson/material design is now a district-scale common workflow, not just individual assistance: NBER Working Paper 36146 (2026-12-14) linked procurement records for 350+ districts (353 in Fortune's count, 4,243 schools, ~2.4M students, 36 states) that bought MagicSchool/Diffit/Brisk/SchoolAI/Wayground/Eduaide; platform records (337,826 conversations) show teachers primarily generating worksheets, quizzes and lesson plans, ~72% adapting materials to different ability levels and 63% iteratively revising AI output, with achievement +0.066 SD two years after adoption (middle school +0.136 SD). AI produces most of the draft instructional material and teachers review/revise before teaching — level 2 (>=1 B-tier source).",
+        "zh-TW": "教師端 AI 教案／教材設計已是學區規模的常見流程，不再只是個人輔助：NBER Working Paper 36146（2026-12-14）以採購紀錄追蹤 350 多個學區（Fortune 計 353 個、4,243 所學校、約 240 萬學生、36 州）購買 MagicSchool／Diffit／Brisk／SchoolAI／Wayground／Eduaide；平台紀錄（337,826 段對話）顯示老師主要用來生成學習單、測驗與教案，約 72% 用來依程度調整教材、63% 迭代修訂 AI 產出，導入兩年後成績 +0.066 個標準差（國中 +0.136）。AI 完成教材草稿的大部分產出、老師審核修訂後授課，符合 2 級（≥1 個 B 級來源）。"
       },
       "evidence": [
         {
@@ -659,6 +667,40 @@
           "title": "Automated Lesson Plan Generation Software",
           "type": "report",
           "url": "https://www.forasoft.com/blog/article/automated-lesson-plan-generation-software"
+        },
+        {
+          "accessed": "2026-12-29",
+          "agent": "ai",
+          "date": "2026-12-14",
+          "direction": "up",
+          "eventId": "nber-w36146-teacher-ai-2026",
+          "publisher": "National Bureau of Economic Research",
+          "summary": {
+            "en": "Working Paper 36146: first nationwide evidence on district adoption of teacher-facing AI platforms; achievement +0.066 SD two years after adoption, middle schools +0.136 SD; principals report more differentiated/small-group instruction and platform records show teachers frequently tailoring instructional materials to student needs; license costs only a few dollars per student.",
+            "zh-TW": "Working Paper 36146：首份全國性教師端 AI 平台學區導入證據；導入兩年後成績 +0.066 個標準差、國中 +0.136；校長回報差異化／小組教學增加，平台紀錄顯示老師頻繁用 AI 依學生需求調整教材；授權費每生僅數美元。"
+          },
+          "tier": "B",
+          "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (Working Paper 36146)",
+          "type": "paper",
+          "url": "https://www.nber.org/papers/w36146",
+          "fingerprint": "f6e2bfbbd5e90f6228702b42099c833bb8324e5f"
+        },
+        {
+          "accessed": "2026-12-29",
+          "agent": "ai",
+          "date": "2026-12-14",
+          "direction": "up",
+          "eventId": "nber-w36146-teacher-ai-2026",
+          "publisher": "The Hechinger Report",
+          "summary": {
+            "en": "350+ districts bought one of six teacher-facing platforms covering ~2.4M students; usage records show teachers mainly creating worksheets, quizzes and lesson plans, ~72% adapting materials by ability level, 63% of 337,826 conversations involving iterative revision; tools generate lessons/quizzes/worksheets linked to state standards and approved curriculums.",
+            "zh-TW": "350 多個學區購買六個教師端平台之一，涵蓋約 240 萬學生；使用紀錄顯示老師主要生成學習單、測驗與教案，約 72% 依程度調整教材，337,826 段對話中 63% 為迭代修訂；工具依各州標準與核定課程生成教案／測驗／學習單。"
+          },
+          "tier": "B",
+          "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
+          "type": "news",
+          "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+          "fingerprint": "517bebfbc863e3d3b52927573c21466579a88e48"
         }
       ]
     },

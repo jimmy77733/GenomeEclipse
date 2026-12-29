@@ -543,7 +543,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-06",
+      "lastReviewed": "2026-12-29",
       "history": [
         {
           "date": "2026-12-06",
@@ -553,6 +553,14 @@
           "approvedBy": null,
           "approvedAt": null,
           "reason": "12 小時無回覆後依 Jimmy 2026-12-04 選定的 A 分層規則自動推"
+        },
+        {
+          "date": "2026-12-29",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-29#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-29"
         }
       ],
       "disputes": [],
@@ -564,8 +572,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Robo-advisors run automated financial advice at scale on regulatory filings: Betterment reported $69.5B regulatory AUM across 1,344,483 accounts in its Form ADV filed 2026-10-27, and Wealthfront Advisers reported $47.7B across 687,493 accounts (March 2026); The Motley Fool's Form ADV ranking (updated 2026-07-23) puts Vanguard at $300B total including hybrid Personal Advisor, Betterment at $56.4B fully discretionary, and Wealthfront at $42.9B. AI builds portfolios, rebalances and harvests tax losses for most clients; humans handle complex planning and exceptions — level 2.",
-        "zh-TW": "機器人投顧已依監管申報數據大規模提供自動化理財建議：Betterment 2026-10-27 提交的 Form ADV 申報監管資產 695 億美元、1,344,483 個帳戶；Wealthfront 申報 477 億美元、687,493 個帳戶（2026 年 3 月）；The Motley Fool 的 Form ADV 排名（2026-07-23 更新）列 Vanguard 總額 3,000 億美元（含人機混合 Personal Advisor）、Betterment 564 億美元全為自主管理、Wealthfront 429 億美元。AI 為大多數客戶建構投資組合、再平衡與稅損收割，人類處理複雜規劃與例外，符合 2 級。"
+        "en": "Same-level (2->2) evidence refresh: JPMorgan launched the third generation of its advisor AI platform with 25+ specialised agents behind one interface for its 10,893 Private Bank and branch wealth advisors (client assets $5.01T at 2026-09-30), helping prepare client meetings, investment insights, personalised financial plans and client-ready presentations (Zacks, 2026-12-21, reporting the 2026-12-17 CNBC rollout). AI drafts most analysis/planning output and advisors review/approve, consistent with the existing level 2; no evidence of unsupervised advice replacing advisors, so no move to 3.",
+        "zh-TW": "同級（2→2）證據刷新：JPMorgan 推出第三代理財顧問 AI 平台，單一介面後有 25+ 個專門 agents，服務其 10,893 名私人銀行與分行財富管理顧問（2026-09-30 客戶資產 5.01 兆美元），協助準備客戶會議、投資洞察、個人化理財規劃與客戶簡報（Zacks 2026-12-21，報導 2026-12-17 CNBC 的上線消息）。AI 起草大部分分析／規劃產出、顧問審核核准，與現行 2 級一致；無無人監督取代顧問的證據，不升 3。"
       },
       "evidence": [
         {
@@ -599,6 +607,22 @@
           "title": "The Largest Robo-Advisors by AUM, Users, and Returns",
           "type": "news",
           "url": "https://www.fool.com/money/research/largest-robo-advisors/"
+        },
+        {
+          "accessed": "2026-12-29",
+          "agent": "ai",
+          "date": "2026-12-21",
+          "direction": "context",
+          "publisher": "Zacks",
+          "summary": {
+            "en": "JPMorgan launched a platform with 25+ agents for Private Bank and wealth advisors (10,893 advisors; WM client assets $5.01T, +15% y/y at Sept 30); it helps prepare client meetings, access investment insights, develop personalised financial plans and create client-ready presentations and dashboards.",
+            "zh-TW": "JPMorgan 為私人銀行與財富管理顧問推出 25+ agents 平台（10,893 名顧問；9 月 30 日財富管理客戶資產 5.01 兆美元、年增 15%）；協助準備客戶會議、取得投資洞察、制定個人化理財規劃、製作客戶簡報與儀表板。"
+          },
+          "tier": "B",
+          "title": "JPMorgan Launches AI Agents: Can Wealth Management Growth Accelerate?",
+          "type": "news",
+          "url": "https://www.zacks.com/stock/news/3048335/jpmorgan-launches-ai-agents-can-wealth-management-growth-accelerate",
+          "fingerprint": "61b5bc1282412c7bc69b63c6c2d2720bd6cde345"
         }
       ]
     },
