@@ -206,7 +206,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-09",
+      "lastReviewed": "2026-12-30",
       "history": [
         {
           "date": "2026-12-09",
@@ -215,6 +215,14 @@
           "proposal": "2026-12-09#27",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-09"
+        },
+        {
+          "date": "2026-12-30",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-30#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-30"
         }
       ],
       "disputes": [],
@@ -226,8 +234,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Simbe's Tally shelf-scanning robot is deployed at commercial scale: Kroger reached its 500th Tally in August 2026 across its store network, and Simbe reports 3,000+ units under contract across 75+ banners. Tally autonomously completes shelf-condition checks (out-of-stocks, price errors, misplaced items); staff act on the findings.",
-        "zh-TW": "Simbe Tally 货架掃描機器人已達商業規模：Kroger 於 2026 年 8 月部署第 500 台，Simbe 稱全球 75 個以上連鎖品牌共簽約 3,000 多台。Tally 自主完成貨架狀況檢查（缺貨、標價錯誤、錯置商品），員工再依結果處理。"
+        "en": "Same-level (2->2) evidence refresh: Kroger's computer-vision shelf-scanning robots passed 1,000 stores in December 2026 after adding 600 in Q3 (CEO Greg Foran, December 3 earnings call, reported by Tickline News 2026-12-12), up from the 500th Tally in August 2026 in the existing evidence. Robots autonomously complete shelf-condition checks (out-of-stocks, misplaced items, pricing errors) and flag findings; employees still restock and place inventory orders, consistent with level 2 and not yet level 3.",
+        "zh-TW": "同級（2→2）證據刷新：Kroger 電腦視覺貨架掃描機器人 2026 年 12 月突破 1,000 店，第三季新增 600 店（執行長 Greg Foran 12 月 3 日財報會議宣布，Tickline News 2026-12-12 報導），高於既有證據 2026 年 8 月第 500 台 Tally。機器人自主完成貨架狀況檢查（缺貨、錯置、標價錯誤）並標記結果，員工仍負責補貨與庫存訂購，與 2 級一致、尚不升 3。"
       },
       "evidence": [
         {
@@ -261,6 +269,22 @@
           "title": "The Kroger robot (Tally): what it does and doesn't do",
           "type": "news",
           "url": "https://grocerystorerobots.org/store-robots/tally-kroger"
+        },
+        {
+          "accessed": "2026-12-30",
+          "agent": "robot",
+          "date": "2026-12-12",
+          "direction": "context",
+          "publisher": "Tickline News",
+          "summary": {
+            "en": "Kroger expanded its shelf-scanning robot fleet to more than 1,000 US supermarkets, adding 600 stores in Q3 2026, CEO Greg Foran announced on the December 3 earnings call. The robots (including Simbe's Tally) scan shelves for missing products, misplaced merchandise and pricing errors and flag problems for employees, who still handle restocking and inventory orders; Kroger has not disclosed hours saved.",
+            "zh-TW": "Kroger 將貨架掃描機器人擴至美國 1,000 多家超市，2026 年第三季新增 600 店，執行長 Greg Foran 於 12 月 3 日財報電話會議宣布。機器人（含 Simbe Tally）掃描貨架缺貨、錯置商品與標價錯誤並標記給員工，補貨與庫存訂購仍由員工執行；Kroger 未公布節省工時。"
+          },
+          "tier": "B",
+          "title": "Kroger's shelf-scanning robots now run in more than 1,000 stores",
+          "type": "news",
+          "url": "https://tickline.news/story/2026-12-12-kroger-s-shelf-scanning-robots-now-run-in-more-than-1-000.html",
+          "fingerprint": "3c9e696a88dc9fdecba2944387dfde77d1be895b"
         }
       ]
     },
