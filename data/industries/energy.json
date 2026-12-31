@@ -1084,7 +1084,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-15",
+      "lastReviewed": "2026-12-31",
       "history": [
         {
           "date": "2026-10-15",
@@ -1093,6 +1093,14 @@
           "proposal": "2026-10-15#1",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-10-15T10:34:17+08:00"
+        },
+        {
+          "date": "2026-12-31",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-31#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-31"
         }
       ],
       "disputes": [],
@@ -1104,8 +1112,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Both leading global NWP centres now run AI forecast models operationally: ECMWF's AIFS (operational since 2025) was upgraded to AIFS v2 on 2026-05-12 (four runs/day, 15-day global forecasts, first data-driven wave and snow-cover forecasts); NOAA launched operational AIGFS/AIGEFS/HGEFS on 2025-12-17 (up to 99.7% less compute) and NWS upgraded AIGFS to v1.1 on 2026-07-27. AI now produces much of the forecast guidance, while official forecasts and warnings are still issued by human forecasters — fits level 2.",
-        "zh-TW": "全球兩大數值預報中心都已把 AI 預報模式放進正式作業：ECMWF 的 AIFS 自 2025 年起作業化，2026-05-12 升級為 AIFS v2（每日 4 次、15 天全球預報，含首個資料驅動海浪與積雪預報）；NOAA 於 2025-12-17 上線 AIGFS／AIGEFS／HGEFS 作業模式（運算資源最多省 99.7%），NWS 並於 2026-07-27 升級 AIGFS v1.1。AI 已產出大部分預報指引，但官方預報與警報仍由預報員判讀後發布，符合「AI 完成大部分產出、人類審核後交付」，評 2。"
+        "en": "Same-level (2->2) evidence refresh: ECMWF announced on 2026-12-04 that AIFS-SUBS, its first machine-learning sub-seasonal forecast model, is running in experimental real-time mode (101 members daily, charts published, weights open), extending operational AI forecasting from the medium range to 2-6 weeks with skill matching the IFS extended-range ensemble. Official forecasts and warnings are still issued by human forecasters, consistent with level 2 and not yet level 3.",
+        "zh-TW": "同級（2→2）證據刷新：ECMWF 2026-12-04 宣布其首個機器學習次季節預報模式 AIFS-SUBS 已以實驗性即時模式運行（每日 101 個系集成員、圖表公開、權重開放），把 AI 預報由中程延伸至 2–6 週，技巧與 IFS 延伸系集相當。官方預報與警報仍由預報員判讀發布，與 2 級一致、尚不升 3。"
       },
       "evidence": [
         {
@@ -1156,6 +1164,22 @@
             "zh-TW": "NWS 自 2026-07-27 12 UTC 起作業實施 AIGFS v1.1，改善颱風強度與降水預報。"
           },
           "fingerprint": "41d098e7913688c34c8f7903c8858a23f0804b0c"
+        },
+        {
+          "accessed": "2026-12-31",
+          "agent": "ai",
+          "date": "2026-12-04",
+          "direction": "context",
+          "publisher": "ECMWF",
+          "summary": {
+            "en": "ECMWF has started running AIFS-SUBS, its first AIFS-based machine-learning sub-seasonal (2-6 week) forecast model, in experimental real-time mode: 101 ensemble members initialised daily at 00 UTC, charts on its website and weights openly released; probabilistic skill from week 2 to 6 matches the IFS extended-range ensemble with smaller biases, and a 46-day forecast uses about 200x less energy than IFS.",
+            "zh-TW": "ECMWF 宣布已開始以實驗性即時模式運行 AIFS-SUBS，其首個以 AIFS 為基礎的次季節（2–6 週）機器學習預報模式：每日 00 UTC 初始化 101 個系集成員，預報圖表已上官網、權重開放釋出；第 2–6 週機率技巧與 IFS 延伸系集相當、系統性偏差更小，46 天預報能耗約為 IFS 的 1/200。"
+          },
+          "tier": "A",
+          "title": "AIFS-SUBS: ECMWF's first machine-learning model for sub-seasonal forecasts",
+          "type": "company-statement",
+          "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts",
+          "fingerprint": "327b4a5b0f999c1cc123a243298a2f227d331d5c"
         }
       ]
     },

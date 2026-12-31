@@ -232,7 +232,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-12",
+      "lastReviewed": "2026-12-31",
       "history": [
         {
           "date": "2026-12-12",
@@ -241,6 +241,14 @@
           "proposal": "2026-12-12#4",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-12"
+        },
+        {
+          "date": "2026-12-31",
+          "from": 1,
+          "to": 2,
+          "proposal": "2026-12-31#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-31"
         }
       ],
       "disputes": [],
@@ -249,11 +257,11 @@
         "zh-TW": "科學研究・生命科學中「實驗室自動化」的核心工作。"
       },
       "descriptionStatus": "placeholder",
-      "level": 1,
+      "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Watchlist recheck: Danaher's Abcam autonomous lab is still expected to operate at scale only in early 2027 with no operating output data, so it alone does not support a rating. But other commercial self-driving labs are deployed: Evonik offers Self Driving Labs as a pharmaceutical process-development service (reported up to 100 autonomous experiments/day versus about 2 manual; an overnight autonomous chromatographic separation), and Telescope installed a second self-driving lab at Pfizer in January 2026. Systems assist substantial experimental subtasks while scientists keep judgement and final decisions: level 1, not yet the common-workflow level 2.",
-        "zh-TW": "watchlist 複查：Danaher 的 Abcam 自主實驗室仍預計 2027 年初才規模運作、無實際產出數據，單靠它不足以評級。但其他商用自駕實驗室已部署：Evonik 將 Self Driving Labs 做為製藥製程開發服務（宣稱最高每日 100 個自主實驗、人工約 2 個；層析分離一夜自主完成），Telescope 亦於 2026 年 1 月在 Pfizer 完成第二套自駕實驗室安裝。系統協助大量實驗子任務，科學家保留判斷與最終決策：1 級，尚未達常見流程的 2 級。"
+        "en": "December 2026 brought multiple major-pharma autonomous-lab deployments on top of the existing Evonik/Pfizer evidence: Novo Nordisk opened a $250M Waltham R&D facility whose autonomous 'Lab of the Future' runs experiments 24/7 (2026-12-02, tier A), BMS will deploy Medra's Physical AI Scientist for high-throughput protein expression, purification and analytics (2026-12-08, tier B), and Tecan agents can now plan, simulate and execute protocols on its automation systems (2026-12-01, tier C). AI/robots now complete most experimental execution while scientists set goals and review results, consistent with level 2 and not yet level 3.",
+        "zh-TW": "2026 年 12 月在既有 Evonik／Pfizer 證據之上再添多家大藥廠自主實驗室部署：Novo Nordisk 開幕投資 2.5 億美元的 Waltham 研發設施，自主「未來實驗室」可 24/7 運行實驗（2026-12-02，A 級）；BMS 將部署 Medra Physical AI Scientist 於高通量蛋白質表現、純化與分析（2026-12-08，B 級）；Tecan 的 AI agent 已可在其自動化系統上規劃、模擬並執行 protocol（2026-12-01，C 級）。AI／機器人已完成大部分實驗執行，科學家設定目標並審核結果，與 2 級一致、尚不升 3。"
       },
       "evidence": [
         {
@@ -303,6 +311,54 @@
           "title": "Danaher Accelerates Life Sciences Research with New AI-powered Autonomous Lab",
           "type": "company-statement",
           "url": "https://investors.danaher.com/2026-10-07-Danaher-Accelerates-Life-Sciences-Research-with-New-AI-powered-Autonomous-Lab"
+        },
+        {
+          "accessed": "2026-12-31",
+          "agent": "robot",
+          "date": "2026-12-02",
+          "direction": "up",
+          "publisher": "Novo Nordisk",
+          "summary": {
+            "en": "On 2026-12-02 Novo Nordisk opened a $250 million, 200,000-square-foot R&D facility in Waltham, Massachusetts, including a 'Lab of the Future' integrating robotics, automation, machine learning and AI; the autonomous lab can run experiments 24/7.",
+            "zh-TW": "Novo Nordisk 2026-12-02 宣布在美國麻州 Waltham 開幕投資 2.5 億美元、20 萬平方英尺的研發設施，內含整合機器人、自動化、機器學習與 AI 的「未來實驗室」，自主實驗室可 24/7 運行實驗。"
+          },
+          "tier": "A",
+          "title": "Novo opens state-of-the-art AI lab and launches global incubator program",
+          "type": "company-statement",
+          "url": "https://www.novonordisk-us.com/media/press-releases/novo-opens-state-of-the-art-ai-lab.html",
+          "fingerprint": "d3be55771777393c56c61b09bbc7a4ab007baece"
+        },
+        {
+          "accessed": "2026-12-31",
+          "agent": "robot",
+          "date": "2026-12-08",
+          "direction": "up",
+          "publisher": "Medra via Business Wire",
+          "summary": {
+            "en": "On 2026-12-08 Medra announced Bristol Myers Squibb will deploy its Physical AI Scientist platform for high-throughput protein expression, purification and analytics, integrated with BMS informatics and ML infrastructure; the AI Experimentalist translates scientific goals into workflows and the Physical AI Lab executes them.",
+            "zh-TW": "Medra 2026-12-08 宣布 Bristol Myers Squibb 將部署其 Physical AI Scientist 平台於高通量蛋白質表現、純化與分析，並與 BMS 既有資訊與機器學習基礎設施整合；平台由 AI Experimentalist 把科學目標轉成實驗流程、Physical AI Lab 濕實驗執行層執行。"
+          },
+          "tier": "B",
+          "title": "Medra Announces Collaboration with Bristol Myers Squibb to Advance Closed-Loop Therapeutic Discovery",
+          "type": "company-statement",
+          "url": "https://www.businesswire.com/news/home/20261208168142/en/Medra-Announces-Collaboration-with-Bristol-Myers-Squibb-to-Advance-Closed-Loop-Therapeutic-Discovery",
+          "fingerprint": "3895ef730d7796ebed56eabfc1e8756dfd8a7b92"
+        },
+        {
+          "accessed": "2026-12-31",
+          "agent": "ai",
+          "date": "2026-12-01",
+          "direction": "up",
+          "publisher": "Tecan",
+          "summary": {
+            "en": "On 2026-12-01 Tecan announced the next step in its Data-Driven Labs collaboration with NVIDIA: AI agents can plan, simulate and execute laboratory protocols on Tecan automation systems, with OpenShell providing security, governance and audit logging.",
+            "zh-TW": "Tecan 2026-12-01 宣布與 NVIDIA 的 Data-Driven Labs 合作下一步：AI agent 可在 Tecan 自動化系統上規劃、模擬並執行實驗室 protocol，OpenShell 提供安全與治理層、全程稽核紀錄。"
+          },
+          "tier": "C",
+          "title": "Tecan advances secure agentic control of lab automation with NVIDIA OpenShell",
+          "type": "company-statement",
+          "url": "https://www.tecan.com/customer-news/tecan-advances-secure-agentic-control-of-lab-automation-with-nvidia-openshell-2413",
+          "fingerprint": "be65feecd19cf779f9dd91ef445faee0bdf158bf"
         }
       ]
     },
@@ -617,7 +673,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-10",
+      "lastReviewed": "2026-12-31",
       "history": [
         {
           "date": "2026-12-10",
@@ -626,6 +682,14 @@
           "proposal": "2026-12-10#20",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-10"
+        },
+        {
+          "date": "2026-12-31",
+          "from": 2,
+          "to": 2,
+          "proposal": "2026-12-31#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2026-12-31"
         }
       ],
       "disputes": [],
@@ -637,8 +701,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "AI can now prove new theorems with formal verification: DeepMind's AlphaProof was published in Nature in November 2025, reaching IMO 2024 silver-medal level (28/42, including the hardest problem P6); a March 2026 arXiv paper documents a single mathematician supervising AI that generated a proof, translated it to Lean and closed 111 lemmas, completing the formalization of a new theorem on Vlasov-Maxwell-Landau equilibrium in 10 days with zero lines of human-written code. Theorem statements are still proposed by humans and key definitions need human review, so level 2, not 3. Confidence is medium because new-theorem cases are still few, and competition problem-solving differs from research-level proving.",
-        "zh-TW": "AI 現已能證明新定理並通過形式化驗證：DeepMind AlphaProof 2025 年 11 月登上 Nature，在 2024 IMO 達銀牌水準（28/42 分，含最難的 P6）；2026 年 3 月 arXiv 論文記載單一數學家監督下，AI 推理模型生成證明、agent 轉譯為 Lean、專用證明器關閉 111 個引理，10 天完成 Vlasov-Maxwell-Landau 平衡態這一全新定理的形式化，人類未寫一行程式碼。定理陳述仍由人類提出、關鍵定義須人類審查，故為 2 級而非 3 級。信心為「中」，因為新定理證明案例仍屬少數，且 AlphaProof 的競賽解題與研究級證明是不同任務。"
+        "en": "Same-level (2->2) evidence refresh: Science named AI's transformation of mathematics its 2026 Breakthrough of the Year on 2026-12-17 (reported by DongA Science 2026-12-18), citing AI-produced proofs of long-unsolved problems including the Riemann hypothesis formalized in Lean. Theorem statements and key definitions are still proposed and reviewed by humans and most proofs await rigorous independent verification, consistent with level 2 and not yet level 3.",
+        "zh-TW": "同級（2→2）證據刷新：Science 2026-12-17 選 AI 對數學研究的改變為 2026 年度突破（DongA Science 2026-12-18 報導），舉 AI 產出長期未解問題證明、含以 Lean 形式化的黎曼猜想為例。定理陳述與關鍵定義仍由人類提出審查，多數證明尚待嚴謹獨立驗證，與 2 級一致、尚不升 3。"
       },
       "evidence": [
         {
@@ -673,6 +737,22 @@
           "type": "paper",
           "url": "https://ar5iv.labs.arxiv.org/html/2603.15929",
           "dateNote": "arXiv 預印本標示 2026 年 3 月（編號 2603），未標示確切日期。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "agent": "ai",
+          "date": "2026-12-18",
+          "direction": "context",
+          "publisher": "DongA Science",
+          "summary": {
+            "en": "DongA Science reported on 2026-12-18 that Science named AI's revolutionary transformation of mathematical research its 2026 Breakthrough of the Year on December 17: AI produced proofs of problems unsolved for decades or centuries (OpenAI released 722 AI-generated draft papers in one day; Anthropic mathematician Levent Alpöge used Claude to prove the 167-year-old Riemann hypothesis, formalized in Lean), and Science assessed AI has moved beyond assisting to producing genuinely new mathematical knowledge; most proofs have not yet undergone sufficient scrutiny.",
+            "zh-TW": "DongA Science 2026-12-18 報導 Science 於 12 月 17 日選 AI 對數學研究的革命性改變為 2026 年度突破：AI 今年陸續產出數十年乃至數百年未解問題的證明（OpenAI 一天釋出 722 篇 AI 生成草稿、Anthropic 數學家 Levent Alpöge 以 Claude 證明 167 年的黎曼猜想並以 Lean 形式化），Science 評估 AI 已超越輔助、開始產出真正新的數學知識；但多數證明尚未經充分學術審查。"
+          },
+          "tier": "B",
+          "title": "Science names AI-led mathematics revolution 2026 Breakthrough of the Year",
+          "type": "news",
+          "url": "https://www.dongascience.com/en/news/81478",
+          "fingerprint": "0eb200d203e571db0447cf612d33932777393ae4"
         }
       ]
     },
