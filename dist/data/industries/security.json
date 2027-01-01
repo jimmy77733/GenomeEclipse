@@ -354,7 +354,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-11",
+      "lastReviewed": "2027-01-01",
       "history": [
         {
           "date": "2026-12-11",
@@ -363,6 +363,14 @@
           "proposal": "2026-12-11#4",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-11"
+        },
+        {
+          "date": "2027-01-01",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-01#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-01"
         }
       ],
       "disputes": [],
@@ -374,8 +382,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Autonomous search drones are commercially deployed and execute the search sub-task: TOPR's DJI Dock 4 launches, searches and relaunches with no handler at the aircraft; Draganfly/ARTEMIS drones are deployed with SAR Sweden for missing-person detection and localization; Forsyth County runs an autonomous dock network for SAR missions. Humans still perform the rescue itself — reaching, extracting and treating victims — so this is level 2 (collaborative), not 3: the 'rescue' half of the core task remains human.",
-        "zh-TW": "自主搜尋無人機已商用部署並執行搜尋子任務：TOPR 的 DJI Dock 4 可無人值守自行起飛搜尋再起飛；Draganfly／ARTEMIS 無人機隨瑞典搜救組織部署，用於失蹤者偵測定位；Forsyth 郡以自主機庫網路執行搜救任務。但實際救援（抵達、搬運、救治傷患）仍全由人類搜救員執行，故為 2 級協作，而非 3 級：核心任務的「救援」一半仍屬人類。"
+        "en": "December 2026 evidence confirms level 2 collaboration in search and rescue: Seoul's Pungdeong AI detects falls by sound and thermal imagery and a drone drops a rescue tube within minutes (9 of 10 preliminary drops within 1.5 meters), while human rescue workers still retrieve the person and the service is limited to one bridge from February 2027. AI/robots complete detection and delivery, humans complete the rescue, consistent with level 2.",
+        "zh-TW": "2026 年 12 月證據確認搜救維持 2 級協作：首爾 Pungdeong 以聲學＋熱影像 AI 偵測落水、無人機數分鐘內投放救生圈（預試 10 次 9 次落在 1.5 米內），入水打撈仍由救援人員完成，且 2027 年 2 月起僅在單一橋樑運作。AI／機器人完成偵測與投放、人類完成救援，與 2 級一致。"
       },
       "evidence": [
         {
@@ -425,6 +433,22 @@
           "title": "A2Z Drone Delivery Establishes First U.S. AirDock Network for Forsyth County DFR",
           "type": "news",
           "url": "https://robottoday.com/industry-briefing/a2z-drone-delivery-establishes-first-u-s-airdock-network-for-forsyth-county-dfr/18773"
+        },
+        {
+          "accessed": "2027-01-01",
+          "agent": "robot",
+          "date": "2026-12-30",
+          "direction": "up",
+          "publisher": "Yonhap News Agency",
+          "summary": {
+            "en": "Seoul's Pungdeong system demonstrated on 2026-12-24 uses sound-detecting and thermal-image AI to locate a person fallen from Banpo Bridge and a drone to drop a rescue tube within minutes; in preliminary tests 9 of 10 drops landed within 1.5 meters, rescue workers still pull the person from the water, and service with three drones starts at Banpo Bridge in February 2027.",
+            "zh-TW": "首爾 Pungdeong 系統 2026-12-24 示範以聲學偵測＋熱影像 AI 定位落水者、無人機數分鐘內投放救生圈，預試 10 次有 9 次落在目標 1.5 米內，入水打撈仍由救援人員完成，2027 年 2 月起以三台無人機在盤浦大橋正式運作。"
+          },
+          "tier": "B",
+          "title": "(Yonhap Feature) Seoul city seeks to prevent suicide with sound, image-recognizing AI",
+          "type": "news",
+          "url": "https://en.yna.co.kr/view/AEN20261229009000320",
+          "fingerprint": "cc473f80442d9fb05f9f05c79df0df62dc310531"
         }
       ]
     },

@@ -12,7 +12,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-11",
+      "lastReviewed": "2027-01-01",
       "history": [
         {
           "date": "2026-12-11",
@@ -21,6 +21,14 @@
           "proposal": "2026-12-11#18",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-11"
+        },
+        {
+          "date": "2027-01-01",
+          "from": 1,
+          "to": 1,
+          "proposal": "2027-01-01#3",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-01"
         }
       ],
       "disputes": [],
@@ -32,8 +40,8 @@
       "level": 1,
       "confidence": "medium",
       "rationale": {
-        "en": "Commercial AI wearables and tracking systems now assist professional athletes' training-load management, injury prevention and return-to-play work at scale — Catapult is used by 80%+ of NHL/AHL teams and 4,000+ teams across 40+ sports — but the core task, athletic performance in competition, is still performed entirely by humans. This matches level 1 (assistive, human-led), not level 2, because AI produces analysis and workload numbers, not the athletic performance itself.",
-        "zh-TW": "商用 AI 穿戴追蹤系統已大規模協助職業運動員的訓練負荷管理、傷病預防與復健回歸（Catapult 用於 80% 以上 NHL／AHL 球隊、4,000 多支隊伍、40 多種運動），但核心任務——比賽中的運動表現——仍完全由人類完成，符合 1 級（輔助、人類主導）；不是 2 級，因為 AI 產出的是分析與負荷數據，而非運動表現本身。"
+        "en": "December 2026 evidence refreshes level 1 assistance in professional athletics: an AI badminton robot took a game off a former world champion in a modified-rules exhibition and was assessed as a useful sparring partner, but it lost the match and serves a training-assistance role rather than performing the professional athlete's core work. Level 1 stands.",
+        "zh-TW": "2026 年 12 月證據刷新職業運動 1 級輔助定位：AI 羽球機器人在修改規則的表演賽中從前世界冠軍手中拿下一局、被評為可作陪練，但最終落敗，角色為訓練輔助而非承擔職業運動員核心工作。維持 1 級。"
       },
       "evidence": [
         {
@@ -67,6 +75,22 @@
           "title": "AI in Professional Sports: The 2026 Landscape",
           "type": "industry-report",
           "url": "https://research.leaguesportsco.com/reports/ai-professional-sports-2026/"
+        },
+        {
+          "accessed": "2027-01-01",
+          "agent": "robot",
+          "date": "2026-12-21",
+          "direction": "up",
+          "publisher": "New Straits Times",
+          "summary": {
+            "en": "AI badminton robot Yu Long No. 1 beat former world champion Shi Yu Qi 21-4 in the opening game of a modified-rules exhibition on 2026-12-20 and led 55-48 on total points but lost the match 1-2; Shi said its defense and consistency could make it an effective sparring partner for professionals.",
+            "zh-TW": "AI 羽球機器人 Yu Long No. 1 在 2026-12-20 修改規則的表演賽首局以 21–4 擊敗前世界冠軍石宇奇、總得分 55–48 領先，但最終以 1–2 落敗；石宇奇認為其防守與穩定性可作職業選手陪練。"
+          },
+          "tier": "B",
+          "title": "Former world champion Yu Qi given a scare by AI robot",
+          "type": "news",
+          "url": "https://www.nst.com.my/amp/sports/badminton/2026/12/1603430/former-world-champion-yu-qi-given-scare-ai-robot",
+          "fingerprint": "e7ed2f0ab2ff1e9a09e14b1ee90430a755df332d"
         }
       ]
     },
@@ -308,7 +332,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-10-16",
+      "lastReviewed": "2027-01-01",
       "history": [
         {
           "date": "2026-10-16",
@@ -317,6 +341,14 @@
           "proposal": "2026-10-16#4",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-10-16T14:16:40+08:00"
+        },
+        {
+          "date": "2027-01-01",
+          "from": 1,
+          "to": 1,
+          "proposal": "2027-01-01#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-01"
         }
       ],
       "disputes": [],
@@ -328,8 +360,8 @@
       "level": 1,
       "confidence": "medium",
       "rationale": {
-        "en": "AI commentary assists digital broadcasts: PGA TOUR/AWS (2025-03-20) describe production AI commentary in TOURCAST at THE PLAYERS with LLM-as-a-Judge QA; WSC Sports (2025-02-12) with Tennis Australia generated multilingual GenAI voice-overs for AO short-form. Live TV still human-led — level 1.",
-        "zh-TW": "AI 解說已進入數位轉播輔助：PGA TOUR 與 AWS 於 2025-03-20 說明 THE PLAYERS 在 TOURCAST 上線自動化 AI 解說，並以 LLM-as-a-Judge 品管；WSC Sports 2025-02-12 與 Tennis Australia 於澳網用 GenAI 多語旁白生成短影音。仍以人類主播為主流電視轉播，AI 多用於數位／短影音輔助，評 1。"
+        "en": "December 2026 evidence refreshes level 1 assistance in sports commentary: CMG launched Yangzhisai, an AI agent generating commentary and virtual viewing companions in its apps, but there is no evidence it has replaced main broadcast commentary or become the industry-common AI-does-most workflow. Level 1 stands.",
+        "zh-TW": "2026 年 12 月證據刷新體育解說 1 級輔助定位：央視發布體育智能體「央智賽」，在 App 內提供 AI 生成解說與虛擬觀賽陪伴，但無證據顯示其已取代主播報解說或成為業界常見的 AI 做大部分流程。維持 1 級。"
       },
       "evidence": [
         {
@@ -363,6 +395,22 @@
             "en": "Australian Open 2025 used WSC LSM for Mandarin/Spanish short-form voice-over commentary."
           },
           "fingerprint": "73d36e110e2766f8a2974923fb348c0aecfbbded"
+        },
+        {
+          "accessed": "2027-01-01",
+          "agent": "ai",
+          "date": "2026-12-29",
+          "direction": "up",
+          "publisher": "wicinternet.org (CGTN)",
+          "summary": {
+            "en": "China Media Group unveiled on 2026-12-28 its Yangzhisai sports AI agent providing AI-generated commentary and virtual viewing companions for sports fans, alongside news and finance agents, as part of its AI + Media launch.",
+            "zh-TW": "中國中央廣播電視總台 2026-12-28 發布體育智能體「央智賽」，提供 AI 生成解說與虛擬觀賽陪伴，與新聞、財經智能體同屬其「AI + Media」發布。"
+          },
+          "tier": "B",
+          "title": "CMG to unveil new AI technologies for media and broadcasting",
+          "type": "news",
+          "url": "https://www.wicinternet.org/2026-12/29/c_1240897.htm",
+          "fingerprint": "1898b1a3676ccac0860433f773be33db94207caf"
         }
       ]
     },

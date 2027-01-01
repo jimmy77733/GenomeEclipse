@@ -198,7 +198,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-11",
+      "lastReviewed": "2027-01-01",
       "history": [
         {
           "date": "2026-12-11",
@@ -207,6 +207,14 @@
           "proposal": "2026-12-11#14",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-11"
+        },
+        {
+          "date": "2027-01-01",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-01#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-01"
         }
       ],
       "disputes": [],
@@ -218,8 +226,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "AI now performs most high-volume NOC work in production: New Zealand operator One NZ has deployed Google Cloud's Core Network VoLTE Agent into operations (real-time monitoring, Gemini-powered root-cause analysis, autonomous recommendations); Telstra demonstrated an autonomous self-healing loop in a live telco cloud environment that detects and resolves outages in minutes; McKinsey reports operators at scale achieving 30-70% fewer troubleshooting tickets and 55-80% lower NOC costs. AI completes most triage, correlation and remediation output for routine incidents, with humans supervising and handling complex cases: level 2. Not level 3: Telstra's self-healing was a proof-of-concept, the One NZ agent covers VoLTE only and recommends rather than executes all actions, and most operators remain below TM Forum Level 4 autonomy.",
-        "zh-TW": "AI 已在現役 NOC 中承擔大部分高頻工作：紐西蘭 One NZ 已將 Google Cloud 核心網路 VoLTE Agent 部署上線（即時監控、Gemini 根因分析、自主提出修正建議）；Telstra 在現役電信雲環境展示自主自癒迴圈，可在數分鐘內偵測並排除故障；麥肯錫指出規模化業者可減少 30–70% 疑難排解工單、NOC 成本降低 55–80%。AI 完成例行事故的大部分分流、關聯與修復產出，人類監督並處理複雜案件，屬協作（2 級）。未達 3 級：Telstra 自癒僅為概念驗證，One NZ 代理僅涵蓋 VoLTE 且以建議為主，大多數業者仍未達 TM Forum Level 4 自治水準。"
+        "en": "Fresh December 2026 evidence confirms level 2 collaboration in network operations: SK Telecom runs AI-based real-time traffic monitoring (A-One) and integrated core-network quality checks (SPIDER) across about 1,280 locations during the year-end peak, with about 2,900 personnel still on emergency duty. AI completes most monitoring output while humans handle exceptions, consistent with level 2 and not yet level 3.",
+        "zh-TW": "2026 年 12 月新證據確認網路運維中心維持 2 級協作：SK Telecom 跨年高峰以 AI 型 A-One 即時監控流量、SPIDER 檢查核心網路品質，涵蓋約 1,280 個地點，同時仍有約 2,900 名人員緊急待命。AI 完成大部分監控產出、人類處理例外，與 2 級一致、尚不升 3。"
       },
       "evidence": [
         {
@@ -269,6 +277,22 @@
           "title": "AI-driven telecom networks",
           "type": "industry-report",
           "url": "https://www.mckinsey.com.br/industries/technology-media-and-telecommunications/our-insights/issue-brief-ai-driven-telecom-networks"
+        },
+        {
+          "accessed": "2027-01-01",
+          "agent": "ai",
+          "date": "2026-12-29",
+          "direction": "up",
+          "publisher": "The Sportschosun",
+          "summary": {
+            "en": "SK Telecom's year-end network operations plan (2026-12-31 to 2027-01-03) monitors about 1,280 locations with AI-based A-One real-time traffic monitoring and the SPIDER integrated system checking 5G SA core equipment and voice/data quality, while about 2,900 affiliate and partner personnel remain on emergency duty.",
+            "zh-TW": "SK Telecom 跨年網路運維計畫（2026-12-31 至 2027-01-03）以 AI 型 A-One 即時監控流量、SPIDER 整合系統檢查 5G SA 核心設備與語音／數據品質，監控約 1,280 個地點，同時仍有約 2,900 名關係企業與合作夥伴人員緊急待命。"
+          },
+          "tier": "B",
+          "title": "SK Telecom Steps Up Year-End and New Year Network Quality Management... Uses AI Monitoring and Tests Specialized 5G Technology",
+          "type": "news",
+          "url": "https://www.sportschosun.com/en/culture/2026-12-29/202612290100165970012401",
+          "fingerprint": "38db9bfb5518a8718476bf66515c67a205bc2ada"
         }
       ]
     },
