@@ -409,7 +409,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-14",
@@ -418,6 +418,14 @@
           "proposal": "2026-12-14#23",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#1",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -429,8 +437,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "SAM100 lays bricks commercially alongside masons who supply, finish and QC: collaboration.",
-        "zh-TW": "SAM100商用砌磚與泥作工協作，人供料、修整品管，屬協作。"
+        "en": "Evidence refresh (latest dated evidence was 2018-09-05, over 18 months old): PORR deployed its Walter bricklaying robot on a 371-apartment project near Prague, placing bricks up to 52 kg from the digital model under specialist supervision (2026-08-06), and Monumental operates 150+ autonomous bricklaying robots in the Netherlands and UK that helped build 100+ homes (Tech.eu, 2026-07-15). Robots do core brick placement; humans supervise, prepare and coordinate. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2018-09-05，已逾 18 個月）：PORR 在布拉格附近 371 戶住宅案部署 Walter 砌磚機器人，依數位模型放置最重 52 公斤磚塊、由專家監督（2026-08-06）；Monumental 在荷蘭與英國營運 150 多台自主砌磚機器人，已協助建造 100 多戶住宅（Tech.eu，2026-07-15）。機器人完成核心砌磚，人員監督、備料與協調。維持 2 級。"
       },
       "evidence": [
         {
@@ -464,6 +472,38 @@
           "title": "Bricklaying robot drastically reducing Nevada project timeline",
           "type": "news",
           "url": "https://www.constructiondive.com/news/bricklaying-robot-drastically-reducing-nevada-project-timeline/531537/"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "robot",
+          "date": "2026-08-06",
+          "direction": "up",
+          "publisher": "PORR Polska / PORR Group",
+          "summary": {
+            "en": "PORR's Walter robot builds load-bearing and partition walls for the 371-apartment Kladno Living project, placing bricks up to 52 kg with millimetre precision from the digital model at productivity comparable to an experienced bricklayer, under trained-specialist supervision.",
+            "zh-TW": "PORR 的 Walter 機器人為 371 戶 Kladno Living 案砌承重與隔間牆，依數位模型以毫米精度放置最重 52 公斤磚塊，產能與資深砌磚工相當，由受訓專家監督。"
+          },
+          "tier": "A",
+          "title": "PORR deploys bricklaying robot at construction site",
+          "type": "company-statement",
+          "url": "https://www.porr.pl/en/press/press-releases/detail/porr-deploys-bricklaying-robot-at-construction-site",
+          "fingerprint": "6749070880773cd0c448f3eff61803c640ab86ac"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "robot",
+          "date": "2026-07-15",
+          "direction": "up",
+          "publisher": "Tech.eu",
+          "summary": {
+            "en": "Monumental operates more than 150 autonomous bricklaying robots in the Netherlands and UK; robots helped build more than 100 homes plus a school, community centre, hotel and canal walls, sold as completed-wall subcontracting.",
+            "zh-TW": "Monumental 在荷蘭與英國營運 150 多台自主砌磚機器人，已協助建造 100 多戶住宅及學校、社區中心、旅館與運河牆，以完成牆面分包方式銷售。"
+          },
+          "tier": "B",
+          "title": "Monumental secures $32M Series B to accelerate construction automation",
+          "type": "news",
+          "url": "https://tech.eu/2026/07/15/monumental-secures-32m-series-b-to-accelerate-construction-automation/",
+          "fingerprint": "77b5b1a7f658a145954d2a381bd80222294508c0"
         }
       ]
     },
@@ -1271,7 +1311,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-14",
@@ -1280,6 +1320,14 @@
           "proposal": "2026-12-14#33",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#2",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -1291,8 +1339,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Self-guided tours (ID check + timed codes) and 3D tours operate at scale without an agent present; negotiation/closing remains human, level 2.",
-        "zh-TW": "自助看房（身分驗證+限時密碼）與3D導覽已規模商用，帶看可無經紀人在場；議價成交仍人工，故2。"
+        "en": "Evidence refresh (latest dated evidence was 2020-02-25, over 18 months old): Cardinal Group completed 11,182 self-guided tours in 10 months and rolled out AI-driven interactive self-guided tours across 120+ communities, with 57% self-guided-tour adoption among surveyed operators (Multi-Housing News, 2026-08-05). Systems conduct routine showings; staff handle decision points and closing. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2020-02-25，已逾 18 個月）：Cardinal Group 10 個月完成 11,182 次自助看房，並在 120 多個社區導入 AI 互動自助導覽，受訪業者自助看房採用率 57%（Multi-Housing News，2026-08-05）。系統處理例行帶看，人員處理決策點與成交。維持 2 級。"
       },
       "evidence": [
         {
@@ -1326,6 +1374,22 @@
           "title": "With 3D Tours, properties sell up to 31% faster and at a higher price",
           "type": "vendor_study",
           "url": "https://matterport.com/blog/3d-tours-properties-sell-31-faster-and-higher-price"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-08-05",
+          "direction": "up",
+          "publisher": "Multi-Housing News",
+          "summary": {
+            "en": "Cardinal Group completed 11,182 self-guided tours in 10 months and implemented AI-driven interactive self-guided tours across more than 120 communities with automated follow-up; a 2026 industry report found 57% self-guided-tour adoption among surveyed operators.",
+            "zh-TW": "Cardinal Group 10 個月完成 11,182 次自助看房，在 120 多個社區導入 AI 互動自助導覽與自動追蹤；2026 年產業報告顯示受訪業者自助看房採用率 57%。"
+          },
+          "tier": "B",
+          "title": "How Self-Service Leasing Is Reshaping the Renter Journey From Search to Sign",
+          "type": "news",
+          "url": "https://www.multihousingnews.com/how-self-service-leasing-is-reshaping-the-renter-journey-from-search-to-sign/",
+          "fingerprint": "7e06449216a2f6c723701cb912b7d59b03695992"
         }
       ]
     },

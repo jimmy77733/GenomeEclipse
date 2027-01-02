@@ -510,7 +510,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-13",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-13",
@@ -519,6 +519,14 @@
           "proposal": "2026-12-13#4",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-13"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#9",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -530,8 +538,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Technical documentation is among the writing tasks with the highest AI output share: State of Docs 2025 found 60% of companies use generative AI in documentation workflows (31% often), mainly for writing and editing; Cherryleaf 2025 found 55% of technical communicators use AI regularly or semi-regularly for drafting, rephrasing and summarizing. AI producing most first drafts with human review is now common workflow — level 2.",
-        "zh-TW": "技術文件是 AI 產出占比最高的寫作型任務之一：State of Docs 2025 顯示 60% 公司已在文件工作流使用生成式 AI（31% 經常使用），主要用於寫作與編輯；Cherryleaf 2025 亦有 55% 技術傳播者定期或半定期使用 AI 起草、改寫與摘要。AI 產出大部分初稿、人類審核修正已是常見流程，符合 2 級。"
+        "en": "Evidence refresh (latest dated evidence was 2025-05-22, over 18 months old): Mintlify reports users directed its agent to update documentation nearly 367,000 times in Feb-Aug 2026, 95% fully automated by window end and 61%+ of PRs merged, while only 9% of surveyed teams publish without review (2026-09-16); Cherryleaf's 2026 survey finds 62% use AI regularly/daily for drafting with expert review retained (2026-06-26). Agents draft updates; humans gate publishing. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-05-22，已逾 18 個月）：Mintlify 報告 2026 年 2–8 月使用者指示代理更新文件近 367,000 次，期間末 95% 全自動、逾 61% PR 合併，但受訪團隊僅 9% 無審核發布（2026-09-16）；Cherryleaf 2026 調查顯示 62% 經常／每日用 AI 起草並保留專家審核（2026-06-26）。代理起草更新，人員把關發布。維持 2 級。"
       },
       "evidence": [
         {
@@ -565,6 +573,38 @@
           "title": "Results from our “Using AI in techcomm” 2025 survey",
           "type": "industry-report",
           "url": "https://www.cherryleaf.com/2025/05/results-from-our-using-ai-in-techcomm-2025-survey/"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-09-16",
+          "direction": "up",
+          "publisher": "Mintlify",
+          "summary": {
+            "en": "Between February and August 2026 users directed Mintlify's agent to update documentation nearly 367,000 times; by the end of that window 95% of volume was fully automated and over 61% of resulting PRs were merged, while only 9% of surveyed teams let agents publish without review.",
+            "zh-TW": "2026 年 2–8 月使用者指示 Mintlify 代理更新文件近 367,000 次；期間末 95% 量全自動、逾 61% PR 合併，受訪團隊僅 9% 讓代理無審核發布。"
+          },
+          "tier": "A",
+          "title": "Highlights from the 2026 State of Knowledge Report",
+          "type": "company-statement",
+          "url": "https://www.mintlify.com/blog/the-state-of-knowledge-2026-highlights",
+          "fingerprint": "c3b2cb344d8b12755d6a257c4a50eb5c7844eec8"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-06-26",
+          "direction": "up",
+          "publisher": "Cherryleaf",
+          "summary": {
+            "en": "62% of respondents use AI regularly or daily and only 8% do not use it at all, mainly for drafting/rewriting, summarising, outlines, review and API/code docs, with expert human review for accuracy and maintenance still required.",
+            "zh-TW": "62% 受訪者經常或每日使用 AI、僅 8% 完全不用，主要用於起草／改寫、摘要、大綱、審核與 API／程式文件，正確性與維護仍需專家審核。"
+          },
+          "tier": "B",
+          "title": "AI in technical communication: what our 2026 survey found",
+          "type": "industry-report",
+          "url": "https://www.cherryleaf.com/2026/06/ai-in-technical-communication-2026/",
+          "fingerprint": "6a4c4c19b0fffd2700f15f79616fac0559b72951"
         }
       ]
     },
@@ -2259,7 +2299,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-13",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-13",
@@ -2268,6 +2308,14 @@
           "proposal": "2026-12-13#28",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-13"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#5",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -2279,8 +2327,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Peer-reviewed research showed ChatGPT beat crowd workers on four of five annotation tasks over 2,382 tweets at under $0.003 per annotation, about twenty times cheaper than MTurk. Scale AI cut over 200 staff and 500 global contractors in 2025, indicating shrinking generalist human labeling; automated pre-labeling with human review is now common: level 2 (not 3).",
-        "zh-TW": "同儕審查研究顯示 ChatGPT 在 2,382 則推文的五項標註任務中四項準確度勝過眾包工作者，每筆成本低於 0.003 美元、約為 MTurk 的二十分之一。Scale AI 2025 年裁減逾 200 名員工與 500 名全球承包者，顯示一般性人工標註需求收縮，自動預標註加人類審核已成常見流程，符合 2 級（不提 3 級）。"
+        "en": "Evidence refresh (latest dated evidence was 2023-03-27, over 18 months old): The ACT pipeline uses multimodal LLMs as annotators and critics, directing humans only to suspicious cases, within 2% of fully human-annotated data on most benchmarks while saving up to 90% of annotation cost (arXiv, 2025-11-13); Snorkel's agentic platform similarly routes QC to experts (Slator, 2026-09-24). AI labels and triages; humans review edge cases. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2023-03-27，已逾 18 個月）：ACT 管線以多模態 LLM 擔任標註者與批評者，人員只審可疑案例，多數基準與全人工標註差距在 2% 內、節省最高 90% 標註成本（arXiv，2025-11-13）；Snorkel 代理平台亦將品管分流給專家（Slator，2026-09-24）。AI 標註與分流，人員審邊界案例。維持 2 級。"
       },
       "evidence": [
         {
@@ -2314,6 +2362,38 @@
           "title": "Scale AI lays off 200 employees, one month after Meta's $14 billion investment — says it scaled up too quickly",
           "type": "news",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/scale-ai-lays-off-200-employees-one-month-after-metas-usd14-billion-investment-says-it-scaled-up-too-quickly"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2025-11-13",
+          "direction": "up",
+          "publisher": "arXiv",
+          "summary": {
+            "en": "ACT uses multimodal LLMs as annotators and judges/criticizers to flag likely label errors, directing human effort only to the most suspicious cases; performance was within less than 2% of fully human-annotated data on most benchmarks while saving up to 90% of human annotation cost.",
+            "zh-TW": "ACT 以多模態 LLM 標註並擔任評判／批評者標記疑似錯誤，人員只處理最可疑案例；多數基準與全人工標註差距小於 2%，節省最高 90% 人工標註成本。"
+          },
+          "tier": "B",
+          "title": "ACT as Human: Multimodal Large Language Model Data Annotation with Critical Thinking",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2511.09833",
+          "fingerprint": "1405792121c556a7db379cabccdb5a30e8736f51"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-09-24",
+          "direction": "up",
+          "publisher": "Slator",
+          "summary": {
+            "en": "Snorkel AI's agentic data platform uses specialized models and agents to help human experts develop datasets, identify model weaknesses, perform quality control and route work to specialists, with company-reported QC efficiency up over 50% in coding-data projects.",
+            "zh-TW": "Snorkel AI 代理資料平台以專用模型與代理協助專家建立資料集、找出模型弱點、執行品管並分流給專家，公司稱程式資料專案品管效率提升逾 50%。"
+          },
+          "tier": "B",
+          "title": "Snorkel AI Raises USD 350m as Demand Grows for Expert AI Data",
+          "type": "news",
+          "url": "https://slator.com/snorkel-ai-raises-series-e/",
+          "fingerprint": "32b8909b4cf06d0e30134d13ab9b8bd90ebeb6e0"
         }
       ]
     },

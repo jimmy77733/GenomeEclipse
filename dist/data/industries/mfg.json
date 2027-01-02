@@ -691,7 +691,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-14",
@@ -700,6 +700,14 @@
           "proposal": "2026-12-14#6",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#6",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -711,8 +719,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Deployed industrial AI continuously analyzes machine data, process signals and quality measurements to detect deviations and emerging defects and link them causally to process conditions; commercial SPC software also uses AI to suggest best-fit distributions, while humans confirm limits and actions.",
-        "zh-TW": "已部署的工業AI平台持續分析機台、製程訊號與品質量測，偵測偏離與新興缺陷並以因果分析連結製程條件；商用SPC軟體亦以AI建議最佳統計分布，人員負責確認管制限與處置，屬協作。"
+        "en": "Evidence refresh (latest dated evidence was 2023-10-19, over 18 months old): LG CNS says its Factova Control is deployed across 100,000+ machines worldwide and its process-control offerings combine FDC, SPC and OCAP to predict defects (2026-05-20); Kellanova/Siemens AI recommends recipe adjustments to operators in real time with reported efficiency gains (Manufacturing.net, 2026-12-03). AI monitors and recommends; engineers act. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2023-10-19，已逾 18 個月）：LG CNS 稱 Factova Control 已部署於全球 10 萬多台機台，其製程控制結合 FDC、SPC 與 OCAP 預測缺陷（2026-05-20）；Kellanova／Siemens AI 即時向操作員建議配方調整並帶來效率提升（Manufacturing.net，2026-12-03）。AI 監控與建議，工程師執行。維持 2 級。"
       },
       "evidence": [
         {
@@ -746,6 +754,38 @@
           "title": "Streamline statistical process control with Opcenter Quality",
           "type": "product",
           "url": "https://blogs.sw.siemens.com/opcenter/boost-statistical-process-control/"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-05-20",
+          "direction": "up",
+          "publisher": "Taiwan News (PRNewswire release from LG CNS)",
+          "summary": {
+            "en": "LG CNS says Factova Control, deployed across more than 100,000 machines worldwide, uses AI anomaly detection, and its ultra-precise process-control offerings combine FDC, SPC and OCAP to predict process defects and maximise yield.",
+            "zh-TW": "LG CNS 稱 Factova Control 已部署於全球 10 萬多台機台並使用 AI 異常偵測，其超精密製程控制結合 FDC、SPC 與 OCAP 預測製程缺陷、最大化良率。"
+          },
+          "tier": "C",
+          "title": "LG CNS Expands North American AX Business, Supporting Smart Factory Transformation for SMEs",
+          "type": "company-statement",
+          "url": "https://www.taiwannews.com.tw/news/6366017",
+          "fingerprint": "27bfe0494ca5f24947292008a6a3dca1c63778ef"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-12-03",
+          "direction": "up",
+          "publisher": "Manufacturing.net",
+          "summary": {
+            "en": "At Kellanova's Kutno Pringles plant an AI model assists operators by recommending dough-recipe adjustments in real time and AI systems identify equipment trends/anomalies, with reported 10% line-efficiency gain, 7% lower energy and 13% less waste.",
+            "zh-TW": "Kellanova Kutno 品客工廠的 AI 模型即時向操作員建議麵糰配方調整，AI 系統辨識設備趨勢與異常，報導稱產線效率提升 10%、能耗降低 7%、廢料減少 13%。"
+          },
+          "tier": "B",
+          "title": "Kellanova, Siemens Deploy AI, Digital Twins at Pringles Plant",
+          "type": "news",
+          "url": "https://www.manufacturing.net/software/news/22979392/kellanova-siemens-deploy-ai-digital-twins-at-pringles-plant",
+          "fingerprint": "f96c0f93cc3031afd9def358afe0030122829ad4"
         }
       ]
     },
@@ -1095,7 +1135,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-14",
@@ -1104,6 +1144,14 @@
           "proposal": "2026-12-14#12",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#10",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -1115,8 +1163,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Mainstream CAD now commercially ships AI generative design, automated drawings and sketch constraints, with AI proposing editable geometry and optimised options, while engineers still define requirements, tolerances, materials, assemblies and validation, supporting level 2.",
-        "zh-TW": "主流CAD已商用部署AI生成式設計、自動工程圖與草圖約束，AI可提出可編輯幾何與最佳化方案；工程師仍定義需求、公差、材料、裝配與驗證，故為協作級。"
+        "en": "Evidence refresh (latest dated evidence was 2025-06-04, over 18 months old): Zoo's Zookeeper conversational CAD agent generates fully editable CAD models from natural-language intent with engineers modifying via feature tree (Digital Engineering 24/7, 2026-02-20), and Encube's Bezier designs parametric parts/assemblies while engineers keep direction and approval (2026-12-15). AI generates models; engineers direct and edit. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-06-04，已逾 18 個月）：Zoo 的 Zookeeper 對話式 CAD 代理依自然語言意圖生成可完整編輯的 CAD 模型，工程師透過特徵樹修改（Digital Engineering 24/7，2026-02-20）；Encube Bezier 設計參數化零件／組件，工程師保留方向與核准（2026-12-15）。AI 生成模型，工程師主導與編輯。維持 2 級。"
       },
       "evidence": [
         {
@@ -1166,6 +1214,38 @@
           "title": "The Autodesk AI Revolution: Transforming Manufacturing with Fusion",
           "type": "vendor",
           "url": "https://www.autodesk.com/products/fusion-360/blog/ai-autodesk-fusion-manufacturing/"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-02-20",
+          "direction": "up",
+          "publisher": "Digital Engineering 24/7",
+          "summary": {
+            "en": "Zoo launched Zookeeper, a conversational CAD agent that moves from natural-language intent to fully editable CAD models, proposing constraints/parameters and a design plan; engineers can modify designs manually, conversationally or programmatically via an inspectable feature tree.",
+            "zh-TW": "Zoo 推出 Zookeeper 對話式 CAD 代理，依自然語言意圖生成可完整編輯的 CAD 模型並提出約束／參數與設計計畫；工程師可手動、對話或程式化透過可檢視特徵樹修改。"
+          },
+          "tier": "B",
+          "title": "Zoo Introduces Zookeeper Agent for CAD Design",
+          "type": "news",
+          "url": "https://www.digitalengineering247.com/article/zoo-introduces-zookeeper-agent-for-cad-design",
+          "fingerprint": "9e8ee125de2fed4962e39de3af2242210e7f4e04"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-12-15",
+          "direction": "up",
+          "publisher": "Encube",
+          "summary": {
+            "en": "Encube launched Bezier for hardware teams, designing parts and full assemblies in parametric CAD from words, sketch or existing model and reviewing CAD/drawings against company standards; engineers keep direction and decisions and approve each rule before use.",
+            "zh-TW": "Encube 推出供硬體團隊使用的 Bezier，依文字、草圖或既有模型設計參數化 CAD 零件與完整組件並依公司標準審查 CAD／圖面；工程師保留方向與決策、核准每條規則後才使用。"
+          },
+          "tier": "C",
+          "title": "Today we’re launching Bezier, the AI agent for hardware engineers",
+          "type": "company-statement",
+          "url": "https://encube.ai/about/news/launching-bezier",
+          "fingerprint": "85d97f95dc729550c193247f8d49e38f36e318e6"
         }
       ]
     },
@@ -1453,7 +1533,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-14",
@@ -1462,6 +1542,14 @@
           "proposal": "2026-12-14#16",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#4",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -1473,8 +1561,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Computer-vision AI is commercially deployed to detect PPE, exclusion-zone and unsafe-behavior violations in real time and alert supervisors, while accountability, intervention and regulatory compliance remain human; licensed/regulatory cap is level 2.",
-        "zh-TW": "電腦視覺AI已商用部署於PPE、危險區與不安全行為即時偵測並警示主管，Voxel已部署於製造/倉儲/港口等高風險場域；但安全責任、現場處置與法規合規仍由人類主管承擔，且持照/法規上限為2。"
+        "en": "Evidence refresh (latest dated evidence was 2021-02-11, over 18 months old): NSG Group rolled out Voxel's AI safety platform across manufacturing sites in 10 countries, detecting risky behaviour via existing CCTV with reported 75% fewer person-to-equipment proximity events in Malaysia within three months (2025-10-16). AI watches continuously; safety teams direct corrective action. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2021-02-11，已逾 18 個月）：NSG Group 在 10 國製造據點導入 Voxel AI 安全平台，透過既有 CCTV 偵測危險行為，馬來西亞三個月內人機接近事件減少 75%（2025-10-16）。AI 持續監看，安全團隊指揮改善。維持 2 級。"
       },
       "evidence": [
         {
@@ -1524,6 +1612,22 @@
           "title": "Video analytics — workplace safety monitoring",
           "type": "independent-review",
           "url": "https://www.thestateofplay.ai/practice/video-analytics-workplace-safety-monitoring"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2025-10-16",
+          "direction": "up",
+          "publisher": "NSG Group",
+          "summary": {
+            "en": "NSG rolled out Voxel's AI safety platform across facilities in 10 countries, integrating existing CCTV to detect improper lifting, pedestrian-zone violations and PPE non-compliance in real time; reported results include 75% fewer person-to-equipment proximity events in Malaysia within three months and 62% fewer safety-vest violations in the US within 30 days.",
+            "zh-TW": "NSG 在 10 國據點導入 Voxel AI 安全平台，整合既有 CCTV 即時偵測不當搬舉、行人區違規與未穿戴 PPE；馬來西亞三個月內人機接近事件減少 75%，美國 30 天內未穿安全背心違規減少 62%。"
+          },
+          "tier": "A",
+          "title": "NSG Group Expands Deployment of Voxel's AI Safety Platform Across Global Manufacturing Sites",
+          "type": "company-statement",
+          "url": "https://www.nsg.com/en/media/ir-updates/announcements-2025/deployment-of-voxel-ai-safety-platform",
+          "fingerprint": "9a229b8c386b557cb22c2aedcc0f7570d3578667"
         }
       ]
     }

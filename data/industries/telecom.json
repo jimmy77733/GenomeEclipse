@@ -300,7 +300,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-11",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-11",
@@ -309,6 +309,14 @@
           "proposal": "2026-12-11#15",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-11"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#11",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -318,10 +326,10 @@
       },
       "descriptionStatus": "placeholder",
       "level": 2,
-      "confidence": "high",
+      "confidence": "medium",
       "rationale": {
-        "en": "This resubmission meets the prior rejection condition: it now rests on multiple independent operators in different regions, none of them DEWA. A US Midwest utility using Oldcastle CivilSense with FIDO Tech AI found a large leak that had evaded traditional methods for two years, saving $213,000/year; Bahamas WSC/MIYA deployed 600 FIDO AI detectors per month and annual leak finds rose from 1,000 to almost 3,000; Thames Water deployed 3,450 Ovarro LeakNavigator sensors across 106 DMAs and identified 1,364 leaks in a year, saving over 12 megalitres/day, and Southern Water found 851 leaks with up to 78% conversion. AI completes most of the detection and localization output; field crews verify, excavate and repair. Level 2. Not level 3: sensor deployment, verification and repair remain human, and false positives require human confirmation.",
-        "zh-TW": "本次重提已滿足先前退回條件：證據來自多個不同業者與地區，且皆非 DEWA。美國中西部水公司以 Oldcastle CivilSense＋FIDO Tech AI 找到傳統方法兩年未尋獲的大漏水，年省 21.3 萬美元；巴哈馬 WSC／MIYA 每月部署 600 個 FIDO AI 偵測器，年尋獲漏水由 1,000 增至近 3,000 處；泰晤士水務於 106 個 DMA 部署 3,450 個 Ovarro LeakNavigator 感測器，一年找出 1,364 處漏水、日省水逾 12 百萬公升，南方水務亦找出 851 處漏水、轉換率達 78%。AI 完成大部分偵測與定位產出，現地人員負責驗證、開挖與修復，屬協作（2 級）。未達 3 級：感測器佈放、驗證與修復仍由人類執行，誤判亦需人類確認。"
+        "en": "Evidence refresh (latest dated evidence was 2025-06-13, over 18 months old): Thames Water's AI satellite screening places likely underground leaks within a 30-metre radius for crew ground checks, alongside 75,000+ acoustic sensors; trial found 800+ leaks saving an estimated 8.7 million litres/day (Smart Water Magazine, 2026-08-26). AI detects and localises; crews confirm and repair. Confidence high to medium. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2025-06-13，已逾 18 個月）：Thames Water AI 衛星篩檢將疑似地下漏水定位至 30 公尺半徑供人員地面確認，另有 75,000 多個聲學感測器；試驗發現 800 多處漏水、估計每日省水 870 萬公升（Smart Water Magazine，2026-08-26）。AI 偵測與定位，人員確認與修復。信心高調為中。維持 2 級。"
       },
       "evidence": [
         {
@@ -372,6 +380,22 @@
           "title": "Pinpoint Leak Detection on Plastic Pipes Now Possible",
           "type": "industry-report",
           "url": "https://pumpindustry.com/pinpoint-leak-detection-on-plastic-pipes-now-possible-may-23-2024/"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "ai",
+          "date": "2026-08-26",
+          "direction": "up",
+          "publisher": "Smart Water Magazine",
+          "summary": {
+            "en": "Thames Water's AI satellite screening places likely underground leaks within a 30-metre search radius so crews go straight to ground-level checks, alongside 75,000+ acoustic sensors; trial result was 800+ leaks and estimated 8.7 million litres/day saved.",
+            "zh-TW": "Thames Water AI 衛星篩檢將疑似地下漏水定位至 30 公尺搜尋半徑，人員直接地面確認，另有 75,000 多個聲學感測器；試驗發現 800 多處漏水、估計每日省水 870 萬公升。"
+          },
+          "tier": "B",
+          "title": "Thames Water scales up AI, satellites and 75,000 acoustic sensors to cut leaks as drought bites",
+          "type": "news",
+          "url": "https://smartwatermagazine.com/news/smart-water-magazine/thames-water-scales-up-ai-satellites-and-75000-acoustic-sensors-to-cut-leaks-as-drought-bites",
+          "fingerprint": "c98cc02b9860e125dfd2974d5ac82bddbbc040dc"
         }
       ]
     },

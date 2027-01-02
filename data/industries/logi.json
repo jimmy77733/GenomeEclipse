@@ -598,7 +598,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-14",
@@ -607,6 +607,14 @@
           "proposal": "2026-12-14#41",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#8",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -618,8 +626,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "Automated stacking cranes and remotely operated ship-to-shore cranes run routinely at large automated terminals, with humans remote-operating and handling exceptions, so level 2.",
-        "zh-TW": "自動堆疊吊車與遠端操作岸橋已在大型自動化碼頭常態營運，人員轉為遠端操作與例外處理，故等級2。"
+        "en": "Evidence refresh (latest dated evidence was 2024-07-02, over 18 months old): HHLA commissioned cabinless dual-trolley STS cranes at Hamburg in semi-automatic remote operation and is retraining experienced operators whose knowledge remains crucial (WorldCargo News, 2026-09-03); Shanghai's new automated terminal entered operation with five remotely controlled automated quay cranes (Seatrade Maritime News, 2026-12-11). Cranes run semi-automatically; operators supervise remotely. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2024-07-02，已逾 18 個月）：HHLA 在漢堡啟用無駕駛艙雙小車 STS 吊車的半自動遠端操作，並再培訓經驗豐富的操作員、其知識仍關鍵（WorldCargo News，2026-09-03）；上海新自動化碼頭啟用五台遠端控制自動岸橋（Seatrade Maritime News，2026-12-11）。吊車半自動運作，操作員遠端監督。維持 2 級。"
       },
       "evidence": [
         {
@@ -653,6 +661,38 @@
           "title": "Santos Brasil starts remote STS crane operations at Tecon Santos",
           "type": "industry-media",
           "url": "https://container-mag.com/update/santos-brasil-starts-remote-sts-crane-operations-at-tecon-santos"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "robot",
+          "date": "2026-09-03",
+          "direction": "up",
+          "publisher": "WorldCargo News",
+          "summary": {
+            "en": "HHLA commissioned three cabinless dual-trolley STS cranes at Hamburg CTA in February 2026 (three more delivered April 2026) operating in semi-automatic mode from a remote station, and is retraining its experienced crane operators whose quay knowledge remains crucial.",
+            "zh-TW": "HHLA 2026 年 2 月在漢堡 CTA 啟用三台無駕駛艙雙小車 STS 吊車（另三台 4 月交付），以半自動模式由遠端站操作，並再培訓經驗豐富的吊車操作員，其碼頭知識仍關鍵。"
+          },
+          "tier": "B",
+          "title": "Interview: Behind HHLA’s shift to remote STS operations",
+          "type": "news",
+          "url": "https://www.worldcargonews.com/cargo-handling-equipment/2026/09/interview-behind-hhlas-shift-to-remote-sts-operations/",
+          "fingerprint": "6dba0dfad3e7b3e12714af1e42857c8f5b0e878a"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "robot",
+          "date": "2026-12-11",
+          "direction": "up",
+          "publisher": "Seatrade Maritime News",
+          "summary": {
+            "en": "Shanghai Port's third fully automated container terminal entered operation with five remotely controlled automated quay cranes, remote automated RTGs, fully automated RMGs and autonomous vehicles, integrating AI, 5G and a smart terminal operating system.",
+            "zh-TW": "上海港第三座全自動貨櫃碼頭啟用，配置五台遠端控制自動岸橋、遠端自動 RTG、全自動 RMG 與自主車輛，整合 AI、5G 與智慧碼頭作業系統。"
+          },
+          "tier": "B",
+          "title": "Northern Xiaoyangshan's first automated terminal enters operation",
+          "type": "news",
+          "url": "https://www.seatrade-maritime.com/terminals/first-automated-terminal-at-northern-xiaoyangshan-goes-into-operation",
+          "fingerprint": "038bbd08ff72b9230c0276c8d7ebfb06d02b74d2"
         }
       ]
     },
@@ -929,7 +969,7 @@
       "weight": 1,
       "weightEstimated": true,
       "weightSource": null,
-      "lastReviewed": "2026-12-14",
+      "lastReviewed": "2027-01-02",
       "history": [
         {
           "date": "2026-12-14",
@@ -938,6 +978,14 @@
           "proposal": "2026-12-14#43",
           "approvedBy": "JIMMY",
           "approvedAt": "2026-12-14"
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2,
+          "to": 2,
+          "proposal": "2027-01-02#7",
+          "approvedBy": "JIMMY",
+          "approvedAt": "2027-01-02"
         }
       ],
       "disputes": [],
@@ -949,8 +997,8 @@
       "level": 2,
       "confidence": "medium",
       "rationale": {
-        "en": "AI-vision robots depalletize, label and repalletize mixed cases in operating distribution centers, but mixed-case full automation remains limited sites with human exception handling, so level 2.",
-        "zh-TW": "AI視覺機器人已能拆棧、貼標、再堆疊混箱並在配送中心營運，但混箱全自動仍屬少數站點、需人員處理例外，故等級2。"
+        "en": "Evidence refresh (latest dated evidence was 2024-04-02, over 18 months old): Trade reporting covers AI/vision mixed-SKU pallet building in customer use (The Robot Report, 2026-04-30), and Boston Dynamics Stretch fleets have autonomously unloaded 50 million boxes at DHL, Gap and others with certified operators supervising (2026-12-02). Robots handle cases; humans operate and handle exceptions. Level 2 stands.",
+        "zh-TW": "過期證據刷新（最新有日期證據為 2024-04-02，已逾 18 個月）：產業報導涵蓋 AI／視覺混合 SKU 碼垛的客戶使用（The Robot Report，2026-04-30），Boston Dynamics Stretch 機隊已在 DHL、Gap 等自主卸下 5,000 萬箱、由認證操作員監督（2026-12-02）。機器人處理箱件，人員操作與處理例外。維持 2 級。"
       },
       "evidence": [
         {
@@ -984,6 +1032,38 @@
           "title": "How AEON Automated 1,000+ SKUs with Mujin",
           "type": "vendor-case",
           "url": "https://mujin-corp.com/resources/blog/how-aeon-automated-1-000-skus-and-removed-its-sorter-bottleneck-with-mujin"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "robot",
+          "date": "2026-04-30",
+          "direction": "up",
+          "publisher": "The Robot Report",
+          "summary": {
+            "en": "AI/vision mixed-SKU pallet building: Lucas Systems' Dynamic Pallet Builder constructs pallets from order/product/layout data in real time and FANUC showed an AI/vision robot arm stacking mixed products onto one pallet, with growing mixed-load use in e-commerce.",
+            "zh-TW": "AI／視覺混合 SKU 碼垛：Lucas Systems Dynamic Pallet Builder 依訂單／產品／佈局資料即時建構棧板，FANUC 展示 AI／視覺機械臂將混合產品堆上同一棧板，電商混合載重使用成長中。"
+          },
+          "tier": "B",
+          "title": "MODEX 2026 highlights palletizing, including mixed-SKU builds",
+          "type": "news",
+          "url": "https://www.therobotreport.com/modex-2026-highlights-palletizing-including-mixed-sku-pallet-builds/",
+          "fingerprint": "1babafdedfc651beb342ebdd3d1b4112d46470fd"
+        },
+        {
+          "accessed": "2027-01-02",
+          "agent": "robot",
+          "date": "2026-12-02",
+          "direction": "up",
+          "publisher": "Boston Dynamics",
+          "summary": {
+            "en": "Stretch fleets at DHL, Gap, Otto Group, Maersk and others have unloaded over 50 million boxes and now unload about 800,000 cases/week; certified operators drive it into place, press start and stand back to watch.",
+            "zh-TW": "Stretch 機隊在 DHL、Gap、Otto Group、Maersk 等已卸下逾 5,000 萬箱，現每週約卸 80 萬箱；認證操作員將其駛至定位、按下啟動並退開監看。"
+          },
+          "tier": "A",
+          "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
+          "type": "company-statement",
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/",
+          "fingerprint": "8b91b2ec2c69aa98acbe847e2bf377ee330ce0e6"
         }
       ]
     },
